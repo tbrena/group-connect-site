@@ -45,7 +45,7 @@
     "lowest30d": true,
     "vendas": 4057,
     "publishedAt": "2026-11-27T13:05:14.910Z",
-    "checkedAt": "2026-11-28T20:05:15.793Z"
+    "checkedAt": "2026-11-28T23:35:16.122Z"
   },
   {
     "id": "SP498371377-22094722395",
@@ -405,7 +405,7 @@
     "lowest30d": false,
     "vendas": 4016,
     "publishedAt": "2026-11-24T03:35:17.900Z",
-    "checkedAt": "2026-11-28T20:05:15.793Z"
+    "checkedAt": "2026-11-28T23:35:16.122Z"
   },
   {
     "id": "SP1635325604-46709325611",
@@ -573,7 +573,7 @@
     "lowest30d": false,
     "vendas": 2862,
     "publishedAt": "2026-11-28T03:16:26.027Z",
-    "checkedAt": "2026-11-28T20:05:15.793Z"
+    "checkedAt": "2026-11-28T23:35:16.122Z"
   },
   {
     "id": "SP1541994310-23098686875",
@@ -744,30 +744,6 @@
     "checkedAt": "2026-11-28T21:05:16.819Z"
   },
   {
-    "id": "SP397374716-22697307193",
-    "productId": "SP397374716-22697307193",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:caixa de som",
-    "categoria": "Eletrônicos",
-    "title": "Caixa de som Bluetooth Com Led RGB Portátil USB FM TWS",
-    "price": 99.99,
-    "originalPrice": 303,
-    "discount": 67,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-lquly5gqlxdn10",
-    "url": "https://s.shopee.com.br/AKcVT9msch",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": false,
-    "vendas": 1117,
-    "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-11-28T20:05:15.793Z"
-  },
-  {
     "id": "SP1325610951-58219140416",
     "productId": "SP1325610951-58219140416",
     "marketplace": "shopee",
@@ -885,7 +861,7 @@
     "lowest30d": true,
     "vendas": 10409,
     "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-11-28T20:05:15.793Z"
+    "checkedAt": "2026-11-28T23:35:16.122Z"
   },
   {
     "id": "SP391739739-22194555567",
@@ -1029,7 +1005,7 @@
     "lowest30d": true,
     "vendas": 1376,
     "publishedAt": "2026-10-23T17:35:13.764Z",
-    "checkedAt": "2026-11-28T20:05:15.793Z"
+    "checkedAt": "2026-11-28T23:35:16.122Z"
   },
   {
     "id": "MLB5535425895",
@@ -1677,7 +1653,7 @@
     "lowest30d": false,
     "vendas": 2185,
     "publishedAt": "2026-09-23T03:30:08.026Z",
-    "checkedAt": "2026-11-28T20:05:15.793Z"
+    "checkedAt": "2026-11-28T23:35:16.122Z"
   },
   {
     "id": "SP1725099888-58255989668",
@@ -1749,7 +1725,7 @@
     "lowest30d": false,
     "vendas": 571,
     "publishedAt": "2026-09-26T13:05:16.077Z",
-    "checkedAt": "2026-11-28T20:05:15.793Z"
+    "checkedAt": "2026-11-28T23:35:16.122Z"
   },
   {
     "id": "SP1272600089-18597998986",
@@ -1869,7 +1845,7 @@
     "lowest30d": false,
     "vendas": 1661,
     "publishedAt": "2026-09-28T02:35:16.754Z",
-    "checkedAt": "2026-11-28T20:05:15.793Z"
+    "checkedAt": "2026-11-28T23:35:16.122Z"
   },
   {
     "id": "SP1180920205-20797795834",
@@ -1941,7 +1917,7 @@
     "lowest30d": false,
     "vendas": 3653,
     "publishedAt": "2026-10-25T12:05:12.250Z",
-    "checkedAt": "2026-11-28T20:05:15.793Z"
+    "checkedAt": "2026-11-28T23:35:16.122Z"
   },
   {
     "id": "SP1398610040-58253687690",
@@ -2229,7 +2205,7 @@
     "lowest30d": true,
     "vendas": 2598,
     "publishedAt": "2026-11-13T23:52:04.770Z",
-    "checkedAt": "2026-11-28T20:05:15.793Z"
+    "checkedAt": "2026-11-28T23:35:16.122Z"
   },
   {
     "id": "SP397374716-23092475370",
@@ -2278,6 +2254,30 @@
     "vendas": 5269,
     "publishedAt": "2026-10-29T03:35:12.623Z",
     "checkedAt": "2026-11-28T21:05:16.819Z"
+  },
+  {
+    "id": "SP397374716-22697307193",
+    "productId": "SP397374716-22697307193",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:caixa de som",
+    "categoria": "Eletrônicos",
+    "title": "Caixa de som Bluetooth Com Led RGB Portátil USB FM TWS",
+    "price": 109.96,
+    "originalPrice": 297.19,
+    "discount": 63,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-lquly5gqlxdn10",
+    "url": "https://s.shopee.com.br/AKcVT9msch",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": false,
+    "vendas": 1117,
+    "publishedAt": "2026-09-23T14:29:46.639Z",
+    "checkedAt": "2026-11-28T23:35:16.122Z"
   },
   {
     "id": "SP1896459373-58214853983",
@@ -2397,7 +2397,7 @@
     "lowest30d": false,
     "vendas": 542,
     "publishedAt": "2026-11-08T14:05:13.288Z",
-    "checkedAt": "2026-11-28T20:05:15.793Z"
+    "checkedAt": "2026-11-28T23:35:16.122Z"
   },
   {
     "id": "SP444150322-23498720035",
@@ -2421,7 +2421,7 @@
     "lowest30d": false,
     "vendas": 337,
     "publishedAt": "2026-11-07T22:35:13.551Z",
-    "checkedAt": "2026-11-28T20:05:15.793Z"
+    "checkedAt": "2026-11-28T23:35:16.122Z"
   },
   {
     "id": "SP1408367819-22398154478",
@@ -2779,9 +2779,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 304,
+    "vendas": 235,
     "publishedAt": "2026-11-06T14:35:14.401Z",
-    "checkedAt": "2026-11-28T20:05:15.793Z"
+    "checkedAt": "2026-11-28T23:35:16.122Z"
   },
   {
     "id": "SP493201475-21799026815",
@@ -2949,7 +2949,7 @@
     "lowest30d": true,
     "vendas": 1267,
     "publishedAt": "2026-11-22T21:05:16.867Z",
-    "checkedAt": "2026-11-28T20:05:15.793Z"
+    "checkedAt": "2026-11-28T23:35:16.122Z"
   },
   {
     "id": "SP1600125401-22194351604",
@@ -2973,7 +2973,7 @@
     "lowest30d": true,
     "vendas": 673,
     "publishedAt": "2026-11-22T21:05:16.867Z",
-    "checkedAt": "2026-11-28T20:05:15.793Z"
+    "checkedAt": "2026-11-28T23:35:16.122Z"
   },
   {
     "id": "SP1902202933-58220416461",
@@ -3333,7 +3333,7 @@
     "lowest30d": true,
     "vendas": 1529,
     "publishedAt": "2026-11-19T01:35:14.226Z",
-    "checkedAt": "2026-11-28T20:05:15.793Z"
+    "checkedAt": "2026-11-28T23:35:16.122Z"
   },
   {
     "id": "SP1641027419-22094490890",
@@ -3453,7 +3453,7 @@
     "lowest30d": false,
     "vendas": 3730,
     "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-11-28T20:05:15.793Z"
+    "checkedAt": "2026-11-28T23:35:16.122Z"
   },
   {
     "id": "SP1350045638-52658057285",
@@ -3645,7 +3645,7 @@
     "lowest30d": true,
     "vendas": 235,
     "publishedAt": "2026-11-07T22:35:13.551Z",
-    "checkedAt": "2026-11-28T20:05:15.793Z"
+    "checkedAt": "2026-11-28T23:35:16.122Z"
   },
   {
     "id": "SP328666563-23193256701",
@@ -3669,7 +3669,7 @@
     "lowest30d": true,
     "vendas": 100,
     "publishedAt": "2026-11-28T20:05:15.793Z",
-    "checkedAt": "2026-11-28T20:05:15.793Z"
+    "checkedAt": "2026-11-28T23:35:16.122Z"
   },
   {
     "id": "SP1264719671-22398354191",
@@ -3693,7 +3693,7 @@
     "lowest30d": true,
     "vendas": 994,
     "publishedAt": "2026-11-27T04:35:17.722Z",
-    "checkedAt": "2026-11-28T20:05:15.793Z"
+    "checkedAt": "2026-11-28T23:35:16.122Z"
   },
   {
     "id": "SP1543712029-57955156907",
@@ -3885,7 +3885,7 @@
     "lowest30d": false,
     "vendas": 1501,
     "publishedAt": "2026-11-28T03:35:15.579Z",
-    "checkedAt": "2026-11-28T20:05:15.793Z"
+    "checkedAt": "2026-11-28T23:35:16.122Z"
   },
   {
     "id": "SP1707934142-58222440201",
@@ -3909,7 +3909,7 @@
     "lowest30d": false,
     "vendas": 642,
     "publishedAt": "2026-11-22T01:05:16.412Z",
-    "checkedAt": "2026-11-28T20:05:15.793Z"
+    "checkedAt": "2026-11-28T23:35:16.122Z"
   },
   {
     "id": "SP465639879-18299266586",
@@ -4005,7 +4005,7 @@
     "lowest30d": false,
     "vendas": 994,
     "publishedAt": "2026-11-11T14:35:21.151Z",
-    "checkedAt": "2026-11-28T20:05:15.793Z"
+    "checkedAt": "2026-11-28T23:35:16.122Z"
   },
   {
     "id": "SP410705973-23792788692",
@@ -4125,7 +4125,7 @@
     "lowest30d": false,
     "vendas": 1531,
     "publishedAt": "2026-11-27T04:35:17.722Z",
-    "checkedAt": "2026-11-28T20:05:15.793Z"
+    "checkedAt": "2026-11-28T23:35:16.122Z"
   },
   {
     "id": "SP983645094-57113764077",
@@ -4365,7 +4365,7 @@
     "lowest30d": false,
     "vendas": 1118,
     "publishedAt": "2026-11-27T04:35:17.722Z",
-    "checkedAt": "2026-11-28T20:05:15.793Z"
+    "checkedAt": "2026-11-28T23:35:16.122Z"
   },
   {
     "id": "SP1495626487-18198318921",
@@ -4581,7 +4581,7 @@
     "lowest30d": true,
     "vendas": 2312,
     "publishedAt": "2026-11-26T15:35:19.150Z",
-    "checkedAt": "2026-11-28T20:05:15.793Z"
+    "checkedAt": "2026-11-28T23:35:16.122Z"
   },
   {
     "id": "SP627750190-58200362396",
@@ -4797,7 +4797,7 @@
     "lowest30d": true,
     "vendas": 1736,
     "publishedAt": "2026-11-06T11:36:51.093Z",
-    "checkedAt": "2026-11-28T20:05:15.793Z"
+    "checkedAt": "2026-11-28T23:35:16.122Z"
   },
   {
     "id": "SP1627969128-58205797063",
@@ -4989,7 +4989,7 @@
     "lowest30d": true,
     "vendas": 1307,
     "publishedAt": "2026-11-12T11:05:16.092Z",
-    "checkedAt": "2026-11-28T20:05:15.793Z"
+    "checkedAt": "2026-11-28T23:35:16.122Z"
   },
   {
     "id": "SP1137412789-58204613889",
@@ -5013,7 +5013,7 @@
     "lowest30d": false,
     "vendas": 587,
     "publishedAt": "2026-11-11T03:35:13.990Z",
-    "checkedAt": "2026-11-28T20:05:15.793Z"
+    "checkedAt": "2026-11-28T23:35:16.122Z"
   },
   {
     "id": "SP1857953125-58262984923",
@@ -5157,7 +5157,7 @@
     "lowest30d": false,
     "vendas": 1298,
     "publishedAt": "2026-11-23T20:35:17.128Z",
-    "checkedAt": "2026-11-28T20:05:15.793Z"
+    "checkedAt": "2026-11-28T23:35:16.122Z"
   },
   {
     "id": "SP696313634-23592487207",
@@ -5181,7 +5181,7 @@
     "lowest30d": false,
     "vendas": 1872,
     "publishedAt": "2026-11-01T23:35:16.616Z",
-    "checkedAt": "2026-11-28T20:05:15.793Z"
+    "checkedAt": "2026-11-28T23:35:16.122Z"
   },
   {
     "id": "SP368012695-48506195929",
@@ -6309,7 +6309,7 @@
     "lowest30d": true,
     "vendas": 3360,
     "publishedAt": "2026-11-13T23:35:18.115Z",
-    "checkedAt": "2026-11-28T19:56:18.523Z"
+    "checkedAt": "2026-11-28T23:35:16.122Z"
   },
   {
     "id": "SP1634491040-58257412160",
@@ -6597,7 +6597,7 @@
     "lowest30d": false,
     "vendas": 3184,
     "publishedAt": "2026-11-27T05:35:16.193Z",
-    "checkedAt": "2026-11-28T19:56:18.523Z"
+    "checkedAt": "2026-11-28T23:35:16.122Z"
   },
   {
     "id": "SP542974007-22599316691",
@@ -7173,7 +7173,7 @@
     "lowest30d": false,
     "vendas": 768,
     "publishedAt": "2026-11-11T03:35:13.990Z",
-    "checkedAt": "2026-11-28T19:56:18.523Z"
+    "checkedAt": "2026-11-28T23:35:16.122Z"
   },
   {
     "id": "SP418336777-19098016325",
@@ -7317,7 +7317,7 @@
     "lowest30d": false,
     "vendas": 5905,
     "publishedAt": "2026-11-20T03:05:14.550Z",
-    "checkedAt": "2026-11-28T19:56:18.523Z"
+    "checkedAt": "2026-11-28T23:35:16.122Z"
   },
   {
     "id": "MLB4548295287",
@@ -7461,7 +7461,7 @@
     "lowest30d": false,
     "vendas": 1563,
     "publishedAt": "2026-11-09T10:35:18.603Z",
-    "checkedAt": "2026-11-28T19:56:18.523Z"
+    "checkedAt": "2026-11-28T23:35:16.122Z"
   },
   {
     "id": "SP1097151802-21998281414",
@@ -8541,7 +8541,7 @@
     "lowest30d": false,
     "vendas": 681,
     "publishedAt": "2026-10-28T21:05:36.798Z",
-    "checkedAt": "2026-11-28T19:56:18.523Z"
+    "checkedAt": "2026-11-28T23:35:16.122Z"
   },
   {
     "id": "SP1725166517-58203750955",
@@ -8565,7 +8565,7 @@
     "lowest30d": true,
     "vendas": 443,
     "publishedAt": "2026-10-07T13:55:18.295Z",
-    "checkedAt": "2026-11-28T19:56:18.523Z"
+    "checkedAt": "2026-11-28T23:35:16.122Z"
   },
   {
     "id": "SP1241585188-22994310607",
@@ -8589,7 +8589,7 @@
     "lowest30d": true,
     "vendas": 654,
     "publishedAt": "2026-10-16T11:35:14.250Z",
-    "checkedAt": "2026-11-28T19:56:18.523Z"
+    "checkedAt": "2026-11-28T23:35:16.122Z"
   },
   {
     "id": "SP1140256586-22894027215",
@@ -8805,7 +8805,7 @@
     "lowest30d": true,
     "vendas": 1978,
     "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-11-28T19:56:18.523Z"
+    "checkedAt": "2026-11-28T23:35:16.122Z"
   },
   {
     "id": "SP1525414236-58267013138",
@@ -8973,7 +8973,7 @@
     "lowest30d": true,
     "vendas": 777,
     "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-11-28T19:56:18.523Z"
+    "checkedAt": "2026-11-28T23:35:16.122Z"
   },
   {
     "id": "SP1368260695-51613258322",
@@ -9069,7 +9069,7 @@
     "lowest30d": true,
     "vendas": 240,
     "publishedAt": "2026-10-30T14:05:12.702Z",
-    "checkedAt": "2026-11-28T19:56:18.523Z"
+    "checkedAt": "2026-11-28T23:35:16.122Z"
   },
   {
     "id": "SP1735575008-58205886633",
@@ -9501,7 +9501,7 @@
     "lowest30d": true,
     "vendas": 805,
     "publishedAt": "2026-10-05T22:05:16.407Z",
-    "checkedAt": "2026-11-28T19:56:18.523Z"
+    "checkedAt": "2026-11-28T23:35:16.122Z"
   },
   {
     "id": "SP407952755-58202184309",
@@ -9525,7 +9525,7 @@
     "lowest30d": true,
     "vendas": 174,
     "publishedAt": "2026-09-25T19:05:15.802Z",
-    "checkedAt": "2026-11-28T19:56:18.523Z"
+    "checkedAt": "2026-11-28T23:35:16.122Z"
   },
   {
     "id": "SP1557539807-58209648764",
@@ -9549,7 +9549,7 @@
     "lowest30d": true,
     "vendas": 305,
     "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-11-28T19:56:18.523Z"
+    "checkedAt": "2026-11-28T23:35:16.122Z"
   },
   {
     "id": "SP1557539807-58256314491",
@@ -9645,7 +9645,7 @@
     "lowest30d": true,
     "vendas": 129,
     "publishedAt": "2026-10-06T12:05:13.247Z",
-    "checkedAt": "2026-11-28T19:56:18.523Z"
+    "checkedAt": "2026-11-28T23:35:16.122Z"
   },
   {
     "id": "SP1738971782-22699530209",
@@ -9957,7 +9957,7 @@
     "lowest30d": false,
     "vendas": 227,
     "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-11-28T19:56:18.523Z"
+    "checkedAt": "2026-11-28T23:35:16.122Z"
   },
   {
     "id": "SP1381352643-22598668596",
@@ -10197,7 +10197,7 @@
     "lowest30d": true,
     "vendas": 2657,
     "publishedAt": "2026-11-04T16:35:18.906Z",
-    "checkedAt": "2026-11-28T19:56:18.523Z"
+    "checkedAt": "2026-11-28T23:35:16.122Z"
   },
   {
     "id": "SP376022922-22491394362",
@@ -10629,7 +10629,7 @@
     "lowest30d": false,
     "vendas": 154,
     "publishedAt": "2026-10-01T16:35:14.298Z",
-    "checkedAt": "2026-11-28T19:56:18.523Z"
+    "checkedAt": "2026-11-28T23:35:16.122Z"
   },
   {
     "id": "SP1459307687-40624794433",
@@ -10821,7 +10821,7 @@
     "lowest30d": true,
     "vendas": 739,
     "publishedAt": "2026-09-29T16:35:51.008Z",
-    "checkedAt": "2026-11-28T19:56:18.523Z"
+    "checkedAt": "2026-11-28T23:35:16.122Z"
   },
   {
     "id": "SP1087983137-22094000249",
@@ -10845,7 +10845,7 @@
     "lowest30d": true,
     "vendas": 1813,
     "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-11-28T19:56:18.523Z"
+    "checkedAt": "2026-11-28T23:35:16.122Z"
   },
   {
     "id": "SP1835108407-58264295508",
@@ -11205,7 +11205,7 @@
     "lowest30d": false,
     "vendas": 1094,
     "publishedAt": "2026-10-20T01:05:13.150Z",
-    "checkedAt": "2026-11-28T19:56:18.523Z"
+    "checkedAt": "2026-11-28T23:35:16.122Z"
   },
   {
     "id": "SP1438243592-22894353600",
@@ -11277,7 +11277,31 @@
     "lowest30d": true,
     "vendas": 547,
     "publishedAt": "2026-10-25T22:49:15.180Z",
-    "checkedAt": "2026-11-28T19:56:18.523Z"
+    "checkedAt": "2026-11-28T23:35:16.122Z"
+  },
+  {
+    "id": "SP1103946075-58202615709",
+    "productId": "SP1103946075-58202615709",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:umidificador",
+    "categoria": "Eletrodomésticos",
+    "title": "MINI Refrigerador De Ar Ventilador Umidificador Dupla Giratório+rgb Camada Ventilador Climatizador Ar C/ Reservatório",
+    "price": 68.98,
+    "originalPrice": 191.61,
+    "discount": 64,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/sg-11134201-81zue-mizz3df604cj39",
+    "url": "https://s.shopee.com.br/BVfbgYraY",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": false,
+    "vendas": 4582,
+    "publishedAt": "2026-11-28T23:35:16.122Z",
+    "checkedAt": "2026-11-28T23:35:16.122Z"
   },
   {
     "id": "SP413762733-22992647539",
@@ -11445,7 +11469,7 @@
     "lowest30d": false,
     "vendas": 576,
     "publishedAt": "2026-10-28T21:05:36.798Z",
-    "checkedAt": "2026-11-28T19:56:18.523Z"
+    "checkedAt": "2026-11-28T23:35:16.122Z"
   },
   {
     "id": "SP1620522107-21799889380",
@@ -11805,7 +11829,7 @@
     "lowest30d": true,
     "vendas": 635,
     "publishedAt": "2026-10-24T21:05:17.504Z",
-    "checkedAt": "2026-11-28T19:56:18.523Z"
+    "checkedAt": "2026-11-28T23:35:16.122Z"
   },
   {
     "id": "SP1362857362-19899608876",
@@ -11851,9 +11875,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 328,
+    "vendas": 306,
     "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-11-28T19:56:18.523Z"
+    "checkedAt": "2026-11-28T23:35:16.122Z"
   },
   {
     "id": "SP1673514861-58252475087",
@@ -11877,7 +11901,7 @@
     "lowest30d": false,
     "vendas": 1318,
     "publishedAt": "2026-11-01T22:05:18.952Z",
-    "checkedAt": "2026-11-28T19:56:18.523Z"
+    "checkedAt": "2026-11-28T23:35:16.122Z"
   },
   {
     "id": "SP627750190-22798914047",
@@ -11901,7 +11925,7 @@
     "lowest30d": false,
     "vendas": 271,
     "publishedAt": "2026-10-01T16:35:14.298Z",
-    "checkedAt": "2026-11-28T19:56:18.523Z"
+    "checkedAt": "2026-11-28T23:35:16.122Z"
   },
   {
     "id": "SP1378212279-18199766258",
@@ -11949,7 +11973,7 @@
     "lowest30d": false,
     "vendas": 1607,
     "publishedAt": "2026-11-05T22:05:13.328Z",
-    "checkedAt": "2026-11-28T19:56:18.523Z"
+    "checkedAt": "2026-11-28T23:35:16.122Z"
   },
   {
     "id": "SP1242044379-22092998564",
@@ -11974,29 +11998,5 @@
     "vendas": 12618,
     "publishedAt": "2026-11-02T12:35:13.827Z",
     "checkedAt": "2026-11-28T21:05:16.819Z"
-  },
-  {
-    "id": "SP1368787663-23597895251",
-    "productId": "SP1368787663-23597895251",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:carregador",
-    "categoria": "Celulares",
-    "title": "Carregador Portátil Bateria Power Bank 20000mah PN-959",
-    "price": 65.99,
-    "originalPrice": 149.98,
-    "discount": 56,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/br-11134201-820lc-mqyd4oflknba85",
-    "url": "https://s.shopee.com.br/1gKTWpQ1VG",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": false,
-    "vendas": 1076,
-    "publishedAt": "2026-11-05T18:35:14.923Z",
-    "checkedAt": "2026-11-28T20:05:15.793Z"
   }
 ]
