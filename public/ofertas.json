@@ -91,9 +91,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 507,
+    "vendas": 511,
     "publishedAt": "2026-11-26T12:35:16.839Z",
-    "checkedAt": "2026-11-29T17:05:21.363Z"
+    "checkedAt": "2026-11-29T20:05:27.911Z"
   },
   {
     "id": "SP853233263-22694165614",
@@ -235,9 +235,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 1848,
+    "vendas": 1852,
     "publishedAt": "2026-11-21T14:35:18.173Z",
-    "checkedAt": "2026-11-29T17:05:21.363Z"
+    "checkedAt": "2026-11-29T20:05:27.911Z"
   },
   {
     "id": "SP451945494-23898670446",
@@ -331,9 +331,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 4413,
+    "vendas": 4571,
     "publishedAt": "2026-11-10T23:19:36.874Z",
-    "checkedAt": "2026-11-29T17:05:21.363Z"
+    "checkedAt": "2026-11-29T20:05:27.911Z"
   },
   {
     "id": "SP1594531567-23194374313",
@@ -547,9 +547,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 4729,
+    "vendas": 4714,
     "publishedAt": "2026-11-11T01:35:14.550Z",
-    "checkedAt": "2026-11-29T17:05:21.363Z"
+    "checkedAt": "2026-11-29T20:05:27.911Z"
   },
   {
     "id": "SP728389176-58217601055",
@@ -742,6 +742,30 @@
     "vendas": 1640,
     "publishedAt": "2026-11-25T14:35:16.377Z",
     "checkedAt": "2026-11-29T18:05:15.379Z"
+  },
+  {
+    "id": "SP1543643896-23594449816",
+    "productId": "SP1543643896-23594449816",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:garrafa termica",
+    "categoria": "Casa e Decoração",
+    "title": "Garrafa térmica 550ML/650ML de aço inoxidável de alta qualidade  com alça canudo",
+    "price": 29.99,
+    "originalPrice": 90.88,
+    "discount": 67,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfaf9z0uatxi29",
+    "url": "https://s.shopee.com.br/5VXGmCQEut",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": true,
+    "vendas": 2629,
+    "publishedAt": "2026-10-24T06:05:13.805Z",
+    "checkedAt": "2026-11-29T20:05:27.911Z"
   },
   {
     "id": "SP1757833285-58256652658",
@@ -960,30 +984,6 @@
     "checkedAt": "2026-11-29T18:05:15.379Z"
   },
   {
-    "id": "SP1543643896-23594449816",
-    "productId": "SP1543643896-23594449816",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:garrafa termica",
-    "categoria": "Casa e Decoração",
-    "title": "Garrafa térmica 550ML/650ML de aço inoxidável de alta qualidade  com alça canudo",
-    "price": 33.99,
-    "originalPrice": 99.97,
-    "discount": 66,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfaf9z0uatxi29",
-    "url": "https://s.shopee.com.br/5VXGmCQEut",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": false,
-    "vendas": 2700,
-    "publishedAt": "2026-10-24T06:05:13.805Z",
-    "checkedAt": "2026-11-29T17:05:21.363Z"
-  },
-  {
     "id": "SP1545189381-58263102378",
     "productId": "SP1545189381-58263102378",
     "marketplace": "shopee",
@@ -1003,9 +1003,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 1332,
+    "vendas": 1347,
     "publishedAt": "2026-11-24T00:35:19.662Z",
-    "checkedAt": "2026-11-29T17:05:21.363Z"
+    "checkedAt": "2026-11-29T20:05:27.911Z"
   },
   {
     "id": "SP1451743836-22098374055",
@@ -1411,9 +1411,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 2772,
+    "vendas": 2782,
     "publishedAt": "2026-11-11T04:35:12.631Z",
-    "checkedAt": "2026-11-29T17:05:21.363Z"
+    "checkedAt": "2026-11-29T20:05:27.911Z"
   },
   {
     "id": "MLB6726997138",
@@ -1483,9 +1483,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 3020,
+    "vendas": 3124,
     "publishedAt": "2026-10-28T23:05:14.831Z",
-    "checkedAt": "2026-11-29T17:05:21.363Z"
+    "checkedAt": "2026-11-29T20:05:27.911Z"
   },
   {
     "id": "SP1858087626-58215946864",
@@ -1795,9 +1795,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 168,
+    "vendas": 160,
     "publishedAt": "2026-11-10T19:05:14.724Z",
-    "checkedAt": "2026-11-29T17:05:21.363Z"
+    "checkedAt": "2026-11-29T20:05:27.911Z"
   },
   {
     "id": "SP325008325-21798597083",
@@ -1843,9 +1843,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 1026,
+    "vendas": 1011,
     "publishedAt": "2026-10-23T19:05:15.508Z",
-    "checkedAt": "2026-11-29T17:05:21.363Z"
+    "checkedAt": "2026-11-29T20:05:27.911Z"
   },
   {
     "id": "SP1339065761-19199870733",
@@ -1987,9 +1987,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 1055,
+    "vendas": 1048,
     "publishedAt": "2026-10-23T19:35:14.191Z",
-    "checkedAt": "2026-11-29T17:05:21.363Z"
+    "checkedAt": "2026-11-29T20:05:27.911Z"
   },
   {
     "id": "SP1531826276-23494419761",
@@ -2059,9 +2059,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 883,
+    "vendas": 916,
     "publishedAt": "2026-09-23T03:30:08.026Z",
-    "checkedAt": "2026-11-29T17:05:21.363Z"
+    "checkedAt": "2026-11-29T20:05:27.911Z"
   },
   {
     "id": "SP1432047820-44110609035",
@@ -2083,9 +2083,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 490,
+    "vendas": 497,
     "publishedAt": "2026-09-23T03:30:08.026Z",
-    "checkedAt": "2026-11-29T17:05:21.363Z"
+    "checkedAt": "2026-11-29T20:05:27.911Z"
   },
   {
     "id": "SP1022889520-29058857695",
@@ -2118,8 +2118,8 @@
     "fonte": "shopee:q:organizador",
     "categoria": "Casa e Decoração",
     "title": "Estante Com Rodinhas Prateleira Organizadora Carrinho Multiuso Quarto Cozinha",
-    "price": 72.9,
-    "originalPrice": 197.03,
+    "price": 72.99,
+    "originalPrice": 197.27,
     "discount": 63,
     "base": "vendedor",
     "averagePrice": null,
@@ -2131,9 +2131,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 5253,
+    "vendas": 5231,
     "publishedAt": "2026-11-17T14:05:14.432Z",
-    "checkedAt": "2026-11-29T17:05:21.363Z"
+    "checkedAt": "2026-11-29T20:05:27.911Z"
   },
   {
     "id": "SP1553752047-18499859533",
@@ -2179,9 +2179,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 995,
+    "vendas": 979,
     "publishedAt": "2026-11-17T01:05:14.682Z",
-    "checkedAt": "2026-11-29T17:05:21.363Z"
+    "checkedAt": "2026-11-29T20:05:27.911Z"
   },
   {
     "id": "SP1552414821-58265110232",
@@ -2275,9 +2275,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 693,
+    "vendas": 721,
     "publishedAt": "2026-10-19T20:05:17.626Z",
-    "checkedAt": "2026-11-29T17:05:21.363Z"
+    "checkedAt": "2026-11-29T20:05:27.911Z"
   },
   {
     "id": "SP787370863-22692818490",
@@ -2299,9 +2299,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 401,
+    "vendas": 408,
     "publishedAt": "2026-10-11T13:35:13.060Z",
-    "checkedAt": "2026-11-29T17:05:21.363Z"
+    "checkedAt": "2026-11-29T20:05:27.911Z"
   },
   {
     "id": "SP452872883-41468871729",
@@ -2563,9 +2563,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 2836,
+    "vendas": 2852,
     "publishedAt": "2026-10-23T20:35:13.151Z",
-    "checkedAt": "2026-11-29T17:05:21.363Z"
+    "checkedAt": "2026-11-29T20:05:27.911Z"
   },
   {
     "id": "SP238078335-20607193834",
@@ -2590,30 +2590,6 @@
     "vendas": 5548,
     "publishedAt": "2026-09-23T14:29:46.639Z",
     "checkedAt": "2026-11-29T17:35:16.379Z"
-  },
-  {
-    "id": "SP1311372885-41809564883",
-    "productId": "SP1311372885-41809564883",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:smartwatch",
-    "categoria": "Smartwatches",
-    "title": "2026 original Smartwatch S10 Pro Mini Chamada Bluetooth Com monitor De Frequência Cardíaca Do Calculadora",
-    "price": 52.99,
-    "originalPrice": 139.45,
-    "discount": 62,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/cn-11134207-820l4-mpbzoc0zr0um1a",
-    "url": "https://s.shopee.com.br/2BGont3MXg",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": false,
-    "vendas": 684,
-    "publishedAt": "2026-11-22T05:05:17.853Z",
-    "checkedAt": "2026-11-29T17:05:21.363Z"
   },
   {
     "id": "SP574679875-58269890210",
@@ -2923,9 +2899,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 850,
+    "vendas": 834,
     "publishedAt": "2026-11-09T04:05:14.475Z",
-    "checkedAt": "2026-11-29T17:05:21.363Z"
+    "checkedAt": "2026-11-29T20:05:27.911Z"
   },
   {
     "id": "SP872424585-22491618254",
@@ -3139,9 +3115,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 903,
+    "vendas": 925,
     "publishedAt": "2026-11-29T03:05:17.225Z",
-    "checkedAt": "2026-11-29T17:05:21.363Z"
+    "checkedAt": "2026-11-29T20:05:27.911Z"
   },
   {
     "id": "SP1397809275-21499554123",
@@ -3283,9 +3259,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 1204,
+    "vendas": 1173,
     "publishedAt": "2026-11-24T04:05:29.022Z",
-    "checkedAt": "2026-11-29T17:05:21.363Z"
+    "checkedAt": "2026-11-29T20:05:27.911Z"
   },
   {
     "id": "SP499950777-23292945743",
@@ -3334,6 +3310,30 @@
     "vendas": 811,
     "publishedAt": "2026-11-22T22:35:14.998Z",
     "checkedAt": "2026-11-29T17:35:16.379Z"
+  },
+  {
+    "id": "SP1311372885-41809564883",
+    "productId": "SP1311372885-41809564883",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:smartwatch",
+    "categoria": "Smartwatches",
+    "title": "2026 original Smartwatch S10 Pro Mini Chamada Bluetooth Com monitor De Frequência Cardíaca Do Calculadora",
+    "price": 55.99,
+    "originalPrice": 139.98,
+    "discount": 60,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/cn-11134207-820l4-mpbzoc0zr0um1a",
+    "url": "https://s.shopee.com.br/2BGont3MXg",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": false,
+    "vendas": 669,
+    "publishedAt": "2026-11-22T05:05:17.853Z",
+    "checkedAt": "2026-11-29T20:05:27.911Z"
   },
   {
     "id": "SP1661007426-58267485793",
@@ -3763,9 +3763,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 3396,
+    "vendas": 3350,
     "publishedAt": "2026-11-22T21:35:13.923Z",
-    "checkedAt": "2026-11-29T17:05:21.363Z"
+    "checkedAt": "2026-11-29T20:05:27.911Z"
   },
   {
     "id": "SP1500399435-23699354590",
@@ -3883,9 +3883,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 1048,
+    "vendas": 1049,
     "publishedAt": "2026-11-28T20:35:21.799Z",
-    "checkedAt": "2026-11-29T17:05:21.363Z"
+    "checkedAt": "2026-11-29T20:05:27.911Z"
   },
   {
     "id": "SP1863032510-58218259415",
@@ -4003,9 +4003,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 4215,
+    "vendas": 4214,
     "publishedAt": "2026-11-23T04:05:19.639Z",
-    "checkedAt": "2026-11-29T17:05:21.363Z"
+    "checkedAt": "2026-11-29T20:05:27.911Z"
   },
   {
     "id": "SP1813143307-58263625920",
@@ -4221,7 +4221,7 @@
     "lowest30d": true,
     "vendas": 450,
     "publishedAt": "2026-11-24T04:05:29.022Z",
-    "checkedAt": "2026-11-29T17:05:21.363Z"
+    "checkedAt": "2026-11-29T20:05:27.911Z"
   },
   {
     "id": "SP450664666-20497747334",
@@ -4651,9 +4651,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 989,
+    "vendas": 994,
     "publishedAt": "2026-11-24T20:35:19.873Z",
-    "checkedAt": "2026-11-29T17:05:21.363Z"
+    "checkedAt": "2026-11-29T20:05:27.911Z"
   },
   {
     "id": "SP1483626750-23293978804",
@@ -4845,7 +4845,7 @@
     "lowest30d": false,
     "vendas": 515,
     "publishedAt": "2026-11-27T05:05:25.413Z",
-    "checkedAt": "2026-11-29T17:05:21.363Z"
+    "checkedAt": "2026-11-29T20:05:27.911Z"
   },
   {
     "id": "SP1431327147-18299659089",
@@ -5587,9 +5587,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 1111,
+    "vendas": 1086,
     "publishedAt": "2026-11-26T14:35:17.300Z",
-    "checkedAt": "2026-11-29T16:35:18.935Z"
+    "checkedAt": "2026-11-29T20:05:27.911Z"
   },
   {
     "id": "SP1468415010-49270125266",
@@ -5611,9 +5611,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 1464,
+    "vendas": 1493,
     "publishedAt": "2026-11-26T04:05:27.475Z",
-    "checkedAt": "2026-11-29T16:35:18.935Z"
+    "checkedAt": "2026-11-29T20:05:27.911Z"
   },
   {
     "id": "SP1525644073-58259537206",
@@ -5635,9 +5635,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 1619,
+    "vendas": 1625,
     "publishedAt": "2026-11-26T00:05:29.064Z",
-    "checkedAt": "2026-11-29T16:35:18.935Z"
+    "checkedAt": "2026-11-29T20:05:27.911Z"
   },
   {
     "id": "SP1109263850-25697506853",
@@ -6115,9 +6115,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 1892,
+    "vendas": 1807,
     "publishedAt": "2026-11-13T03:35:13.006Z",
-    "checkedAt": "2026-11-29T16:35:18.935Z"
+    "checkedAt": "2026-11-29T20:05:27.911Z"
   },
   {
     "id": "SP296363855-11249524489",
@@ -6403,9 +6403,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 2009,
+    "vendas": 1982,
     "publishedAt": "2026-11-29T16:35:18.935Z",
-    "checkedAt": "2026-11-29T16:35:18.935Z"
+    "checkedAt": "2026-11-29T20:05:27.911Z"
   },
   {
     "id": "SP1826820149-58216131698",
@@ -6427,9 +6427,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 1494,
+    "vendas": 1475,
     "publishedAt": "2026-11-29T01:05:26.500Z",
-    "checkedAt": "2026-11-29T16:35:18.935Z"
+    "checkedAt": "2026-11-29T20:05:27.911Z"
   },
   {
     "id": "SP983753255-19197033229",
@@ -7723,9 +7723,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 3838,
+    "vendas": 3933,
     "publishedAt": "2026-11-16T09:35:17.994Z",
-    "checkedAt": "2026-11-29T16:35:18.935Z"
+    "checkedAt": "2026-11-29T20:05:27.911Z"
   },
   {
     "id": "SP1321488407-23593551607",
@@ -7867,9 +7867,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 720,
+    "vendas": 717,
     "publishedAt": "2026-11-09T17:05:17.832Z",
-    "checkedAt": "2026-11-29T16:35:18.935Z"
+    "checkedAt": "2026-11-29T20:05:27.911Z"
   },
   {
     "id": "SP629742320-22699684273",
@@ -7939,9 +7939,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 1114,
+    "vendas": 1088,
     "publishedAt": "2026-11-09T16:35:13.630Z",
-    "checkedAt": "2026-11-29T16:35:18.935Z"
+    "checkedAt": "2026-11-29T20:05:27.911Z"
   },
   {
     "id": "MLB5316138412",
@@ -8755,9 +8755,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 342,
+    "vendas": 344,
     "publishedAt": "2026-10-30T14:05:12.702Z",
-    "checkedAt": "2026-11-29T16:35:18.935Z"
+    "checkedAt": "2026-11-29T20:05:27.911Z"
   },
   {
     "id": "SP402093902-16610423861",
@@ -8899,9 +8899,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 566,
+    "vendas": 563,
     "publishedAt": "2026-10-16T11:35:14.250Z",
-    "checkedAt": "2026-11-29T16:35:18.935Z"
+    "checkedAt": "2026-11-29T20:05:27.911Z"
   },
   {
     "id": "SP1157950131-26184366541",
@@ -9091,9 +9091,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 265,
+    "vendas": 262,
     "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-11-29T16:35:18.935Z"
+    "checkedAt": "2026-11-29T20:05:27.911Z"
   },
   {
     "id": "SP305206138-47762711109",
@@ -9115,9 +9115,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 226,
+    "vendas": 211,
     "publishedAt": "2026-09-29T16:05:17.624Z",
-    "checkedAt": "2026-11-29T16:35:18.935Z"
+    "checkedAt": "2026-11-29T20:05:27.911Z"
   },
   {
     "id": "SP1443626941-22898696968",
@@ -9139,9 +9139,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 128,
+    "vendas": 120,
     "publishedAt": "2026-09-28T18:05:15.508Z",
-    "checkedAt": "2026-11-29T16:35:18.935Z"
+    "checkedAt": "2026-11-29T20:05:27.911Z"
   },
   {
     "id": "SP952371980-23093044729",
@@ -9163,9 +9163,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 984,
+    "vendas": 929,
     "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-11-29T16:35:18.935Z"
+    "checkedAt": "2026-11-29T20:05:27.911Z"
   },
   {
     "id": "SP1863032510-58217747169",
@@ -9187,9 +9187,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 747,
+    "vendas": 791,
     "publishedAt": "2026-11-18T10:43:36.839Z",
-    "checkedAt": "2026-11-29T16:35:18.935Z"
+    "checkedAt": "2026-11-29T20:05:27.911Z"
   },
   {
     "id": "SP1808876284-22399511095",
@@ -9307,9 +9307,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 339,
+    "vendas": 336,
     "publishedAt": "2026-10-30T14:05:12.702Z",
-    "checkedAt": "2026-11-29T16:35:18.935Z"
+    "checkedAt": "2026-11-29T20:05:27.911Z"
   },
   {
     "id": "SP1768799994-22099613752",
@@ -9715,9 +9715,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 522,
+    "vendas": 517,
     "publishedAt": "2026-11-05T11:05:14.454Z",
-    "checkedAt": "2026-11-29T16:35:18.935Z"
+    "checkedAt": "2026-11-29T20:05:27.911Z"
   },
   {
     "id": "SP511410160-16386482120",
@@ -9811,9 +9811,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 730,
+    "vendas": 726,
     "publishedAt": "2026-10-30T11:05:13.469Z",
-    "checkedAt": "2026-11-29T16:35:18.935Z"
+    "checkedAt": "2026-11-29T20:05:27.911Z"
   },
   {
     "id": "SP376022922-21027986476",
@@ -10123,9 +10123,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 384,
+    "vendas": 363,
     "publishedAt": "2026-10-14T11:35:11.953Z",
-    "checkedAt": "2026-11-29T16:35:18.935Z"
+    "checkedAt": "2026-11-29T20:05:27.911Z"
   },
   {
     "id": "SP1618104873-22594653765",
@@ -10171,9 +10171,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 289,
+    "vendas": 274,
     "publishedAt": "2026-10-06T22:35:15.355Z",
-    "checkedAt": "2026-11-29T16:35:18.935Z"
+    "checkedAt": "2026-11-29T20:05:27.911Z"
   },
   {
     "id": "SP787352489-22298559090",
@@ -10195,9 +10195,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 131,
+    "vendas": 127,
     "publishedAt": "2026-11-05T19:35:16.196Z",
-    "checkedAt": "2026-11-29T16:35:18.935Z"
+    "checkedAt": "2026-11-29T20:05:27.911Z"
   },
   {
     "id": "SP1234991453-58262387784",
@@ -10315,9 +10315,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 2835,
+    "vendas": 2787,
     "publishedAt": "2026-10-02T12:05:14.623Z",
-    "checkedAt": "2026-11-29T16:35:18.935Z"
+    "checkedAt": "2026-11-29T20:05:27.911Z"
   },
   {
     "id": "SP1518769899-58202303858",
@@ -10363,9 +10363,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 138,
+    "vendas": 118,
     "publishedAt": "2026-10-25T22:35:13.399Z",
-    "checkedAt": "2026-11-29T16:35:18.935Z"
+    "checkedAt": "2026-11-29T20:05:27.911Z"
   },
   {
     "id": "SP1585429562-58201056244",
@@ -10579,9 +10579,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 189,
+    "vendas": 187,
     "publishedAt": "2026-10-24T15:05:16.746Z",
-    "checkedAt": "2026-11-29T16:35:18.935Z"
+    "checkedAt": "2026-11-29T20:05:27.911Z"
   },
   {
     "id": "SP473616631-40528825167",
@@ -10699,9 +10699,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 3798,
+    "vendas": 3733,
     "publishedAt": "2026-10-13T04:05:13.221Z",
-    "checkedAt": "2026-11-29T16:35:18.935Z"
+    "checkedAt": "2026-11-29T20:05:27.911Z"
   },
   {
     "id": "SP1127030290-22497983911",
@@ -10795,9 +10795,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 1268,
+    "vendas": 1251,
     "publishedAt": "2026-10-13T13:35:17.997Z",
-    "checkedAt": "2026-11-29T16:35:18.935Z"
+    "checkedAt": "2026-11-29T20:05:27.911Z"
   },
   {
     "id": "SP1339065761-58256853481",
@@ -11203,9 +11203,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 429,
+    "vendas": 435,
     "publishedAt": "2026-09-27T13:05:16.528Z",
-    "checkedAt": "2026-11-29T16:35:18.935Z"
+    "checkedAt": "2026-11-29T20:05:27.911Z"
   },
   {
     "id": "SP1598184222-23798833830",
@@ -11302,6 +11302,30 @@
     "vendas": 547,
     "publishedAt": "2026-10-25T22:49:15.180Z",
     "checkedAt": "2026-11-29T18:35:15.239Z"
+  },
+  {
+    "id": "SP391739739-18397808004",
+    "productId": "SP391739739-18397808004",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:bolsa feminina",
+    "categoria": "Moda e Calçados",
+    "title": "Bolsa feminina fitness Esportiva yoga Bolsa de viagem Impermeável unissex Academia",
+    "price": 35.99,
+    "originalPrice": 99.97,
+    "discount": 64,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/sg-11134201-7rfgg-m9507rnv3bm9d5",
+    "url": "https://s.shopee.com.br/AKcWX6GEc4",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": false,
+    "vendas": 1687,
+    "publishedAt": "2026-11-29T20:05:27.911Z",
+    "checkedAt": "2026-11-29T20:05:27.911Z"
   },
   {
     "id": "SP413762733-22992647539",
@@ -11707,9 +11731,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 165,
+    "vendas": 166,
     "publishedAt": "2026-09-24T15:35:16.598Z",
-    "checkedAt": "2026-11-29T16:35:18.935Z"
+    "checkedAt": "2026-11-29T20:05:27.911Z"
   },
   {
     "id": "SP1448484843-23493920781",
@@ -11731,9 +11755,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 1902,
+    "vendas": 1931,
     "publishedAt": "2026-11-23T12:05:19.483Z",
-    "checkedAt": "2026-11-29T16:35:18.935Z"
+    "checkedAt": "2026-11-29T20:05:27.911Z"
   },
   {
     "id": "SP1178057475-52356270953",
@@ -11827,9 +11851,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 354,
+    "vendas": 339,
     "publishedAt": "2026-10-24T18:05:15.825Z",
-    "checkedAt": "2026-11-29T16:35:18.935Z"
+    "checkedAt": "2026-11-29T20:05:27.911Z"
   },
   {
     "id": "SP1397772996-58200979776",
@@ -11947,9 +11971,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 705,
+    "vendas": 710,
     "publishedAt": "2026-10-23T23:35:12.652Z",
-    "checkedAt": "2026-11-29T16:35:18.935Z"
+    "checkedAt": "2026-11-29T20:05:27.911Z"
   },
   {
     "id": "SP734843497-58206411128",
@@ -11974,29 +11998,5 @@
     "vendas": 1736,
     "publishedAt": "2026-11-06T11:36:51.093Z",
     "checkedAt": "2026-11-29T17:05:21.363Z"
-  },
-  {
-    "id": "SP1824003005-23899698917",
-    "productId": "SP1824003005-23899698917",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:brinquedo",
-    "categoria": "Brinquedos",
-    "title": "Tapete de Atividades Bebê com Piano Removível — Som, Luz e Brinquedos Educativos",
-    "price": 54.9,
-    "originalPrice": 99.82,
-    "discount": 45,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820li-mvqxp51xe3urdb",
-    "url": "https://s.shopee.com.br/2LaFCqY1X1",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": true,
-    "vendas": 244,
-    "publishedAt": "2026-11-06T12:05:13.076Z",
-    "checkedAt": "2026-11-29T18:05:15.379Z"
   }
 ]
