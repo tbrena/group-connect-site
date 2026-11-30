@@ -117,7 +117,7 @@
     "lowest30d": false,
     "vendas": 511,
     "publishedAt": "2026-11-26T12:35:16.839Z",
-    "checkedAt": "2026-11-30T14:05:16.417Z"
+    "checkedAt": "2026-11-30T17:05:19.321Z"
   },
   {
     "id": "SP853233263-22694165614",
@@ -261,7 +261,7 @@
     "lowest30d": false,
     "vendas": 1852,
     "publishedAt": "2026-11-21T14:35:18.173Z",
-    "checkedAt": "2026-11-30T14:05:16.417Z"
+    "checkedAt": "2026-11-30T17:05:19.321Z"
   },
   {
     "id": "SP1451743836-22098374055",
@@ -381,7 +381,7 @@
     "lowest30d": true,
     "vendas": 4571,
     "publishedAt": "2026-11-10T23:19:36.874Z",
-    "checkedAt": "2026-11-30T14:05:16.417Z"
+    "checkedAt": "2026-11-30T17:05:19.321Z"
   },
   {
     "id": "SP1594531567-23194374313",
@@ -573,7 +573,7 @@
     "lowest30d": true,
     "vendas": 4111,
     "publishedAt": "2026-10-31T02:05:12.485Z",
-    "checkedAt": "2026-11-30T14:05:16.417Z"
+    "checkedAt": "2026-11-30T17:05:19.321Z"
   },
   {
     "id": "SP1895461325-23899639170",
@@ -766,30 +766,6 @@
     "vendas": 1584,
     "publishedAt": "2026-11-25T14:35:16.377Z",
     "checkedAt": "2026-11-30T15:17:32.328Z"
-  },
-  {
-    "id": "SP1543643896-23594449816",
-    "productId": "SP1543643896-23594449816",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:garrafa termica",
-    "categoria": "Casa e Decoração",
-    "title": "Garrafa térmica 550ML/650ML de aço inoxidável de alta qualidade  com alça canudo",
-    "price": 33.33,
-    "originalPrice": 101,
-    "discount": 67,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfaf9z0uatxi29",
-    "url": "https://s.shopee.com.br/5VXGmCQEut",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": false,
-    "vendas": 2629,
-    "publishedAt": "2026-10-24T06:05:13.805Z",
-    "checkedAt": "2026-11-30T14:05:16.417Z"
   },
   {
     "id": "SP1757833285-58256652658",
@@ -1008,6 +984,30 @@
     "checkedAt": "2026-11-30T15:17:32.328Z"
   },
   {
+    "id": "SP1543643896-23594449816",
+    "productId": "SP1543643896-23594449816",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:garrafa termica",
+    "categoria": "Casa e Decoração",
+    "title": "Garrafa térmica 550ML/650ML de aço inoxidável de alta qualidade  com alça canudo",
+    "price": 33.99,
+    "originalPrice": 99.97,
+    "discount": 66,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfaf9z0uatxi29",
+    "url": "https://s.shopee.com.br/5VXGmCQEut",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": false,
+    "vendas": 2629,
+    "publishedAt": "2026-10-24T06:05:13.805Z",
+    "checkedAt": "2026-11-30T17:05:19.321Z"
+  },
+  {
     "id": "SP1545189381-58263102378",
     "productId": "SP1545189381-58263102378",
     "marketplace": "shopee",
@@ -1029,7 +1029,7 @@
     "lowest30d": true,
     "vendas": 1347,
     "publishedAt": "2026-11-24T00:35:19.662Z",
-    "checkedAt": "2026-11-30T14:05:16.417Z"
+    "checkedAt": "2026-11-30T17:05:19.321Z"
   },
   {
     "id": "MLB6968033626",
@@ -1437,7 +1437,7 @@
     "lowest30d": true,
     "vendas": 2782,
     "publishedAt": "2026-11-11T04:35:12.631Z",
-    "checkedAt": "2026-11-30T14:05:16.417Z"
+    "checkedAt": "2026-11-30T17:05:19.321Z"
   },
   {
     "id": "SP1451743836-20998028416",
@@ -1533,7 +1533,7 @@
     "lowest30d": false,
     "vendas": 1687,
     "publishedAt": "2026-11-29T20:05:27.911Z",
-    "checkedAt": "2026-11-30T14:05:16.417Z"
+    "checkedAt": "2026-11-30T17:05:19.321Z"
   },
   {
     "id": "SP1103946075-58202615709",
@@ -1581,7 +1581,7 @@
     "lowest30d": true,
     "vendas": 3124,
     "publishedAt": "2026-10-28T23:05:14.831Z",
-    "checkedAt": "2026-11-30T14:05:16.417Z"
+    "checkedAt": "2026-11-30T17:05:19.321Z"
   },
   {
     "id": "SP1858087626-58215946864",
@@ -1941,7 +1941,7 @@
     "lowest30d": true,
     "vendas": 160,
     "publishedAt": "2026-11-10T19:05:14.724Z",
-    "checkedAt": "2026-11-30T14:05:16.417Z"
+    "checkedAt": "2026-11-30T17:05:19.321Z"
   },
   {
     "id": "SP325008325-21798597083",
@@ -2013,7 +2013,7 @@
     "lowest30d": true,
     "vendas": 1011,
     "publishedAt": "2026-10-23T19:05:15.508Z",
-    "checkedAt": "2026-11-30T14:05:16.417Z"
+    "checkedAt": "2026-11-30T17:05:19.321Z"
   },
   {
     "id": "SP1339065761-19199870733",
@@ -2133,7 +2133,7 @@
     "lowest30d": false,
     "vendas": 1048,
     "publishedAt": "2026-10-23T19:35:14.191Z",
-    "checkedAt": "2026-11-30T14:05:16.417Z"
+    "checkedAt": "2026-11-30T17:05:19.321Z"
   },
   {
     "id": "SP1531826276-23494419761",
@@ -2205,7 +2205,7 @@
     "lowest30d": false,
     "vendas": 916,
     "publishedAt": "2026-09-23T03:30:08.026Z",
-    "checkedAt": "2026-11-30T14:05:16.417Z"
+    "checkedAt": "2026-11-30T17:05:19.321Z"
   },
   {
     "id": "SP1432047820-44110609035",
@@ -2229,7 +2229,7 @@
     "lowest30d": false,
     "vendas": 497,
     "publishedAt": "2026-09-23T03:30:08.026Z",
-    "checkedAt": "2026-11-30T14:05:16.417Z"
+    "checkedAt": "2026-11-30T17:05:19.321Z"
   },
   {
     "id": "SP1022889520-29058857695",
@@ -2301,7 +2301,7 @@
     "lowest30d": false,
     "vendas": 5231,
     "publishedAt": "2026-11-17T14:05:14.432Z",
-    "checkedAt": "2026-11-30T14:05:16.417Z"
+    "checkedAt": "2026-11-30T17:05:19.321Z"
   },
   {
     "id": "SP1553752047-18499859533",
@@ -2349,7 +2349,7 @@
     "lowest30d": true,
     "vendas": 979,
     "publishedAt": "2026-11-17T01:05:14.682Z",
-    "checkedAt": "2026-11-30T14:05:16.417Z"
+    "checkedAt": "2026-11-30T17:05:19.321Z"
   },
   {
     "id": "SP397374716-23092475370",
@@ -2421,7 +2421,7 @@
     "lowest30d": false,
     "vendas": 721,
     "publishedAt": "2026-10-19T20:05:17.626Z",
-    "checkedAt": "2026-11-30T14:05:16.417Z"
+    "checkedAt": "2026-11-30T17:05:19.321Z"
   },
   {
     "id": "SP787370863-22692818490",
@@ -2445,7 +2445,7 @@
     "lowest30d": true,
     "vendas": 408,
     "publishedAt": "2026-10-11T13:35:13.060Z",
-    "checkedAt": "2026-11-30T14:05:16.417Z"
+    "checkedAt": "2026-11-30T17:05:19.321Z"
   },
   {
     "id": "SP1311097443-19199559900",
@@ -2685,7 +2685,7 @@
     "lowest30d": true,
     "vendas": 2852,
     "publishedAt": "2026-10-23T20:35:13.151Z",
-    "checkedAt": "2026-11-30T14:05:16.417Z"
+    "checkedAt": "2026-11-30T17:05:19.321Z"
   },
   {
     "id": "SP1311372885-41809564883",
@@ -2709,7 +2709,7 @@
     "lowest30d": false,
     "vendas": 669,
     "publishedAt": "2026-11-22T05:05:17.853Z",
-    "checkedAt": "2026-11-30T14:05:16.417Z"
+    "checkedAt": "2026-11-30T17:05:19.321Z"
   },
   {
     "id": "SP574679875-58269890210",
@@ -3216,30 +3216,6 @@
     "checkedAt": "2026-11-23T17:05:15.580Z"
   },
   {
-    "id": "SP1080919365-27095692379",
-    "productId": "SP1080919365-27095692379",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:garrafa termica",
-    "categoria": "Casa e Decoração",
-    "title": "Garrafa Térmica Inox 1,9L Apertar Pressão Bebidas Café Quente Água Pump Butter Cream",
-    "price": 62.98,
-    "originalPrice": 161.49,
-    "discount": 61,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820mg-mshgc45n9y4l51",
-    "url": "https://s.shopee.com.br/8KrS9POBT6",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": false,
-    "vendas": 994,
-    "publishedAt": "2026-11-07T15:35:13.012Z",
-    "checkedAt": "2026-11-30T16:05:14.464Z"
-  },
-  {
     "id": "SP1397809275-21499554123",
     "productId": "SP1397809275-21499554123",
     "marketplace": "shopee",
@@ -3381,7 +3357,7 @@
     "lowest30d": false,
     "vendas": 834,
     "publishedAt": "2026-11-09T04:05:14.475Z",
-    "checkedAt": "2026-11-30T14:05:16.417Z"
+    "checkedAt": "2026-11-30T17:05:19.321Z"
   },
   {
     "id": "SP337287596-28090542009",
@@ -3429,7 +3405,7 @@
     "lowest30d": true,
     "vendas": 1173,
     "publishedAt": "2026-11-24T04:05:29.022Z",
-    "checkedAt": "2026-11-30T14:05:16.417Z"
+    "checkedAt": "2026-11-30T17:05:19.321Z"
   },
   {
     "id": "SP499950777-23292945743",
@@ -3813,7 +3789,7 @@
     "lowest30d": false,
     "vendas": 3350,
     "publishedAt": "2026-11-22T21:35:13.923Z",
-    "checkedAt": "2026-11-30T14:05:16.417Z"
+    "checkedAt": "2026-11-30T17:05:19.321Z"
   },
   {
     "id": "SP238078335-20607193834",
@@ -3957,7 +3933,7 @@
     "lowest30d": true,
     "vendas": 1049,
     "publishedAt": "2026-11-28T20:35:21.799Z",
-    "checkedAt": "2026-11-30T14:05:16.417Z"
+    "checkedAt": "2026-11-30T17:05:19.321Z"
   },
   {
     "id": "SP717542645-23394431789",
@@ -4293,7 +4269,7 @@
     "lowest30d": false,
     "vendas": 1531,
     "publishedAt": "2026-11-27T04:35:17.722Z",
-    "checkedAt": "2026-11-30T14:05:16.417Z"
+    "checkedAt": "2026-11-30T17:05:19.321Z"
   },
   {
     "id": "SP1459307687-23698466561",
@@ -5061,7 +5037,7 @@
     "lowest30d": false,
     "vendas": 109,
     "publishedAt": "2026-11-27T20:35:17.098Z",
-    "checkedAt": "2026-11-30T14:05:16.417Z"
+    "checkedAt": "2026-11-30T17:05:19.321Z"
   },
   {
     "id": "SP983645094-57113764077",
@@ -5085,7 +5061,7 @@
     "lowest30d": false,
     "vendas": 3707,
     "publishedAt": "2026-11-27T04:05:17.697Z",
-    "checkedAt": "2026-11-30T14:05:16.417Z"
+    "checkedAt": "2026-11-30T17:05:19.321Z"
   },
   {
     "id": "SP325008325-21071530577",
@@ -5205,7 +5181,7 @@
     "lowest30d": false,
     "vendas": 1282,
     "publishedAt": "2026-11-23T20:35:17.128Z",
-    "checkedAt": "2026-11-30T13:35:20.733Z"
+    "checkedAt": "2026-11-30T17:05:19.321Z"
   },
   {
     "id": "SP696313634-23592487207",
@@ -5229,7 +5205,7 @@
     "lowest30d": false,
     "vendas": 1860,
     "publishedAt": "2026-11-01T23:35:16.616Z",
-    "checkedAt": "2026-11-30T13:35:20.733Z"
+    "checkedAt": "2026-11-30T17:05:19.321Z"
   },
   {
     "id": "SP368012695-48506195929",
@@ -5253,7 +5229,7 @@
     "lowest30d": false,
     "vendas": 313,
     "publishedAt": "2026-11-11T05:05:15.505Z",
-    "checkedAt": "2026-11-30T14:05:16.417Z"
+    "checkedAt": "2026-11-30T17:05:19.321Z"
   },
   {
     "id": "MLB3793237586",
@@ -5373,7 +5349,7 @@
     "lowest30d": false,
     "vendas": 270,
     "publishedAt": "2026-11-27T02:05:16.192Z",
-    "checkedAt": "2026-11-30T14:05:16.417Z"
+    "checkedAt": "2026-11-30T17:05:19.321Z"
   },
   {
     "id": "SP1719299238-58220655673",
@@ -5541,7 +5517,7 @@
     "lowest30d": false,
     "vendas": 3685,
     "publishedAt": "2026-11-30T04:11:09.022Z",
-    "checkedAt": "2026-11-30T13:35:20.733Z"
+    "checkedAt": "2026-11-30T17:05:19.321Z"
   },
   {
     "id": "SP1064041485-22599875859",
@@ -5925,7 +5901,7 @@
     "lowest30d": true,
     "vendas": 1412,
     "publishedAt": "2026-11-12T14:05:15.945Z",
-    "checkedAt": "2026-11-30T13:35:20.733Z"
+    "checkedAt": "2026-11-30T17:05:19.321Z"
   },
   {
     "id": "SP1441157744-40815571485",
@@ -5949,7 +5925,7 @@
     "lowest30d": false,
     "vendas": 14443,
     "publishedAt": "2026-11-12T03:35:22.093Z",
-    "checkedAt": "2026-11-30T13:35:20.733Z"
+    "checkedAt": "2026-11-30T17:05:19.321Z"
   },
   {
     "id": "SP1441157744-25946709329",
@@ -5973,7 +5949,7 @@
     "lowest30d": false,
     "vendas": 28834,
     "publishedAt": "2026-11-12T03:35:22.093Z",
-    "checkedAt": "2026-11-30T13:35:20.733Z"
+    "checkedAt": "2026-11-30T17:05:19.321Z"
   },
   {
     "id": "SP387523771-43981426348",
@@ -6285,7 +6261,7 @@
     "lowest30d": false,
     "vendas": 1342,
     "publishedAt": "2026-11-17T04:05:13.767Z",
-    "checkedAt": "2026-11-30T13:35:20.733Z"
+    "checkedAt": "2026-11-30T17:05:19.321Z"
   },
   {
     "id": "SP983753255-23791204929",
@@ -6717,31 +6693,7 @@
     "lowest30d": false,
     "vendas": 510,
     "publishedAt": "2026-11-14T01:35:27.341Z",
-    "checkedAt": "2026-11-30T13:35:20.733Z"
-  },
-  {
-    "id": "SP1558233660-58259414667",
-    "productId": "SP1558233660-58259414667",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:lampada led",
-    "categoria": "Eletrônicos",
-    "title": "Lâmpada de Emergência LED 50W/30W Bivolt – Dura 6h sem Energia, Portátil, Recarregável",
-    "price": 27.55,
-    "originalPrice": 51.02,
-    "discount": 46,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820lp-mnemg4h7u5tua9",
-    "url": "https://s.shopee.com.br/4B1tSCxKTP",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": true,
-    "vendas": 4519,
-    "publishedAt": "2026-11-11T19:35:12.667Z",
-    "checkedAt": "2026-11-30T13:35:20.733Z"
+    "checkedAt": "2026-11-30T17:05:19.321Z"
   },
   {
     "id": "MLB4648803608",
@@ -6958,6 +6910,30 @@
     "vendas": 419,
     "publishedAt": "2026-11-12T00:05:19.814Z",
     "checkedAt": "2026-11-30T14:35:16.152Z"
+  },
+  {
+    "id": "SP1558233660-58259414667",
+    "productId": "SP1558233660-58259414667",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:lampada led",
+    "categoria": "Eletrônicos",
+    "title": "Lâmpada de Emergência LED 50W/30W Bivolt – Dura 6h sem Energia, Portátil, Recarregável",
+    "price": 27.55,
+    "originalPrice": 50.09,
+    "discount": 45,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820lp-mnemg4h7u5tua9",
+    "url": "https://s.shopee.com.br/4B1tSCxKTP",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": true,
+    "vendas": 4519,
+    "publishedAt": "2026-11-11T19:35:12.667Z",
+    "checkedAt": "2026-11-30T17:05:19.321Z"
   },
   {
     "id": "MLB7657977886",
@@ -7317,7 +7293,7 @@
     "lowest30d": false,
     "vendas": 1949,
     "publishedAt": "2026-11-27T12:11:01.759Z",
-    "checkedAt": "2026-11-30T13:35:20.733Z"
+    "checkedAt": "2026-11-30T17:05:19.321Z"
   },
   {
     "id": "SP1365819178-23094699741",
@@ -7533,7 +7509,7 @@
     "lowest30d": false,
     "vendas": 7499,
     "publishedAt": "2026-11-29T13:35:19.395Z",
-    "checkedAt": "2026-11-30T13:35:20.733Z"
+    "checkedAt": "2026-11-30T17:05:19.321Z"
   },
   {
     "id": "SP1296642221-23797969162",
@@ -7728,6 +7704,30 @@
     "checkedAt": "2026-11-30T16:05:14.464Z"
   },
   {
+    "id": "SP1482776546-58200797547",
+    "productId": "SP1482776546-58200797547",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:perfume",
+    "categoria": "Beleza",
+    "title": "EZ Silver Essence - Eau de Parfum 100ml",
+    "price": 44.9,
+    "originalPrice": 69.08,
+    "discount": 35,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhbzozlyxp8l74",
+    "url": "https://s.shopee.com.br/gS0z5crC3",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": false,
+    "vendas": 6536,
+    "publishedAt": "2026-11-30T16:35:16.896Z",
+    "checkedAt": "2026-11-30T16:35:16.896Z"
+  },
+  {
     "id": "SP740111576-18897980849",
     "productId": "SP740111576-18897980849",
     "marketplace": "shopee",
@@ -7821,7 +7821,7 @@
     "lowest30d": false,
     "vendas": 3024,
     "publishedAt": "2026-11-01T06:35:20.255Z",
-    "checkedAt": "2026-11-30T13:35:20.733Z"
+    "checkedAt": "2026-11-30T17:05:19.321Z"
   },
   {
     "id": "SP1112267847-22197710101",
@@ -7917,7 +7917,7 @@
     "lowest30d": false,
     "vendas": 1001,
     "publishedAt": "2026-11-18T17:35:13.857Z",
-    "checkedAt": "2026-11-30T13:35:20.733Z"
+    "checkedAt": "2026-11-30T17:05:19.321Z"
   },
   {
     "id": "SP1571276714-23999439011",
@@ -7941,7 +7941,7 @@
     "lowest30d": false,
     "vendas": 3789,
     "publishedAt": "2026-11-27T06:05:17.157Z",
-    "checkedAt": "2026-11-30T13:35:20.733Z"
+    "checkedAt": "2026-11-30T17:05:19.321Z"
   },
   {
     "id": "SP1658811417-22895162663",
@@ -8637,7 +8637,7 @@
     "lowest30d": true,
     "vendas": 1238,
     "publishedAt": "2026-09-29T01:35:16.139Z",
-    "checkedAt": "2026-11-30T13:35:20.733Z"
+    "checkedAt": "2026-11-30T17:05:19.321Z"
   },
   {
     "id": "SP1412676921-58214074058",
@@ -8661,7 +8661,7 @@
     "lowest30d": true,
     "vendas": 214,
     "publishedAt": "2026-10-02T04:35:16.058Z",
-    "checkedAt": "2026-11-30T13:35:20.733Z"
+    "checkedAt": "2026-11-30T17:05:19.321Z"
   },
   {
     "id": "SP1485077747-58200879255",
@@ -9405,7 +9405,7 @@
     "lowest30d": true,
     "vendas": 1248,
     "publishedAt": "2026-09-24T22:35:36.805Z",
-    "checkedAt": "2026-11-30T13:35:20.733Z"
+    "checkedAt": "2026-11-30T17:05:19.321Z"
   },
   {
     "id": "SP1870601214-22399680511",
@@ -9477,7 +9477,7 @@
     "lowest30d": false,
     "vendas": 1288,
     "publishedAt": "2026-09-26T12:27:20.892Z",
-    "checkedAt": "2026-11-30T13:35:20.733Z"
+    "checkedAt": "2026-11-30T17:05:19.321Z"
   },
   {
     "id": "SP1662953250-58202630911",
@@ -9645,7 +9645,7 @@
     "lowest30d": true,
     "vendas": 840,
     "publishedAt": "2026-11-18T10:43:36.839Z",
-    "checkedAt": "2026-11-30T13:35:20.733Z"
+    "checkedAt": "2026-11-30T17:05:19.321Z"
   },
   {
     "id": "SP400434768-58261196599",
@@ -9789,7 +9789,7 @@
     "lowest30d": false,
     "vendas": 1644,
     "publishedAt": "2026-10-30T12:35:12.892Z",
-    "checkedAt": "2026-11-30T13:35:20.733Z"
+    "checkedAt": "2026-11-30T17:05:19.321Z"
   },
   {
     "id": "SP1550654557-23298543447",
@@ -9837,7 +9837,7 @@
     "lowest30d": false,
     "vendas": 1047,
     "publishedAt": "2026-10-29T22:35:14.597Z",
-    "checkedAt": "2026-11-30T13:35:20.733Z"
+    "checkedAt": "2026-11-30T17:05:19.321Z"
   },
   {
     "id": "SP634842203-45708068728",
@@ -10365,7 +10365,7 @@
     "lowest30d": false,
     "vendas": 730,
     "publishedAt": "2026-11-01T12:05:17.360Z",
-    "checkedAt": "2026-11-30T13:35:20.733Z"
+    "checkedAt": "2026-11-30T17:05:19.321Z"
   },
   {
     "id": "SP1518769899-58202303858",
@@ -10485,7 +10485,7 @@
     "lowest30d": true,
     "vendas": 138,
     "publishedAt": "2026-10-29T14:35:17.920Z",
-    "checkedAt": "2026-11-30T13:35:20.733Z"
+    "checkedAt": "2026-11-30T17:05:19.321Z"
   },
   {
     "id": "SP1136572611-53716575946",
@@ -10821,7 +10821,7 @@
     "lowest30d": true,
     "vendas": 542,
     "publishedAt": "2026-10-07T12:35:14.917Z",
-    "checkedAt": "2026-11-30T13:35:20.733Z"
+    "checkedAt": "2026-11-30T17:05:19.321Z"
   },
   {
     "id": "SP1028459403-58258154242",
@@ -11133,7 +11133,7 @@
     "lowest30d": false,
     "vendas": 780,
     "publishedAt": "2026-10-10T20:05:13.601Z",
-    "checkedAt": "2026-11-30T13:35:20.733Z"
+    "checkedAt": "2026-11-30T17:05:19.321Z"
   },
   {
     "id": "SP832468369-18299761674",
@@ -11277,7 +11277,7 @@
     "lowest30d": false,
     "vendas": 282,
     "publishedAt": "2026-10-19T18:35:13.262Z",
-    "checkedAt": "2026-11-30T13:35:20.733Z"
+    "checkedAt": "2026-11-30T17:05:19.321Z"
   },
   {
     "id": "SP1104525762-23998143402",
@@ -11397,7 +11397,7 @@
     "lowest30d": false,
     "vendas": 207,
     "publishedAt": "2026-09-24T10:05:16.579Z",
-    "checkedAt": "2026-11-30T13:35:20.733Z"
+    "checkedAt": "2026-11-30T17:05:19.321Z"
   },
   {
     "id": "SP1632292406-22494419367",
@@ -11445,7 +11445,7 @@
     "lowest30d": false,
     "vendas": 1849,
     "publishedAt": "2026-10-22T00:35:14.193Z",
-    "checkedAt": "2026-11-30T13:35:20.733Z"
+    "checkedAt": "2026-11-30T17:05:19.321Z"
   },
   {
     "id": "SP1286676196-58263880417",
@@ -11685,7 +11685,7 @@
     "lowest30d": false,
     "vendas": 2102,
     "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-11-30T13:35:20.733Z"
+    "checkedAt": "2026-11-30T17:05:19.321Z"
   },
   {
     "id": "SP1448484843-23493920781",
@@ -11733,7 +11733,7 @@
     "lowest30d": true,
     "vendas": 1879,
     "publishedAt": "2026-10-28T15:35:28.135Z",
-    "checkedAt": "2026-11-30T13:35:20.733Z"
+    "checkedAt": "2026-11-30T17:05:19.321Z"
   },
   {
     "id": "SP418336777-20199545071",
@@ -11832,6 +11832,30 @@
     "checkedAt": "2026-11-30T15:05:16.899Z"
   },
   {
+    "id": "SP1080919365-27095692379",
+    "productId": "SP1080919365-27095692379",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:garrafa termica",
+    "categoria": "Casa e Decoração",
+    "title": "Garrafa Térmica Inox 1,9L Apertar Pressão Bebidas Café Quente Água Pump Butter Cream",
+    "price": 62.98,
+    "originalPrice": 161.49,
+    "discount": 61,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820mg-mshgc45n9y4l51",
+    "url": "https://s.shopee.com.br/8KrS9POBT6",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": false,
+    "vendas": 994,
+    "publishedAt": "2026-11-07T15:35:13.012Z",
+    "checkedAt": "2026-11-30T16:05:14.464Z"
+  },
+  {
     "id": "MLB3798323167",
     "productId": "MLB19466433",
     "marketplace": "ml",
@@ -11901,30 +11925,6 @@
     "lowest30d": false,
     "vendas": 300,
     "publishedAt": "2026-10-08T18:05:13.753Z",
-    "checkedAt": "2026-11-30T13:35:20.733Z"
-  },
-  {
-    "id": "SP1482776546-58200797547",
-    "productId": "SP1482776546-58200797547",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:perfume",
-    "categoria": "Beleza",
-    "title": "EZ Silver Essence - Eau de Parfum 100ml",
-    "price": 44.9,
-    "originalPrice": 69.08,
-    "discount": 35,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhbzozlyxp8l74",
-    "url": "https://s.shopee.com.br/gS0z5crC3",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": false,
-    "vendas": 6536,
-    "publishedAt": "2026-11-30T16:35:16.896Z",
-    "checkedAt": "2026-11-30T16:35:16.896Z"
+    "checkedAt": "2026-11-30T17:05:19.321Z"
   }
 ]
