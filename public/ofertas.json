@@ -141,7 +141,7 @@
     "lowest30d": true,
     "vendas": 867,
     "publishedAt": "2026-11-23T14:35:16.113Z",
-    "checkedAt": "2026-11-30T15:05:16.899Z"
+    "checkedAt": "2026-11-30T18:05:16.494Z"
   },
   {
     "id": "SP902298974-19597455368",
@@ -165,7 +165,7 @@
     "lowest30d": true,
     "vendas": 2856,
     "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-11-30T15:05:16.899Z"
+    "checkedAt": "2026-11-30T18:05:16.494Z"
   },
   {
     "id": "SP1386802886-58206192037",
@@ -453,7 +453,7 @@
     "lowest30d": false,
     "vendas": 1264,
     "publishedAt": "2026-10-01T13:05:18.343Z",
-    "checkedAt": "2026-11-30T15:05:16.899Z"
+    "checkedAt": "2026-11-30T18:05:16.494Z"
   },
   {
     "id": "SP1635325604-46709325611",
@@ -525,7 +525,7 @@
     "lowest30d": false,
     "vendas": 3273,
     "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-11-30T15:05:16.899Z"
+    "checkedAt": "2026-11-30T18:05:16.494Z"
   },
   {
     "id": "SP1169146045-20799757649",
@@ -597,7 +597,7 @@
     "lowest30d": false,
     "vendas": 1316,
     "publishedAt": "2026-11-29T14:35:16.333Z",
-    "checkedAt": "2026-11-30T15:05:16.899Z"
+    "checkedAt": "2026-11-30T18:05:16.494Z"
   },
   {
     "id": "SP1860098702-58266070880",
@@ -741,7 +741,7 @@
     "lowest30d": false,
     "vendas": 702,
     "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-11-30T15:05:16.899Z"
+    "checkedAt": "2026-11-30T18:05:16.494Z"
   },
   {
     "id": "SP1127030290-22999007704",
@@ -789,7 +789,7 @@
     "lowest30d": false,
     "vendas": 767,
     "publishedAt": "2026-09-29T16:35:51.008Z",
-    "checkedAt": "2026-11-30T15:05:16.899Z"
+    "checkedAt": "2026-11-30T18:05:16.494Z"
   },
   {
     "id": "SP1127030290-22993817264",
@@ -958,6 +958,30 @@
     "vendas": 17751,
     "publishedAt": "2026-10-31T15:35:12.865Z",
     "checkedAt": "2026-11-30T16:05:14.464Z"
+  },
+  {
+    "id": "SP1408367819-22398154478",
+    "productId": "SP1408367819-22398154478",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:lampada led",
+    "categoria": "Eletrônicos",
+    "title": "Ventilador de Teto 80w Silencioso com Lâmpada 12w Led Bulbo Controle BF BQ Bivolt 5 Pás Flowers",
+    "price": 42.83,
+    "originalPrice": 125.97,
+    "discount": 66,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/sg-11134201-825af-mts4xd1a5moa33",
+    "url": "https://s.shopee.com.br/2qWVdQ93YY",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": false,
+    "vendas": 2143,
+    "publishedAt": "2026-09-23T14:29:46.639Z",
+    "checkedAt": "2026-11-30T18:05:16.494Z"
   },
   {
     "id": "SP1398191070-29028867072",
@@ -1389,7 +1413,7 @@
     "lowest30d": false,
     "vendas": 1165,
     "publishedAt": "2026-11-16T12:35:13.210Z",
-    "checkedAt": "2026-11-30T15:05:16.899Z"
+    "checkedAt": "2026-11-30T18:05:16.494Z"
   },
   {
     "id": "MLB6162191874",
@@ -1485,7 +1509,7 @@
     "lowest30d": true,
     "vendas": 2383,
     "publishedAt": "2026-11-10T17:05:15.744Z",
-    "checkedAt": "2026-11-30T15:05:16.899Z"
+    "checkedAt": "2026-11-30T18:05:16.494Z"
   },
   {
     "id": "MLB6726997138",
@@ -1510,30 +1534,6 @@
     "vendas": null,
     "publishedAt": "2026-11-08T21:35:14.243Z",
     "checkedAt": "2026-11-23T17:05:15.580Z"
-  },
-  {
-    "id": "SP1209650911-22194732923",
-    "productId": "SP1209650911-22194732923",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:smartwatch",
-    "categoria": "Smartwatches",
-    "title": "【Sete pulseiras】 Smartwatch S20 PRO MAX Watch Pro Série 10 Bluetooth Relógio inteligente Cardíaca Monitoramento NFC GPS",
-    "price": 59.99,
-    "originalPrice": 171.4,
-    "discount": 65,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhvbz0es6l1ec9",
-    "url": "https://s.shopee.com.br/9fMpqEML1x",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": false,
-    "vendas": 322,
-    "publishedAt": "2026-10-08T14:05:17.537Z",
-    "checkedAt": "2026-11-30T16:05:14.464Z"
   },
   {
     "id": "SP391739739-18397808004",
@@ -1725,7 +1725,7 @@
     "lowest30d": true,
     "vendas": 1625,
     "publishedAt": "2026-10-14T19:35:15.161Z",
-    "checkedAt": "2026-11-30T15:05:16.899Z"
+    "checkedAt": "2026-11-30T18:05:16.494Z"
   },
   {
     "id": "SP464824627-47855423393",
@@ -2061,7 +2061,7 @@
     "lowest30d": false,
     "vendas": 1723,
     "publishedAt": "2026-09-27T13:35:14.120Z",
-    "checkedAt": "2026-11-30T15:05:16.899Z"
+    "checkedAt": "2026-11-30T18:05:16.494Z"
   },
   {
     "id": "SP1187975388-20899215101",
@@ -2400,6 +2400,30 @@
     "checkedAt": "2026-11-30T16:05:14.464Z"
   },
   {
+    "id": "SP1620616375-58252248202",
+    "productId": "SP1620616375-58252248202",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:caixa de som",
+    "categoria": "Eletrônicos",
+    "title": "Karaokê Portátil Bluetooth com Duplo Microfone Sem Fio Caixa de Som LED",
+    "price": 36.99,
+    "originalPrice": 99.97,
+    "discount": 63,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/sg-11134201-824ic-mpidogv1rg9941",
+    "url": "https://s.shopee.com.br/907B7GtPpN",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": false,
+    "vendas": 579,
+    "publishedAt": "2026-11-13T00:35:15.642Z",
+    "checkedAt": "2026-11-30T18:05:16.494Z"
+  },
+  {
     "id": "SP1345043704-22497773735",
     "productId": "SP1345043704-22497773735",
     "marketplace": "shopee",
@@ -2544,30 +2568,6 @@
     "checkedAt": "2026-11-30T15:17:32.328Z"
   },
   {
-    "id": "SP1408367819-22398154478",
-    "productId": "SP1408367819-22398154478",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:lampada led",
-    "categoria": "Eletrônicos",
-    "title": "Ventilador de Teto 80w Silencioso com Lâmpada 12w Led Bulbo Controle BF BQ Bivolt 5 Pás Flowers",
-    "price": 46.91,
-    "originalPrice": 123.45,
-    "discount": 62,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/sg-11134201-825af-mts4xd1a5moa33",
-    "url": "https://s.shopee.com.br/2qWVdQ93YY",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": false,
-    "vendas": 2143,
-    "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-11-30T15:05:16.899Z"
-  },
-  {
     "id": "SP1209650911-22693741525",
     "productId": "SP1209650911-22693741525",
     "marketplace": "shopee",
@@ -2613,7 +2613,7 @@
     "lowest30d": false,
     "vendas": 1120,
     "publishedAt": "2026-09-27T19:05:14.084Z",
-    "checkedAt": "2026-11-30T15:05:16.899Z"
+    "checkedAt": "2026-11-30T18:05:16.494Z"
   },
   {
     "id": "MLB5389969200",
@@ -2661,7 +2661,7 @@
     "lowest30d": false,
     "vendas": 3092,
     "publishedAt": "2026-09-24T10:05:16.579Z",
-    "checkedAt": "2026-11-30T15:05:16.899Z"
+    "checkedAt": "2026-11-30T18:05:16.494Z"
   },
   {
     "id": "SP1534000949-58252076983",
@@ -2733,31 +2733,7 @@
     "lowest30d": true,
     "vendas": 1300,
     "publishedAt": "2026-11-17T15:05:13.842Z",
-    "checkedAt": "2026-11-30T15:05:16.899Z"
-  },
-  {
-    "id": "SP1620616375-58252248202",
-    "productId": "SP1620616375-58252248202",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:caixa de som",
-    "categoria": "Eletrônicos",
-    "title": "Karaokê Portátil Bluetooth com Duplo Microfone Sem Fio Caixa de Som LED",
-    "price": 37.99,
-    "originalPrice": 99.97,
-    "discount": 62,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/sg-11134201-824ic-mpidogv1rg9941",
-    "url": "https://s.shopee.com.br/907B7GtPpN",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": false,
-    "vendas": 579,
-    "publishedAt": "2026-11-13T00:35:15.642Z",
-    "checkedAt": "2026-11-30T15:05:16.899Z"
+    "checkedAt": "2026-11-30T18:05:16.494Z"
   },
   {
     "id": "SP404648195-23993570865",
@@ -2877,7 +2853,7 @@
     "lowest30d": true,
     "vendas": 890,
     "publishedAt": "2026-11-29T14:35:16.333Z",
-    "checkedAt": "2026-11-30T15:05:16.899Z"
+    "checkedAt": "2026-11-30T18:05:16.494Z"
   },
   {
     "id": "SP1627969128-58205797063",
@@ -3189,7 +3165,7 @@
     "lowest30d": true,
     "vendas": 734,
     "publishedAt": "2026-11-12T00:59:23.420Z",
-    "checkedAt": "2026-11-30T15:05:16.899Z"
+    "checkedAt": "2026-11-30T18:05:16.494Z"
   },
   {
     "id": "MLB4473399041",
@@ -3237,7 +3213,7 @@
     "lowest30d": false,
     "vendas": 103,
     "publishedAt": "2026-11-27T19:35:14.117Z",
-    "checkedAt": "2026-11-30T15:05:16.899Z"
+    "checkedAt": "2026-11-30T18:05:16.494Z"
   },
   {
     "id": "SP1599568140-22099231871",
@@ -3453,7 +3429,7 @@
     "lowest30d": false,
     "vendas": 806,
     "publishedAt": "2026-11-22T22:35:14.998Z",
-    "checkedAt": "2026-11-30T15:05:16.899Z"
+    "checkedAt": "2026-11-30T18:05:16.494Z"
   },
   {
     "id": "SP1661007426-58267485793",
@@ -3525,7 +3501,7 @@
     "lowest30d": false,
     "vendas": 2819,
     "publishedAt": "2026-11-12T01:05:15.445Z",
-    "checkedAt": "2026-11-30T15:05:16.899Z"
+    "checkedAt": "2026-11-30T18:05:16.494Z"
   },
   {
     "id": "SP1350045638-52658057285",
@@ -3645,7 +3621,7 @@
     "lowest30d": false,
     "vendas": 10242,
     "publishedAt": "2026-11-09T04:35:12.237Z",
-    "checkedAt": "2026-11-30T15:05:16.899Z"
+    "checkedAt": "2026-11-30T18:05:16.494Z"
   },
   {
     "id": "SP408653169-46360468172",
@@ -3669,7 +3645,7 @@
     "lowest30d": false,
     "vendas": 8041,
     "publishedAt": "2026-11-09T04:35:12.237Z",
-    "checkedAt": "2026-11-30T15:05:16.899Z"
+    "checkedAt": "2026-11-30T18:05:16.494Z"
   },
   {
     "id": "SP1640288479-58217282345",
@@ -3813,7 +3789,7 @@
     "lowest30d": false,
     "vendas": 5519,
     "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-11-30T15:05:16.899Z"
+    "checkedAt": "2026-11-30T18:05:16.494Z"
   },
   {
     "id": "SP1500399435-23699354590",
@@ -3909,7 +3885,7 @@
     "lowest30d": false,
     "vendas": 1462,
     "publishedAt": "2026-11-11T05:05:15.505Z",
-    "checkedAt": "2026-11-30T15:05:16.899Z"
+    "checkedAt": "2026-11-30T18:05:16.494Z"
   },
   {
     "id": "SP1229262903-22094514639",
@@ -4149,7 +4125,7 @@
     "lowest30d": false,
     "vendas": 918,
     "publishedAt": "2026-11-20T08:35:14.509Z",
-    "checkedAt": "2026-11-30T15:05:16.899Z"
+    "checkedAt": "2026-11-30T18:05:16.494Z"
   },
   {
     "id": "SP1863032510-58268769932",
@@ -4230,8 +4206,8 @@
     "fonte": "shopee:q:fone bluetooth",
     "categoria": "Eletrônicos",
     "title": "Fone de Ouvido Sem Fio Bluetooth Pro 6 Com Cancelamento De Ruído Pop-Up para iOS -GPS",
-    "price": 42.98,
-    "originalPrice": 99.95,
+    "price": 42.99,
+    "originalPrice": 99.98,
     "discount": 57,
     "base": "vendedor",
     "averagePrice": null,
@@ -4242,10 +4218,10 @@
     "oficial": false,
     "lojaOficial": false,
     "loja": null,
-    "lowest30d": true,
+    "lowest30d": false,
     "vendas": 2839,
     "publishedAt": "2026-11-30T03:35:16.904Z",
-    "checkedAt": "2026-11-30T15:05:16.899Z"
+    "checkedAt": "2026-11-30T18:05:16.494Z"
   },
   {
     "id": "SP1166391508-22099559666",
@@ -4437,7 +4413,7 @@
     "lowest30d": false,
     "vendas": 1872,
     "publishedAt": "2026-11-28T04:35:23.936Z",
-    "checkedAt": "2026-11-30T15:05:16.899Z"
+    "checkedAt": "2026-11-30T18:05:16.494Z"
   },
   {
     "id": "SP1338454963-23898332843",
@@ -4701,7 +4677,7 @@
     "lowest30d": false,
     "vendas": 994,
     "publishedAt": "2026-11-24T20:35:19.873Z",
-    "checkedAt": "2026-11-30T15:05:16.899Z"
+    "checkedAt": "2026-11-30T18:05:16.494Z"
   },
   {
     "id": "SP1483626750-23293978804",
@@ -5325,7 +5301,55 @@
     "lowest30d": true,
     "vendas": 1982,
     "publishedAt": "2026-11-29T16:35:18.935Z",
-    "checkedAt": "2026-11-30T16:05:14.464Z"
+    "checkedAt": "2026-11-30T18:05:16.494Z"
+  },
+  {
+    "id": "SP646978651-23498090481",
+    "productId": "SP646978651-23498090481",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:protetor solar",
+    "categoria": "Beleza",
+    "title": "kit 3 Antissinais, Protetor solar 70FPS DANDAS, 150 ml -Toque Seco ROSTO E CORPO VEGANO UVA/UVB",
+    "price": 38.38,
+    "originalPrice": 79.96,
+    "discount": 52,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820lx-msfu5yd7tddz69",
+    "url": "https://s.shopee.com.br/70M75WALbn",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": false,
+    "vendas": 821,
+    "publishedAt": "2026-11-30T17:35:16.066Z",
+    "checkedAt": "2026-11-30T17:35:16.066Z"
+  },
+  {
+    "id": "SP1408367819-23394279595",
+    "productId": "SP1408367819-23394279595",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:lampada led",
+    "categoria": "Eletrônicos",
+    "title": "Ventilador de Teto 80w Bivolt 5 helices Oval LED Com bulbo 3 Cores E27 Controle Função Timing",
+    "price": 42.83,
+    "originalPrice": 89.23,
+    "discount": 52,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820m0-mv7mtxakui9vc8",
+    "url": "https://s.shopee.com.br/8fUIa8mqiF",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": false,
+    "vendas": 2599,
+    "publishedAt": "2026-11-30T17:35:16.066Z",
+    "checkedAt": "2026-11-30T17:35:16.066Z"
   },
   {
     "id": "SP898761179-55468658052",
@@ -5421,7 +5445,7 @@
     "lowest30d": true,
     "vendas": 1186,
     "publishedAt": "2026-11-23T06:35:19.735Z",
-    "checkedAt": "2026-11-30T15:05:16.899Z"
+    "checkedAt": "2026-11-30T18:05:16.494Z"
   },
   {
     "id": "SP1687634475-58210385589",
@@ -5445,7 +5469,7 @@
     "lowest30d": true,
     "vendas": 2702,
     "publishedAt": "2026-11-12T23:35:14.917Z",
-    "checkedAt": "2026-11-30T15:05:16.899Z"
+    "checkedAt": "2026-11-30T18:05:16.494Z"
   },
   {
     "id": "SP1459307687-21799836330",
@@ -5469,7 +5493,7 @@
     "lowest30d": false,
     "vendas": 9305,
     "publishedAt": "2026-11-11T10:48:57.969Z",
-    "checkedAt": "2026-11-30T15:05:16.899Z"
+    "checkedAt": "2026-11-30T18:05:16.494Z"
   },
   {
     "id": "SP1661007426-58207680669",
@@ -6333,7 +6357,7 @@
     "lowest30d": false,
     "vendas": 3337,
     "publishedAt": "2026-11-13T23:35:18.115Z",
-    "checkedAt": "2026-11-30T14:35:16.152Z"
+    "checkedAt": "2026-11-30T18:05:16.494Z"
   },
   {
     "id": "SP1634491040-58257412160",
@@ -6357,7 +6381,7 @@
     "lowest30d": false,
     "vendas": 5235,
     "publishedAt": "2026-11-09T05:35:14.096Z",
-    "checkedAt": "2026-11-30T14:35:16.152Z"
+    "checkedAt": "2026-11-30T18:05:16.494Z"
   },
   {
     "id": "SP1639558656-23394523052",
@@ -6645,7 +6669,7 @@
     "lowest30d": false,
     "vendas": 3177,
     "publishedAt": "2026-11-27T05:35:16.193Z",
-    "checkedAt": "2026-11-30T14:35:16.152Z"
+    "checkedAt": "2026-11-30T18:05:16.494Z"
   },
   {
     "id": "SP542974007-22599316691",
@@ -6885,7 +6909,7 @@
     "lowest30d": false,
     "vendas": 2535,
     "publishedAt": "2026-11-14T03:35:27.473Z",
-    "checkedAt": "2026-11-30T14:35:16.152Z"
+    "checkedAt": "2026-11-30T18:05:16.494Z"
   },
   {
     "id": "SP1737468986-58262847430",
@@ -6909,7 +6933,7 @@
     "lowest30d": true,
     "vendas": 419,
     "publishedAt": "2026-11-12T00:05:19.814Z",
-    "checkedAt": "2026-11-30T14:35:16.152Z"
+    "checkedAt": "2026-11-30T18:05:16.494Z"
   },
   {
     "id": "SP1558233660-58259414667",
@@ -6958,30 +6982,6 @@
     "vendas": null,
     "publishedAt": "2026-11-11T03:35:13.990Z",
     "checkedAt": "2026-11-23T17:05:15.580Z"
-  },
-  {
-    "id": "SP1614975737-58257084474",
-    "productId": "SP1614975737-58257084474",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:aspirador",
-    "categoria": "Eletrodomésticos",
-    "title": "Aspirador Nasal Elétrico para Bebê Infantil Portátil Limpeza Nasal",
-    "price": 35.99,
-    "originalPrice": 65.44,
-    "discount": 45,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/sg-11134201-81zv3-mmsxbvl1immadc",
-    "url": "https://s.shopee.com.br/qlRUCfuM8",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": false,
-    "vendas": 439,
-    "publishedAt": "2026-11-07T19:35:13.840Z",
-    "checkedAt": "2026-11-30T15:17:32.328Z"
   },
   {
     "id": "MLB2743167754",
@@ -7245,7 +7245,7 @@
     "lowest30d": false,
     "vendas": 735,
     "publishedAt": "2026-11-11T03:35:13.990Z",
-    "checkedAt": "2026-11-30T14:35:16.152Z"
+    "checkedAt": "2026-11-30T18:05:16.494Z"
   },
   {
     "id": "SP418336777-19098016325",
@@ -7269,7 +7269,7 @@
     "lowest30d": false,
     "vendas": 895,
     "publishedAt": "2026-11-10T06:35:11.945Z",
-    "checkedAt": "2026-11-30T14:35:16.152Z"
+    "checkedAt": "2026-11-30T18:05:16.494Z"
   },
   {
     "id": "SP1328472746-58200651904",
@@ -7557,7 +7557,7 @@
     "lowest30d": false,
     "vendas": 141,
     "publishedAt": "2026-11-25T11:35:16.261Z",
-    "checkedAt": "2026-11-30T14:35:16.152Z"
+    "checkedAt": "2026-11-30T18:05:16.494Z"
   },
   {
     "id": "SP504754787-23793169776",
@@ -7758,8 +7758,8 @@
     "fonte": "shopee:q:protetor solar",
     "categoria": "Beleza",
     "title": "Guarda Chuva Automático Portátil À Prova Vento UV Resistente e Protetor Solar Grande Dobrável",
-    "price": 37.56,
-    "originalPrice": 57.78,
+    "price": 44.92,
+    "originalPrice": 69.11,
     "discount": 35,
     "base": "vendedor",
     "averagePrice": null,
@@ -7773,7 +7773,7 @@
     "lowest30d": false,
     "vendas": 3279,
     "publishedAt": "2026-11-25T02:05:18.079Z",
-    "checkedAt": "2026-11-30T14:35:16.152Z"
+    "checkedAt": "2026-11-30T18:05:16.494Z"
   },
   {
     "id": "SP511410160-23396808146",
@@ -8949,7 +8949,7 @@
     "lowest30d": true,
     "vendas": 411,
     "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-11-30T14:35:16.152Z"
+    "checkedAt": "2026-11-30T18:05:16.494Z"
   },
   {
     "id": "SP1489642206-24194076610",
@@ -8973,7 +8973,7 @@
     "lowest30d": true,
     "vendas": 268,
     "publishedAt": "2026-10-22T23:20:28.981Z",
-    "checkedAt": "2026-11-30T14:35:16.152Z"
+    "checkedAt": "2026-11-30T18:05:16.494Z"
   },
   {
     "id": "SP952371980-22593111157",
@@ -9381,7 +9381,7 @@
     "lowest30d": false,
     "vendas": 600,
     "publishedAt": "2026-10-22T22:35:18.344Z",
-    "checkedAt": "2026-11-30T14:35:16.152Z"
+    "checkedAt": "2026-11-30T18:05:16.494Z"
   },
   {
     "id": "SP1545195730-58254948793",
@@ -9453,7 +9453,7 @@
     "lowest30d": true,
     "vendas": 151,
     "publishedAt": "2026-10-24T13:05:16.509Z",
-    "checkedAt": "2026-11-30T14:35:16.152Z"
+    "checkedAt": "2026-11-30T18:05:16.494Z"
   },
   {
     "id": "SP668573344-23094663798",
@@ -9501,7 +9501,7 @@
     "lowest30d": true,
     "vendas": 6340,
     "publishedAt": "2026-09-25T10:35:15.579Z",
-    "checkedAt": "2026-11-30T14:35:16.152Z"
+    "checkedAt": "2026-11-30T18:05:16.494Z"
   },
   {
     "id": "SP1557539807-58206309096",
@@ -10176,6 +10176,30 @@
     "checkedAt": "2026-11-30T15:35:17.860Z"
   },
   {
+    "id": "SP1209650911-22194732923",
+    "productId": "SP1209650911-22194732923",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:smartwatch",
+    "categoria": "Smartwatches",
+    "title": "【Sete pulseiras】 Smartwatch S20 PRO MAX Watch Pro Série 10 Bluetooth Relógio inteligente Cardíaca Monitoramento NFC GPS",
+    "price": 59.99,
+    "originalPrice": 171.4,
+    "discount": 65,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhvbz0es6l1ec9",
+    "url": "https://s.shopee.com.br/9fMpqEML1x",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": false,
+    "vendas": 322,
+    "publishedAt": "2026-10-08T14:05:17.537Z",
+    "checkedAt": "2026-11-30T16:05:14.464Z"
+  },
+  {
     "id": "SP1593878986-58251903986",
     "productId": "SP1593878986-58251903986",
     "marketplace": "shopee",
@@ -10437,7 +10461,7 @@
     "lowest30d": false,
     "vendas": 1319,
     "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-11-30T14:35:16.152Z"
+    "checkedAt": "2026-11-30T18:05:16.494Z"
   },
   {
     "id": "SP1420392453-58250419969",
@@ -10461,7 +10485,7 @@
     "lowest30d": false,
     "vendas": 370,
     "publishedAt": "2026-10-29T19:05:13.395Z",
-    "checkedAt": "2026-11-30T14:35:16.152Z"
+    "checkedAt": "2026-11-30T18:05:16.494Z"
   },
   {
     "id": "SP1408518151-22394524187",
@@ -10533,7 +10557,7 @@
     "lowest30d": false,
     "vendas": 413,
     "publishedAt": "2026-10-05T06:59:31.081Z",
-    "checkedAt": "2026-11-30T14:35:16.152Z"
+    "checkedAt": "2026-11-30T18:05:16.494Z"
   },
   {
     "id": "SP1257628820-29200230546",
@@ -10557,7 +10581,7 @@
     "lowest30d": false,
     "vendas": 306,
     "publishedAt": "2026-09-30T22:05:15.385Z",
-    "checkedAt": "2026-11-30T14:35:16.152Z"
+    "checkedAt": "2026-11-30T18:05:16.494Z"
   },
   {
     "id": "SP473616631-40528825167",
@@ -10581,7 +10605,7 @@
     "lowest30d": false,
     "vendas": 332,
     "publishedAt": "2026-10-28T21:05:36.798Z",
-    "checkedAt": "2026-11-30T14:35:16.152Z"
+    "checkedAt": "2026-11-30T18:05:16.494Z"
   },
   {
     "id": "SP1253552940-23994836650",
@@ -10701,7 +10725,7 @@
     "lowest30d": false,
     "vendas": 1377,
     "publishedAt": "2026-10-25T00:18:59.810Z",
-    "checkedAt": "2026-11-30T14:35:16.152Z"
+    "checkedAt": "2026-11-30T18:05:16.494Z"
   },
   {
     "id": "SP1020746654-23198227430",
@@ -10725,7 +10749,7 @@
     "lowest30d": false,
     "vendas": 1584,
     "publishedAt": "2026-10-14T11:35:11.953Z",
-    "checkedAt": "2026-11-30T14:35:16.152Z"
+    "checkedAt": "2026-11-30T18:05:16.494Z"
   },
   {
     "id": "SP427678694-13622648490",
@@ -10965,7 +10989,7 @@
     "lowest30d": false,
     "vendas": 2498,
     "publishedAt": "2026-10-16T12:35:17.271Z",
-    "checkedAt": "2026-11-30T14:35:16.152Z"
+    "checkedAt": "2026-11-30T18:05:16.494Z"
   },
   {
     "id": "SP379519619-23298173737",
@@ -10989,7 +11013,7 @@
     "lowest30d": false,
     "vendas": 381,
     "publishedAt": "2026-10-24T00:00:08.189Z",
-    "checkedAt": "2026-11-30T14:35:16.152Z"
+    "checkedAt": "2026-11-30T18:05:16.494Z"
   },
   {
     "id": "SP377194001-22521617642",
@@ -11421,7 +11445,7 @@
     "lowest30d": false,
     "vendas": 425,
     "publishedAt": "2026-10-25T06:35:13.427Z",
-    "checkedAt": "2026-11-30T14:35:16.152Z"
+    "checkedAt": "2026-11-30T18:05:16.494Z"
   },
   {
     "id": "SP421422443-20999319242",
@@ -11469,7 +11493,7 @@
     "lowest30d": true,
     "vendas": 1100,
     "publishedAt": "2026-10-04T19:05:13.218Z",
-    "checkedAt": "2026-11-30T14:35:16.152Z"
+    "checkedAt": "2026-11-30T18:05:16.494Z"
   },
   {
     "id": "SP1263962250-20897785759",
@@ -11541,7 +11565,7 @@
     "lowest30d": true,
     "vendas": 963,
     "publishedAt": "2026-10-31T00:07:30.427Z",
-    "checkedAt": "2026-11-30T14:35:16.152Z"
+    "checkedAt": "2026-11-30T18:05:16.494Z"
   },
   {
     "id": "SP1615249354-41022402072",
@@ -11565,7 +11589,7 @@
     "lowest30d": false,
     "vendas": 386,
     "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-11-30T14:35:16.152Z"
+    "checkedAt": "2026-11-30T18:05:16.494Z"
   },
   {
     "id": "SP627750190-23097771262",
@@ -11661,7 +11685,7 @@
     "lowest30d": true,
     "vendas": 1528,
     "publishedAt": "2026-11-01T13:05:14.704Z",
-    "checkedAt": "2026-11-30T14:35:16.152Z"
+    "checkedAt": "2026-11-30T18:05:16.494Z"
   },
   {
     "id": "SP328666563-23794371672",
@@ -11928,51 +11952,27 @@
     "checkedAt": "2026-11-30T17:05:19.321Z"
   },
   {
-    "id": "SP1408367819-23394279595",
-    "productId": "SP1408367819-23394279595",
+    "id": "SP1614975737-58257084474",
+    "productId": "SP1614975737-58257084474",
     "marketplace": "shopee",
-    "fonte": "shopee:q:lampada led",
-    "categoria": "Eletrônicos",
-    "title": "Ventilador de Teto 80w Bivolt 5 helices Oval LED Com bulbo 3 Cores E27 Controle Função Timing",
-    "price": 42.83,
-    "originalPrice": 89.23,
-    "discount": 52,
+    "fonte": "shopee:q:aspirador",
+    "categoria": "Eletrodomésticos",
+    "title": "Aspirador Nasal Elétrico para Bebê Infantil Portátil Limpeza Nasal",
+    "price": 35.99,
+    "originalPrice": 65.44,
+    "discount": 45,
     "base": "vendedor",
     "averagePrice": null,
     "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820m0-mv7mtxakui9vc8",
-    "url": "https://s.shopee.com.br/8fUIa8mqiF",
+    "image": "https://cf.shopee.com.br/file/sg-11134201-81zv3-mmsxbvl1immadc",
+    "url": "https://s.shopee.com.br/qlRUCfuM8",
     "freeShipping": false,
     "oficial": false,
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 2599,
-    "publishedAt": "2026-11-30T17:35:16.066Z",
-    "checkedAt": "2026-11-30T17:35:16.066Z"
-  },
-  {
-    "id": "SP646978651-23498090481",
-    "productId": "SP646978651-23498090481",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:protetor solar",
-    "categoria": "Beleza",
-    "title": "kit 3 Antissinais, Protetor solar 70FPS DANDAS, 150 ml -Toque Seco ROSTO E CORPO VEGANO UVA/UVB",
-    "price": 38.38,
-    "originalPrice": 79.96,
-    "discount": 52,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820lx-msfu5yd7tddz69",
-    "url": "https://s.shopee.com.br/70M75WALbn",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": false,
-    "vendas": 821,
-    "publishedAt": "2026-11-30T17:35:16.066Z",
-    "checkedAt": "2026-11-30T17:35:16.066Z"
+    "vendas": 439,
+    "publishedAt": "2026-11-07T19:35:13.840Z",
+    "checkedAt": "2026-11-30T15:17:32.328Z"
   }
 ]
