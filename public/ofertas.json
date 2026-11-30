@@ -139,9 +139,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 867,
+    "vendas": 840,
     "publishedAt": "2026-11-23T14:35:16.113Z",
-    "checkedAt": "2026-11-30T18:05:16.494Z"
+    "checkedAt": "2026-11-30T21:35:15.630Z"
   },
   {
     "id": "SP902298974-19597455368",
@@ -163,9 +163,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 2856,
+    "vendas": 2883,
     "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-11-30T18:05:16.494Z"
+    "checkedAt": "2026-11-30T21:35:15.630Z"
   },
   {
     "id": "SP1386802886-58206192037",
@@ -427,9 +427,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 1264,
+    "vendas": 1272,
     "publishedAt": "2026-10-01T13:05:18.343Z",
-    "checkedAt": "2026-11-30T18:05:16.494Z"
+    "checkedAt": "2026-11-30T21:35:15.630Z"
   },
   {
     "id": "SP1635325604-46709325611",
@@ -499,9 +499,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 3273,
+    "vendas": 3157,
     "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-11-30T18:05:16.494Z"
+    "checkedAt": "2026-11-30T21:35:15.630Z"
   },
   {
     "id": "SP1169146045-20799757649",
@@ -571,9 +571,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 1316,
+    "vendas": 1443,
     "publishedAt": "2026-11-29T14:35:16.333Z",
-    "checkedAt": "2026-11-30T18:05:16.494Z"
+    "checkedAt": "2026-11-30T21:35:15.630Z"
   },
   {
     "id": "SP1860098702-58266070880",
@@ -715,9 +715,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 702,
+    "vendas": 690,
     "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-11-30T18:05:16.494Z"
+    "checkedAt": "2026-11-30T21:35:15.630Z"
   },
   {
     "id": "SP1127030290-22999007704",
@@ -774,8 +774,8 @@
     "fonte": "shopee:q:relogio masculino",
     "categoria": "Moda e Calçados",
     "title": "Relógio Masculino De Pulso Social Clássico Casual Original com Pulseira de Couro",
-    "price": 49,
-    "originalPrice": 148.48,
+    "price": 50,
+    "originalPrice": 151.52,
     "discount": 67,
     "base": "vendedor",
     "averagePrice": null,
@@ -787,9 +787,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 767,
+    "vendas": 776,
     "publishedAt": "2026-09-29T16:35:51.008Z",
-    "checkedAt": "2026-11-30T18:05:16.494Z"
+    "checkedAt": "2026-11-30T21:35:15.630Z"
   },
   {
     "id": "SP1127030290-22993817264",
@@ -1411,9 +1411,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 1165,
+    "vendas": 1191,
     "publishedAt": "2026-11-16T12:35:13.210Z",
-    "checkedAt": "2026-11-30T18:05:16.494Z"
+    "checkedAt": "2026-11-30T21:35:15.630Z"
   },
   {
     "id": "MLB6162191874",
@@ -1507,9 +1507,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 2383,
+    "vendas": 2504,
     "publishedAt": "2026-11-10T17:05:15.744Z",
-    "checkedAt": "2026-11-30T18:05:16.494Z"
+    "checkedAt": "2026-11-30T21:35:15.630Z"
   },
   {
     "id": "MLB6726997138",
@@ -1747,9 +1747,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 1625,
+    "vendas": 1613,
     "publishedAt": "2026-10-14T19:35:15.161Z",
-    "checkedAt": "2026-11-30T18:05:16.494Z"
+    "checkedAt": "2026-11-30T21:35:15.630Z"
   },
   {
     "id": "SP464824627-47855423393",
@@ -1894,6 +1894,30 @@
     "vendas": 1298,
     "publishedAt": "2026-11-11T05:05:15.505Z",
     "checkedAt": "2026-11-30T18:35:18.728Z"
+  },
+  {
+    "id": "SP391739739-23694530565",
+    "productId": "SP391739739-23694530565",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:mouse",
+    "categoria": "Informática",
+    "title": "Tablet 10.1” com Teclado+Mouse 6GB RAM 128GB Android 13 Câmera 50MP anjgg",
+    "price": 538.99,
+    "originalPrice": 1497.19,
+    "discount": 64,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/sg-11134201-821fe-mgy362sxj7ynf3",
+    "url": "https://s.shopee.com.br/LpAcePBrM",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": true,
+    "vendas": 1457,
+    "publishedAt": "2026-11-11T05:05:15.505Z",
+    "checkedAt": "2026-11-30T21:35:15.630Z"
   },
   {
     "id": "SP328666563-58255491703",
@@ -2083,9 +2107,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 1723,
+    "vendas": 1696,
     "publishedAt": "2026-09-27T13:35:14.120Z",
-    "checkedAt": "2026-11-30T18:05:16.494Z"
+    "checkedAt": "2026-11-30T21:35:15.630Z"
   },
   {
     "id": "SP1187975388-20899215101",
@@ -2395,9 +2419,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 579,
+    "vendas": 572,
     "publishedAt": "2026-11-13T00:35:15.642Z",
-    "checkedAt": "2026-11-30T18:05:16.494Z"
+    "checkedAt": "2026-11-30T21:35:15.630Z"
   },
   {
     "id": "SP1345043704-22497773735",
@@ -2587,9 +2611,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 1120,
+    "vendas": 1094,
     "publishedAt": "2026-09-27T19:05:14.084Z",
-    "checkedAt": "2026-11-30T18:05:16.494Z"
+    "checkedAt": "2026-11-30T21:35:15.630Z"
   },
   {
     "id": "SP627750190-58200362396",
@@ -2659,9 +2683,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 3092,
+    "vendas": 3059,
     "publishedAt": "2026-09-24T10:05:16.579Z",
-    "checkedAt": "2026-11-30T18:05:16.494Z"
+    "checkedAt": "2026-11-30T21:35:15.630Z"
   },
   {
     "id": "SP1534000949-58252076983",
@@ -2731,9 +2755,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 1300,
+    "vendas": 1301,
     "publishedAt": "2026-11-17T15:05:13.842Z",
-    "checkedAt": "2026-11-30T18:05:16.494Z"
+    "checkedAt": "2026-11-30T21:35:15.630Z"
   },
   {
     "id": "SP404648195-23993570865",
@@ -2851,9 +2875,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 890,
+    "vendas": 909,
     "publishedAt": "2026-11-29T14:35:16.333Z",
-    "checkedAt": "2026-11-30T18:05:16.494Z"
+    "checkedAt": "2026-11-30T21:35:15.630Z"
   },
   {
     "id": "SP1627969128-58205797063",
@@ -3187,9 +3211,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 734,
+    "vendas": 737,
     "publishedAt": "2026-11-12T00:59:23.420Z",
-    "checkedAt": "2026-11-30T18:05:16.494Z"
+    "checkedAt": "2026-11-30T21:35:15.630Z"
   },
   {
     "id": "MLB4473399041",
@@ -3214,30 +3238,6 @@
     "vendas": null,
     "publishedAt": "2026-11-08T15:35:12.781Z",
     "checkedAt": "2026-11-23T17:05:15.580Z"
-  },
-  {
-    "id": "SP1397809275-21499554123",
-    "productId": "SP1397809275-21499554123",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:mini processador",
-    "categoria": "Eletrodomésticos",
-    "title": "KIT 2 Mini Processador Elétrico Moedor Carne Vegetais Alho Fruta Amendoim Recarregável USB 250ml",
-    "price": 35.99,
-    "originalPrice": 89.98,
-    "discount": 60,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m2qzl5gd1gjp7a",
-    "url": "https://s.shopee.com.br/8VAsLh21Ww",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": false,
-    "vendas": 103,
-    "publishedAt": "2026-11-27T19:35:14.117Z",
-    "checkedAt": "2026-11-30T18:05:16.494Z"
   },
   {
     "id": "SP1599568140-22099231871",
@@ -3451,9 +3451,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 806,
+    "vendas": 805,
     "publishedAt": "2026-11-22T22:35:14.998Z",
-    "checkedAt": "2026-11-30T18:05:16.494Z"
+    "checkedAt": "2026-11-30T21:35:15.630Z"
   },
   {
     "id": "SP1661007426-58267485793",
@@ -3523,9 +3523,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 2819,
+    "vendas": 2760,
     "publishedAt": "2026-11-12T01:05:15.445Z",
-    "checkedAt": "2026-11-30T18:05:16.494Z"
+    "checkedAt": "2026-11-30T21:35:15.630Z"
   },
   {
     "id": "SP1350045638-52658057285",
@@ -3619,9 +3619,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 10242,
+    "vendas": 10084,
     "publishedAt": "2026-11-09T04:35:12.237Z",
-    "checkedAt": "2026-11-30T18:05:16.494Z"
+    "checkedAt": "2026-11-30T21:35:15.630Z"
   },
   {
     "id": "SP408653169-46360468172",
@@ -3643,9 +3643,33 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 8041,
+    "vendas": 7991,
     "publishedAt": "2026-11-09T04:35:12.237Z",
-    "checkedAt": "2026-11-30T18:05:16.494Z"
+    "checkedAt": "2026-11-30T21:35:15.630Z"
+  },
+  {
+    "id": "SP1640288479-58217282345",
+    "productId": "SP1640288479-58217282345",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:skincare",
+    "categoria": "Beleza",
+    "title": "Kit  Completo de Skincare — Ácido Salicílico, Vitamina C e Rosa Mosqueta",
+    "price": 39.89,
+    "originalPrice": 99.73,
+    "discount": 60,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/sg-11134201-8258g-msk4zx60oemd8c",
+    "url": "https://s.shopee.com.br/50b0LhdYwK",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": true,
+    "vendas": 233,
+    "publishedAt": "2026-11-07T22:35:13.551Z",
+    "checkedAt": "2026-11-30T20:05:19.095Z"
   },
   {
     "id": "SP1264719671-22398354191",
@@ -3739,9 +3763,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 5519,
+    "vendas": 5501,
     "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-11-30T18:05:16.494Z"
+    "checkedAt": "2026-11-30T21:35:15.630Z"
   },
   {
     "id": "SP1500399435-23699354590",
@@ -3814,30 +3838,6 @@
     "vendas": 988,
     "publishedAt": "2026-11-11T05:05:15.505Z",
     "checkedAt": "2026-11-30T19:05:16.266Z"
-  },
-  {
-    "id": "SP391739739-23694530565",
-    "productId": "SP391739739-23694530565",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:mouse",
-    "categoria": "Informática",
-    "title": "Tablet 10.1” com Teclado+Mouse 6GB RAM 128GB Android 13 Câmera 50MP anjgg",
-    "price": 611.99,
-    "originalPrice": 1492.66,
-    "discount": 59,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/sg-11134201-821fe-mgy362sxj7ynf3",
-    "url": "https://s.shopee.com.br/LpAcePBrM",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": false,
-    "vendas": 1462,
-    "publishedAt": "2026-11-11T05:05:15.505Z",
-    "checkedAt": "2026-11-30T18:05:16.494Z"
   },
   {
     "id": "SP1229262903-22094514639",
@@ -4075,9 +4075,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 918,
+    "vendas": 984,
     "publishedAt": "2026-11-20T08:35:14.509Z",
-    "checkedAt": "2026-11-30T18:05:16.494Z"
+    "checkedAt": "2026-11-30T21:35:15.630Z"
   },
   {
     "id": "SP1863032510-58268769932",
@@ -4195,9 +4195,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 2839,
+    "vendas": 2689,
     "publishedAt": "2026-11-30T03:35:16.904Z",
-    "checkedAt": "2026-11-30T18:05:16.494Z"
+    "checkedAt": "2026-11-30T21:35:15.630Z"
   },
   {
     "id": "SP1166391508-22099559666",
@@ -4387,9 +4387,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 1872,
+    "vendas": 1896,
     "publishedAt": "2026-11-28T04:35:23.936Z",
-    "checkedAt": "2026-11-30T18:05:16.494Z"
+    "checkedAt": "2026-11-30T21:35:15.630Z"
   },
   {
     "id": "SP1338454963-23898332843",
@@ -4627,9 +4627,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 994,
+    "vendas": 961,
     "publishedAt": "2026-11-24T20:35:19.873Z",
-    "checkedAt": "2026-11-30T18:05:16.494Z"
+    "checkedAt": "2026-11-30T21:35:15.630Z"
   },
   {
     "id": "SP1483626750-23293978804",
@@ -5323,9 +5323,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 1156,
+    "vendas": 1187,
     "publishedAt": "2026-11-25T07:35:21.260Z",
-    "checkedAt": "2026-11-30T17:35:16.066Z"
+    "checkedAt": "2026-11-30T21:35:15.630Z"
   },
   {
     "id": "SP1501872703-58209823545",
@@ -5947,9 +5947,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 1220,
+    "vendas": 1147,
     "publishedAt": "2026-11-11T17:05:18.378Z",
-    "checkedAt": "2026-11-30T17:35:16.066Z"
+    "checkedAt": "2026-11-30T21:35:15.630Z"
   },
   {
     "id": "SP1333507062-58217052865",
@@ -5971,9 +5971,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 801,
+    "vendas": 747,
     "publishedAt": "2026-11-11T15:05:17.179Z",
-    "checkedAt": "2026-11-30T17:35:16.066Z"
+    "checkedAt": "2026-11-30T21:35:15.630Z"
   },
   {
     "id": "SP504754787-23892803207",
@@ -5995,9 +5995,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 1488,
+    "vendas": 1397,
     "publishedAt": "2026-11-11T03:05:13.959Z",
-    "checkedAt": "2026-11-30T17:35:16.066Z"
+    "checkedAt": "2026-11-30T21:35:15.630Z"
   },
   {
     "id": "SP1504823224-58252293617",
@@ -6283,9 +6283,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 9348,
+    "vendas": 9039,
     "publishedAt": "2026-11-23T13:35:18.069Z",
-    "checkedAt": "2026-11-30T17:35:16.066Z"
+    "checkedAt": "2026-11-30T21:35:15.630Z"
   },
   {
     "id": "SP1103918873-58267636006",
@@ -6379,9 +6379,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 485,
+    "vendas": 467,
     "publishedAt": "2026-11-08T14:05:13.288Z",
-    "checkedAt": "2026-11-30T17:35:16.066Z"
+    "checkedAt": "2026-11-30T21:35:15.630Z"
   },
   {
     "id": "SP1826820149-58216131698",
@@ -6427,9 +6427,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 440,
+    "vendas": 443,
     "publishedAt": "2026-11-17T02:26:36.085Z",
-    "checkedAt": "2026-11-30T17:35:16.066Z"
+    "checkedAt": "2026-11-30T21:35:15.630Z"
   },
   {
     "id": "SP1541348350-19098205730",
@@ -6595,9 +6595,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 1962,
+    "vendas": 1904,
     "publishedAt": "2026-11-09T22:35:15.200Z",
-    "checkedAt": "2026-11-30T17:35:16.066Z"
+    "checkedAt": "2026-11-30T21:35:15.630Z"
   },
   {
     "id": "SP1338454963-20899761631",
@@ -6787,9 +6787,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 2783,
+    "vendas": 2772,
     "publishedAt": "2026-11-19T18:05:15.122Z",
-    "checkedAt": "2026-11-30T17:35:16.066Z"
+    "checkedAt": "2026-11-30T21:35:15.630Z"
   },
   {
     "id": "SP427471230-58216012662",
@@ -6859,9 +6859,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 1892,
+    "vendas": 1842,
     "publishedAt": "2026-11-16T18:35:13.871Z",
-    "checkedAt": "2026-11-30T17:35:16.066Z"
+    "checkedAt": "2026-11-30T21:35:15.630Z"
   },
   {
     "id": "SP1408983950-23899688536",
@@ -8443,9 +8443,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 297,
+    "vendas": 268,
     "publishedAt": "2026-11-01T13:05:14.704Z",
-    "checkedAt": "2026-11-30T17:35:16.066Z"
+    "checkedAt": "2026-11-30T21:35:15.630Z"
   },
   {
     "id": "SP1573558445-44307948736",
@@ -8467,9 +8467,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 822,
+    "vendas": 813,
     "publishedAt": "2026-10-29T17:35:14.753Z",
-    "checkedAt": "2026-11-30T17:35:16.066Z"
+    "checkedAt": "2026-11-30T21:35:15.630Z"
   },
   {
     "id": "SP1494273370-58215733484",
@@ -8491,9 +8491,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 276,
+    "vendas": 267,
     "publishedAt": "2026-09-28T23:35:18.557Z",
-    "checkedAt": "2026-11-30T17:35:16.066Z"
+    "checkedAt": "2026-11-30T21:35:15.630Z"
   },
   {
     "id": "SP1187975388-18297808572",
@@ -9067,9 +9067,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 6177,
+    "vendas": 6150,
     "publishedAt": "2026-10-06T02:30:18.499Z",
-    "checkedAt": "2026-11-30T17:35:16.066Z"
+    "checkedAt": "2026-11-30T21:35:15.630Z"
   },
   {
     "id": "SP1763539024-58257809093",
@@ -9091,9 +9091,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 1370,
+    "vendas": 1352,
     "publishedAt": "2026-10-02T13:49:41.861Z",
-    "checkedAt": "2026-11-30T17:35:16.066Z"
+    "checkedAt": "2026-11-30T21:35:15.630Z"
   },
   {
     "id": "SP283185672-23998573447",
@@ -9379,9 +9379,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 578,
+    "vendas": 518,
     "publishedAt": "2026-10-24T13:17:49.617Z",
-    "checkedAt": "2026-11-30T17:35:16.066Z"
+    "checkedAt": "2026-11-30T21:35:15.630Z"
   },
   {
     "id": "SP1545195730-58253714822",
@@ -9870,8 +9870,8 @@
     "fonte": "shopee:q:perfume",
     "categoria": "Beleza",
     "title": "Sabão Cápsula Hode 353g Lava Roupas 4 em 1 Em Cápsula Amaciante Perfume Delicado Suave Detergente",
-    "price": 43.84,
-    "originalPrice": 128.94,
+    "price": 43.9,
+    "originalPrice": 129.12,
     "discount": 66,
     "base": "vendedor",
     "averagePrice": null,
@@ -9883,9 +9883,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 691,
+    "vendas": 689,
     "publishedAt": "2026-09-23T22:15:45.856Z",
-    "checkedAt": "2026-11-30T17:35:16.066Z"
+    "checkedAt": "2026-11-30T21:35:15.630Z"
   },
   {
     "id": "SP1339412998-27035836352",
@@ -9955,9 +9955,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 260,
+    "vendas": 258,
     "publishedAt": "2026-10-10T02:19:45.697Z",
-    "checkedAt": "2026-11-30T17:35:16.066Z"
+    "checkedAt": "2026-11-30T21:35:15.630Z"
   },
   {
     "id": "SP1392831928-22594160172",
@@ -9979,9 +9979,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 311,
+    "vendas": 309,
     "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-11-30T17:35:16.066Z"
+    "checkedAt": "2026-11-30T21:35:15.630Z"
   },
   {
     "id": "SP1620496963-23598879635",
@@ -10005,7 +10005,7 @@
     "lowest30d": true,
     "vendas": 122,
     "publishedAt": "2026-10-29T00:24:09.917Z",
-    "checkedAt": "2026-11-30T17:35:16.066Z"
+    "checkedAt": "2026-11-30T21:35:15.630Z"
   },
   {
     "id": "SP1634545368-23194887722",
@@ -10027,9 +10027,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 132,
+    "vendas": 131,
     "publishedAt": "2026-10-05T06:59:31.081Z",
-    "checkedAt": "2026-11-30T17:35:16.066Z"
+    "checkedAt": "2026-11-30T21:35:15.630Z"
   },
   {
     "id": "SP1404748748-22298939116",
@@ -10051,9 +10051,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 900,
+    "vendas": 894,
     "publishedAt": "2026-10-02T12:05:14.623Z",
-    "checkedAt": "2026-11-30T17:35:16.066Z"
+    "checkedAt": "2026-11-30T21:35:15.630Z"
   },
   {
     "id": "SP1157995564-23398026212",
@@ -10267,9 +10267,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 1349,
+    "vendas": 1344,
     "publishedAt": "2026-10-07T13:55:18.295Z",
-    "checkedAt": "2026-11-30T17:35:16.066Z"
+    "checkedAt": "2026-11-30T21:35:15.630Z"
   },
   {
     "id": "SP758867324-58268254332",
@@ -10291,9 +10291,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 1962,
+    "vendas": 1966,
     "publishedAt": "2026-10-27T13:35:14.823Z",
-    "checkedAt": "2026-11-30T17:35:16.066Z"
+    "checkedAt": "2026-11-30T21:35:15.630Z"
   },
   {
     "id": "SP1598954691-22198852865",
@@ -11011,9 +11011,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 555,
+    "vendas": 489,
     "publishedAt": "2026-10-31T19:35:14.295Z",
-    "checkedAt": "2026-11-30T17:35:16.066Z"
+    "checkedAt": "2026-11-30T21:35:15.630Z"
   },
   {
     "id": "SP806378220-19097985961",
@@ -11083,9 +11083,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 386,
+    "vendas": 366,
     "publishedAt": "2026-10-28T21:05:36.798Z",
-    "checkedAt": "2026-11-30T17:35:16.066Z"
+    "checkedAt": "2026-11-30T21:35:15.630Z"
   },
   {
     "id": "SP1209650911-58259484943",
@@ -11155,9 +11155,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 4813,
+    "vendas": 4761,
     "publishedAt": "2026-10-14T08:05:17.071Z",
-    "checkedAt": "2026-11-30T17:35:16.066Z"
+    "checkedAt": "2026-11-30T21:35:15.630Z"
   },
   {
     "id": "SP1024791137-23697984562",
@@ -11203,9 +11203,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 196,
+    "vendas": 187,
     "publishedAt": "2026-09-28T18:05:15.508Z",
-    "checkedAt": "2026-11-30T17:35:16.066Z"
+    "checkedAt": "2026-11-30T21:35:15.630Z"
   },
   {
     "id": "SP837245818-45301021293",
@@ -11275,9 +11275,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 10183,
+    "vendas": 9947,
     "publishedAt": "2026-10-25T12:35:16.896Z",
-    "checkedAt": "2026-11-30T17:35:16.066Z"
+    "checkedAt": "2026-11-30T21:35:15.630Z"
   },
   {
     "id": "SP1511724455-43203256115",
@@ -11299,9 +11299,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 545,
+    "vendas": 553,
     "publishedAt": "2026-10-16T11:35:14.250Z",
-    "checkedAt": "2026-11-30T17:35:16.066Z"
+    "checkedAt": "2026-11-30T21:35:15.630Z"
   },
   {
     "id": "SP1339888238-23394402377",
@@ -11467,9 +11467,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 776,
+    "vendas": 757,
     "publishedAt": "2026-09-28T02:35:16.754Z",
-    "checkedAt": "2026-11-30T17:35:16.066Z"
+    "checkedAt": "2026-11-30T21:35:15.630Z"
   },
   {
     "id": "SP1314013169-22898807249",
@@ -11707,9 +11707,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 1994,
+    "vendas": 1957,
     "publishedAt": "2026-09-24T03:05:19.247Z",
-    "checkedAt": "2026-11-30T17:35:16.066Z"
+    "checkedAt": "2026-11-30T21:35:15.630Z"
   },
   {
     "id": "SP1193388723-55806745399",
@@ -11880,30 +11880,6 @@
     "checkedAt": "2026-11-30T21:05:15.829Z"
   },
   {
-    "id": "SP1640288479-58217282345",
-    "productId": "SP1640288479-58217282345",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:skincare",
-    "categoria": "Beleza",
-    "title": "Kit  Completo de Skincare — Ácido Salicílico, Vitamina C e Rosa Mosqueta",
-    "price": 39.89,
-    "originalPrice": 99.73,
-    "discount": 60,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/sg-11134201-8258g-msk4zx60oemd8c",
-    "url": "https://s.shopee.com.br/50b0LhdYwK",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": true,
-    "vendas": 233,
-    "publishedAt": "2026-11-07T22:35:13.551Z",
-    "checkedAt": "2026-11-30T20:05:19.095Z"
-  },
-  {
     "id": "SP832468369-18299761674",
     "productId": "SP832468369-18299761674",
     "marketplace": "shopee",
@@ -11928,6 +11904,30 @@
     "checkedAt": "2026-11-30T20:05:19.095Z"
   },
   {
+    "id": "SP811879342-20298661094",
+    "productId": "SP811879342-20298661094",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:aspirador",
+    "categoria": "Eletrodomésticos",
+    "title": "Aspirador de Pó Vertical Britânia Filtro Ciclone 1500W BAS1500V",
+    "price": 149.9,
+    "originalPrice": 277.59,
+    "discount": 46,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/sg-11134201-8258u-mudick5n1ipze5",
+    "url": "https://s.shopee.com.br/AUvwlVtTv6",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": false,
+    "vendas": 1036,
+    "publishedAt": "2026-11-30T21:35:15.630Z",
+    "checkedAt": "2026-11-30T21:35:15.630Z"
+  },
+  {
     "id": "SP1614975737-58257084474",
     "productId": "SP1614975737-58257084474",
     "marketplace": "shopee",
@@ -11950,5 +11950,29 @@
     "vendas": 439,
     "publishedAt": "2026-11-07T19:35:13.840Z",
     "checkedAt": "2026-11-30T19:05:16.266Z"
+  },
+  {
+    "id": "SP1917773764-58268711948",
+    "productId": "SP1917773764-58268711948",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:bolsa feminina",
+    "categoria": "Moda e Calçados",
+    "title": "Bolsa Feminina Transversal Grande Capacidade Compartimentos Zíper Alça Acolchoada para Fim de Semana e Encontros",
+    "price": 65.99,
+    "originalPrice": 119.98,
+    "discount": 45,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/sg-11134201-8259b-mtf15jjbg45d08",
+    "url": "https://s.shopee.com.br/5AuTAbAUFX",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": false,
+    "vendas": 1049,
+    "publishedAt": "2026-11-30T21:35:15.630Z",
+    "checkedAt": "2026-11-30T21:35:15.630Z"
   }
 ]
