@@ -117,7 +117,7 @@
     "lowest30d": false,
     "vendas": 510,
     "publishedAt": "2026-11-26T12:35:16.839Z",
-    "checkedAt": "2026-11-30T20:35:15.405Z"
+    "checkedAt": "2026-12-01T00:05:15.411Z"
   },
   {
     "id": "SP853233263-22694165614",
@@ -261,7 +261,7 @@
     "lowest30d": false,
     "vendas": 1853,
     "publishedAt": "2026-11-21T14:35:18.173Z",
-    "checkedAt": "2026-11-30T20:35:15.405Z"
+    "checkedAt": "2026-12-01T00:05:15.411Z"
   },
   {
     "id": "SP1451743836-22098374055",
@@ -357,7 +357,7 @@
     "lowest30d": true,
     "vendas": 4683,
     "publishedAt": "2026-11-10T23:19:36.874Z",
-    "checkedAt": "2026-11-30T20:35:15.405Z"
+    "checkedAt": "2026-12-01T00:05:15.411Z"
   },
   {
     "id": "SP1594531567-23194374313",
@@ -528,14 +528,38 @@
     "checkedAt": "2026-11-30T21:05:15.829Z"
   },
   {
+    "id": "SP1870747351-58215693918",
+    "productId": "SP1870747351-58215693918",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:luminaria",
+    "categoria": "Casa e Decoração",
+    "title": "Lustre Pendente Luminaria De Teto Led Moderna Quadrada Quarto Dourado Sala Corredor Mesa Jantar 22w 127/220v",
+    "price": 59.99,
+    "originalPrice": 181.79,
+    "discount": 67,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820m0-mri8vcm5o9on91",
+    "url": "https://s.shopee.com.br/6VPny2rA4e",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": true,
+    "vendas": 1907,
+    "publishedAt": "2026-10-01T20:05:19.306Z",
+    "checkedAt": "2026-12-01T00:05:15.411Z"
+  },
+  {
     "id": "SP771750144-20797868953",
     "productId": "SP771750144-20797868953",
     "marketplace": "shopee",
     "fonte": "shopee:q:organizador",
     "categoria": "Casa e Decoração",
     "title": "Guarda Roupa Portátil Desmontável Organizador Prático Solteiro e Casal",
-    "price": 53.97,
-    "originalPrice": 163.55,
+    "price": 53.99,
+    "originalPrice": 163.61,
     "discount": 67,
     "base": "vendedor",
     "averagePrice": null,
@@ -546,10 +570,10 @@
     "oficial": false,
     "lojaOficial": false,
     "loja": null,
-    "lowest30d": true,
+    "lowest30d": false,
     "vendas": 4053,
     "publishedAt": "2026-10-31T02:05:12.485Z",
-    "checkedAt": "2026-11-30T20:35:15.405Z"
+    "checkedAt": "2026-12-01T00:05:15.411Z"
   },
   {
     "id": "SP1895461325-23899639170",
@@ -768,6 +792,30 @@
     "checkedAt": "2026-11-30T22:05:14.999Z"
   },
   {
+    "id": "SP1543643896-23594449816",
+    "productId": "SP1543643896-23594449816",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:garrafa termica",
+    "categoria": "Casa e Decoração",
+    "title": "Garrafa térmica 550ML/650ML de aço inoxidável de alta qualidade  com alça canudo",
+    "price": 33.33,
+    "originalPrice": 101,
+    "discount": 67,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfaf9z0uatxi29",
+    "url": "https://s.shopee.com.br/5VXGmCQEut",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": false,
+    "vendas": 2560,
+    "publishedAt": "2026-10-24T06:05:13.805Z",
+    "checkedAt": "2026-12-01T00:05:15.411Z"
+  },
+  {
     "id": "SP1557323370-22494087921",
     "productId": "SP1557323370-22494087921",
     "marketplace": "shopee",
@@ -984,30 +1032,6 @@
     "checkedAt": "2026-11-30T23:35:16.123Z"
   },
   {
-    "id": "SP1543643896-23594449816",
-    "productId": "SP1543643896-23594449816",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:garrafa termica",
-    "categoria": "Casa e Decoração",
-    "title": "Garrafa térmica 550ML/650ML de aço inoxidável de alta qualidade  com alça canudo",
-    "price": 33.99,
-    "originalPrice": 99.97,
-    "discount": 66,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfaf9z0uatxi29",
-    "url": "https://s.shopee.com.br/5VXGmCQEut",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": false,
-    "vendas": 2560,
-    "publishedAt": "2026-10-24T06:05:13.805Z",
-    "checkedAt": "2026-11-30T20:35:15.405Z"
-  },
-  {
     "id": "SP1545189381-58263102378",
     "productId": "SP1545189381-58263102378",
     "marketplace": "shopee",
@@ -1029,7 +1053,7 @@
     "lowest30d": true,
     "vendas": 1357,
     "publishedAt": "2026-11-24T00:35:19.662Z",
-    "checkedAt": "2026-11-30T20:35:15.405Z"
+    "checkedAt": "2026-12-01T00:05:15.411Z"
   },
   {
     "id": "MLB6968033626",
@@ -1437,7 +1461,7 @@
     "lowest30d": true,
     "vendas": 2783,
     "publishedAt": "2026-11-11T04:35:12.631Z",
-    "checkedAt": "2026-11-30T20:35:15.405Z"
+    "checkedAt": "2026-12-01T00:05:15.411Z"
   },
   {
     "id": "SP1451743836-20998028416",
@@ -1509,7 +1533,7 @@
     "lowest30d": false,
     "vendas": 1694,
     "publishedAt": "2026-11-29T20:05:27.911Z",
-    "checkedAt": "2026-11-30T20:35:15.405Z"
+    "checkedAt": "2026-12-01T00:05:15.411Z"
   },
   {
     "id": "SP1103946075-58202615709",
@@ -1557,7 +1581,7 @@
     "lowest30d": true,
     "vendas": 3141,
     "publishedAt": "2026-10-28T23:05:14.831Z",
-    "checkedAt": "2026-11-30T20:35:15.405Z"
+    "checkedAt": "2026-12-01T00:05:15.411Z"
   },
   {
     "id": "SP1858087626-58215946864",
@@ -1965,7 +1989,7 @@
     "lowest30d": true,
     "vendas": 151,
     "publishedAt": "2026-11-10T19:05:14.724Z",
-    "checkedAt": "2026-11-30T20:35:15.405Z"
+    "checkedAt": "2026-12-01T00:05:15.411Z"
   },
   {
     "id": "SP325008325-21798597083",
@@ -2037,7 +2061,7 @@
     "lowest30d": true,
     "vendas": 988,
     "publishedAt": "2026-10-23T19:05:15.508Z",
-    "checkedAt": "2026-11-30T20:35:15.405Z"
+    "checkedAt": "2026-12-01T00:05:15.411Z"
   },
   {
     "id": "SP1339065761-19199870733",
@@ -2157,7 +2181,7 @@
     "lowest30d": false,
     "vendas": 1020,
     "publishedAt": "2026-10-23T19:35:14.191Z",
-    "checkedAt": "2026-11-30T20:35:15.405Z"
+    "checkedAt": "2026-12-01T00:05:15.411Z"
   },
   {
     "id": "SP1531826276-23494419761",
@@ -2205,7 +2229,7 @@
     "lowest30d": false,
     "vendas": 929,
     "publishedAt": "2026-09-23T03:30:08.026Z",
-    "checkedAt": "2026-11-30T20:35:15.405Z"
+    "checkedAt": "2026-12-01T00:05:15.411Z"
   },
   {
     "id": "SP1432047820-44110609035",
@@ -2229,7 +2253,7 @@
     "lowest30d": false,
     "vendas": 497,
     "publishedAt": "2026-09-23T03:30:08.026Z",
-    "checkedAt": "2026-11-30T20:35:15.405Z"
+    "checkedAt": "2026-12-01T00:05:15.411Z"
   },
   {
     "id": "SP1022889520-29058857695",
@@ -2277,7 +2301,7 @@
     "lowest30d": false,
     "vendas": 5157,
     "publishedAt": "2026-11-17T14:05:14.432Z",
-    "checkedAt": "2026-11-30T20:35:15.405Z"
+    "checkedAt": "2026-12-01T00:05:15.411Z"
   },
   {
     "id": "SP1553752047-18499859533",
@@ -2325,7 +2349,7 @@
     "lowest30d": true,
     "vendas": 956,
     "publishedAt": "2026-11-17T01:05:14.682Z",
-    "checkedAt": "2026-11-30T20:35:15.405Z"
+    "checkedAt": "2026-12-01T00:05:15.411Z"
   },
   {
     "id": "SP397374716-23092475370",
@@ -2421,7 +2445,7 @@
     "lowest30d": false,
     "vendas": 740,
     "publishedAt": "2026-10-19T20:05:17.626Z",
-    "checkedAt": "2026-11-30T20:35:15.405Z"
+    "checkedAt": "2026-12-01T00:05:15.411Z"
   },
   {
     "id": "SP787370863-22692818490",
@@ -2445,7 +2469,7 @@
     "lowest30d": true,
     "vendas": 396,
     "publishedAt": "2026-10-11T13:35:13.060Z",
-    "checkedAt": "2026-11-30T20:35:15.405Z"
+    "checkedAt": "2026-12-01T00:05:15.411Z"
   },
   {
     "id": "SP1311097443-19199559900",
@@ -2637,31 +2661,7 @@
     "lowest30d": true,
     "vendas": 2859,
     "publishedAt": "2026-10-23T20:35:13.151Z",
-    "checkedAt": "2026-11-30T20:35:15.405Z"
-  },
-  {
-    "id": "SP1311372885-41809564883",
-    "productId": "SP1311372885-41809564883",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:smartwatch",
-    "categoria": "Smartwatches",
-    "title": "2026 original Smartwatch S10 Pro Mini Chamada Bluetooth Com monitor De Frequência Cardíaca Do Calculadora",
-    "price": 52.99,
-    "originalPrice": 139.45,
-    "discount": 62,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/cn-11134207-820l4-mpbzoc0zr0um1a",
-    "url": "https://s.shopee.com.br/2BGont3MXg",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": false,
-    "vendas": 665,
-    "publishedAt": "2026-11-22T05:05:17.853Z",
-    "checkedAt": "2026-11-30T20:35:15.405Z"
+    "checkedAt": "2026-12-01T00:05:15.411Z"
   },
   {
     "id": "SP574679875-58269890210",
@@ -3261,7 +3261,7 @@
     "lowest30d": false,
     "vendas": 824,
     "publishedAt": "2026-11-09T04:05:14.475Z",
-    "checkedAt": "2026-11-30T20:35:15.405Z"
+    "checkedAt": "2026-12-01T00:05:15.411Z"
   },
   {
     "id": "SP337287596-28090542009",
@@ -3309,7 +3309,7 @@
     "lowest30d": true,
     "vendas": 1151,
     "publishedAt": "2026-11-24T04:05:29.022Z",
-    "checkedAt": "2026-11-30T20:35:15.405Z"
+    "checkedAt": "2026-12-01T00:05:15.411Z"
   },
   {
     "id": "SP499950777-23292945743",
@@ -3358,6 +3358,30 @@
     "vendas": 805,
     "publishedAt": "2026-11-22T22:35:14.998Z",
     "checkedAt": "2026-11-30T21:35:15.630Z"
+  },
+  {
+    "id": "SP1311372885-41809564883",
+    "productId": "SP1311372885-41809564883",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:smartwatch",
+    "categoria": "Smartwatches",
+    "title": "2026 original Smartwatch S10 Pro Mini Chamada Bluetooth Com monitor De Frequência Cardíaca Do Calculadora",
+    "price": 55.99,
+    "originalPrice": 139.98,
+    "discount": 60,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/cn-11134207-820l4-mpbzoc0zr0um1a",
+    "url": "https://s.shopee.com.br/2BGont3MXg",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": false,
+    "vendas": 665,
+    "publishedAt": "2026-11-22T05:05:17.853Z",
+    "checkedAt": "2026-12-01T00:05:15.411Z"
   },
   {
     "id": "SP1661007426-58267485793",
@@ -3693,7 +3717,7 @@
     "lowest30d": false,
     "vendas": 3283,
     "publishedAt": "2026-11-22T21:35:13.923Z",
-    "checkedAt": "2026-11-30T20:35:15.405Z"
+    "checkedAt": "2026-12-01T00:05:15.411Z"
   },
   {
     "id": "SP238078335-20607193834",
@@ -3813,7 +3837,7 @@
     "lowest30d": true,
     "vendas": 1051,
     "publishedAt": "2026-11-28T20:35:21.799Z",
-    "checkedAt": "2026-11-30T20:35:15.405Z"
+    "checkedAt": "2026-12-01T00:05:15.411Z"
   },
   {
     "id": "SP717542645-23394431789",
@@ -4149,7 +4173,7 @@
     "lowest30d": false,
     "vendas": 1527,
     "publishedAt": "2026-11-27T04:35:17.722Z",
-    "checkedAt": "2026-11-30T20:35:15.405Z"
+    "checkedAt": "2026-12-01T00:05:15.411Z"
   },
   {
     "id": "SP1459307687-23698466561",
@@ -4893,7 +4917,7 @@
     "lowest30d": false,
     "vendas": 107,
     "publishedAt": "2026-11-27T20:35:17.098Z",
-    "checkedAt": "2026-11-30T20:35:15.405Z"
+    "checkedAt": "2026-12-01T00:05:15.411Z"
   },
   {
     "id": "SP983645094-57113764077",
@@ -4917,7 +4941,7 @@
     "lowest30d": false,
     "vendas": 3572,
     "publishedAt": "2026-11-27T04:05:17.697Z",
-    "checkedAt": "2026-11-30T20:35:15.405Z"
+    "checkedAt": "2026-12-01T00:05:15.411Z"
   },
   {
     "id": "SP325008325-21071530577",
@@ -5037,7 +5061,7 @@
     "lowest30d": false,
     "vendas": 1275,
     "publishedAt": "2026-11-23T20:35:17.128Z",
-    "checkedAt": "2026-11-30T20:35:15.405Z"
+    "checkedAt": "2026-12-01T00:05:15.411Z"
   },
   {
     "id": "SP1566977006-58202231060",
@@ -5158,30 +5182,6 @@
     "vendas": 572,
     "publishedAt": "2026-11-10T19:05:14.724Z",
     "checkedAt": "2026-11-30T23:05:16.036Z"
-  },
-  {
-    "id": "MLB5301114959",
-    "productId": "MLB72656297",
-    "marketplace": "ml",
-    "fonte": "MLB432871",
-    "categoria": "Brinquedos",
-    "title": "Carro Hot Wheels Premium Chevrolet K5 Blazer Stranger Things",
-    "price": 49.49,
-    "originalPrice": 104.95,
-    "discount": 53,
-    "base": "media",
-    "averagePrice": 104.95,
-    "sellers": 33,
-    "image": "https://http2.mlstatic.com/D_NQ_NP_918081-MLA112807271193_062026-F.jpg",
-    "url": "https://produto.mercadolivre.com.br/MLB-5301114959?matt_word=promoninja&matt_tool=19839069",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": true,
-    "loja": "Mercado Livre Casa",
-    "lowest30d": false,
-    "vendas": null,
-    "publishedAt": "2026-11-08T12:05:17.148Z",
-    "checkedAt": "2026-11-23T17:05:15.580Z"
   },
   {
     "id": "SP1408367819-23394279595",
@@ -5658,10 +5658,10 @@
     "oficial": false,
     "lojaOficial": false,
     "loja": null,
-    "lowest30d": false,
+    "lowest30d": true,
     "vendas": 512,
     "publishedAt": "2026-11-24T23:35:19.345Z",
-    "checkedAt": "2026-11-30T20:05:19.095Z"
+    "checkedAt": "2026-12-01T00:05:15.411Z"
   },
   {
     "id": "SP1265597786-43763851612",
@@ -6333,7 +6333,7 @@
     "lowest30d": false,
     "vendas": 1439,
     "publishedAt": "2026-11-29T01:05:26.500Z",
-    "checkedAt": "2026-11-30T20:05:19.095Z"
+    "checkedAt": "2026-12-01T00:05:15.411Z"
   },
   {
     "id": "SP983753255-19197033229",
@@ -6717,7 +6717,7 @@
     "lowest30d": false,
     "vendas": 2999,
     "publishedAt": "2026-11-30T04:05:15.527Z",
-    "checkedAt": "2026-11-30T20:05:19.095Z"
+    "checkedAt": "2026-12-01T00:05:15.411Z"
   },
   {
     "id": "MLB5250929785",
@@ -7677,7 +7677,7 @@
     "lowest30d": false,
     "vendas": 3969,
     "publishedAt": "2026-11-16T09:35:17.994Z",
-    "checkedAt": "2026-11-30T20:05:19.095Z"
+    "checkedAt": "2026-12-01T00:05:15.411Z"
   },
   {
     "id": "SP1482776546-58200797547",
@@ -7869,7 +7869,7 @@
     "lowest30d": true,
     "vendas": 720,
     "publishedAt": "2026-11-09T17:05:17.832Z",
-    "checkedAt": "2026-11-30T20:05:19.095Z"
+    "checkedAt": "2026-12-01T00:05:15.411Z"
   },
   {
     "id": "SP629742320-22699684273",
@@ -7938,10 +7938,10 @@
     "oficial": false,
     "lojaOficial": false,
     "loja": null,
-    "lowest30d": false,
+    "lowest30d": true,
     "vendas": 1051,
     "publishedAt": "2026-11-09T16:35:13.630Z",
-    "checkedAt": "2026-11-30T20:05:19.095Z"
+    "checkedAt": "2026-12-01T00:05:15.411Z"
   },
   {
     "id": "MLB5316138412",
@@ -8781,7 +8781,7 @@
     "lowest30d": true,
     "vendas": 348,
     "publishedAt": "2026-10-30T14:05:12.702Z",
-    "checkedAt": "2026-11-30T20:05:19.095Z"
+    "checkedAt": "2026-12-01T00:05:15.411Z"
   },
   {
     "id": "SP402093902-16610423861",
@@ -8925,7 +8925,7 @@
     "lowest30d": true,
     "vendas": 562,
     "publishedAt": "2026-10-16T11:35:14.250Z",
-    "checkedAt": "2026-11-30T20:05:19.095Z"
+    "checkedAt": "2026-12-01T00:05:15.411Z"
   },
   {
     "id": "SP1157950131-26184366541",
@@ -9141,7 +9141,7 @@
     "lowest30d": true,
     "vendas": 259,
     "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-11-30T20:05:19.095Z"
+    "checkedAt": "2026-12-01T00:05:15.411Z"
   },
   {
     "id": "SP305206138-47762711109",
@@ -9165,31 +9165,7 @@
     "lowest30d": false,
     "vendas": 202,
     "publishedAt": "2026-09-29T16:05:17.624Z",
-    "checkedAt": "2026-11-30T20:05:19.095Z"
-  },
-  {
-    "id": "SP1443626941-22898696968",
-    "productId": "SP1443626941-22898696968",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:legging",
-    "categoria": "Moda e Calçados",
-    "title": "Calça Feminina Alfaiataria Premium",
-    "price": 79.99,
-    "originalPrice": 249.97,
-    "discount": 68,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820lv-mpseb9uht7gi58",
-    "url": "https://s.shopee.com.br/30pw8EFrbD",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": true,
-    "vendas": 115,
-    "publishedAt": "2026-09-28T18:05:15.508Z",
-    "checkedAt": "2026-11-30T20:05:19.095Z"
+    "checkedAt": "2026-12-01T00:05:15.411Z"
   },
   {
     "id": "SP952371980-23093044729",
@@ -9213,7 +9189,7 @@
     "lowest30d": true,
     "vendas": 909,
     "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-11-30T20:05:19.095Z"
+    "checkedAt": "2026-12-01T00:05:15.411Z"
   },
   {
     "id": "SP1863032510-58217747169",
@@ -9237,7 +9213,7 @@
     "lowest30d": true,
     "vendas": 835,
     "publishedAt": "2026-11-18T10:43:36.839Z",
-    "checkedAt": "2026-11-30T20:05:19.095Z"
+    "checkedAt": "2026-12-01T00:05:15.411Z"
   },
   {
     "id": "SP1541994310-22098699572",
@@ -9264,30 +9240,6 @@
     "checkedAt": "2026-11-30T23:05:16.036Z"
   },
   {
-    "id": "SP1870747351-58215693918",
-    "productId": "SP1870747351-58215693918",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:luminaria",
-    "categoria": "Casa e Decoração",
-    "title": "Lustre Pendente Luminaria De Teto Led Moderna Quadrada Quarto Dourado Sala Corredor Mesa Jantar 22w 127/220v",
-    "price": 59.99,
-    "originalPrice": 181.79,
-    "discount": 67,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820m0-mri8vcm5o9on91",
-    "url": "https://s.shopee.com.br/6VPny2rA4e",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": true,
-    "vendas": 1907,
-    "publishedAt": "2026-10-01T20:05:19.306Z",
-    "checkedAt": "2026-11-30T23:05:16.036Z"
-  },
-  {
     "id": "SP1607476642-19199865083",
     "productId": "SP1607476642-19199865083",
     "marketplace": "shopee",
@@ -9309,7 +9261,7 @@
     "lowest30d": true,
     "vendas": 331,
     "publishedAt": "2026-10-30T14:05:12.702Z",
-    "checkedAt": "2026-11-30T20:05:19.095Z"
+    "checkedAt": "2026-12-01T00:05:15.411Z"
   },
   {
     "id": "SP1345043704-23694913872",
@@ -9669,7 +9621,7 @@
     "lowest30d": true,
     "vendas": 527,
     "publishedAt": "2026-11-05T11:05:14.454Z",
-    "checkedAt": "2026-11-30T20:05:19.095Z"
+    "checkedAt": "2026-12-01T00:05:15.411Z"
   },
   {
     "id": "SP511410160-16386482120",
@@ -9765,7 +9717,7 @@
     "lowest30d": false,
     "vendas": 713,
     "publishedAt": "2026-10-30T11:05:13.469Z",
-    "checkedAt": "2026-11-30T20:05:19.095Z"
+    "checkedAt": "2026-12-01T00:05:15.411Z"
   },
   {
     "id": "SP376022922-21027986476",
@@ -10077,7 +10029,7 @@
     "lowest30d": false,
     "vendas": 354,
     "publishedAt": "2026-10-14T11:35:11.953Z",
-    "checkedAt": "2026-11-30T20:05:19.095Z"
+    "checkedAt": "2026-12-01T00:05:15.411Z"
   },
   {
     "id": "SP1618104873-22594653765",
@@ -10149,7 +10101,7 @@
     "lowest30d": false,
     "vendas": 298,
     "publishedAt": "2026-10-08T14:05:17.537Z",
-    "checkedAt": "2026-11-30T20:05:19.095Z"
+    "checkedAt": "2026-12-01T00:05:15.411Z"
   },
   {
     "id": "SP1593878986-58251903986",
@@ -10173,7 +10125,7 @@
     "lowest30d": false,
     "vendas": 260,
     "publishedAt": "2026-10-06T22:35:15.355Z",
-    "checkedAt": "2026-11-30T20:05:19.095Z"
+    "checkedAt": "2026-12-01T00:05:15.411Z"
   },
   {
     "id": "SP787352489-22298559090",
@@ -10197,7 +10149,7 @@
     "lowest30d": true,
     "vendas": 124,
     "publishedAt": "2026-11-05T19:35:16.196Z",
-    "checkedAt": "2026-11-30T20:05:19.095Z"
+    "checkedAt": "2026-12-01T00:05:15.411Z"
   },
   {
     "id": "SP1234991453-58262387784",
@@ -10317,7 +10269,7 @@
     "lowest30d": false,
     "vendas": 2741,
     "publishedAt": "2026-10-02T12:05:14.623Z",
-    "checkedAt": "2026-11-30T20:05:19.095Z"
+    "checkedAt": "2026-12-01T00:05:15.411Z"
   },
   {
     "id": "SP413762733-22992647539",
@@ -10389,7 +10341,7 @@
     "lowest30d": true,
     "vendas": 107,
     "publishedAt": "2026-10-25T22:35:13.399Z",
-    "checkedAt": "2026-11-30T20:05:19.095Z"
+    "checkedAt": "2026-12-01T00:05:15.411Z"
   },
   {
     "id": "SP1585429562-58201056244",
@@ -10653,7 +10605,7 @@
     "lowest30d": false,
     "vendas": 3625,
     "publishedAt": "2026-10-13T04:05:13.221Z",
-    "checkedAt": "2026-11-30T20:05:19.095Z"
+    "checkedAt": "2026-12-01T00:05:15.411Z"
   },
   {
     "id": "SP1127030290-22497983911",
@@ -10749,7 +10701,7 @@
     "lowest30d": false,
     "vendas": 1237,
     "publishedAt": "2026-10-13T13:35:17.997Z",
-    "checkedAt": "2026-11-30T20:05:19.095Z"
+    "checkedAt": "2026-12-01T00:05:15.411Z"
   },
   {
     "id": "SP1339065761-58256853481",
@@ -10968,6 +10920,30 @@
     "checkedAt": "2026-11-30T23:35:16.123Z"
   },
   {
+    "id": "SP1443626941-22898696968",
+    "productId": "SP1443626941-22898696968",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:legging",
+    "categoria": "Moda e Calçados",
+    "title": "Calça Feminina Alfaiataria Premium",
+    "price": 89.99,
+    "originalPrice": 249.97,
+    "discount": 64,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820lv-mpseb9uht7gi58",
+    "url": "https://s.shopee.com.br/30pw8EFrbD",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": false,
+    "vendas": 115,
+    "publishedAt": "2026-09-28T18:05:15.508Z",
+    "checkedAt": "2026-12-01T00:05:15.411Z"
+  },
+  {
     "id": "SP1924699036-58270758042",
     "productId": "SP1924699036-58270758042",
     "marketplace": "shopee",
@@ -11013,7 +10989,7 @@
     "lowest30d": false,
     "vendas": 185,
     "publishedAt": "2026-10-24T15:05:16.746Z",
-    "checkedAt": "2026-11-30T20:05:19.095Z"
+    "checkedAt": "2026-12-01T00:05:15.411Z"
   },
   {
     "id": "SP1541590567-23399163578",
@@ -11205,7 +11181,7 @@
     "lowest30d": false,
     "vendas": 345,
     "publishedAt": "2026-11-07T22:35:13.551Z",
-    "checkedAt": "2026-11-30T20:05:19.095Z"
+    "checkedAt": "2026-12-01T00:05:15.411Z"
   },
   {
     "id": "SP837245818-45301021293",
@@ -11541,7 +11517,7 @@
     "lowest30d": false,
     "vendas": 159,
     "publishedAt": "2026-09-24T15:35:16.598Z",
-    "checkedAt": "2026-11-30T20:05:19.095Z"
+    "checkedAt": "2026-12-01T00:05:15.411Z"
   },
   {
     "id": "SP627750190-22798914047",
@@ -11709,7 +11685,7 @@
     "lowest30d": false,
     "vendas": 1936,
     "publishedAt": "2026-11-23T12:05:19.483Z",
-    "checkedAt": "2026-11-30T20:05:19.095Z"
+    "checkedAt": "2026-12-01T00:05:15.411Z"
   },
   {
     "id": "SP1178057475-52356270953",
@@ -11805,7 +11781,7 @@
     "lowest30d": false,
     "vendas": 324,
     "publishedAt": "2026-10-24T18:05:15.825Z",
-    "checkedAt": "2026-11-30T20:05:19.095Z"
+    "checkedAt": "2026-12-01T00:05:15.411Z"
   },
   {
     "id": "SP1397772996-58200979776",
@@ -11853,7 +11829,7 @@
     "lowest30d": false,
     "vendas": 1021,
     "publishedAt": "2026-11-07T15:35:13.012Z",
-    "checkedAt": "2026-11-30T20:05:19.095Z"
+    "checkedAt": "2026-12-01T00:05:15.411Z"
   },
   {
     "id": "MLB3798323167",
@@ -11949,7 +11925,7 @@
     "lowest30d": true,
     "vendas": 233,
     "publishedAt": "2026-11-07T22:35:13.551Z",
-    "checkedAt": "2026-11-30T20:05:19.095Z"
+    "checkedAt": "2026-12-01T00:05:15.411Z"
   },
   {
     "id": "SP832468369-18299761674",
@@ -11973,7 +11949,31 @@
     "lowest30d": false,
     "vendas": 433,
     "publishedAt": "2026-09-27T13:05:16.528Z",
-    "checkedAt": "2026-11-30T20:05:19.095Z"
+    "checkedAt": "2026-12-01T00:05:15.411Z"
+  },
+  {
+    "id": "MLB5301114959",
+    "productId": "MLB72656297",
+    "marketplace": "ml",
+    "fonte": "MLB432871",
+    "categoria": "Brinquedos",
+    "title": "Carro Hot Wheels Premium Chevrolet K5 Blazer Stranger Things",
+    "price": 49.49,
+    "originalPrice": 104.95,
+    "discount": 53,
+    "base": "media",
+    "averagePrice": 104.95,
+    "sellers": 33,
+    "image": "https://http2.mlstatic.com/D_NQ_NP_918081-MLA112807271193_062026-F.jpg",
+    "url": "https://produto.mercadolivre.com.br/MLB-5301114959?matt_word=promoninja&matt_tool=19839069",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": true,
+    "loja": "Mercado Livre Casa",
+    "lowest30d": false,
+    "vendas": null,
+    "publishedAt": "2026-11-08T12:05:17.148Z",
+    "checkedAt": "2026-11-23T17:05:15.580Z"
   },
   {
     "id": "SP1718568808-23699380722",
