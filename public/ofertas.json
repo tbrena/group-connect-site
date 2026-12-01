@@ -67,9 +67,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 510,
+    "vendas": 525,
     "publishedAt": "2026-11-26T12:35:16.839Z",
-    "checkedAt": "2026-12-01T17:05:37.142Z"
+    "checkedAt": "2026-12-01T20:35:27.126Z"
   },
   {
     "id": "SP853233263-22694165614",
@@ -235,9 +235,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 1853,
+    "vendas": 1857,
     "publishedAt": "2026-11-21T14:35:18.173Z",
-    "checkedAt": "2026-12-01T17:05:37.142Z"
+    "checkedAt": "2026-12-01T20:35:27.126Z"
   },
   {
     "id": "SP1451743836-22098374055",
@@ -307,9 +307,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 4683,
+    "vendas": 4813,
     "publishedAt": "2026-11-10T23:19:36.874Z",
-    "checkedAt": "2026-12-01T17:05:37.142Z"
+    "checkedAt": "2026-12-01T20:35:27.126Z"
   },
   {
     "id": "SP1594531567-23194374313",
@@ -547,33 +547,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 1907,
+    "vendas": 1893,
     "publishedAt": "2026-10-01T20:05:19.306Z",
-    "checkedAt": "2026-12-01T17:05:37.142Z"
-  },
-  {
-    "id": "SP771750144-20797868953",
-    "productId": "SP771750144-20797868953",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:organizador",
-    "categoria": "Casa e Decoração",
-    "title": "Guarda Roupa Portátil Desmontável Organizador Prático Solteiro e Casal",
-    "price": 53.99,
-    "originalPrice": 163.61,
-    "discount": 67,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m0epmdejhyn47a",
-    "url": "https://s.shopee.com.br/9078wcmRtm",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": false,
-    "vendas": 4053,
-    "publishedAt": "2026-10-31T02:05:12.485Z",
-    "checkedAt": "2026-12-01T17:05:37.142Z"
+    "checkedAt": "2026-12-01T20:35:27.126Z"
   },
   {
     "id": "SP1895461325-23899639170",
@@ -811,9 +787,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 2560,
+    "vendas": 2545,
     "publishedAt": "2026-10-24T06:05:13.805Z",
-    "checkedAt": "2026-12-01T17:05:37.142Z"
+    "checkedAt": "2026-12-01T20:35:27.126Z"
   },
   {
     "id": "SP1557323370-22494087921",
@@ -1003,9 +979,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 1357,
+    "vendas": 1394,
     "publishedAt": "2026-11-24T00:35:19.662Z",
-    "checkedAt": "2026-12-01T17:05:37.142Z"
+    "checkedAt": "2026-12-01T20:35:27.126Z"
   },
   {
     "id": "MLB6968033626",
@@ -1126,6 +1102,30 @@
     "vendas": 525,
     "publishedAt": "2026-11-10T16:35:27.121Z",
     "checkedAt": "2026-12-01T17:35:28.524Z"
+  },
+  {
+    "id": "SP771750144-20797868953",
+    "productId": "SP771750144-20797868953",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:organizador",
+    "categoria": "Casa e Decoração",
+    "title": "Guarda Roupa Portátil Desmontável Organizador Prático Solteiro e Casal",
+    "price": 59.96,
+    "originalPrice": 171.31,
+    "discount": 65,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m0epmdejhyn47a",
+    "url": "https://s.shopee.com.br/9078wcmRtm",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": false,
+    "vendas": 4041,
+    "publishedAt": "2026-10-31T02:05:12.485Z",
+    "checkedAt": "2026-12-01T20:35:27.126Z"
   },
   {
     "id": "SP1180920205-23793172388",
@@ -1411,9 +1411,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 2783,
+    "vendas": 2797,
     "publishedAt": "2026-11-11T04:35:12.631Z",
-    "checkedAt": "2026-12-01T17:05:37.142Z"
+    "checkedAt": "2026-12-01T20:35:27.126Z"
   },
   {
     "id": "SP1451743836-20998028416",
@@ -1507,9 +1507,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 3141,
+    "vendas": 3200,
     "publishedAt": "2026-10-28T23:05:14.831Z",
-    "checkedAt": "2026-12-01T17:05:37.142Z"
+    "checkedAt": "2026-12-01T20:35:27.126Z"
   },
   {
     "id": "SP1779568981-58212580166",
@@ -1869,7 +1869,7 @@
     "lowest30d": true,
     "vendas": 151,
     "publishedAt": "2026-11-10T19:05:14.724Z",
-    "checkedAt": "2026-12-01T17:05:37.142Z"
+    "checkedAt": "2026-12-01T20:35:27.126Z"
   },
   {
     "id": "SP325008325-21798597083",
@@ -1939,9 +1939,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 988,
+    "vendas": 985,
     "publishedAt": "2026-10-23T19:05:15.508Z",
-    "checkedAt": "2026-12-01T17:05:37.142Z"
+    "checkedAt": "2026-12-01T20:35:27.126Z"
   },
   {
     "id": "SP1187975388-20899215101",
@@ -2035,9 +2035,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 1020,
+    "vendas": 1013,
     "publishedAt": "2026-10-23T19:35:14.191Z",
-    "checkedAt": "2026-12-01T17:05:37.142Z"
+    "checkedAt": "2026-12-01T20:35:27.126Z"
   },
   {
     "id": "SP1531826276-23494419761",
@@ -2107,9 +2107,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 929,
+    "vendas": 952,
     "publishedAt": "2026-09-23T03:30:08.026Z",
-    "checkedAt": "2026-12-01T17:05:37.142Z"
+    "checkedAt": "2026-12-01T20:35:27.126Z"
   },
   {
     "id": "SP1432047820-44110609035",
@@ -2131,9 +2131,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 497,
+    "vendas": 511,
     "publishedAt": "2026-09-23T03:30:08.026Z",
-    "checkedAt": "2026-12-01T17:05:37.142Z"
+    "checkedAt": "2026-12-01T20:35:27.126Z"
   },
   {
     "id": "SP1794533612-58216648204",
@@ -2155,9 +2155,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 5157,
+    "vendas": 5159,
     "publishedAt": "2026-11-17T14:05:14.432Z",
-    "checkedAt": "2026-12-01T17:05:37.142Z"
+    "checkedAt": "2026-12-01T20:35:27.126Z"
   },
   {
     "id": "SP1553752047-18499859533",
@@ -2203,9 +2203,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 956,
+    "vendas": 933,
     "publishedAt": "2026-11-17T01:05:14.682Z",
-    "checkedAt": "2026-12-01T17:05:37.142Z"
+    "checkedAt": "2026-12-01T20:35:27.126Z"
   },
   {
     "id": "SP397374716-23092475370",
@@ -2299,9 +2299,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 740,
+    "vendas": 754,
     "publishedAt": "2026-10-19T20:05:17.626Z",
-    "checkedAt": "2026-12-01T17:05:37.142Z"
+    "checkedAt": "2026-12-01T20:35:27.126Z"
   },
   {
     "id": "SP1590001727-23893695703",
@@ -2347,9 +2347,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 396,
+    "vendas": 406,
     "publishedAt": "2026-10-11T13:35:13.060Z",
-    "checkedAt": "2026-12-01T17:05:37.142Z"
+    "checkedAt": "2026-12-01T20:35:27.126Z"
   },
   {
     "id": "SP391739739-18397808004",
@@ -2371,9 +2371,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 1694,
+    "vendas": 1720,
     "publishedAt": "2026-11-29T20:05:27.911Z",
-    "checkedAt": "2026-12-01T17:05:37.142Z"
+    "checkedAt": "2026-12-01T20:35:27.126Z"
   },
   {
     "id": "SP1562642590-23899298854",
@@ -2539,9 +2539,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 2859,
+    "vendas": 2904,
     "publishedAt": "2026-10-23T20:35:13.151Z",
-    "checkedAt": "2026-12-01T17:05:37.142Z"
+    "checkedAt": "2026-12-01T20:35:27.126Z"
   },
   {
     "id": "SP1311372885-41809564883",
@@ -2563,9 +2563,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 665,
+    "vendas": 659,
     "publishedAt": "2026-11-22T05:05:17.853Z",
-    "checkedAt": "2026-12-01T17:05:37.142Z"
+    "checkedAt": "2026-12-01T20:35:27.126Z"
   },
   {
     "id": "SP574679875-58269890210",
@@ -2830,6 +2830,30 @@
     "vendas": 759,
     "publishedAt": "2026-11-13T20:35:14.089Z",
     "checkedAt": "2026-12-01T18:35:26.540Z"
+  },
+  {
+    "id": "SP458929927-23198020257",
+    "productId": "SP458929927-23198020257",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:air fryer",
+    "categoria": "Eletrodomésticos",
+    "title": "Air Fryer Fritadeira Elétrica Sem Óleo Cesto de Vidro Vira Fogão 5L Amvox ARF 1150 1500W 2 em 1",
+    "price": 349.9,
+    "originalPrice": 897.18,
+    "discount": 61,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/sg-11134201-7repj-m2h1cvrin3xf3d",
+    "url": "https://s.shopee.com.br/8AY1uqjpUS",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": false,
+    "vendas": 833,
+    "publishedAt": "2026-11-09T04:05:14.475Z",
+    "checkedAt": "2026-12-01T20:35:27.126Z"
   },
   {
     "id": "SP872424585-22491618254",
@@ -3144,30 +3168,6 @@
     "checkedAt": "2026-12-01T18:35:26.540Z"
   },
   {
-    "id": "SP458929927-23198020257",
-    "productId": "SP458929927-23198020257",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:air fryer",
-    "categoria": "Eletrodomésticos",
-    "title": "Air Fryer Fritadeira Elétrica Sem Óleo Cesto de Vidro Vira Fogão 5L Amvox ARF 1150 1500W 2 em 1",
-    "price": 359.9,
-    "originalPrice": 899.75,
-    "discount": 60,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/sg-11134201-7repj-m2h1cvrin3xf3d",
-    "url": "https://s.shopee.com.br/8AY1uqjpUS",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": false,
-    "vendas": 824,
-    "publishedAt": "2026-11-09T04:05:14.475Z",
-    "checkedAt": "2026-12-01T17:05:37.142Z"
-  },
-  {
     "id": "SP337287596-28090542009",
     "productId": "SP337287596-28090542009",
     "marketplace": "shopee",
@@ -3211,9 +3211,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 1151,
+    "vendas": 1148,
     "publishedAt": "2026-11-24T04:05:29.022Z",
-    "checkedAt": "2026-12-01T17:05:37.142Z"
+    "checkedAt": "2026-12-01T20:35:27.126Z"
   },
   {
     "id": "SP1791620681-58261016170",
@@ -3667,9 +3667,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 3283,
+    "vendas": 3262,
     "publishedAt": "2026-11-22T21:35:13.923Z",
-    "checkedAt": "2026-12-01T17:05:37.142Z"
+    "checkedAt": "2026-12-01T20:35:27.126Z"
   },
   {
     "id": "SP1500399435-23699354590",
@@ -3720,30 +3720,6 @@
     "checkedAt": "2026-12-01T19:05:31.281Z"
   },
   {
-    "id": "SP1311097443-19199559900",
-    "productId": "SP1311097443-19199559900",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:lampada led",
-    "categoria": "Eletrônicos",
-    "title": "Patins Infantil 4 Rodas ARCO IRIS Com Luz De Led Top Patins Com Kit Proteção e Sem Kit Proteção Menina Menino+Promoção",
-    "price": 163.79,
-    "originalPrice": 399.49,
-    "discount": 59,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m2rdo19ct0cl7a",
-    "url": "https://s.shopee.com.br/4qHZz48ga3",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": false,
-    "vendas": 1531,
-    "publishedAt": "2026-09-30T15:32:03.838Z",
-    "checkedAt": "2026-12-01T17:35:28.524Z"
-  },
-  {
     "id": "SP432069203-58206129432",
     "productId": "SP432069203-58206129432",
     "marketplace": "shopee",
@@ -3763,9 +3739,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 4519,
+    "vendas": 4618,
     "publishedAt": "2026-12-01T13:35:16.174Z",
-    "checkedAt": "2026-12-01T17:05:37.142Z"
+    "checkedAt": "2026-12-01T20:35:27.126Z"
   },
   {
     "id": "SP1229262903-22094514639",
@@ -3787,9 +3763,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 1051,
+    "vendas": 1047,
     "publishedAt": "2026-11-28T20:35:21.799Z",
-    "checkedAt": "2026-12-01T17:05:37.142Z"
+    "checkedAt": "2026-12-01T20:35:27.126Z"
   },
   {
     "id": "SP717542645-23394431789",
@@ -4579,9 +4555,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 12214,
+    "vendas": 12361,
     "publishedAt": "2026-11-24T11:05:22.599Z",
-    "checkedAt": "2026-12-01T16:35:18.666Z"
+    "checkedAt": "2026-12-01T20:35:27.126Z"
   },
   {
     "id": "SP451945494-23898670446",
@@ -5083,9 +5059,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 2582,
+    "vendas": 2584,
     "publishedAt": "2026-11-30T17:35:16.066Z",
-    "checkedAt": "2026-12-01T16:35:18.666Z"
+    "checkedAt": "2026-12-01T20:35:27.126Z"
   },
   {
     "id": "SP547426318-22398720647",
@@ -5110,6 +5086,30 @@
     "vendas": 1944,
     "publishedAt": "2026-11-29T16:35:18.935Z",
     "checkedAt": "2026-12-01T17:35:28.524Z"
+  },
+  {
+    "id": "SP296363855-22197373105",
+    "productId": "SP296363855-22197373105",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:jogo de cama",
+    "categoria": "Casa e Decoração",
+    "title": "Lencol Micropercal 400 Fios Jogo De Cama Casal, Queen, King 03 Peças Solteiro e Berço 2Pçs",
+    "price": 32.8,
+    "originalPrice": 68.33,
+    "discount": 52,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjg19lc73bia33",
+    "url": "https://s.shopee.com.br/4qHa17edTM",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": false,
+    "vendas": 3756,
+    "publishedAt": "2026-11-30T04:11:09.022Z",
+    "checkedAt": "2026-12-01T20:35:27.126Z"
   },
   {
     "id": "SP1485077747-58252016104",
@@ -5155,9 +5155,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 270,
+    "vendas": 276,
     "publishedAt": "2026-11-27T02:05:16.192Z",
-    "checkedAt": "2026-12-01T16:35:18.666Z"
+    "checkedAt": "2026-12-01T20:35:27.126Z"
   },
   {
     "id": "SP1627969128-58205114729",
@@ -5179,9 +5179,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 1187,
+    "vendas": 1218,
     "publishedAt": "2026-11-25T07:35:21.260Z",
-    "checkedAt": "2026-12-01T16:35:18.666Z"
+    "checkedAt": "2026-12-01T20:35:27.126Z"
   },
   {
     "id": "SP1501872703-58209823545",
@@ -5254,30 +5254,6 @@
     "vendas": 9152,
     "publishedAt": "2026-11-11T10:48:57.969Z",
     "checkedAt": "2026-12-01T17:35:28.524Z"
-  },
-  {
-    "id": "SP296363855-22197373105",
-    "productId": "SP296363855-22197373105",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:jogo de cama",
-    "categoria": "Casa e Decoração",
-    "title": "Lencol Micropercal 400 Fios Jogo De Cama Casal, Queen, King 03 Peças Solteiro e Berço 2Pçs",
-    "price": 32.8,
-    "originalPrice": 66.94,
-    "discount": 51,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjg19lc73bia33",
-    "url": "https://s.shopee.com.br/4qHa17edTM",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": false,
-    "vendas": 3681,
-    "publishedAt": "2026-11-30T04:11:09.022Z",
-    "checkedAt": "2026-12-01T16:35:18.666Z"
   },
   {
     "id": "SP1064041485-22599875859",
@@ -5419,9 +5395,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 820,
+    "vendas": 826,
     "publishedAt": "2026-11-30T17:35:16.066Z",
-    "checkedAt": "2026-12-01T16:35:18.666Z"
+    "checkedAt": "2026-12-01T20:35:27.126Z"
   },
   {
     "id": "SP1439133553-50650871802",
@@ -5731,9 +5707,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 1397,
+    "vendas": 1383,
     "publishedAt": "2026-11-12T14:05:15.945Z",
-    "checkedAt": "2026-12-01T16:35:18.666Z"
+    "checkedAt": "2026-12-01T20:35:27.126Z"
   },
   {
     "id": "SP1441157744-40815571485",
@@ -5755,9 +5731,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 14381,
+    "vendas": 14417,
     "publishedAt": "2026-11-12T03:35:22.093Z",
-    "checkedAt": "2026-12-01T16:35:18.666Z"
+    "checkedAt": "2026-12-01T20:35:27.126Z"
   },
   {
     "id": "SP1441157744-25946709329",
@@ -5779,9 +5755,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 28398,
+    "vendas": 28176,
     "publishedAt": "2026-11-12T03:35:22.093Z",
-    "checkedAt": "2026-12-01T16:35:18.666Z"
+    "checkedAt": "2026-12-01T20:35:27.126Z"
   },
   {
     "id": "SP387523771-43981426348",
@@ -5803,9 +5779,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 1147,
+    "vendas": 1114,
     "publishedAt": "2026-11-11T17:05:18.378Z",
-    "checkedAt": "2026-12-01T16:35:18.666Z"
+    "checkedAt": "2026-12-01T20:35:27.126Z"
   },
   {
     "id": "SP1333507062-58217052865",
@@ -6091,9 +6067,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 1339,
+    "vendas": 1350,
     "publishedAt": "2026-11-17T04:05:13.767Z",
-    "checkedAt": "2026-12-01T16:35:18.666Z"
+    "checkedAt": "2026-12-01T20:35:27.126Z"
   },
   {
     "id": "SP983753255-23791204929",
@@ -6739,9 +6715,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 4488,
+    "vendas": 4533,
     "publishedAt": "2026-11-11T19:35:12.667Z",
-    "checkedAt": "2026-12-01T16:35:18.666Z"
+    "checkedAt": "2026-12-01T20:35:27.126Z"
   },
   {
     "id": "MLB7657977886",
@@ -7003,9 +6979,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 2102,
+    "vendas": 2121,
     "publishedAt": "2026-12-01T12:35:30.796Z",
-    "checkedAt": "2026-12-01T16:35:18.666Z"
+    "checkedAt": "2026-12-01T20:35:27.126Z"
   },
   {
     "id": "SP1059412251-20397809626",
@@ -7555,9 +7531,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 7719,
+    "vendas": 8150,
     "publishedAt": "2026-11-29T13:35:19.395Z",
-    "checkedAt": "2026-12-01T16:35:18.666Z"
+    "checkedAt": "2026-12-01T20:35:27.126Z"
   },
   {
     "id": "SP1296642221-23797969162",
@@ -7771,9 +7747,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 3010,
+    "vendas": 3012,
     "publishedAt": "2026-11-01T06:35:20.255Z",
-    "checkedAt": "2026-12-01T16:35:18.666Z"
+    "checkedAt": "2026-12-01T20:35:27.126Z"
   },
   {
     "id": "SP1112267847-22197710101",
@@ -7867,9 +7843,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 4028,
+    "vendas": 4062,
     "publishedAt": "2026-12-01T12:35:30.796Z",
-    "checkedAt": "2026-12-01T16:35:18.666Z"
+    "checkedAt": "2026-12-01T20:35:27.126Z"
   },
   {
     "id": "SP629742320-22699684273",
@@ -7891,9 +7867,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 1012,
+    "vendas": 1018,
     "publishedAt": "2026-11-18T17:35:13.857Z",
-    "checkedAt": "2026-12-01T16:35:18.666Z"
+    "checkedAt": "2026-12-01T20:35:27.126Z"
   },
   {
     "id": "SP1571276714-23999439011",
@@ -7915,9 +7891,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 3693,
+    "vendas": 3658,
     "publishedAt": "2026-11-27T06:05:17.157Z",
-    "checkedAt": "2026-12-01T16:35:18.666Z"
+    "checkedAt": "2026-12-01T20:35:27.126Z"
   },
   {
     "id": "SP1658811417-22895162663",
@@ -8014,6 +7990,30 @@
     "vendas": 592,
     "publishedAt": "2026-11-30T19:35:16.983Z",
     "checkedAt": "2026-12-01T19:05:31.281Z"
+  },
+  {
+    "id": "SP1208992205-58201553789",
+    "productId": "SP1208992205-58201553789",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:umidificador",
+    "categoria": "Eletrodomésticos",
+    "title": "Ventilador Umidificador Duplo Torre 3 Velocidades Portátil Climatizador Ar Condicionado USB",
+    "price": 68.99,
+    "originalPrice": 99.99,
+    "discount": 31,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/sg-11134201-822yx-mhwccb5ony0zb9",
+    "url": "https://s.shopee.com.br/AAJ6sKYwFL",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": false,
+    "vendas": 3194,
+    "publishedAt": "2026-12-01T20:05:16.111Z",
+    "checkedAt": "2026-12-01T20:05:16.111Z"
   },
   {
     "id": "SP1575539765-52411189975",
@@ -8635,9 +8635,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 1244,
+    "vendas": 1288,
     "publishedAt": "2026-09-29T01:35:16.139Z",
-    "checkedAt": "2026-12-01T16:35:18.666Z"
+    "checkedAt": "2026-12-01T20:35:27.126Z"
   },
   {
     "id": "SP1412676921-58214074058",
@@ -8659,9 +8659,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 219,
+    "vendas": 222,
     "publishedAt": "2026-10-02T04:35:16.058Z",
-    "checkedAt": "2026-12-01T16:35:18.666Z"
+    "checkedAt": "2026-12-01T20:35:27.126Z"
   },
   {
     "id": "SP1043771437-58259669449",
@@ -9331,9 +9331,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 1268,
+    "vendas": 1233,
     "publishedAt": "2026-09-26T12:27:20.892Z",
-    "checkedAt": "2026-12-01T16:35:18.666Z"
+    "checkedAt": "2026-12-01T20:35:27.126Z"
   },
   {
     "id": "SP1662953250-58202630911",
@@ -9499,9 +9499,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 840,
+    "vendas": 852,
     "publishedAt": "2026-11-18T10:43:36.839Z",
-    "checkedAt": "2026-12-01T16:35:18.666Z"
+    "checkedAt": "2026-12-01T20:35:27.126Z"
   },
   {
     "id": "SP400434768-58261196599",
@@ -9643,9 +9643,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 1524,
+    "vendas": 1418,
     "publishedAt": "2026-10-30T12:35:12.892Z",
-    "checkedAt": "2026-12-01T16:35:18.666Z"
+    "checkedAt": "2026-12-01T20:35:27.126Z"
   },
   {
     "id": "SP1550654557-23298543447",
@@ -9691,9 +9691,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 1018,
+    "vendas": 1013,
     "publishedAt": "2026-10-29T22:35:14.597Z",
-    "checkedAt": "2026-12-01T16:35:18.666Z"
+    "checkedAt": "2026-12-01T20:35:27.126Z"
   },
   {
     "id": "SP634842203-45708068728",
@@ -10339,9 +10339,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 135,
+    "vendas": 153,
     "publishedAt": "2026-10-29T14:35:17.920Z",
-    "checkedAt": "2026-12-01T16:35:18.666Z"
+    "checkedAt": "2026-12-01T20:35:27.126Z"
   },
   {
     "id": "SP1136572611-53716575946",
@@ -10603,9 +10603,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 469,
+    "vendas": 424,
     "publishedAt": "2026-10-07T12:35:14.917Z",
-    "checkedAt": "2026-12-01T16:35:18.666Z"
+    "checkedAt": "2026-12-01T20:35:27.126Z"
   },
   {
     "id": "SP1028459403-58258154242",
@@ -10867,9 +10867,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 759,
+    "vendas": 756,
     "publishedAt": "2026-10-10T20:05:13.601Z",
-    "checkedAt": "2026-12-01T16:35:18.666Z"
+    "checkedAt": "2026-12-01T20:35:27.126Z"
   },
   {
     "id": "SP1598184222-23798833830",
@@ -10963,9 +10963,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 291,
+    "vendas": 280,
     "publishedAt": "2026-10-08T18:05:13.753Z",
-    "checkedAt": "2026-12-01T16:35:18.666Z"
+    "checkedAt": "2026-12-01T20:35:27.126Z"
   },
   {
     "id": "SP444150322-23498720035",
@@ -11011,9 +11011,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 682,
+    "vendas": 642,
     "publishedAt": "2026-11-01T12:05:17.360Z",
-    "checkedAt": "2026-12-01T16:35:18.666Z"
+    "checkedAt": "2026-12-01T20:35:27.126Z"
   },
   {
     "id": "SP837245818-45301021293",
@@ -11035,9 +11035,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 277,
+    "vendas": 271,
     "publishedAt": "2026-10-19T18:35:13.262Z",
-    "checkedAt": "2026-12-01T16:35:18.666Z"
+    "checkedAt": "2026-12-01T20:35:27.126Z"
   },
   {
     "id": "SP1511724455-43203256115",
@@ -11107,9 +11107,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 203,
+    "vendas": 204,
     "publishedAt": "2026-09-24T10:05:16.579Z",
-    "checkedAt": "2026-12-01T16:35:18.666Z"
+    "checkedAt": "2026-12-01T20:35:27.126Z"
   },
   {
     "id": "SP1632292406-22494419367",
@@ -11155,9 +11155,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 1865,
+    "vendas": 1895,
     "publishedAt": "2026-10-22T00:35:14.193Z",
-    "checkedAt": "2026-12-01T16:35:18.666Z"
+    "checkedAt": "2026-12-01T20:35:27.126Z"
   },
   {
     "id": "SP1286676196-58263880417",
@@ -11467,9 +11467,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 2029,
+    "vendas": 1993,
     "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-12-01T16:35:18.666Z"
+    "checkedAt": "2026-12-01T20:35:27.126Z"
   },
   {
     "id": "SP1448484843-23493920781",
@@ -11515,9 +11515,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 1899,
+    "vendas": 1948,
     "publishedAt": "2026-10-28T15:35:28.135Z",
-    "checkedAt": "2026-12-01T16:35:18.666Z"
+    "checkedAt": "2026-12-01T20:35:27.126Z"
   },
   {
     "id": "SP418336777-20199545071",
@@ -11856,6 +11856,30 @@
     "checkedAt": "2026-12-01T20:05:16.111Z"
   },
   {
+    "id": "SP1311097443-19199559900",
+    "productId": "SP1311097443-19199559900",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:lampada led",
+    "categoria": "Eletrônicos",
+    "title": "Patins Infantil 4 Rodas ARCO IRIS Com Luz De Led Top Patins Com Kit Proteção e Sem Kit Proteção Menina Menino+Promoção",
+    "price": 163.79,
+    "originalPrice": 399.49,
+    "discount": 59,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m2rdo19ct0cl7a",
+    "url": "https://s.shopee.com.br/4qHZz48ga3",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": false,
+    "vendas": 1531,
+    "publishedAt": "2026-09-30T15:32:03.838Z",
+    "checkedAt": "2026-12-01T17:35:28.524Z"
+  },
+  {
     "id": "MLB5301114959",
     "productId": "MLB72656297",
     "marketplace": "ml",
@@ -11950,29 +11974,5 @@
     "vendas": 445,
     "publishedAt": "2026-09-27T13:05:16.528Z",
     "checkedAt": "2026-12-01T19:35:18.175Z"
-  },
-  {
-    "id": "SP1208992205-58201553789",
-    "productId": "SP1208992205-58201553789",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:umidificador",
-    "categoria": "Eletrodomésticos",
-    "title": "Ventilador Umidificador Duplo Torre 3 Velocidades Portátil Climatizador Ar Condicionado USB",
-    "price": 68.99,
-    "originalPrice": 99.99,
-    "discount": 31,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/sg-11134201-822yx-mhwccb5ony0zb9",
-    "url": "https://s.shopee.com.br/AAJ6sKYwFL",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": false,
-    "vendas": 3194,
-    "publishedAt": "2026-12-01T20:05:16.111Z",
-    "checkedAt": "2026-12-01T20:05:16.111Z"
   }
 ]
