@@ -93,7 +93,7 @@
     "lowest30d": true,
     "vendas": 840,
     "publishedAt": "2026-11-23T14:35:16.113Z",
-    "checkedAt": "2026-12-01T01:05:30.843Z"
+    "checkedAt": "2026-12-01T04:35:16.325Z"
   },
   {
     "id": "SP902298974-19597455368",
@@ -117,7 +117,7 @@
     "lowest30d": true,
     "vendas": 2883,
     "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-12-01T01:05:30.843Z"
+    "checkedAt": "2026-12-01T04:35:16.325Z"
   },
   {
     "id": "SP1386802886-58206192037",
@@ -142,6 +142,30 @@
     "vendas": 1759,
     "publishedAt": "2026-10-08T23:35:13.181Z",
     "checkedAt": "2026-12-01T01:35:28.655Z"
+  },
+  {
+    "id": "SP935729147-22298450798",
+    "productId": "SP935729147-22298450798",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:garrafa termica",
+    "categoria": "Casa e Decoração",
+    "title": "Jarra Garrafa ❄️Térmica🔥 Unitermi Pávia 2,5L  Chá Café☕ Suco🥤 Água 💧Tererê Bebidas Frias ou Quentes",
+    "price": 39.99,
+    "originalPrice": 129,
+    "discount": 69,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820lo-mrlnp5y1l3wmf6",
+    "url": "https://s.shopee.com.br/2VtfCgkOIf",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": true,
+    "vendas": 1272,
+    "publishedAt": "2026-10-01T13:05:18.343Z",
+    "checkedAt": "2026-12-01T04:35:16.325Z"
   },
   {
     "id": "SP883941882-23899159653",
@@ -384,28 +408,28 @@
     "checkedAt": "2026-12-01T04:05:21.162Z"
   },
   {
-    "id": "SP935729147-22298450798",
-    "productId": "SP935729147-22298450798",
+    "id": "SP1895461325-23899639170",
+    "productId": "SP1895461325-23899639170",
     "marketplace": "shopee",
-    "fonte": "shopee:q:garrafa termica",
-    "categoria": "Casa e Decoração",
-    "title": "Jarra Garrafa ❄️Térmica🔥 Unitermi Pávia 2,5L  Chá Café☕ Suco🥤 Água 💧Tererê Bebidas Frias ou Quentes",
-    "price": 40.99,
-    "originalPrice": 128.09,
+    "fonte": "shopee:q:caixa de som",
+    "categoria": "Eletrônicos",
+    "title": "Alaxe Caixa de Som Bluetooth Portátil 5W RGB Wireless V5.4 à Prova d'Água IPX7 Recarregável USB Mini Speaker Sem Fio",
+    "price": 30.99,
+    "originalPrice": 96.84,
     "discount": 68,
     "base": "vendedor",
     "averagePrice": null,
     "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820lo-mrlnp5y1l3wmf6",
-    "url": "https://s.shopee.com.br/2VtfCgkOIf",
+    "image": "https://cf.shopee.com.br/file/br-11134207-820mg-mutijwsh9bls98",
+    "url": "https://s.shopee.com.br/5LDrJBEW8y",
     "freeShipping": false,
     "oficial": false,
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 1272,
-    "publishedAt": "2026-10-01T13:05:18.343Z",
-    "checkedAt": "2026-12-01T01:05:30.843Z"
+    "vendas": 1443,
+    "publishedAt": "2026-11-29T14:35:16.333Z",
+    "checkedAt": "2026-12-01T04:35:16.325Z"
   },
   {
     "id": "SP1635325604-46709325611",
@@ -462,8 +486,8 @@
     "fonte": "shopee:q:legging",
     "categoria": "Moda e Calçados",
     "title": "Calça Legging Flare Flanelada Leg Boca De Sino Bailarina Grossa Zero Transparência",
-    "price": 34.9,
-    "originalPrice": 109.06,
+    "price": 34.99,
+    "originalPrice": 109.34,
     "discount": 68,
     "base": "vendedor",
     "averagePrice": null,
@@ -477,7 +501,7 @@
     "lowest30d": false,
     "vendas": 3157,
     "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-12-01T01:05:30.843Z"
+    "checkedAt": "2026-12-01T04:35:16.325Z"
   },
   {
     "id": "SP1169146045-20799757649",
@@ -552,30 +576,6 @@
     "checkedAt": "2026-12-01T03:35:20.382Z"
   },
   {
-    "id": "SP1895461325-23899639170",
-    "productId": "SP1895461325-23899639170",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:caixa de som",
-    "categoria": "Eletrônicos",
-    "title": "Alaxe Caixa de Som Bluetooth Portátil 5W RGB Wireless V5.4 à Prova d'Água IPX7 Recarregável USB Mini Speaker Sem Fio",
-    "price": 31.99,
-    "originalPrice": 96.94,
-    "discount": 67,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820mg-mutijwsh9bls98",
-    "url": "https://s.shopee.com.br/5LDrJBEW8y",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": false,
-    "vendas": 1443,
-    "publishedAt": "2026-11-29T14:35:16.333Z",
-    "checkedAt": "2026-12-01T01:05:30.843Z"
-  },
-  {
     "id": "SP1860098702-58266070880",
     "productId": "SP1860098702-58266070880",
     "marketplace": "shopee",
@@ -622,6 +622,30 @@
     "vendas": 4904,
     "publishedAt": "2026-11-28T03:05:16.548Z",
     "checkedAt": "2026-12-01T02:05:17.244Z"
+  },
+  {
+    "id": "SP1339065761-19199870733",
+    "productId": "SP1339065761-19199870733",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:caixa de som",
+    "categoria": "Eletrônicos",
+    "title": "INOVA Caixa De Som Bluetooth Tws Estéreo Alta Hifi Longa Duração IPX6 Speaker Portátil Som Potente Casa Caixa Som P2 FM",
+    "price": 73.32,
+    "originalPrice": 222.18,
+    "discount": 67,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820ma-mntlub0nek1tc4",
+    "url": "https://s.shopee.com.br/3LSmCBQUqN",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": false,
+    "vendas": 1696,
+    "publishedAt": "2026-09-27T13:35:14.120Z",
+    "checkedAt": "2026-12-01T04:35:16.325Z"
   },
   {
     "id": "SP1779568981-58212580166",
@@ -717,7 +741,7 @@
     "lowest30d": false,
     "vendas": 690,
     "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-12-01T01:05:30.843Z"
+    "checkedAt": "2026-12-01T04:35:16.325Z"
   },
   {
     "id": "SP1127030290-22999007704",
@@ -837,7 +861,7 @@
     "lowest30d": false,
     "vendas": 776,
     "publishedAt": "2026-09-29T16:35:51.008Z",
-    "checkedAt": "2026-12-01T01:05:30.843Z"
+    "checkedAt": "2026-12-01T04:35:16.325Z"
   },
   {
     "id": "SP1325610951-58219140416",
@@ -1365,7 +1389,7 @@
     "lowest30d": false,
     "vendas": 1191,
     "publishedAt": "2026-11-16T12:35:13.210Z",
-    "checkedAt": "2026-12-01T01:05:30.843Z"
+    "checkedAt": "2026-12-01T04:35:16.325Z"
   },
   {
     "id": "MLB6162191874",
@@ -1461,7 +1485,7 @@
     "lowest30d": true,
     "vendas": 2504,
     "publishedAt": "2026-11-10T17:05:15.744Z",
-    "checkedAt": "2026-12-01T01:05:30.843Z"
+    "checkedAt": "2026-12-01T04:35:16.325Z"
   },
   {
     "id": "MLB6726997138",
@@ -1653,7 +1677,7 @@
     "lowest30d": true,
     "vendas": 1613,
     "publishedAt": "2026-10-14T19:35:15.161Z",
-    "checkedAt": "2026-12-01T01:05:30.843Z"
+    "checkedAt": "2026-12-01T04:35:16.325Z"
   },
   {
     "id": "SP464824627-47855423393",
@@ -1797,7 +1821,7 @@
     "lowest30d": true,
     "vendas": 1457,
     "publishedAt": "2026-11-11T05:05:15.505Z",
-    "checkedAt": "2026-12-01T01:05:30.843Z"
+    "checkedAt": "2026-12-01T04:35:16.325Z"
   },
   {
     "id": "SP526625785-23694530523",
@@ -1968,30 +1992,6 @@
     "checkedAt": "2026-12-01T03:35:20.382Z"
   },
   {
-    "id": "SP1339065761-19199870733",
-    "productId": "SP1339065761-19199870733",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:caixa de som",
-    "categoria": "Eletrônicos",
-    "title": "INOVA Caixa De Som Bluetooth Tws Estéreo Alta Hifi Longa Duração IPX6 Speaker Portátil Som Potente Casa Caixa Som P2 FM",
-    "price": 79.99,
-    "originalPrice": 216.19,
-    "discount": 63,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820ma-mntlub0nek1tc4",
-    "url": "https://s.shopee.com.br/3LSmCBQUqN",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": false,
-    "vendas": 1696,
-    "publishedAt": "2026-09-27T13:35:14.120Z",
-    "checkedAt": "2026-12-01T01:05:30.843Z"
-  },
-  {
     "id": "SP1187975388-20899215101",
     "productId": "SP1187975388-20899215101",
     "marketplace": "shopee",
@@ -2110,6 +2110,30 @@
     "vendas": 7491,
     "publishedAt": "2026-10-23T19:35:14.191Z",
     "checkedAt": "2026-12-01T02:05:17.244Z"
+  },
+  {
+    "id": "SP238078335-20607193834",
+    "productId": "SP238078335-20607193834",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:carregador",
+    "categoria": "Celulares",
+    "title": "CARREGADOR PORTÁTIL POWER BANK UNIVERSAL 10.000MAH E 5.000MAH",
+    "price": 37.49,
+    "originalPrice": 101.32,
+    "discount": 63,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820lh-mw070kyygao120",
+    "url": "https://s.shopee.com.br/4B1tBgEv6J",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": false,
+    "vendas": 5501,
+    "publishedAt": "2026-09-23T14:29:46.639Z",
+    "checkedAt": "2026-12-01T04:35:16.325Z"
   },
   {
     "id": "SP1362613236-27893329314",
@@ -2325,7 +2349,7 @@
     "lowest30d": false,
     "vendas": 572,
     "publishedAt": "2026-11-13T00:35:15.642Z",
-    "checkedAt": "2026-12-01T01:05:30.843Z"
+    "checkedAt": "2026-12-01T04:35:16.325Z"
   },
   {
     "id": "SP1345043704-22497773735",
@@ -2517,7 +2541,7 @@
     "lowest30d": false,
     "vendas": 1094,
     "publishedAt": "2026-09-27T19:05:14.084Z",
-    "checkedAt": "2026-12-01T01:05:30.843Z"
+    "checkedAt": "2026-12-01T04:35:16.325Z"
   },
   {
     "id": "SP627750190-58200362396",
@@ -2589,7 +2613,7 @@
     "lowest30d": false,
     "vendas": 3059,
     "publishedAt": "2026-09-24T10:05:16.579Z",
-    "checkedAt": "2026-12-01T01:05:30.843Z"
+    "checkedAt": "2026-12-01T04:35:16.325Z"
   },
   {
     "id": "SP1534000949-58252076983",
@@ -2614,30 +2638,6 @@
     "vendas": 2859,
     "publishedAt": "2026-10-23T20:35:13.151Z",
     "checkedAt": "2026-12-01T03:35:20.382Z"
-  },
-  {
-    "id": "SP238078335-20607193834",
-    "productId": "SP238078335-20607193834",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:carregador",
-    "categoria": "Celulares",
-    "title": "CARREGADOR PORTÁTIL POWER BANK UNIVERSAL 10.000MAH E 5.000MAH",
-    "price": 37.9,
-    "originalPrice": 99.74,
-    "discount": 62,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820lh-mw070kyygao120",
-    "url": "https://s.shopee.com.br/4B1tBgEv6J",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": false,
-    "vendas": 5501,
-    "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-12-01T01:05:30.843Z"
   },
   {
     "id": "SP1311372885-41809564883",
@@ -2685,7 +2685,7 @@
     "lowest30d": true,
     "vendas": 1301,
     "publishedAt": "2026-11-17T15:05:13.842Z",
-    "checkedAt": "2026-12-01T01:05:30.843Z"
+    "checkedAt": "2026-12-01T04:35:16.325Z"
   },
   {
     "id": "SP404648195-23993570865",
@@ -2781,7 +2781,7 @@
     "lowest30d": true,
     "vendas": 909,
     "publishedAt": "2026-11-29T14:35:16.333Z",
-    "checkedAt": "2026-12-01T01:05:30.843Z"
+    "checkedAt": "2026-12-01T04:35:16.325Z"
   },
   {
     "id": "SP1627969128-58205797063",
@@ -3117,7 +3117,7 @@
     "lowest30d": false,
     "vendas": 984,
     "publishedAt": "2026-11-20T08:35:14.509Z",
-    "checkedAt": "2026-12-01T01:05:30.843Z"
+    "checkedAt": "2026-12-01T04:35:16.325Z"
   },
   {
     "id": "SP1902202933-58220416461",
@@ -3168,30 +3168,6 @@
     "checkedAt": "2026-12-01T02:35:26.119Z"
   },
   {
-    "id": "SP1625647300-58270203180",
-    "productId": "SP1625647300-58270203180",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:caixa de som",
-    "categoria": "Eletrônicos",
-    "title": "Caixa de Som Bluetooth inova Portátil Mini Super Graves Luz LED RGB USB/TF/FM",
-    "price": 79,
-    "originalPrice": 202.56,
-    "discount": 61,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820lf-mu4mq1n4fqio8e",
-    "url": "https://s.shopee.com.br/7Kyx8CzlCh",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": true,
-    "vendas": 737,
-    "publishedAt": "2026-11-12T00:59:23.420Z",
-    "checkedAt": "2026-12-01T01:05:30.843Z"
-  },
-  {
     "id": "SP1127030290-22993817264",
     "productId": "SP1127030290-22993817264",
     "marketplace": "shopee",
@@ -3214,6 +3190,30 @@
     "vendas": 2348,
     "publishedAt": "2026-09-23T14:29:46.639Z",
     "checkedAt": "2026-12-01T04:05:21.162Z"
+  },
+  {
+    "id": "SP408653169-46360468172",
+    "productId": "SP408653169-46360468172",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:organizador",
+    "categoria": "Casa e Decoração",
+    "title": "Kit 4 Potes Herméticos Tampa Bambu Organizador Mantimentos Cozinha",
+    "price": 38.99,
+    "originalPrice": 99.97,
+    "discount": 61,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820l7-mvxm7h21pp1f23",
+    "url": "https://s.shopee.com.br/1LhhoXFdRv",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": false,
+    "vendas": 7991,
+    "publishedAt": "2026-11-09T04:35:12.237Z",
+    "checkedAt": "2026-12-01T04:35:16.325Z"
   },
   {
     "id": "MLB4473399041",
@@ -3405,7 +3405,7 @@
     "lowest30d": false,
     "vendas": 805,
     "publishedAt": "2026-11-22T22:35:14.998Z",
-    "checkedAt": "2026-12-01T01:05:30.843Z"
+    "checkedAt": "2026-12-01T04:35:16.325Z"
   },
   {
     "id": "SP1661007426-58267485793",
@@ -3456,6 +3456,30 @@
     "checkedAt": "2026-12-01T03:05:25.518Z"
   },
   {
+    "id": "SP1625647300-58270203180",
+    "productId": "SP1625647300-58270203180",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:caixa de som",
+    "categoria": "Eletrônicos",
+    "title": "Caixa de Som Bluetooth inova Portátil Mini Super Graves Luz LED RGB USB/TF/FM",
+    "price": 79.99,
+    "originalPrice": 199.97,
+    "discount": 60,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820lf-mu4mq1n4fqio8e",
+    "url": "https://s.shopee.com.br/7Kyx8CzlCh",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": false,
+    "vendas": 737,
+    "publishedAt": "2026-11-12T00:59:23.420Z",
+    "checkedAt": "2026-12-01T04:35:16.325Z"
+  },
+  {
     "id": "SP1641027419-22094490890",
     "productId": "SP1641027419-22094490890",
     "marketplace": "shopee",
@@ -3477,7 +3501,7 @@
     "lowest30d": false,
     "vendas": 2760,
     "publishedAt": "2026-11-12T01:05:15.445Z",
-    "checkedAt": "2026-12-01T01:05:30.843Z"
+    "checkedAt": "2026-12-01T04:35:16.325Z"
   },
   {
     "id": "SP1468415010-18999841858",
@@ -3669,31 +3693,7 @@
     "lowest30d": false,
     "vendas": 10084,
     "publishedAt": "2026-11-09T04:35:12.237Z",
-    "checkedAt": "2026-12-01T01:05:30.843Z"
-  },
-  {
-    "id": "SP408653169-46360468172",
-    "productId": "SP408653169-46360468172",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:organizador",
-    "categoria": "Casa e Decoração",
-    "title": "Kit 4 Potes Herméticos Tampa Bambu Organizador Mantimentos Cozinha",
-    "price": 39.99,
-    "originalPrice": 99.98,
-    "discount": 60,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820l7-mvxm7h21pp1f23",
-    "url": "https://s.shopee.com.br/1LhhoXFdRv",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": false,
-    "vendas": 7991,
-    "publishedAt": "2026-11-09T04:35:12.237Z",
-    "checkedAt": "2026-12-01T01:05:30.843Z"
+    "checkedAt": "2026-12-01T04:35:16.325Z"
   },
   {
     "id": "SP983645094-55114813058",
@@ -4134,8 +4134,8 @@
     "fonte": "shopee:q:fone bluetooth",
     "categoria": "Eletrônicos",
     "title": "Fone de Ouvido Sem Fio Bluetooth Pro 6 Com Cancelamento De Ruído Pop-Up para iOS -GPS",
-    "price": 42.99,
-    "originalPrice": 99.98,
+    "price": 42.98,
+    "originalPrice": 99.95,
     "discount": 57,
     "base": "vendedor",
     "averagePrice": null,
@@ -4149,7 +4149,7 @@
     "lowest30d": false,
     "vendas": 2689,
     "publishedAt": "2026-11-30T03:35:16.904Z",
-    "checkedAt": "2026-12-01T01:05:30.843Z"
+    "checkedAt": "2026-12-01T04:35:16.325Z"
   },
   {
     "id": "SP1468415010-22899036423",
@@ -4221,7 +4221,7 @@
     "lowest30d": true,
     "vendas": 439,
     "publishedAt": "2026-11-24T04:05:29.022Z",
-    "checkedAt": "2026-12-01T00:35:16.050Z"
+    "checkedAt": "2026-12-01T04:35:16.325Z"
   },
   {
     "id": "SP450664666-20497747334",
@@ -4341,7 +4341,7 @@
     "lowest30d": false,
     "vendas": 1896,
     "publishedAt": "2026-11-28T04:35:23.936Z",
-    "checkedAt": "2026-12-01T01:05:30.843Z"
+    "checkedAt": "2026-12-01T04:35:16.325Z"
   },
   {
     "id": "SP1338454963-23898332843",
@@ -4581,7 +4581,7 @@
     "lowest30d": true,
     "vendas": 2311,
     "publishedAt": "2026-11-26T15:35:19.150Z",
-    "checkedAt": "2026-12-01T00:35:16.050Z"
+    "checkedAt": "2026-12-01T04:35:16.325Z"
   },
   {
     "id": "SP1690167301-58269937234",
@@ -4896,30 +4896,6 @@
     "checkedAt": "2026-12-01T03:05:25.518Z"
   },
   {
-    "id": "SP1137412789-58204613889",
-    "productId": "SP1137412789-58204613889",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:luminaria",
-    "categoria": "Casa e Decoração",
-    "title": "Ventilador de Teto LED 60W 80W 100W Lâmpada E27 Controle Remoto Bivolt Luminária ECO Bivolt",
-    "price": 45.9,
-    "originalPrice": 99.78,
-    "discount": 54,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/br-11134207-81ztc-mkb2fclqknwj45",
-    "url": "https://s.shopee.com.br/1BOHohcSst",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": false,
-    "vendas": 527,
-    "publishedAt": "2026-11-11T03:35:13.990Z",
-    "checkedAt": "2026-12-01T00:35:16.050Z"
-  },
-  {
     "id": "SP457864097-8083342653",
     "productId": "SP457864097-8083342653",
     "marketplace": "shopee",
@@ -5062,54 +5038,6 @@
     "vendas": 1258,
     "publishedAt": "2026-11-12T11:05:16.092Z",
     "checkedAt": "2026-12-01T01:05:30.843Z"
-  },
-  {
-    "id": "SP696313634-23592487207",
-    "productId": "SP696313634-23592487207",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:bolsa feminina",
-    "categoria": "Moda e Calçados",
-    "title": "Mochila Feminino Resistente Reforçada com chaveiro Faculdade e Viagens YIHAN",
-    "price": 37.99,
-    "originalPrice": 80.83,
-    "discount": 53,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/sg-11134201-824ha-mfmrxjljij2m25",
-    "url": "https://s.shopee.com.br/3VmCOXgFTP",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": false,
-    "vendas": 1823,
-    "publishedAt": "2026-11-01T23:35:16.616Z",
-    "checkedAt": "2026-12-01T00:35:16.050Z"
-  },
-  {
-    "id": "SP368012695-48506195929",
-    "productId": "SP368012695-48506195929",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:whey",
-    "categoria": "Esportes",
-    "title": "Kit Whey Protein Concentrate 900g + Coqueteleira 600ml - DG Labs",
-    "price": 49.9,
-    "originalPrice": 106.17,
-    "discount": 53,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820lc-mtqp71uvyebm90",
-    "url": "https://s.shopee.com.br/7VIL9wcwJi",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": false,
-    "vendas": 302,
-    "publishedAt": "2026-11-11T05:05:15.505Z",
-    "checkedAt": "2026-12-01T00:35:16.050Z"
   },
   {
     "id": "MLB3793237586",
@@ -5350,6 +5278,30 @@
     "vendas": 9152,
     "publishedAt": "2026-11-11T10:48:57.969Z",
     "checkedAt": "2026-12-01T02:05:17.244Z"
+  },
+  {
+    "id": "SP1661007426-58207680669",
+    "productId": "SP1661007426-58207680669",
+    "marketplace": "shopee",
+    "fonte": "shopee:lista:2",
+    "categoria": "Mais vendidos",
+    "title": "Eps-2809 Limpador a Vapor Pressurizado 1,2L Alta Temperatura Profissional Multiuso",
+    "price": 162.15,
+    "originalPrice": 337.81,
+    "discount": 52,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820m6-mp411tqo1oubee",
+    "url": "https://s.shopee.com.br/1CKMK81Di",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": false,
+    "vendas": 3622,
+    "publishedAt": "2026-11-08T13:05:12.499Z",
+    "checkedAt": "2026-12-01T03:05:25.518Z"
   },
   {
     "id": "SP296363855-22197373105",
@@ -5661,7 +5613,7 @@
     "lowest30d": false,
     "vendas": 3038,
     "publishedAt": "2026-11-24T22:05:16.650Z",
-    "checkedAt": "2026-12-01T00:35:16.050Z"
+    "checkedAt": "2026-12-01T04:35:16.325Z"
   },
   {
     "id": "SP1527388113-58258022876",
@@ -5733,7 +5685,7 @@
     "lowest30d": false,
     "vendas": 2316,
     "publishedAt": "2026-11-01T04:35:13.337Z",
-    "checkedAt": "2026-12-01T00:35:16.050Z"
+    "checkedAt": "2026-12-01T04:35:16.325Z"
   },
   {
     "id": "SP1784744417-58211840201",
@@ -5757,7 +5709,7 @@
     "lowest30d": true,
     "vendas": 1391,
     "publishedAt": "2026-11-16T21:05:34.606Z",
-    "checkedAt": "2026-12-01T00:35:16.050Z"
+    "checkedAt": "2026-12-01T04:35:16.325Z"
   },
   {
     "id": "SP525497420-58207336152",
@@ -5781,7 +5733,7 @@
     "lowest30d": true,
     "vendas": 3048,
     "publishedAt": "2026-11-16T13:05:13.656Z",
-    "checkedAt": "2026-12-01T00:35:16.050Z"
+    "checkedAt": "2026-12-01T04:35:16.325Z"
   },
   {
     "id": "SP766187556-23899779442",
@@ -6078,8 +6030,8 @@
     "fonte": "shopee:q:tapete",
     "categoria": "Casa e Decoração",
     "title": "Tapete Peludo, Felpudo De Sala Ou Quarto Luxo 1,00 X 0,60 / 2,00 X 0,60 / 1,00 X 1,50 / 2,00 X 1,50 / 2,00 X 2,50",
-    "price": 36.9,
-    "originalPrice": 72.35,
+    "price": 36.8,
+    "originalPrice": 72.16,
     "discount": 49,
     "base": "vendedor",
     "averagePrice": null,
@@ -6093,7 +6045,7 @@
     "lowest30d": false,
     "vendas": 6099,
     "publishedAt": "2026-11-12T03:35:22.093Z",
-    "checkedAt": "2026-12-01T00:35:16.050Z"
+    "checkedAt": "2026-12-01T04:35:16.325Z"
   },
   {
     "id": "SP1343471577-23498303242",
@@ -6102,8 +6054,8 @@
     "fonte": "shopee:q:perfume",
     "categoria": "Beleza",
     "title": "KIT 04 Body Splash ARABE SOUL 200ml FEMININO - Desodorante Perfume Corporal Alta Fixação Noite e Dia",
-    "price": 49.9,
-    "originalPrice": 97.84,
+    "price": 49.89,
+    "originalPrice": 97.82,
     "discount": 49,
     "base": "vendedor",
     "averagePrice": null,
@@ -6117,7 +6069,7 @@
     "lowest30d": false,
     "vendas": 3108,
     "publishedAt": "2026-11-11T04:05:17.034Z",
-    "checkedAt": "2026-12-01T00:35:16.050Z"
+    "checkedAt": "2026-12-01T04:35:16.325Z"
   },
   {
     "id": "SP325008325-23397125106",
@@ -6189,7 +6141,7 @@
     "lowest30d": false,
     "vendas": 1423,
     "publishedAt": "2026-11-27T04:05:17.697Z",
-    "checkedAt": "2026-12-01T00:35:16.050Z"
+    "checkedAt": "2026-12-01T04:35:16.325Z"
   },
   {
     "id": "SP451332066-23197759025",
@@ -6240,6 +6192,30 @@
     "checkedAt": "2026-12-01T02:05:17.244Z"
   },
   {
+    "id": "SP696313634-23592487207",
+    "productId": "SP696313634-23592487207",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:bolsa feminina",
+    "categoria": "Moda e Calçados",
+    "title": "Mochila Feminino Resistente Reforçada com chaveiro Faculdade e Viagens YIHAN",
+    "price": 41.99,
+    "originalPrice": 80.75,
+    "discount": 48,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/sg-11134201-824ha-mfmrxjljij2m25",
+    "url": "https://s.shopee.com.br/3VmCOXgFTP",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": false,
+    "vendas": 1823,
+    "publishedAt": "2026-11-01T23:35:16.616Z",
+    "checkedAt": "2026-12-01T04:35:16.325Z"
+  },
+  {
     "id": "SP1634491040-58257412160",
     "productId": "SP1634491040-58257412160",
     "marketplace": "shopee",
@@ -6285,7 +6261,7 @@
     "lowest30d": false,
     "vendas": 1404,
     "publishedAt": "2026-11-08T21:35:14.243Z",
-    "checkedAt": "2026-12-01T00:35:16.050Z"
+    "checkedAt": "2026-12-01T04:35:16.325Z"
   },
   {
     "id": "SP1283675544-56356023572",
@@ -6381,7 +6357,7 @@
     "lowest30d": false,
     "vendas": 1395,
     "publishedAt": "2026-11-14T05:35:13.911Z",
-    "checkedAt": "2026-12-01T00:35:16.050Z"
+    "checkedAt": "2026-12-01T04:35:16.325Z"
   },
   {
     "id": "SP384005598-58208973330",
@@ -6453,7 +6429,7 @@
     "lowest30d": true,
     "vendas": 2297,
     "publishedAt": "2026-11-22T16:05:20.924Z",
-    "checkedAt": "2026-12-01T00:35:16.050Z"
+    "checkedAt": "2026-12-01T04:35:16.325Z"
   },
   {
     "id": "SP1263132944-23393678294",
@@ -6501,7 +6477,7 @@
     "lowest30d": true,
     "vendas": 1302,
     "publishedAt": "2026-11-16T21:05:34.606Z",
-    "checkedAt": "2026-12-01T00:35:16.050Z"
+    "checkedAt": "2026-12-01T04:35:16.325Z"
   },
   {
     "id": "SP450664666-18978598136",
@@ -6525,7 +6501,7 @@
     "lowest30d": false,
     "vendas": 2509,
     "publishedAt": "2026-11-11T04:35:12.631Z",
-    "checkedAt": "2026-12-01T00:35:16.050Z"
+    "checkedAt": "2026-12-01T04:35:16.325Z"
   },
   {
     "id": "SP1448484843-20399869941",
@@ -7032,30 +7008,6 @@
     "checkedAt": "2026-11-23T17:05:15.580Z"
   },
   {
-    "id": "SP1296760327-22193173984",
-    "productId": "SP1296760327-22193173984",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:caixa de som",
-    "categoria": "Eletrônicos",
-    "title": "Caixa de Som Amplificada Mondial Connect Lights CM-400 400w Bivolt",
-    "price": 394.99,
-    "originalPrice": 692.96,
-    "discount": 43,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/sg-11134201-7rdwu-lxx06iqgynbeab",
-    "url": "https://s.shopee.com.br/5fqj9966aP",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": true,
-    "vendas": 528,
-    "publishedAt": "2026-11-06T01:05:15.195Z",
-    "checkedAt": "2026-12-01T00:35:16.050Z"
-  },
-  {
     "id": "SP1059412251-20397809626",
     "productId": "SP1059412251-20397809626",
     "marketplace": "shopee",
@@ -7125,7 +7077,7 @@
     "lowest30d": false,
     "vendas": 314,
     "publishedAt": "2026-11-30T20:35:15.405Z",
-    "checkedAt": "2026-12-01T00:35:16.050Z"
+    "checkedAt": "2026-12-01T04:35:16.325Z"
   },
   {
     "id": "SP1435211326-22498406171",
@@ -7149,7 +7101,7 @@
     "lowest30d": false,
     "vendas": 273,
     "publishedAt": "2026-11-26T05:35:14.610Z",
-    "checkedAt": "2026-12-01T00:35:16.050Z"
+    "checkedAt": "2026-12-01T04:35:16.325Z"
   },
   {
     "id": "MLB4702964270",
@@ -7198,6 +7150,30 @@
     "vendas": 3471,
     "publishedAt": "2026-11-11T02:59:38.281Z",
     "checkedAt": "2026-12-01T03:05:25.518Z"
+  },
+  {
+    "id": "SP1137412789-58204613889",
+    "productId": "SP1137412789-58204613889",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:luminaria",
+    "categoria": "Casa e Decoração",
+    "title": "Ventilador de Teto LED 60W 80W 100W Lâmpada E27 Controle Remoto Bivolt Luminária ECO Bivolt",
+    "price": 59.9,
+    "originalPrice": 103.28,
+    "discount": 42,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/br-11134207-81ztc-mkb2fclqknwj45",
+    "url": "https://s.shopee.com.br/1BOHohcSst",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": false,
+    "vendas": 527,
+    "publishedAt": "2026-11-11T03:35:13.990Z",
+    "checkedAt": "2026-12-01T04:35:16.325Z"
   },
   {
     "id": "SP418336777-19098016325",
@@ -7968,6 +7944,30 @@
     "checkedAt": "2026-12-01T03:35:20.382Z"
   },
   {
+    "id": "SP1296760327-22193173984",
+    "productId": "SP1296760327-22193173984",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:caixa de som",
+    "categoria": "Eletrônicos",
+    "title": "Caixa de Som Amplificada Mondial Connect Lights CM-400 400w Bivolt",
+    "price": 469.9,
+    "originalPrice": 691.03,
+    "discount": 32,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/sg-11134201-7rdwu-lxx06iqgynbeab",
+    "url": "https://s.shopee.com.br/5fqj9966aP",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": false,
+    "vendas": 528,
+    "publishedAt": "2026-11-06T01:05:15.195Z",
+    "checkedAt": "2026-12-01T04:35:16.325Z"
+  },
+  {
     "id": "SP1575539765-52411189975",
     "productId": "SP1575539765-52411189975",
     "marketplace": "shopee",
@@ -7989,7 +7989,7 @@
     "lowest30d": false,
     "vendas": 645,
     "publishedAt": "2026-11-19T23:05:22.247Z",
-    "checkedAt": "2026-12-01T00:35:16.050Z"
+    "checkedAt": "2026-12-01T04:35:16.325Z"
   },
   {
     "id": "SP920292999-28895533623",
@@ -8013,7 +8013,7 @@
     "lowest30d": false,
     "vendas": 2399,
     "publishedAt": "2026-12-01T00:35:16.050Z",
-    "checkedAt": "2026-12-01T00:35:16.050Z"
+    "checkedAt": "2026-12-01T04:35:16.325Z"
   },
   {
     "id": "SP373261329-58265242344",
@@ -8085,7 +8085,7 @@
     "lowest30d": true,
     "vendas": 403,
     "publishedAt": "2026-11-14T23:35:17.263Z",
-    "checkedAt": "2026-12-01T00:35:16.050Z"
+    "checkedAt": "2026-12-01T04:35:16.325Z"
   },
   {
     "id": "SP406894684-19699704487",
@@ -8133,7 +8133,7 @@
     "lowest30d": false,
     "vendas": 2490,
     "publishedAt": "2026-11-12T20:35:16.025Z",
-    "checkedAt": "2026-12-01T00:35:16.050Z"
+    "checkedAt": "2026-12-01T04:35:16.325Z"
   },
   {
     "id": "MLB4685752162",
@@ -9549,7 +9549,7 @@
     "lowest30d": true,
     "vendas": 333,
     "publishedAt": "2026-09-29T16:05:17.624Z",
-    "checkedAt": "2026-12-01T00:35:16.050Z"
+    "checkedAt": "2026-12-01T04:35:16.325Z"
   },
   {
     "id": "SP944725778-22199288225",
@@ -9621,7 +9621,7 @@
     "lowest30d": false,
     "vendas": 3634,
     "publishedAt": "2026-10-23T21:35:12.996Z",
-    "checkedAt": "2026-12-01T00:35:16.050Z"
+    "checkedAt": "2026-12-01T04:35:16.325Z"
   },
   {
     "id": "SP1738169938-46311869185",
@@ -10005,7 +10005,7 @@
     "lowest30d": true,
     "vendas": 1295,
     "publishedAt": "2026-10-15T18:35:13.645Z",
-    "checkedAt": "2026-12-01T00:35:16.050Z"
+    "checkedAt": "2026-12-01T04:35:16.325Z"
   },
   {
     "id": "SP1520177807-58251938132",
@@ -10173,7 +10173,7 @@
     "lowest30d": false,
     "vendas": 1854,
     "publishedAt": "2026-10-01T14:35:16.076Z",
-    "checkedAt": "2026-12-01T00:35:16.050Z"
+    "checkedAt": "2026-12-01T04:35:16.325Z"
   },
   {
     "id": "SP790605924-22897149838",
@@ -10509,7 +10509,7 @@
     "lowest30d": true,
     "vendas": 1817,
     "publishedAt": "2026-10-28T15:35:28.135Z",
-    "checkedAt": "2026-12-01T00:35:16.050Z"
+    "checkedAt": "2026-12-01T04:35:16.325Z"
   },
   {
     "id": "SP508140700-58254276340",
@@ -10629,7 +10629,7 @@
     "lowest30d": true,
     "vendas": 451,
     "publishedAt": "2026-10-24T13:05:16.509Z",
-    "checkedAt": "2026-12-01T00:35:16.050Z"
+    "checkedAt": "2026-12-01T04:35:16.325Z"
   },
   {
     "id": "SP1638793253-23299239521",
@@ -10677,7 +10677,7 @@
     "lowest30d": false,
     "vendas": 832,
     "publishedAt": "2026-10-06T20:59:20.442Z",
-    "checkedAt": "2026-12-01T00:35:16.050Z"
+    "checkedAt": "2026-12-01T04:35:16.325Z"
   },
   {
     "id": "SP574679875-58215606510",
@@ -10773,7 +10773,7 @@
     "lowest30d": false,
     "vendas": 149,
     "publishedAt": "2026-10-23T17:35:13.764Z",
-    "checkedAt": "2026-12-01T00:35:16.050Z"
+    "checkedAt": "2026-12-01T04:35:16.325Z"
   },
   {
     "id": "SP1101259582-44906552816",
@@ -10989,7 +10989,7 @@
     "lowest30d": false,
     "vendas": 1246,
     "publishedAt": "2026-10-29T17:35:14.753Z",
-    "checkedAt": "2026-12-01T00:35:16.050Z"
+    "checkedAt": "2026-12-01T04:35:16.325Z"
   },
   {
     "id": "SP1573953914-23195092122",
@@ -11136,6 +11136,30 @@
     "checkedAt": "2026-12-01T01:35:28.655Z"
   },
   {
+    "id": "SP1404108062-22999371257",
+    "productId": "SP1404108062-22999371257",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:camiseta",
+    "categoria": "Moda e Calçados",
+    "title": "Kit 3 T-Shirts Oversized Classic Algodão Cléa Store",
+    "price": 139.9,
+    "originalPrice": 388.61,
+    "discount": 64,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820le-mlmulmuv7z0m11",
+    "url": "https://s.shopee.com.br/3B9Lzwttu7",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": false,
+    "vendas": 2797,
+    "publishedAt": "2026-12-01T04:35:16.325Z",
+    "checkedAt": "2026-12-01T04:35:16.325Z"
+  },
+  {
     "id": "SP444150322-23498720035",
     "productId": "SP444150322-23498720035",
     "marketplace": "shopee",
@@ -11182,30 +11206,6 @@
     "vendas": 277,
     "publishedAt": "2026-10-19T18:35:13.262Z",
     "checkedAt": "2026-12-01T01:05:30.843Z"
-  },
-  {
-    "id": "SP1104525762-23998143402",
-    "productId": "SP1104525762-23998143402",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:umidificador",
-    "categoria": "Eletrodomésticos",
-    "title": "Ventilador Portátil de Mesa com Nebulização Umidificador USB Recarregável, Silencioso Casa e Escritório",
-    "price": 36.99,
-    "originalPrice": 99.97,
-    "discount": 63,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/sg-11134201-7rd5i-m7t9v8w4ukrr0b",
-    "url": "https://s.shopee.com.br/7AfVIp1xSj",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": false,
-    "vendas": 763,
-    "publishedAt": "2026-10-23T17:35:13.764Z",
-    "checkedAt": "2026-12-01T00:35:16.050Z"
   },
   {
     "id": "SP415175805-20103606180",
@@ -11904,6 +11904,30 @@
     "checkedAt": "2026-12-01T04:05:21.162Z"
   },
   {
+    "id": "SP1104525762-23998143402",
+    "productId": "SP1104525762-23998143402",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:umidificador",
+    "categoria": "Eletrodomésticos",
+    "title": "Ventilador Portátil de Mesa com Nebulização Umidificador USB Recarregável, Silencioso Casa e Escritório",
+    "price": 39.99,
+    "originalPrice": 99.98,
+    "discount": 60,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/sg-11134201-7rd5i-m7t9v8w4ukrr0b",
+    "url": "https://s.shopee.com.br/7AfVIp1xSj",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": false,
+    "vendas": 763,
+    "publishedAt": "2026-10-23T17:35:13.764Z",
+    "checkedAt": "2026-12-01T04:35:16.325Z"
+  },
+  {
     "id": "MLB5301114959",
     "productId": "MLB72656297",
     "marketplace": "ml",
@@ -11928,30 +11952,6 @@
     "checkedAt": "2026-11-23T17:05:15.580Z"
   },
   {
-    "id": "SP1661007426-58207680669",
-    "productId": "SP1661007426-58207680669",
-    "marketplace": "shopee",
-    "fonte": "shopee:lista:2",
-    "categoria": "Mais vendidos",
-    "title": "Eps-2809 Limpador a Vapor Pressurizado 1,2L Alta Temperatura Profissional Multiuso",
-    "price": 162.15,
-    "originalPrice": 337.81,
-    "discount": 52,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820m6-mp411tqo1oubee",
-    "url": "https://s.shopee.com.br/1CKMK81Di",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": false,
-    "vendas": 3622,
-    "publishedAt": "2026-11-08T13:05:12.499Z",
-    "checkedAt": "2026-12-01T03:05:25.518Z"
-  },
-  {
     "id": "SP832468369-18299761674",
     "productId": "SP832468369-18299761674",
     "marketplace": "shopee",
@@ -11974,5 +11974,29 @@
     "vendas": 433,
     "publishedAt": "2026-09-27T13:05:16.528Z",
     "checkedAt": "2026-12-01T04:05:21.162Z"
+  },
+  {
+    "id": "SP862332348-21198283179",
+    "productId": "SP862332348-21198283179",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:legging",
+    "categoria": "Moda e Calçados",
+    "title": "Calça Wid Leg Jeans Feminina Cintura Alta 100% Algodão Premium",
+    "price": 59.9,
+    "originalPrice": 99.83,
+    "discount": 40,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820la-mp40zz6rr1mt39",
+    "url": "https://s.shopee.com.br/5VXGmEyDYG",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": true,
+    "vendas": 2962,
+    "publishedAt": "2026-12-01T04:35:16.325Z",
+    "checkedAt": "2026-12-01T04:35:16.325Z"
   }
 ]
