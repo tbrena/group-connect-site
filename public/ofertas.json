@@ -69,7 +69,7 @@
     "lowest30d": true,
     "vendas": 829,
     "publishedAt": "2026-11-23T14:35:16.113Z",
-    "checkedAt": "2026-12-02T07:35:22.780Z"
+    "checkedAt": "2026-12-02T11:05:16.031Z"
   },
   {
     "id": "SP902298974-19597455368",
@@ -93,7 +93,7 @@
     "lowest30d": true,
     "vendas": 2945,
     "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-12-02T07:35:22.780Z"
+    "checkedAt": "2026-12-02T11:05:16.031Z"
   },
   {
     "id": "SP451945494-23898670446",
@@ -213,7 +213,7 @@
     "lowest30d": true,
     "vendas": 1292,
     "publishedAt": "2026-10-01T13:05:18.343Z",
-    "checkedAt": "2026-12-02T07:35:22.780Z"
+    "checkedAt": "2026-12-02T11:05:16.031Z"
   },
   {
     "id": "SP883941882-23899159653",
@@ -261,7 +261,7 @@
     "lowest30d": false,
     "vendas": 692,
     "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-12-02T07:35:22.780Z"
+    "checkedAt": "2026-12-02T11:05:16.031Z"
   },
   {
     "id": "SP1725971117-58207922771",
@@ -504,30 +504,6 @@
     "checkedAt": "2026-12-02T08:05:29.454Z"
   },
   {
-    "id": "SP1895461325-23899639170",
-    "productId": "SP1895461325-23899639170",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:caixa de som",
-    "categoria": "Eletrônicos",
-    "title": "Alaxe Caixa de Som Bluetooth Portátil 5W RGB Wireless V5.4 à Prova d'Água IPX7 Recarregável USB Mini Speaker Sem Fio",
-    "price": 30.99,
-    "originalPrice": 96.84,
-    "discount": 68,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820mg-mutijwsh9bls98",
-    "url": "https://s.shopee.com.br/LpEVc91sr",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": false,
-    "vendas": 1651,
-    "publishedAt": "2026-11-29T14:35:16.333Z",
-    "checkedAt": "2026-12-02T07:35:22.780Z"
-  },
-  {
     "id": "SP1635325604-46709325611",
     "productId": "SP1635325604-46709325611",
     "marketplace": "shopee",
@@ -597,7 +573,7 @@
     "lowest30d": true,
     "vendas": 3100,
     "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-12-02T07:35:22.780Z"
+    "checkedAt": "2026-12-02T11:05:16.031Z"
   },
   {
     "id": "SP1169146045-20799757649",
@@ -648,6 +624,30 @@
     "checkedAt": "2026-12-02T10:05:16.763Z"
   },
   {
+    "id": "SP1895461325-23899639170",
+    "productId": "SP1895461325-23899639170",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:caixa de som",
+    "categoria": "Eletrônicos",
+    "title": "Alaxe Caixa de Som Bluetooth Portátil 5W RGB Wireless V5.4 à Prova d'Água IPX7 Recarregável USB Mini Speaker Sem Fio",
+    "price": 31.99,
+    "originalPrice": 96.94,
+    "discount": 67,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820mg-mutijwsh9bls98",
+    "url": "https://s.shopee.com.br/LpEVc91sr",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": false,
+    "vendas": 1651,
+    "publishedAt": "2026-11-29T14:35:16.333Z",
+    "checkedAt": "2026-12-02T11:05:16.031Z"
+  },
+  {
     "id": "SP1860098702-58266070880",
     "productId": "SP1860098702-58266070880",
     "marketplace": "shopee",
@@ -693,7 +693,7 @@
     "lowest30d": false,
     "vendas": 1709,
     "publishedAt": "2026-09-27T13:35:14.120Z",
-    "checkedAt": "2026-12-02T07:35:22.780Z"
+    "checkedAt": "2026-12-02T11:05:16.031Z"
   },
   {
     "id": "SP1345043704-22693513091",
@@ -813,7 +813,7 @@
     "lowest30d": false,
     "vendas": 793,
     "publishedAt": "2026-09-29T16:35:51.008Z",
-    "checkedAt": "2026-12-02T07:35:22.780Z"
+    "checkedAt": "2026-12-02T11:05:16.031Z"
   },
   {
     "id": "SP1325610951-58219140416",
@@ -1413,7 +1413,7 @@
     "lowest30d": false,
     "vendas": 1215,
     "publishedAt": "2026-11-16T12:35:13.210Z",
-    "checkedAt": "2026-12-02T07:35:22.780Z"
+    "checkedAt": "2026-12-02T11:05:16.031Z"
   },
   {
     "id": "MLB6162191874",
@@ -1509,7 +1509,7 @@
     "lowest30d": true,
     "vendas": 2608,
     "publishedAt": "2026-11-10T17:05:15.744Z",
-    "checkedAt": "2026-12-02T07:35:22.780Z"
+    "checkedAt": "2026-12-02T11:05:16.031Z"
   },
   {
     "id": "SP1125040258-42524620494",
@@ -1749,7 +1749,7 @@
     "lowest30d": true,
     "vendas": 1630,
     "publishedAt": "2026-10-14T19:35:15.161Z",
-    "checkedAt": "2026-12-02T07:35:22.780Z"
+    "checkedAt": "2026-12-02T11:05:16.031Z"
   },
   {
     "id": "SP464824627-47855423393",
@@ -1821,7 +1821,7 @@
     "lowest30d": true,
     "vendas": 1478,
     "publishedAt": "2026-11-11T05:05:15.505Z",
-    "checkedAt": "2026-12-02T07:35:22.780Z"
+    "checkedAt": "2026-12-02T11:05:16.031Z"
   },
   {
     "id": "SP526625785-23694530523",
@@ -1965,7 +1965,7 @@
     "lowest30d": true,
     "vendas": 2911,
     "publishedAt": "2026-12-01T21:35:16.441Z",
-    "checkedAt": "2026-12-02T07:35:22.780Z"
+    "checkedAt": "2026-12-02T11:05:16.031Z"
   },
   {
     "id": "SP832040275-23496484357",
@@ -2085,7 +2085,7 @@
     "lowest30d": false,
     "vendas": 1086,
     "publishedAt": "2026-09-27T19:05:14.084Z",
-    "checkedAt": "2026-12-02T07:35:22.780Z"
+    "checkedAt": "2026-12-02T11:05:16.031Z"
   },
   {
     "id": "SP872424585-22491618254",
@@ -2157,7 +2157,7 @@
     "lowest30d": false,
     "vendas": 3061,
     "publishedAt": "2026-09-24T10:05:16.579Z",
-    "checkedAt": "2026-12-02T07:35:22.780Z"
+    "checkedAt": "2026-12-02T11:05:16.031Z"
   },
   {
     "id": "SP1398610040-58253687690",
@@ -2229,7 +2229,7 @@
     "lowest30d": false,
     "vendas": 5527,
     "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-12-02T07:35:22.780Z"
+    "checkedAt": "2026-12-02T11:05:16.031Z"
   },
   {
     "id": "SP1432047820-44110609035",
@@ -2397,7 +2397,7 @@
     "lowest30d": false,
     "vendas": 581,
     "publishedAt": "2026-11-13T00:35:15.642Z",
-    "checkedAt": "2026-12-02T07:35:22.780Z"
+    "checkedAt": "2026-12-02T11:05:16.031Z"
   },
   {
     "id": "SP1345043704-22497773735",
@@ -2709,7 +2709,7 @@
     "lowest30d": true,
     "vendas": 1320,
     "publishedAt": "2026-11-17T15:05:13.842Z",
-    "checkedAt": "2026-12-02T07:35:22.780Z"
+    "checkedAt": "2026-12-02T11:05:16.031Z"
   },
   {
     "id": "SP1771091495-58212573737",
@@ -2853,7 +2853,7 @@
     "lowest30d": true,
     "vendas": 936,
     "publishedAt": "2026-11-29T14:35:16.333Z",
-    "checkedAt": "2026-12-02T07:35:22.780Z"
+    "checkedAt": "2026-12-02T11:05:16.031Z"
   },
   {
     "id": "SP1627969128-58205797063",
@@ -3141,7 +3141,7 @@
     "lowest30d": false,
     "vendas": 1069,
     "publishedAt": "2026-11-20T08:35:14.509Z",
-    "checkedAt": "2026-12-02T07:35:22.780Z"
+    "checkedAt": "2026-12-02T11:05:16.031Z"
   },
   {
     "id": "SP1625647300-58270203180",
@@ -3165,7 +3165,7 @@
     "lowest30d": true,
     "vendas": 751,
     "publishedAt": "2026-11-12T00:59:23.420Z",
-    "checkedAt": "2026-12-02T07:35:22.780Z"
+    "checkedAt": "2026-12-02T11:05:16.031Z"
   },
   {
     "id": "SP1127030290-22993817264",
@@ -3381,7 +3381,7 @@
     "lowest30d": false,
     "vendas": 797,
     "publishedAt": "2026-11-22T22:35:14.998Z",
-    "checkedAt": "2026-12-02T07:35:22.780Z"
+    "checkedAt": "2026-12-02T11:05:16.031Z"
   },
   {
     "id": "SP1319830745-58268225112",
@@ -3429,7 +3429,7 @@
     "lowest30d": false,
     "vendas": 2719,
     "publishedAt": "2026-11-12T01:05:15.445Z",
-    "checkedAt": "2026-12-02T07:35:22.780Z"
+    "checkedAt": "2026-12-02T11:05:16.031Z"
   },
   {
     "id": "SP1520177807-23093899800",
@@ -4477,7 +4477,7 @@
     "averagePrice": null,
     "sellers": 1,
     "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-mc1qxfiwwjvrbd",
-    "url": "https://s.shopee.com.br/AUw1a3Drqg",
+    "url": "https://s.shopee.com.br/1CPLJhtkq",
     "freeShipping": false,
     "oficial": false,
     "lojaOficial": false,
@@ -4485,7 +4485,7 @@
     "lowest30d": false,
     "vendas": 1397,
     "publishedAt": "2026-11-14T05:35:13.911Z",
-    "checkedAt": "2026-12-02T07:05:23.498Z"
+    "checkedAt": "2026-12-02T11:05:16.031Z"
   },
   {
     "id": "SP1459307687-18199657078",
@@ -4509,7 +4509,7 @@
     "lowest30d": false,
     "vendas": 14465,
     "publishedAt": "2026-11-27T03:05:14.749Z",
-    "checkedAt": "2026-12-02T07:35:22.780Z"
+    "checkedAt": "2026-12-02T11:05:16.031Z"
   },
   {
     "id": "SP325008325-21071530577",
@@ -4533,7 +4533,7 @@
     "lowest30d": false,
     "vendas": 11802,
     "publishedAt": "2026-11-26T23:05:14.086Z",
-    "checkedAt": "2026-12-02T07:35:22.780Z"
+    "checkedAt": "2026-12-02T11:05:16.031Z"
   },
   {
     "id": "SP454997427-22999554154",
@@ -4581,7 +4581,7 @@
     "lowest30d": false,
     "vendas": 1156,
     "publishedAt": "2026-11-26T03:05:14.235Z",
-    "checkedAt": "2026-12-02T07:05:23.498Z"
+    "checkedAt": "2026-12-02T11:05:16.031Z"
   },
   {
     "id": "SP1690167301-58269937234",
@@ -4605,7 +4605,7 @@
     "lowest30d": false,
     "vendas": 961,
     "publishedAt": "2026-11-24T20:35:19.873Z",
-    "checkedAt": "2026-12-02T07:05:23.498Z"
+    "checkedAt": "2026-12-02T11:05:16.031Z"
   },
   {
     "id": "SP1483626750-23293978804",
@@ -4629,7 +4629,7 @@
     "lowest30d": false,
     "vendas": 12361,
     "publishedAt": "2026-11-24T11:05:22.599Z",
-    "checkedAt": "2026-12-02T07:35:22.780Z"
+    "checkedAt": "2026-12-02T11:05:16.031Z"
   },
   {
     "id": "SP438141773-20999848095",
@@ -4773,7 +4773,7 @@
     "lowest30d": true,
     "vendas": 462,
     "publishedAt": "2026-12-02T03:05:18.784Z",
-    "checkedAt": "2026-12-02T07:05:23.498Z"
+    "checkedAt": "2026-12-02T11:05:16.031Z"
   },
   {
     "id": "SP1064041485-22599875859",
@@ -5557,7 +5557,7 @@
     "averagePrice": null,
     "sellers": 1,
     "image": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjzqyzqei2o349",
-    "url": "https://s.shopee.com.br/1BOHxShZm9",
+    "url": "https://s.shopee.com.br/6q2jVy9Mr1",
     "freeShipping": false,
     "oficial": false,
     "lojaOficial": false,
@@ -5565,7 +5565,7 @@
     "lowest30d": true,
     "vendas": 540,
     "publishedAt": "2026-11-24T23:35:19.345Z",
-    "checkedAt": "2026-12-02T07:05:23.498Z"
+    "checkedAt": "2026-12-02T11:05:16.031Z"
   },
   {
     "id": "SP1265597786-43763851612",
@@ -6309,7 +6309,7 @@
     "lowest30d": false,
     "vendas": 1427,
     "publishedAt": "2026-11-29T01:05:26.500Z",
-    "checkedAt": "2026-12-02T07:05:23.498Z"
+    "checkedAt": "2026-12-02T11:05:16.031Z"
   },
   {
     "id": "SP983753255-19197033229",
@@ -6573,7 +6573,7 @@
     "lowest30d": true,
     "vendas": 3079,
     "publishedAt": "2026-11-30T04:05:15.527Z",
-    "checkedAt": "2026-12-02T07:05:23.498Z"
+    "checkedAt": "2026-12-02T11:05:16.031Z"
   },
   {
     "id": "MLB5250929785",
@@ -7005,7 +7005,7 @@
     "lowest30d": true,
     "vendas": 2454,
     "publishedAt": "2026-12-02T03:05:18.784Z",
-    "checkedAt": "2026-12-02T07:05:23.498Z"
+    "checkedAt": "2026-12-02T11:05:16.031Z"
   },
   {
     "id": "SP465639879-22597426395",
@@ -7677,7 +7677,7 @@
     "lowest30d": false,
     "vendas": 4060,
     "publishedAt": "2026-11-16T09:35:17.994Z",
-    "checkedAt": "2026-12-02T07:05:23.498Z"
+    "checkedAt": "2026-12-02T11:05:16.031Z"
   },
   {
     "id": "SP1917773764-58268711948",
@@ -7917,7 +7917,7 @@
     "lowest30d": true,
     "vendas": 1050,
     "publishedAt": "2026-11-09T16:35:13.630Z",
-    "checkedAt": "2026-12-02T07:05:23.498Z"
+    "checkedAt": "2026-12-02T11:05:16.031Z"
   },
   {
     "id": "MLB5316138412",
@@ -8749,7 +8749,7 @@
     "averagePrice": null,
     "sellers": 1,
     "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-lzolhpl7iqzpbc",
-    "url": "https://s.shopee.com.br/AKcWrhoMHr",
+    "url": "https://s.shopee.com.br/70M9qPyKMx",
     "freeShipping": false,
     "oficial": false,
     "lojaOficial": false,
@@ -8757,7 +8757,7 @@
     "lowest30d": true,
     "vendas": 350,
     "publishedAt": "2026-10-30T14:05:12.702Z",
-    "checkedAt": "2026-12-02T07:05:23.498Z"
+    "checkedAt": "2026-12-02T11:05:16.031Z"
   },
   {
     "id": "SP402093902-16610423861",
@@ -8893,7 +8893,7 @@
     "averagePrice": null,
     "sellers": 1,
     "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-mdq29a2unvf57b",
-    "url": "https://s.shopee.com.br/qlRYFOaou",
+    "url": "https://s.shopee.com.br/4LLOfW8PVq",
     "freeShipping": false,
     "oficial": false,
     "lojaOficial": false,
@@ -8901,7 +8901,7 @@
     "lowest30d": true,
     "vendas": 596,
     "publishedAt": "2026-10-16T11:35:14.250Z",
-    "checkedAt": "2026-12-02T07:05:23.498Z"
+    "checkedAt": "2026-12-02T11:05:16.031Z"
   },
   {
     "id": "SP1157950131-26184366541",
@@ -9013,7 +9013,7 @@
     "averagePrice": null,
     "sellers": 1,
     "image": "https://cf.shopee.com.br/file/br-11134207-820lk-mw2xrzwxktmp35",
-    "url": "https://s.shopee.com.br/gS1LwPE9t",
+    "url": "https://s.shopee.com.br/50b5Sk5nvc",
     "freeShipping": false,
     "oficial": false,
     "lojaOficial": false,
@@ -9021,7 +9021,7 @@
     "lowest30d": true,
     "vendas": 251,
     "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-12-02T07:05:23.498Z"
+    "checkedAt": "2026-12-02T11:05:16.031Z"
   },
   {
     "id": "SP305206138-47762711109",
@@ -9037,7 +9037,7 @@
     "averagePrice": null,
     "sellers": 1,
     "image": "https://cf.shopee.com.br/file/sg-11134201-824gm-mptq0ky3e5u4e0",
-    "url": "https://s.shopee.com.br/1gKYXmLLt0",
+    "url": "https://s.shopee.com.br/8fUNpTrV9x",
     "freeShipping": false,
     "oficial": false,
     "lojaOficial": false,
@@ -9045,7 +9045,7 @@
     "lowest30d": true,
     "vendas": 189,
     "publishedAt": "2026-09-29T16:05:17.624Z",
-    "checkedAt": "2026-12-02T07:05:23.498Z"
+    "checkedAt": "2026-12-02T11:05:16.031Z"
   },
   {
     "id": "SP1863032510-58217747169",
@@ -9061,7 +9061,7 @@
     "averagePrice": null,
     "sellers": 1,
     "image": "https://cf.shopee.com.br/file/br-11134207-820m1-msvn8jb295vo5e",
-    "url": "https://s.shopee.com.br/50b0Vu8ar0",
+    "url": "https://s.shopee.com.br/9AQeQOpb94",
     "freeShipping": false,
     "oficial": false,
     "lojaOficial": false,
@@ -9069,7 +9069,7 @@
     "lowest30d": true,
     "vendas": 884,
     "publishedAt": "2026-11-18T10:43:36.839Z",
-    "checkedAt": "2026-12-02T07:05:23.498Z"
+    "checkedAt": "2026-12-02T11:05:16.031Z"
   },
   {
     "id": "SP696313634-20699832545",
@@ -9109,7 +9109,7 @@
     "averagePrice": null,
     "sellers": 1,
     "image": "https://cf.shopee.com.br/file/sg-11134201-7rdxy-lyfygoiw16o6c8",
-    "url": "https://s.shopee.com.br/1BOHwrNK90",
+    "url": "https://s.shopee.com.br/AKcboXl9nA",
     "freeShipping": false,
     "oficial": false,
     "lojaOficial": false,
@@ -9117,7 +9117,7 @@
     "lowest30d": true,
     "vendas": 878,
     "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-12-02T07:05:23.498Z"
+    "checkedAt": "2026-12-02T11:05:16.031Z"
   },
   {
     "id": "SP964196467-58206595769",
@@ -9165,7 +9165,7 @@
     "lowest30d": false,
     "vendas": 295,
     "publishedAt": "2026-10-08T14:05:17.537Z",
-    "checkedAt": "2026-12-02T07:05:23.498Z"
+    "checkedAt": "2026-12-02T11:05:16.031Z"
   },
   {
     "id": "SP790605924-22897149838",
@@ -9549,7 +9549,7 @@
     "lowest30d": true,
     "vendas": 534,
     "publishedAt": "2026-11-05T11:05:14.454Z",
-    "checkedAt": "2026-12-02T07:05:23.498Z"
+    "checkedAt": "2026-12-02T11:05:16.031Z"
   },
   {
     "id": "SP511410160-16386482120",
@@ -9669,7 +9669,7 @@
     "lowest30d": false,
     "vendas": 703,
     "publishedAt": "2026-10-30T11:05:13.469Z",
-    "checkedAt": "2026-12-02T07:05:23.498Z"
+    "checkedAt": "2026-12-02T11:05:16.031Z"
   },
   {
     "id": "SP376022922-21027986476",
@@ -9949,7 +9949,7 @@
     "averagePrice": null,
     "sellers": 1,
     "image": "https://cf.shopee.com.br/file/sg-11134201-7rd6z-m7utybguvw3he9",
-    "url": "https://s.shopee.com.br/7fblgny68A",
+    "url": "https://s.shopee.com.br/8AY7EYtt0G",
     "freeShipping": false,
     "oficial": false,
     "lojaOficial": false,
@@ -9957,7 +9957,7 @@
     "lowest30d": false,
     "vendas": 358,
     "publishedAt": "2026-10-14T11:35:11.953Z",
-    "checkedAt": "2026-12-02T07:05:23.498Z"
+    "checkedAt": "2026-12-02T11:05:16.031Z"
   },
   {
     "id": "SP1520177807-58251938132",
@@ -10077,7 +10077,7 @@
     "lowest30d": false,
     "vendas": 254,
     "publishedAt": "2026-10-06T22:35:15.355Z",
-    "checkedAt": "2026-12-02T07:05:23.498Z"
+    "checkedAt": "2026-12-02T11:05:16.031Z"
   },
   {
     "id": "SP787352489-22298559090",
@@ -10101,7 +10101,7 @@
     "lowest30d": true,
     "vendas": 122,
     "publishedAt": "2026-11-05T19:35:16.196Z",
-    "checkedAt": "2026-12-02T07:05:23.498Z"
+    "checkedAt": "2026-12-02T11:05:16.031Z"
   },
   {
     "id": "SP1234991453-58262387784",
@@ -10213,7 +10213,7 @@
     "averagePrice": null,
     "sellers": 1,
     "image": "https://cf.shopee.com.br/file/sg-11134201-7rdwu-mdmxnzloetx812",
-    "url": "https://s.shopee.com.br/6fjEUy1uA0",
+    "url": "https://s.shopee.com.br/4qHfGRAUgz",
     "freeShipping": false,
     "oficial": false,
     "lojaOficial": false,
@@ -10221,7 +10221,7 @@
     "lowest30d": false,
     "vendas": 2727,
     "publishedAt": "2026-10-02T12:05:14.623Z",
-    "checkedAt": "2026-12-02T07:05:23.498Z"
+    "checkedAt": "2026-12-02T11:05:16.031Z"
   },
   {
     "id": "SP1518769899-58202303858",
@@ -10405,7 +10405,7 @@
     "averagePrice": null,
     "sellers": 1,
     "image": "https://cf.shopee.com.br/file/sg-11134201-8262f-mjou7n8y8utg83",
-    "url": "https://s.shopee.com.br/1Lhi9AMgo5",
+    "url": "https://s.shopee.com.br/LpFuARy94",
     "freeShipping": false,
     "oficial": false,
     "lojaOficial": false,
@@ -10413,7 +10413,7 @@
     "lowest30d": false,
     "vendas": 3579,
     "publishedAt": "2026-10-13T04:05:13.221Z",
-    "checkedAt": "2026-12-02T07:05:23.498Z"
+    "checkedAt": "2026-12-02T11:05:16.031Z"
   },
   {
     "id": "SP1127030290-22497983911",
@@ -10477,7 +10477,7 @@
     "averagePrice": null,
     "sellers": 1,
     "image": "https://cf.shopee.com.br/file/br-11134207-820m0-mu76gtw6jjlud2",
-    "url": "https://s.shopee.com.br/1qdyk5KmnC",
+    "url": "https://s.shopee.com.br/4fyF48B81w",
     "freeShipping": false,
     "oficial": false,
     "lojaOficial": false,
@@ -10485,7 +10485,7 @@
     "lowest30d": false,
     "vendas": 1239,
     "publishedAt": "2026-10-13T13:35:17.997Z",
-    "checkedAt": "2026-12-02T07:05:23.498Z"
+    "checkedAt": "2026-12-02T11:05:16.031Z"
   },
   {
     "id": "SP1339065761-58256853481",
@@ -10621,7 +10621,7 @@
     "averagePrice": null,
     "sellers": 1,
     "image": "https://cf.shopee.com.br/file/sg-11134201-7renq-m2h1ctds4kiye1",
-    "url": "https://s.shopee.com.br/5VXH6p6gqv",
+    "url": "https://s.shopee.com.br/6An2qt5Q09",
     "freeShipping": false,
     "oficial": false,
     "lojaOficial": false,
@@ -10629,7 +10629,7 @@
     "lowest30d": false,
     "vendas": 171,
     "publishedAt": "2026-10-24T15:05:16.746Z",
-    "checkedAt": "2026-12-02T07:05:23.498Z"
+    "checkedAt": "2026-12-02T11:05:16.031Z"
   },
   {
     "id": "SP1087983137-22094000249",
@@ -10789,7 +10789,7 @@
     "averagePrice": null,
     "sellers": 1,
     "image": "https://cf.shopee.com.br/file/br-11134207-820lv-mpseb9uht7gi58",
-    "url": "https://s.shopee.com.br/30pw8EFrbD",
+    "url": "https://s.shopee.com.br/40iYGuE0hs",
     "freeShipping": false,
     "oficial": false,
     "lojaOficial": false,
@@ -10797,7 +10797,7 @@
     "lowest30d": false,
     "vendas": 112,
     "publishedAt": "2026-09-28T18:05:15.508Z",
-    "checkedAt": "2026-12-02T07:05:23.498Z"
+    "checkedAt": "2026-12-02T11:05:16.031Z"
   },
   {
     "id": "SP1924699036-58270758042",
@@ -11013,7 +11013,7 @@
     "lowest30d": false,
     "vendas": 344,
     "publishedAt": "2026-11-07T22:35:13.551Z",
-    "checkedAt": "2026-12-02T07:05:23.498Z"
+    "checkedAt": "2026-12-02T11:05:16.031Z"
   },
   {
     "id": "SP413762733-22992647539",
@@ -11301,7 +11301,7 @@
     "lowest30d": false,
     "vendas": 1948,
     "publishedAt": "2026-11-23T12:05:19.483Z",
-    "checkedAt": "2026-12-02T07:05:23.498Z"
+    "checkedAt": "2026-12-02T11:05:16.031Z"
   },
   {
     "id": "SP1224363395-58251614514",
@@ -11413,7 +11413,7 @@
     "averagePrice": null,
     "sellers": 1,
     "image": "https://cf.shopee.com.br/file/sg-11134201-7rdwu-m0336kb5cqnaef",
-    "url": "https://s.shopee.com.br/114rkYNp0e",
+    "url": "https://s.shopee.com.br/4B1yTDDNMv",
     "freeShipping": false,
     "oficial": false,
     "lojaOficial": false,
@@ -11421,7 +11421,7 @@
     "lowest30d": false,
     "vendas": 154,
     "publishedAt": "2026-09-24T15:35:16.598Z",
-    "checkedAt": "2026-12-02T07:05:23.498Z"
+    "checkedAt": "2026-12-02T11:05:16.031Z"
   },
   {
     "id": "SP1178057475-52356270953",
@@ -11509,7 +11509,7 @@
     "averagePrice": null,
     "sellers": 1,
     "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m6jtkzvj9v0nfc",
-    "url": "https://s.shopee.com.br/2BGp8hJW7I",
+    "url": "https://s.shopee.com.br/60Tcea6XA4",
     "freeShipping": false,
     "oficial": false,
     "lojaOficial": false,
@@ -11517,7 +11517,7 @@
     "lowest30d": false,
     "vendas": 311,
     "publishedAt": "2026-10-24T18:05:15.825Z",
-    "checkedAt": "2026-12-02T07:05:23.498Z"
+    "checkedAt": "2026-12-02T11:05:16.031Z"
   },
   {
     "id": "SP1619145136-23694425028",
@@ -11589,7 +11589,7 @@
     "lowest30d": false,
     "vendas": 1040,
     "publishedAt": "2026-11-07T15:35:13.012Z",
-    "checkedAt": "2026-12-02T07:05:23.498Z"
+    "checkedAt": "2026-12-02T11:05:16.031Z"
   },
   {
     "id": "MLB3798323167",
@@ -11733,7 +11733,7 @@
     "lowest30d": true,
     "vendas": 242,
     "publishedAt": "2026-11-07T22:35:13.551Z",
-    "checkedAt": "2026-12-02T07:05:23.498Z"
+    "checkedAt": "2026-12-02T11:05:16.031Z"
   },
   {
     "id": "SP1573953914-23195092122",
@@ -11893,7 +11893,7 @@
     "averagePrice": null,
     "sellers": 1,
     "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m9rqg2rio9oi70",
-    "url": "https://s.shopee.com.br/6q2ehH1Gp3",
+    "url": "https://s.shopee.com.br/30q154Hojq",
     "freeShipping": false,
     "oficial": false,
     "lojaOficial": false,
@@ -11901,7 +11901,7 @@
     "lowest30d": false,
     "vendas": 445,
     "publishedAt": "2026-09-27T13:05:16.528Z",
-    "checkedAt": "2026-12-02T07:05:23.498Z"
+    "checkedAt": "2026-12-02T11:05:16.031Z"
   },
   {
     "id": "SP1504823224-58252293617",
