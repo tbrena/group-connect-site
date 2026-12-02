@@ -2,6 +2,20 @@
   {
     "loja": "ml",
     "codigos": [
+      "MOVEIS100"
+    ],
+    "desconto": "R$ 100 OFF",
+    "limite": null,
+    "minimo": "R$ 399",
+    "escopo": null,
+    "origem": "avidaefeitadedesconto/18179",
+    "quando": "2026-12-02T02:41:59+00:00",
+    "id": "ml:MOVEIS100",
+    "link": "https://www.mercadolivre.com.br/cupons?matt_word=promoninja&matt_tool=19839069"
+  },
+  {
+    "loja": "ml",
+    "codigos": [
       "LEVEAGORA35"
     ],
     "desconto": "35% OFF",
@@ -151,20 +165,6 @@
     "origem": "avidaefeitadedesconto/18158",
     "quando": "2026-12-01T11:58:48+00:00",
     "id": "ml:OFERTAS20",
-    "link": "https://www.mercadolivre.com.br/cupons?matt_word=promoninja&matt_tool=19839069"
-  },
-  {
-    "loja": "ml",
-    "codigos": [
-      "N0MELI78"
-    ],
-    "desconto": "20% OFF",
-    "limite": "R$ 40",
-    "minimo": "R$ 119",
-    "escopo": "Entregas Full",
-    "origem": "avidaefeitadedesconto/18157",
-    "quando": "2026-12-01T03:07:02+00:00",
-    "id": "ml:N0MELI78",
     "link": "https://www.mercadolivre.com.br/cupons?matt_word=promoninja&matt_tool=19839069"
   }
 ]
