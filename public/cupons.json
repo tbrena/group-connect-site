@@ -2,6 +2,48 @@
   {
     "loja": "ml",
     "codigos": [
+      "MELIMX"
+    ],
+    "desconto": "10% OFF",
+    "limite": "R$ 40",
+    "minimo": "R$ 119",
+    "escopo": "Lojas Oficiais",
+    "origem": "avidaefeitadedesconto/18213",
+    "quando": "2026-12-03T12:06:25+00:00",
+    "id": "ml:MELIMX",
+    "link": "https://www.mercadolivre.com.br/cupons?matt_word=promoninja&matt_tool=19839069"
+  },
+  {
+    "loja": "ml",
+    "codigos": [
+      "IKMELI"
+    ],
+    "desconto": "R$ 40 OFF",
+    "limite": null,
+    "minimo": "R$ 399",
+    "escopo": null,
+    "origem": "avidaefeitadedesconto/18212",
+    "quando": "2026-12-03T12:04:55+00:00",
+    "id": "ml:IKMELI",
+    "link": "https://www.mercadolivre.com.br/cupons?matt_word=promoninja&matt_tool=19839069"
+  },
+  {
+    "loja": "ml",
+    "codigos": [
+      "CASAMELI"
+    ],
+    "desconto": "10% OFF",
+    "limite": "R$ 150",
+    "minimo": "R$ 199",
+    "escopo": "Tecnologia e Eletrodomésticos",
+    "origem": "avidaefeitadedesconto/18211",
+    "quando": "2026-12-03T12:04:50+00:00",
+    "id": "ml:CASAMELI",
+    "link": "https://www.mercadolivre.com.br/cupons?matt_word=promoninja&matt_tool=19839069"
+  },
+  {
+    "loja": "ml",
+    "codigos": [
       "TECHMELI"
     ],
     "desconto": "R$ 250 OFF",
@@ -165,34 +207,6 @@
     "origem": "avidaefeitadedesconto/18188",
     "quando": "2026-12-02T14:09:37+00:00",
     "id": "ml:SHOWDEPROMO25+DESCONTOSUPREMO+OFERTABOA+PEGUEISEU+LEVEAGORA30+MAISOFERTAS25",
-    "link": "https://www.mercadolivre.com.br/cupons?matt_word=promoninja&matt_tool=19839069"
-  },
-  {
-    "loja": "ml",
-    "codigos": [
-      "UPGRADEHOME"
-    ],
-    "desconto": "8% OFF",
-    "limite": "R$ 100",
-    "minimo": "R$ 199",
-    "escopo": "Casa Inteligente",
-    "origem": "avidaefeitadedesconto/18182",
-    "quando": "2026-12-02T12:05:00+00:00",
-    "id": "ml:UPGRADEHOME",
-    "link": "https://www.mercadolivre.com.br/cupons?matt_word=promoninja&matt_tool=19839069"
-  },
-  {
-    "loja": "ml",
-    "codigos": [
-      "CASAELUZ"
-    ],
-    "desconto": "10% OFF",
-    "limite": "R$ 150",
-    "minimo": "R$ 199",
-    "escopo": "Tecnologia e Eletrodomésticos",
-    "origem": "avidaefeitadedesconto/18181",
-    "quando": "2026-12-02T12:00:19+00:00",
-    "id": "ml:CASAELUZ",
     "link": "https://www.mercadolivre.com.br/cupons?matt_word=promoninja&matt_tool=19839069"
   }
 ]
