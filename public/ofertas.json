@@ -861,7 +861,7 @@
     "lowest30d": false,
     "vendas": 2253,
     "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-12-04T02:05:15.275Z"
+    "checkedAt": "2026-12-04T05:35:17.157Z"
   },
   {
     "id": "SP1408367819-23498780349",
@@ -909,7 +909,7 @@
     "lowest30d": true,
     "vendas": 20149,
     "publishedAt": "2026-10-31T15:35:12.865Z",
-    "checkedAt": "2026-12-04T02:05:15.275Z"
+    "checkedAt": "2026-12-04T05:35:17.157Z"
   },
   {
     "id": "SP1398191070-29028867072",
@@ -1029,7 +1029,7 @@
     "lowest30d": false,
     "vendas": 2143,
     "publishedAt": "2026-11-20T09:35:22.504Z",
-    "checkedAt": "2026-12-04T02:05:15.275Z"
+    "checkedAt": "2026-12-04T05:35:17.157Z"
   },
   {
     "id": "MLB6968033626",
@@ -1437,7 +1437,7 @@
     "lowest30d": false,
     "vendas": 2634,
     "publishedAt": "2026-10-12T16:05:13.807Z",
-    "checkedAt": "2026-12-04T02:05:15.275Z"
+    "checkedAt": "2026-12-04T05:35:17.157Z"
   },
   {
     "id": "SP1097148583-23598482764",
@@ -1653,7 +1653,7 @@
     "lowest30d": true,
     "vendas": 2846,
     "publishedAt": "2026-10-22T22:35:18.344Z",
-    "checkedAt": "2026-12-04T02:05:15.275Z"
+    "checkedAt": "2026-12-04T05:35:17.157Z"
   },
   {
     "id": "SP1813143307-58263625920",
@@ -2037,7 +2037,7 @@
     "lowest30d": false,
     "vendas": 729,
     "publishedAt": "2026-09-23T03:30:08.026Z",
-    "checkedAt": "2026-12-04T02:05:15.275Z"
+    "checkedAt": "2026-12-04T05:35:17.157Z"
   },
   {
     "id": "SP992612253-41368657771",
@@ -2349,7 +2349,7 @@
     "lowest30d": false,
     "vendas": 1101,
     "publishedAt": "2026-11-13T05:05:14.770Z",
-    "checkedAt": "2026-12-04T02:05:15.275Z"
+    "checkedAt": "2026-12-04T05:35:17.157Z"
   },
   {
     "id": "SP1620616375-58252248202",
@@ -2973,7 +2973,7 @@
     "lowest30d": false,
     "vendas": 3476,
     "publishedAt": "2026-11-25T08:35:16.087Z",
-    "checkedAt": "2026-12-04T02:05:15.275Z"
+    "checkedAt": "2026-12-04T05:35:17.157Z"
   },
   {
     "id": "SP1240425443-23893313838",
@@ -3117,7 +3117,7 @@
     "lowest30d": false,
     "vendas": 691,
     "publishedAt": "2026-10-07T13:55:18.295Z",
-    "checkedAt": "2026-12-04T02:05:15.275Z"
+    "checkedAt": "2026-12-04T05:35:17.157Z"
   },
   {
     "id": "SP1625647300-58270203180",
@@ -3192,6 +3192,30 @@
     "checkedAt": "2026-12-04T03:35:15.268Z"
   },
   {
+    "id": "SP1338454963-23898332843",
+    "productId": "SP1338454963-23898332843",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:caixa de som",
+    "categoria": "Eletrônicos",
+    "title": "Inova Caixa De Som Bluetooth Tws Grave Potente 15h Bateria Portátil Grave Potente Com Radio a prova d' água",
+    "price": 63.98,
+    "originalPrice": 159.95,
+    "discount": 60,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m7n4fg0igsk409",
+    "url": "https://s.shopee.com.br/AUw37CFhKf",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": false,
+    "vendas": 737,
+    "publishedAt": "2026-11-28T01:35:15.188Z",
+    "checkedAt": "2026-12-04T05:35:17.157Z"
+  },
+  {
     "id": "SP1599568140-22099231871",
     "productId": "SP1599568140-22099231871",
     "marketplace": "shopee",
@@ -3214,6 +3238,30 @@
     "vendas": 1992,
     "publishedAt": "2026-11-27T10:35:16.095Z",
     "checkedAt": "2026-12-04T05:05:16.571Z"
+  },
+  {
+    "id": "SP1493421921-21998324835",
+    "productId": "SP1493421921-21998324835",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:fone bluetooth",
+    "categoria": "Eletrônicos",
+    "title": "INOVA Fone de Ouvido Esportivo Sem Fio Bluetooth Com Microfone IPX5 À Prova D'Água Gancho Alta Fidelidade Estéreo",
+    "price": 63.99,
+    "originalPrice": 159.98,
+    "discount": 60,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820lk-mm8e1uokutc69b",
+    "url": "https://s.shopee.com.br/1BONxjPOqm",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": false,
+    "vendas": 2377,
+    "publishedAt": "2026-11-23T00:05:22.086Z",
+    "checkedAt": "2026-12-04T05:35:17.157Z"
   },
   {
     "id": "SP337287596-28090542009",
@@ -3549,7 +3597,7 @@
     "lowest30d": false,
     "vendas": 170,
     "publishedAt": "2026-11-27T04:05:17.697Z",
-    "checkedAt": "2026-12-04T02:05:15.275Z"
+    "checkedAt": "2026-12-04T05:35:17.157Z"
   },
   {
     "id": "SP1132754268-23195153059",
@@ -3672,6 +3720,30 @@
     "checkedAt": "2026-12-04T05:05:16.571Z"
   },
   {
+    "id": "SP717542645-23394431789",
+    "productId": "SP717542645-23394431789",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:camiseta",
+    "categoria": "Moda e Calçados",
+    "title": "Kit 3 Baby Tee Feminina Blusa Básica Manga Curta Slim Fit Camiseta Baby Look Várias Cores",
+    "price": 41.89,
+    "originalPrice": 99.74,
+    "discount": 58,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfk7nyran950c6",
+    "url": "https://s.shopee.com.br/LpHP1Bx5o",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": true,
+    "vendas": 2581,
+    "publishedAt": "2026-11-28T16:35:19.351Z",
+    "checkedAt": "2026-12-04T05:35:17.157Z"
+  },
+  {
     "id": "SP1863032510-58218259415",
     "productId": "SP1863032510-58218259415",
     "marketplace": "shopee",
@@ -3741,31 +3813,7 @@
     "lowest30d": false,
     "vendas": 1264,
     "publishedAt": "2026-11-27T17:35:16.174Z",
-    "checkedAt": "2026-12-04T02:05:15.275Z"
-  },
-  {
-    "id": "SP1493421921-21998324835",
-    "productId": "SP1493421921-21998324835",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:fone bluetooth",
-    "categoria": "Eletrônicos",
-    "title": "INOVA Fone de Ouvido Esportivo Sem Fio Bluetooth Com Microfone IPX5 À Prova D'Água Gancho Alta Fidelidade Estéreo",
-    "price": 65.99,
-    "originalPrice": 157.12,
-    "discount": 58,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820lk-mm8e1uokutc69b",
-    "url": "https://s.shopee.com.br/1BONxjPOqm",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": false,
-    "vendas": 2377,
-    "publishedAt": "2026-11-23T00:05:22.086Z",
-    "checkedAt": "2026-12-04T02:05:15.275Z"
+    "checkedAt": "2026-12-04T05:35:17.157Z"
   },
   {
     "id": "SP1863032510-58268769932",
@@ -3789,7 +3837,7 @@
     "lowest30d": false,
     "vendas": 1062,
     "publishedAt": "2026-11-17T03:05:15.693Z",
-    "checkedAt": "2026-12-04T02:05:15.275Z"
+    "checkedAt": "2026-12-04T05:35:17.157Z"
   },
   {
     "id": "SP1331886707-19198316357",
@@ -3813,7 +3861,7 @@
     "lowest30d": false,
     "vendas": 3368,
     "publishedAt": "2026-11-16T14:05:14.393Z",
-    "checkedAt": "2026-12-04T02:05:15.275Z"
+    "checkedAt": "2026-12-04T05:35:17.157Z"
   },
   {
     "id": "SP1195036331-28115949214",
@@ -3861,7 +3909,7 @@
     "lowest30d": false,
     "vendas": 4470,
     "publishedAt": "2026-11-10T18:05:13.926Z",
-    "checkedAt": "2026-12-04T02:05:15.275Z"
+    "checkedAt": "2026-12-04T05:35:17.157Z"
   },
   {
     "id": "SP1771091495-58212573737",
@@ -3933,55 +3981,7 @@
     "lowest30d": false,
     "vendas": 2494,
     "publishedAt": "2026-11-30T03:35:16.904Z",
-    "checkedAt": "2026-12-04T02:05:15.275Z"
-  },
-  {
-    "id": "SP717542645-23394431789",
-    "productId": "SP717542645-23394431789",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:camiseta",
-    "categoria": "Moda e Calçados",
-    "title": "Kit 3 Baby Tee Feminina Blusa Básica Manga Curta Slim Fit Camiseta Baby Look Várias Cores",
-    "price": 42.99,
-    "originalPrice": 99.98,
-    "discount": 57,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfk7nyran950c6",
-    "url": "https://s.shopee.com.br/LpHP1Bx5o",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": false,
-    "vendas": 2581,
-    "publishedAt": "2026-11-28T16:35:19.351Z",
-    "checkedAt": "2026-12-04T02:05:15.275Z"
-  },
-  {
-    "id": "SP1338454963-23898332843",
-    "productId": "SP1338454963-23898332843",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:caixa de som",
-    "categoria": "Eletrônicos",
-    "title": "Inova Caixa De Som Bluetooth Tws Grave Potente 15h Bateria Portátil Grave Potente Com Radio a prova d' água",
-    "price": 69.06,
-    "originalPrice": 160.6,
-    "discount": 57,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m7n4fg0igsk409",
-    "url": "https://s.shopee.com.br/AUw37CFhKf",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": false,
-    "vendas": 737,
-    "publishedAt": "2026-11-28T01:35:15.188Z",
-    "checkedAt": "2026-12-04T02:05:15.275Z"
+    "checkedAt": "2026-12-04T05:35:17.157Z"
   },
   {
     "id": "SP1468415010-22899036423",
@@ -4006,30 +4006,6 @@
     "vendas": 914,
     "publishedAt": "2026-11-27T04:35:17.722Z",
     "checkedAt": "2026-12-04T04:05:18.923Z"
-  },
-  {
-    "id": "SP983753255-19197033229",
-    "productId": "SP983753255-19197033229",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:whey",
-    "categoria": "Esportes",
-    "title": "Kit 2x Whey Protein Complex Iso Blend 2Kg Zero Açucar- XPRO",
-    "price": 164.9,
-    "originalPrice": 383.49,
-    "discount": 57,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-meu5e70zwef4b6",
-    "url": "https://s.shopee.com.br/2Vtlab880i",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": false,
-    "vendas": 479,
-    "publishedAt": "2026-11-17T02:26:36.085Z",
-    "checkedAt": "2026-12-04T02:05:15.275Z"
   },
   {
     "id": "SP1166391508-22099559666",
@@ -4077,7 +4053,7 @@
     "lowest30d": false,
     "vendas": 4615,
     "publishedAt": "2026-11-27T03:05:14.749Z",
-    "checkedAt": "2026-12-04T02:05:15.275Z"
+    "checkedAt": "2026-12-04T05:35:17.157Z"
   },
   {
     "id": "SP1240425443-20498022316",
@@ -4101,7 +4077,7 @@
     "lowest30d": true,
     "vendas": 432,
     "publishedAt": "2026-11-24T04:05:29.022Z",
-    "checkedAt": "2026-12-04T02:05:15.275Z"
+    "checkedAt": "2026-12-04T05:35:17.157Z"
   },
   {
     "id": "SP450664666-20497747334",
@@ -4125,7 +4101,7 @@
     "lowest30d": false,
     "vendas": 3795,
     "publishedAt": "2026-11-17T16:05:20.002Z",
-    "checkedAt": "2026-12-04T02:05:15.275Z"
+    "checkedAt": "2026-12-04T05:35:17.157Z"
   },
   {
     "id": "SP1863032510-58268233715",
@@ -4173,7 +4149,7 @@
     "lowest30d": false,
     "vendas": 2818,
     "publishedAt": "2026-11-11T17:05:18.378Z",
-    "checkedAt": "2026-12-04T02:05:15.275Z"
+    "checkedAt": "2026-12-04T05:35:17.157Z"
   },
   {
     "id": "SP1630928956-18598350302",
@@ -4182,8 +4158,8 @@
     "fonte": "shopee:q:caixa de som",
     "categoria": "Eletrônicos",
     "title": "Alaxe5 Generation Original Speaker Immediate Shipping Best Price",
-    "price": 46.99,
-    "originalPrice": 109.28,
+    "price": 46.98,
+    "originalPrice": 109.26,
     "discount": 57,
     "base": "vendedor",
     "averagePrice": null,
@@ -4197,7 +4173,7 @@
     "lowest30d": false,
     "vendas": 6657,
     "publishedAt": "2026-10-31T03:05:14.066Z",
-    "checkedAt": "2026-12-04T02:05:15.275Z"
+    "checkedAt": "2026-12-04T05:35:17.157Z"
   },
   {
     "id": "SP1491999374-23594308846",
@@ -4509,7 +4485,7 @@
     "lowest30d": false,
     "vendas": 1225,
     "publishedAt": "2026-11-26T03:05:14.235Z",
-    "checkedAt": "2026-12-04T01:35:18.973Z"
+    "checkedAt": "2026-12-04T05:35:17.157Z"
   },
   {
     "id": "SP1690167301-58269937234",
@@ -4533,7 +4509,7 @@
     "lowest30d": false,
     "vendas": 951,
     "publishedAt": "2026-11-24T20:35:19.873Z",
-    "checkedAt": "2026-12-04T01:35:18.973Z"
+    "checkedAt": "2026-12-04T05:35:17.157Z"
   },
   {
     "id": "SP1483626750-23293978804",
@@ -4557,7 +4533,7 @@
     "lowest30d": false,
     "vendas": 12365,
     "publishedAt": "2026-11-24T11:05:22.599Z",
-    "checkedAt": "2026-12-04T01:35:18.973Z"
+    "checkedAt": "2026-12-04T05:35:17.157Z"
   },
   {
     "id": "SP438141773-20999848095",
@@ -4581,7 +4557,7 @@
     "lowest30d": false,
     "vendas": 4462,
     "publishedAt": "2026-11-23T04:05:19.639Z",
-    "checkedAt": "2026-12-04T02:05:15.275Z"
+    "checkedAt": "2026-12-04T05:35:17.157Z"
   },
   {
     "id": "SP1661007426-58267485793",
@@ -4605,7 +4581,7 @@
     "lowest30d": false,
     "vendas": 9451,
     "publishedAt": "2026-11-19T22:35:13.652Z",
-    "checkedAt": "2026-12-04T01:35:18.973Z"
+    "checkedAt": "2026-12-04T05:35:17.157Z"
   },
   {
     "id": "SP1350045638-55666184367",
@@ -4629,7 +4605,7 @@
     "lowest30d": false,
     "vendas": 5740,
     "publishedAt": "2026-11-11T04:35:12.631Z",
-    "checkedAt": "2026-12-04T02:05:15.275Z"
+    "checkedAt": "2026-12-04T05:35:17.157Z"
   },
   {
     "id": "SP1240652277-58266394932",
@@ -5397,7 +5373,7 @@
     "lowest30d": false,
     "vendas": 2969,
     "publishedAt": "2026-11-30T04:05:15.527Z",
-    "checkedAt": "2026-12-04T01:35:18.973Z"
+    "checkedAt": "2026-12-04T05:35:17.157Z"
   },
   {
     "id": "SP1710931672-22894940096",
@@ -5445,7 +5421,7 @@
     "lowest30d": true,
     "vendas": 1087,
     "publishedAt": "2026-11-26T14:35:17.300Z",
-    "checkedAt": "2026-12-04T01:35:18.973Z"
+    "checkedAt": "2026-12-04T05:35:17.157Z"
   },
   {
     "id": "SP1468415010-49270125266",
@@ -5469,7 +5445,7 @@
     "lowest30d": false,
     "vendas": 1427,
     "publishedAt": "2026-11-26T04:05:27.475Z",
-    "checkedAt": "2026-12-04T01:35:18.973Z"
+    "checkedAt": "2026-12-04T05:35:17.157Z"
   },
   {
     "id": "SP1525644073-58259537206",
@@ -5493,7 +5469,7 @@
     "lowest30d": true,
     "vendas": 1604,
     "publishedAt": "2026-11-26T00:05:29.064Z",
-    "checkedAt": "2026-12-04T01:35:18.973Z"
+    "checkedAt": "2026-12-04T05:35:17.157Z"
   },
   {
     "id": "SP1109263850-25697506853",
@@ -5853,7 +5829,7 @@
     "lowest30d": false,
     "vendas": 586,
     "publishedAt": "2026-11-21T23:13:07.069Z",
-    "checkedAt": "2026-12-04T01:35:18.973Z"
+    "checkedAt": "2026-12-04T05:35:17.157Z"
   },
   {
     "id": "MLB3360911233",
@@ -5901,7 +5877,7 @@
     "lowest30d": true,
     "vendas": 667,
     "publishedAt": "2026-11-19T21:35:13.041Z",
-    "checkedAt": "2026-12-04T01:35:18.973Z"
+    "checkedAt": "2026-12-04T05:35:17.157Z"
   },
   {
     "id": "SP974102638-23694031516",
@@ -5925,7 +5901,7 @@
     "lowest30d": false,
     "vendas": 1626,
     "publishedAt": "2026-11-13T03:35:13.006Z",
-    "checkedAt": "2026-12-04T01:35:18.973Z"
+    "checkedAt": "2026-12-04T05:35:17.157Z"
   },
   {
     "id": "SP296363855-11249524489",
@@ -5997,7 +5973,7 @@
     "lowest30d": false,
     "vendas": 747,
     "publishedAt": "2026-12-02T22:35:29.296Z",
-    "checkedAt": "2026-12-04T01:35:18.973Z"
+    "checkedAt": "2026-12-04T05:35:17.157Z"
   },
   {
     "id": "SP1059412251-20397809626",
@@ -6144,6 +6120,30 @@
     "checkedAt": "2026-12-04T04:05:18.923Z"
   },
   {
+    "id": "SP1295467768-52311303643",
+    "productId": "SP1295467768-52311303643",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:perfume",
+    "categoria": "Beleza",
+    "title": "BODY SPLASH MASCULINO VIBRATION 200ML - PRIMACIAL PERFUME CÍTRICO",
+    "price": 36.47,
+    "originalPrice": 70.13,
+    "discount": 48,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820ld-mukmdt0ea1hec7",
+    "url": "https://s.shopee.com.br/3LSsXWZ7yh",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": true,
+    "vendas": 4542,
+    "publishedAt": "2026-11-12T06:35:12.669Z",
+    "checkedAt": "2026-12-04T05:35:17.157Z"
+  },
+  {
     "id": "SP696313634-23592487207",
     "productId": "SP696313634-23592487207",
     "marketplace": "shopee",
@@ -6214,6 +6214,30 @@
     "vendas": 1439,
     "publishedAt": "2026-11-29T01:05:26.500Z",
     "checkedAt": "2026-12-04T02:05:15.275Z"
+  },
+  {
+    "id": "SP983753255-19197033229",
+    "productId": "SP983753255-19197033229",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:whey",
+    "categoria": "Esportes",
+    "title": "Kit 2x Whey Protein Complex Iso Blend 2Kg Zero Açucar- XPRO",
+    "price": 199.97,
+    "originalPrice": 377.3,
+    "discount": 47,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-meu5e70zwef4b6",
+    "url": "https://s.shopee.com.br/2Vtlab880i",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": false,
+    "vendas": 479,
+    "publishedAt": "2026-11-17T02:26:36.085Z",
+    "checkedAt": "2026-12-04T05:35:17.157Z"
   },
   {
     "id": "SP339930623-23398947453",
@@ -6528,6 +6552,30 @@
     "checkedAt": "2026-12-04T03:35:15.268Z"
   },
   {
+    "id": "SP811879342-20199322470",
+    "productId": "SP811879342-20199322470",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:air fryer",
+    "categoria": "Eletrodomésticos",
+    "title": "Air Fryer Britânia 5,5L Antiaderente Gold 1500W BFR51",
+    "price": 225.9,
+    "originalPrice": 410.73,
+    "discount": 45,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/sg-11134201-8259g-mudi911kdath07",
+    "url": "https://s.shopee.com.br/5LDwvBWSRY",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": true,
+    "vendas": 1387,
+    "publishedAt": "2026-11-30T19:35:16.983Z",
+    "checkedAt": "2026-12-04T05:35:17.157Z"
+  },
+  {
     "id": "SP916652740-23598844056",
     "productId": "SP916652740-23598844056",
     "marketplace": "shopee",
@@ -6837,7 +6885,7 @@
     "lowest30d": false,
     "vendas": 931,
     "publishedAt": "2026-12-01T15:35:18.054Z",
-    "checkedAt": "2026-12-04T01:35:18.973Z"
+    "checkedAt": "2026-12-04T05:35:17.157Z"
   },
   {
     "id": "MLB2743167754",
@@ -6957,7 +7005,7 @@
     "lowest30d": false,
     "vendas": 1804,
     "publishedAt": "2026-12-02T06:35:17.146Z",
-    "checkedAt": "2026-12-04T01:35:18.973Z"
+    "checkedAt": "2026-12-04T05:35:17.157Z"
   },
   {
     "id": "MLB5405045768",
@@ -7197,7 +7245,7 @@
     "lowest30d": false,
     "vendas": 2589,
     "publishedAt": "2026-12-01T11:05:19.670Z",
-    "checkedAt": "2026-12-04T01:35:18.973Z"
+    "checkedAt": "2026-12-04T05:35:17.157Z"
   },
   {
     "id": "SP1365819178-23094699741",
@@ -7437,7 +7485,7 @@
     "lowest30d": true,
     "vendas": 5059,
     "publishedAt": "2026-11-13T21:35:22.359Z",
-    "checkedAt": "2026-12-04T01:35:18.973Z"
+    "checkedAt": "2026-12-04T05:35:17.157Z"
   },
   {
     "id": "SP1196161504-23094680434",
@@ -7510,30 +7558,6 @@
     "vendas": 637,
     "publishedAt": "2026-12-02T22:05:17.218Z",
     "checkedAt": "2026-12-04T05:05:16.571Z"
-  },
-  {
-    "id": "SP811879342-20199322470",
-    "productId": "SP811879342-20199322470",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:air fryer",
-    "categoria": "Eletrodomésticos",
-    "title": "Air Fryer Britânia 5,5L Antiaderente Gold 1500W BFR51",
-    "price": 249.9,
-    "originalPrice": 409.67,
-    "discount": 39,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/sg-11134201-8259g-mudi911kdath07",
-    "url": "https://s.shopee.com.br/5LDwvBWSRY",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": false,
-    "vendas": 1387,
-    "publishedAt": "2026-11-30T19:35:16.983Z",
-    "checkedAt": "2026-12-04T01:35:18.973Z"
   },
   {
     "id": "SP1415627705-45568000882",
@@ -7749,7 +7773,7 @@
     "lowest30d": true,
     "vendas": 3644,
     "publishedAt": "2026-11-30T15:35:17.860Z",
-    "checkedAt": "2026-12-04T01:35:18.973Z"
+    "checkedAt": "2026-12-04T05:35:17.157Z"
   },
   {
     "id": "SP1321488407-23593551607",
@@ -7774,30 +7798,6 @@
     "vendas": 3465,
     "publishedAt": "2026-11-25T02:05:18.079Z",
     "checkedAt": "2026-12-04T04:05:18.923Z"
-  },
-  {
-    "id": "SP1295467768-52311303643",
-    "productId": "SP1295467768-52311303643",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:perfume",
-    "categoria": "Beleza",
-    "title": "BODY SPLASH MASCULINO VIBRATION 200ML - PRIMACIAL PERFUME CÍTRICO",
-    "price": 45.16,
-    "originalPrice": 69.48,
-    "discount": 35,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820ld-mukmdt0ea1hec7",
-    "url": "https://s.shopee.com.br/3LSsXWZ7yh",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": false,
-    "vendas": 4542,
-    "publishedAt": "2026-11-12T06:35:12.669Z",
-    "checkedAt": "2026-12-04T01:35:18.973Z"
   },
   {
     "id": "SP1106058316-19699210101",
@@ -7989,7 +7989,7 @@
     "lowest30d": false,
     "vendas": 627,
     "publishedAt": "2026-11-30T19:35:16.983Z",
-    "checkedAt": "2026-12-04T01:35:18.973Z"
+    "checkedAt": "2026-12-04T05:35:17.157Z"
   },
   {
     "id": "SP1208992205-58201553789",
@@ -8685,7 +8685,7 @@
     "lowest30d": false,
     "vendas": 228,
     "publishedAt": "2026-10-30T14:05:12.702Z",
-    "checkedAt": "2026-12-04T01:35:18.973Z"
+    "checkedAt": "2026-12-04T05:35:17.157Z"
   },
   {
     "id": "SP1654822470-22799185652",
@@ -8709,7 +8709,7 @@
     "lowest30d": false,
     "vendas": 193,
     "publishedAt": "2026-10-30T14:05:12.702Z",
-    "checkedAt": "2026-12-04T01:35:18.973Z"
+    "checkedAt": "2026-12-04T05:35:17.157Z"
   },
   {
     "id": "SP1833219313-22095210353",
@@ -8733,7 +8733,7 @@
     "lowest30d": true,
     "vendas": 281,
     "publishedAt": "2026-10-30T14:05:12.702Z",
-    "checkedAt": "2026-12-04T01:35:18.973Z"
+    "checkedAt": "2026-12-04T05:35:17.157Z"
   },
   {
     "id": "SP1557539807-58204570395",
@@ -9046,6 +9046,30 @@
     "vendas": 1306,
     "publishedAt": "2026-10-25T00:18:59.810Z",
     "checkedAt": "2026-12-04T04:05:18.923Z"
+  },
+  {
+    "id": "SP1136572611-53716575946",
+    "productId": "SP1136572611-53716575946",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:brinquedo",
+    "categoria": "Brinquedos",
+    "title": "BRASTOY Conjunto Brinquedos Máquinas Construção Escavadeira Carregadeira Trator Caminhão Basculante",
+    "price": 143.07,
+    "originalPrice": 447.09,
+    "discount": 68,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820l5-ms9h4rvxau4n6b",
+    "url": "https://s.shopee.com.br/1LhoMNIueT",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": false,
+    "vendas": 486,
+    "publishedAt": "2026-10-05T06:59:31.081Z",
+    "checkedAt": "2026-12-04T05:35:17.157Z"
   },
   {
     "id": "SP1325610951-58219140416",
@@ -9528,30 +9552,6 @@
     "checkedAt": "2026-12-04T04:35:14.747Z"
   },
   {
-    "id": "SP1136572611-53716575946",
-    "productId": "SP1136572611-53716575946",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:brinquedo",
-    "categoria": "Brinquedos",
-    "title": "BRASTOY Conjunto Brinquedos Máquinas Construção Escavadeira Carregadeira Trator Caminhão Basculante",
-    "price": 143.07,
-    "originalPrice": 420.79,
-    "discount": 66,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820l5-ms9h4rvxau4n6b",
-    "url": "https://s.shopee.com.br/1LhoMNIueT",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": false,
-    "vendas": 486,
-    "publishedAt": "2026-10-05T06:59:31.081Z",
-    "checkedAt": "2026-12-04T01:35:18.973Z"
-  },
-  {
     "id": "SP1468415010-58201942490",
     "productId": "SP1468415010-58201942490",
     "marketplace": "shopee",
@@ -9573,7 +9573,7 @@
     "lowest30d": false,
     "vendas": 622,
     "publishedAt": "2026-09-24T10:05:16.579Z",
-    "checkedAt": "2026-12-04T01:35:18.973Z"
+    "checkedAt": "2026-12-04T05:35:17.157Z"
   },
   {
     "id": "SP629805123-22396710686",
@@ -9933,7 +9933,7 @@
     "lowest30d": false,
     "vendas": 389,
     "publishedAt": "2026-10-29T00:24:09.917Z",
-    "checkedAt": "2026-12-04T01:35:18.973Z"
+    "checkedAt": "2026-12-04T05:35:17.157Z"
   },
   {
     "id": "SP1136572611-50362394762",
@@ -10221,7 +10221,7 @@
     "lowest30d": false,
     "vendas": 653,
     "publishedAt": "2026-10-19T17:28:35.453Z",
-    "checkedAt": "2026-12-04T01:35:18.973Z"
+    "checkedAt": "2026-12-04T05:35:17.157Z"
   },
   {
     "id": "SP1585429562-58201056244",
@@ -10365,7 +10365,7 @@
     "lowest30d": false,
     "vendas": 785,
     "publishedAt": "2026-10-29T23:16:03.870Z",
-    "checkedAt": "2026-12-04T01:35:18.973Z"
+    "checkedAt": "2026-12-04T05:35:17.157Z"
   },
   {
     "id": "SP1459307687-40624794433",
@@ -10509,7 +10509,7 @@
     "lowest30d": true,
     "vendas": 322,
     "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-12-04T01:35:18.973Z"
+    "checkedAt": "2026-12-04T05:35:17.157Z"
   },
   {
     "id": "SP441005685-54401956392",
@@ -10662,8 +10662,8 @@
     "fonte": "shopee:q:carregador",
     "categoria": "Celulares",
     "title": "Carregador de Carregamento Turbo 30w Fonte 3A Torre Carregar Celular Tipo-C com Cabo Lightning(ios)",
-    "price": 24.99,
-    "originalPrice": 69.42,
+    "price": 24.98,
+    "originalPrice": 69.39,
     "discount": 64,
     "base": "vendedor",
     "averagePrice": null,
@@ -10677,7 +10677,7 @@
     "lowest30d": false,
     "vendas": 4601,
     "publishedAt": "2026-11-04T01:05:12.618Z",
-    "checkedAt": "2026-12-04T01:35:18.973Z"
+    "checkedAt": "2026-12-04T05:35:17.157Z"
   },
   {
     "id": "SP377194001-22521617642",
@@ -10701,7 +10701,7 @@
     "lowest30d": true,
     "vendas": 1503,
     "publishedAt": "2026-11-01T23:05:15.005Z",
-    "checkedAt": "2026-12-04T01:35:18.973Z"
+    "checkedAt": "2026-12-04T05:35:17.157Z"
   },
   {
     "id": "SP407952755-58202184309",
@@ -11181,7 +11181,7 @@
     "lowest30d": false,
     "vendas": 505,
     "publishedAt": "2026-09-28T02:35:16.754Z",
-    "checkedAt": "2026-12-04T01:35:18.973Z"
+    "checkedAt": "2026-12-04T05:35:17.157Z"
   },
   {
     "id": "SP1735687593-58257435049",
@@ -11253,7 +11253,7 @@
     "lowest30d": false,
     "vendas": 1536,
     "publishedAt": "2026-11-10T16:35:27.121Z",
-    "checkedAt": "2026-12-04T01:35:18.973Z"
+    "checkedAt": "2026-12-04T05:35:17.157Z"
   },
   {
     "id": "SP1710931672-58208790766",
@@ -11901,7 +11901,7 @@
     "lowest30d": false,
     "vendas": 286,
     "publishedAt": "2026-10-29T00:24:09.917Z",
-    "checkedAt": "2026-12-04T01:35:18.973Z"
+    "checkedAt": "2026-12-04T05:35:17.157Z"
   },
   {
     "id": "SP1339065761-58256853481",
