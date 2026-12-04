@@ -2,6 +2,20 @@
   {
     "loja": "ml",
     "codigos": [
+      "VFMELI"
+    ],
+    "desconto": "20% OFF",
+    "limite": "R$ 50",
+    "minimo": "R$ 129",
+    "escopo": "Lojas Oficiais",
+    "origem": "avidaefeitadedesconto/18228",
+    "quando": "2026-12-04T15:11:01+00:00",
+    "id": "ml:VFMELI",
+    "link": "https://www.mercadolivre.com.br/cupons?matt_word=promoninja&matt_tool=19839069"
+  },
+  {
+    "loja": "ml",
+    "codigos": [
       "MELIQJ"
     ],
     "desconto": "R$ 100 OFF",
@@ -123,20 +137,6 @@
     "origem": "avidaefeitadedesconto/18218",
     "quando": "2026-12-03T16:41:00+00:00",
     "id": "ml:TVMELI",
-    "link": "https://www.mercadolivre.com.br/cupons?matt_word=promoninja&matt_tool=19839069"
-  },
-  {
-    "loja": "ml",
-    "codigos": [
-      "EEMELI"
-    ],
-    "desconto": "15% OFF",
-    "limite": null,
-    "minimo": "R$ 200",
-    "escopo": "Moda e Beleza",
-    "origem": "avidaefeitadedesconto/18216",
-    "quando": "2026-12-03T15:07:55+00:00",
-    "id": "ml:EEMELI",
     "link": "https://www.mercadolivre.com.br/cupons?matt_word=promoninja&matt_tool=19839069"
   }
 ]
