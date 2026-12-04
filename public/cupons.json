@@ -2,6 +2,20 @@
   {
     "loja": "ml",
     "codigos": [
+      "SUPER15NATAL"
+    ],
+    "desconto": "15% OFF",
+    "limite": "R$ 40",
+    "minimo": null,
+    "escopo": "Supermercado",
+    "origem": "avidaefeitadedesconto/18232",
+    "quando": "2026-12-04T17:05:01+00:00",
+    "id": "ml:SUPER15NATAL",
+    "link": "https://www.mercadolivre.com.br/cupons?matt_word=promoninja&matt_tool=19839069"
+  },
+  {
+    "loja": "ml",
+    "codigos": [
       "MELIK3"
     ],
     "desconto": "15% OFF",
@@ -137,20 +151,6 @@
     "origem": "avidaefeitadedesconto/18219",
     "quando": "2026-12-03T21:11:40+00:00",
     "id": "ml:MELIMAYBELLINE",
-    "link": "https://www.mercadolivre.com.br/cupons?matt_word=promoninja&matt_tool=19839069"
-  },
-  {
-    "loja": "ml",
-    "codigos": [
-      "TVMELI"
-    ],
-    "desconto": "R$ 200 OFF",
-    "limite": null,
-    "minimo": null,
-    "escopo": null,
-    "origem": "avidaefeitadedesconto/18218",
-    "quando": "2026-12-03T16:41:00+00:00",
-    "id": "ml:TVMELI",
     "link": "https://www.mercadolivre.com.br/cupons?matt_word=promoninja&matt_tool=19839069"
   }
 ]
