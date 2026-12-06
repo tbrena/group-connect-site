@@ -2,6 +2,34 @@
   {
     "loja": "ml",
     "codigos": [
+      "OFFSEMPREML"
+    ],
+    "desconto": "8% OFF",
+    "limite": null,
+    "minimo": "R$ 199",
+    "escopo": "Tecnologia e Eletrodomésticos",
+    "origem": "avidaefeitadedesconto/18255",
+    "quando": "2026-12-06T12:11:25+00:00",
+    "id": "ml:OFFSEMPREML",
+    "link": "https://www.mercadolivre.com.br/cupons?matt_word=promoninja&matt_tool=19839069"
+  },
+  {
+    "loja": "ml",
+    "codigos": [
+      "PROMOTECH"
+    ],
+    "desconto": "8% OFF",
+    "limite": "R$ 100",
+    "minimo": "R$ 199",
+    "escopo": "Eletrodomésticos",
+    "origem": "avidaefeitadedesconto/18254",
+    "quando": "2026-12-06T12:10:50+00:00",
+    "id": "ml:PROMOTECH",
+    "link": "https://www.mercadolivre.com.br/cupons?matt_word=promoninja&matt_tool=19839069"
+  },
+  {
+    "loja": "ml",
+    "codigos": [
       "9EMELI"
     ],
     "desconto": "R$ 150 OFF",
@@ -53,48 +81,6 @@
     "origem": "avidaefeitadedesconto/18248",
     "quando": "2026-12-05T15:04:54+00:00",
     "id": "ml:MELIH3",
-    "link": "https://www.mercadolivre.com.br/cupons?matt_word=promoninja&matt_tool=19839069"
-  },
-  {
-    "loja": "ml",
-    "codigos": [
-      "MELIXV"
-    ],
-    "desconto": "10% OFF",
-    "limite": "R$ 40",
-    "minimo": "R$ 119",
-    "escopo": "Lojas Oficiais",
-    "origem": "avidaefeitadedesconto/18242",
-    "quando": "2026-12-05T12:13:19+00:00",
-    "id": "ml:MELIXV",
-    "link": "https://www.mercadolivre.com.br/cupons?matt_word=promoninja&matt_tool=19839069"
-  },
-  {
-    "loja": "ml",
-    "codigos": [
-      "MELIAP"
-    ],
-    "desconto": "15% OFF",
-    "limite": null,
-    "minimo": null,
-    "escopo": "Som, Vídeo e Eletro só",
-    "origem": "avidaefeitadedesconto/18241",
-    "quando": "2026-12-05T12:13:14+00:00",
-    "id": "ml:MELIAP",
-    "link": "https://www.mercadolivre.com.br/cupons?matt_word=promoninja&matt_tool=19839069"
-  },
-  {
-    "loja": "ml",
-    "codigos": [
-      "LARCONECTADO"
-    ],
-    "desconto": "8% OFF",
-    "limite": "R$ 100",
-    "minimo": "R$ 199",
-    "escopo": "Casa Inteligente",
-    "origem": "avidaefeitadedesconto/18240",
-    "quando": "2026-12-05T12:13:08+00:00",
-    "id": "ml:LARCONECTADO",
     "link": "https://www.mercadolivre.com.br/cupons?matt_word=promoninja&matt_tool=19839069"
   }
 ]
