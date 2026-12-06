@@ -2,6 +2,34 @@
   {
     "loja": "ml",
     "codigos": [
+      "9EMELI"
+    ],
+    "desconto": "R$ 150 OFF",
+    "limite": null,
+    "minimo": null,
+    "escopo": null,
+    "origem": "avidaefeitadedesconto/18253",
+    "quando": "2026-12-06T12:03:04+00:00",
+    "id": "ml:9EMELI",
+    "link": "https://www.mercadolivre.com.br/cupons?matt_word=promoninja&matt_tool=19839069"
+  },
+  {
+    "loja": "ml",
+    "codigos": [
+      "9LMELI"
+    ],
+    "desconto": "10% OFF",
+    "limite": "R$ 40",
+    "minimo": null,
+    "escopo": "Moda e Bem-Estar",
+    "origem": "avidaefeitadedesconto/18252",
+    "quando": "2026-12-06T12:02:02+00:00",
+    "id": "ml:9LMELI",
+    "link": "https://www.mercadolivre.com.br/cupons?matt_word=promoninja&matt_tool=19839069"
+  },
+  {
+    "loja": "ml",
+    "codigos": [
       "CBMELI"
     ],
     "desconto": null,
@@ -67,20 +95,6 @@
     "origem": "avidaefeitadedesconto/18240",
     "quando": "2026-12-05T12:13:08+00:00",
     "id": "ml:LARCONECTADO",
-    "link": "https://www.mercadolivre.com.br/cupons?matt_word=promoninja&matt_tool=19839069"
-  },
-  {
-    "loja": "ml",
-    "codigos": [
-      "MELI2E"
-    ],
-    "desconto": "R$ 40 OFF",
-    "limite": null,
-    "minimo": "R$ 399",
-    "escopo": null,
-    "origem": "avidaefeitadedesconto/18239",
-    "quando": "2026-12-05T12:06:42+00:00",
-    "id": "ml:MELI2E",
     "link": "https://www.mercadolivre.com.br/cupons?matt_word=promoninja&matt_tool=19839069"
   }
 ]
