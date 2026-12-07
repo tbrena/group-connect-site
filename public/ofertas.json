@@ -141,7 +141,7 @@
     "lowest30d": true,
     "vendas": 2596,
     "publishedAt": "2026-09-26T20:35:13.422Z",
-    "checkedAt": "2026-12-07T14:35:15.828Z"
+    "checkedAt": "2026-12-07T18:05:16.698Z"
   },
   {
     "id": "SP1451743836-22098374055",
@@ -165,7 +165,7 @@
     "lowest30d": true,
     "vendas": 1092,
     "publishedAt": "2026-11-23T21:35:14.553Z",
-    "checkedAt": "2026-12-07T14:35:15.828Z"
+    "checkedAt": "2026-12-07T18:05:16.698Z"
   },
   {
     "id": "SP1735575008-58255873721",
@@ -789,7 +789,7 @@
     "lowest30d": false,
     "vendas": 8957,
     "publishedAt": "2026-12-03T03:35:20.816Z",
-    "checkedAt": "2026-12-07T14:35:15.828Z"
+    "checkedAt": "2026-12-07T18:05:16.698Z"
   },
   {
     "id": "SP1902202933-58220416461",
@@ -861,7 +861,7 @@
     "lowest30d": false,
     "vendas": 18850,
     "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-12-07T14:35:15.828Z"
+    "checkedAt": "2026-12-07T18:05:16.698Z"
   },
   {
     "id": "SP1662989296-58200253216",
@@ -981,7 +981,7 @@
     "lowest30d": false,
     "vendas": 1384,
     "publishedAt": "2026-10-22T11:45:05.435Z",
-    "checkedAt": "2026-12-07T14:35:15.828Z"
+    "checkedAt": "2026-12-07T18:05:16.698Z"
   },
   {
     "id": "SP499950777-23292945743",
@@ -1485,7 +1485,7 @@
     "lowest30d": false,
     "vendas": 1067,
     "publishedAt": "2026-12-02T03:35:16.400Z",
-    "checkedAt": "2026-12-07T14:35:15.828Z"
+    "checkedAt": "2026-12-07T18:05:16.698Z"
   },
   {
     "id": "SP1103946075-58202615709",
@@ -1821,7 +1821,7 @@
     "lowest30d": false,
     "vendas": 2274,
     "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-12-07T14:35:15.828Z"
+    "checkedAt": "2026-12-07T18:05:16.698Z"
   },
   {
     "id": "SP1017646777-22898838787",
@@ -2109,7 +2109,7 @@
     "lowest30d": false,
     "vendas": 2913,
     "publishedAt": "2026-11-18T17:05:20.281Z",
-    "checkedAt": "2026-12-07T14:35:15.828Z"
+    "checkedAt": "2026-12-07T18:05:16.698Z"
   },
   {
     "id": "SP1794533612-58216648204",
@@ -2229,7 +2229,7 @@
     "lowest30d": false,
     "vendas": 2169,
     "publishedAt": "2026-11-12T04:35:13.128Z",
-    "checkedAt": "2026-12-07T14:35:15.828Z"
+    "checkedAt": "2026-12-07T18:05:16.698Z"
   },
   {
     "id": "SP1345043704-22497773735",
@@ -2253,7 +2253,7 @@
     "lowest30d": false,
     "vendas": 5590,
     "publishedAt": "2026-10-29T03:35:12.623Z",
-    "checkedAt": "2026-12-07T14:35:15.828Z"
+    "checkedAt": "2026-12-07T18:05:16.698Z"
   },
   {
     "id": "SP1896459373-58214853983",
@@ -2325,7 +2325,7 @@
     "lowest30d": true,
     "vendas": 2051,
     "publishedAt": "2026-11-24T21:35:18.782Z",
-    "checkedAt": "2026-12-07T14:35:15.828Z"
+    "checkedAt": "2026-12-07T18:05:16.698Z"
   },
   {
     "id": "SP1397772996-58200979776",
@@ -2373,7 +2373,7 @@
     "lowest30d": false,
     "vendas": 1290,
     "publishedAt": "2026-11-01T22:05:18.952Z",
-    "checkedAt": "2026-12-07T14:35:15.828Z"
+    "checkedAt": "2026-12-07T18:05:16.698Z"
   },
   {
     "id": "SP391739739-18397808004",
@@ -2397,7 +2397,7 @@
     "lowest30d": false,
     "vendas": 1814,
     "publishedAt": "2026-11-29T20:05:27.911Z",
-    "checkedAt": "2026-12-07T14:35:15.828Z"
+    "checkedAt": "2026-12-07T18:05:16.698Z"
   },
   {
     "id": "SP1562642590-23899298854",
@@ -2565,7 +2565,7 @@
     "lowest30d": true,
     "vendas": 3083,
     "publishedAt": "2026-10-23T20:35:13.151Z",
-    "checkedAt": "2026-12-07T14:35:15.828Z"
+    "checkedAt": "2026-12-07T18:05:16.698Z"
   },
   {
     "id": "SP1132754268-23195153059",
@@ -2638,6 +2638,30 @@
     "vendas": 1280,
     "publishedAt": "2026-11-17T15:05:13.842Z",
     "checkedAt": "2026-12-07T15:35:14.609Z"
+  },
+  {
+    "id": "SP1080919365-27095692379",
+    "productId": "SP1080919365-27095692379",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:garrafa termica",
+    "categoria": "Casa e Decoração",
+    "title": "Garrafa Térmica Inox 1,9L Apertar Pressão Bebidas Café Quente Água Pump Butter Cream",
+    "price": 62.98,
+    "originalPrice": 161.49,
+    "discount": 61,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820mg-mshgc45n9y4l51",
+    "url": "https://s.shopee.com.br/4fyKwvvGCf",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": false,
+    "vendas": 1177,
+    "publishedAt": "2026-11-07T15:35:13.012Z",
+    "checkedAt": "2026-12-07T18:05:16.698Z"
   },
   {
     "id": "SP1553811678-20799892548",
@@ -2805,7 +2829,7 @@
     "lowest30d": false,
     "vendas": 806,
     "publishedAt": "2026-11-09T04:05:14.475Z",
-    "checkedAt": "2026-12-07T14:35:15.828Z"
+    "checkedAt": "2026-12-07T18:05:16.698Z"
   },
   {
     "id": "SP872424585-22491618254",
@@ -3309,7 +3333,7 @@
     "lowest30d": true,
     "vendas": 1125,
     "publishedAt": "2026-11-24T04:05:29.022Z",
-    "checkedAt": "2026-12-07T14:35:15.828Z"
+    "checkedAt": "2026-12-07T18:05:16.698Z"
   },
   {
     "id": "SP1791620681-58261016170",
@@ -3453,7 +3477,7 @@
     "lowest30d": false,
     "vendas": 454,
     "publishedAt": "2026-10-12T04:05:18.200Z",
-    "checkedAt": "2026-12-07T14:35:15.828Z"
+    "checkedAt": "2026-12-07T18:05:16.698Z"
   },
   {
     "id": "SP397374716-22697307193",
@@ -3477,7 +3501,7 @@
     "lowest30d": false,
     "vendas": 1258,
     "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-12-07T14:35:15.828Z"
+    "checkedAt": "2026-12-07T18:05:16.698Z"
   },
   {
     "id": "SP717396632-20997608223",
@@ -3501,31 +3525,7 @@
     "lowest30d": false,
     "vendas": 4002,
     "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-12-07T14:35:15.828Z"
-  },
-  {
-    "id": "SP1350045638-52658057285",
-    "productId": "SP1350045638-52658057285",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:garrafa termica",
-    "categoria": "Casa e Decoração",
-    "title": "ROMANTIC CROWN Kit 2 Copo Térmico Inox Portátil 1200ml/600ml Garrafa Térmica Inoxidável com Tampa e Canudo",
-    "price": 79.99,
-    "originalPrice": 199.97,
-    "discount": 60,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820ln-ms9nflkeskck4f",
-    "url": "https://s.shopee.com.br/3B9XILYV7L",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": false,
-    "vendas": 1868,
-    "publishedAt": "2026-10-23T20:05:26.284Z",
-    "checkedAt": "2026-12-07T15:05:19.710Z"
+    "checkedAt": "2026-12-07T18:05:16.698Z"
   },
   {
     "id": "SP1509845472-43029805037",
@@ -3741,7 +3741,7 @@
     "lowest30d": false,
     "vendas": 577,
     "publishedAt": "2026-12-07T14:35:15.828Z",
-    "checkedAt": "2026-12-07T14:35:15.828Z"
+    "checkedAt": "2026-12-07T18:05:16.698Z"
   },
   {
     "id": "SP1060793149-21999248147",
@@ -3765,7 +3765,7 @@
     "lowest30d": false,
     "vendas": 1328,
     "publishedAt": "2026-12-06T02:35:14.856Z",
-    "checkedAt": "2026-12-07T14:05:16.599Z"
+    "checkedAt": "2026-12-07T18:05:16.698Z"
   },
   {
     "id": "SP432069203-58206129432",
@@ -3789,7 +3789,7 @@
     "lowest30d": true,
     "vendas": 5235,
     "publishedAt": "2026-12-01T13:35:16.174Z",
-    "checkedAt": "2026-12-07T14:05:16.599Z"
+    "checkedAt": "2026-12-07T18:05:16.698Z"
   },
   {
     "id": "SP1229262903-22094514639",
@@ -3813,7 +3813,7 @@
     "lowest30d": true,
     "vendas": 1080,
     "publishedAt": "2026-11-28T20:35:21.799Z",
-    "checkedAt": "2026-12-07T14:05:16.599Z"
+    "checkedAt": "2026-12-07T18:05:16.698Z"
   },
   {
     "id": "SP1863032510-58218259415",
@@ -3837,7 +3837,7 @@
     "lowest30d": false,
     "vendas": 1731,
     "publishedAt": "2026-11-28T03:35:15.579Z",
-    "checkedAt": "2026-12-07T14:35:15.828Z"
+    "checkedAt": "2026-12-07T18:05:16.698Z"
   },
   {
     "id": "SP1707934142-58222440201",
@@ -4176,30 +4176,6 @@
     "checkedAt": "2026-12-07T16:05:34.229Z"
   },
   {
-    "id": "SP1630928956-18598350302",
-    "productId": "SP1630928956-18598350302",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:caixa de som",
-    "categoria": "Eletrônicos",
-    "title": "Alaxe5 Generation Original Speaker Immediate Shipping Best Price",
-    "price": 46.99,
-    "originalPrice": 109.28,
-    "discount": 57,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mh4dohuahhc099",
-    "url": "https://s.shopee.com.br/7fbwWPKf3H",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": false,
-    "vendas": 7073,
-    "publishedAt": "2026-10-31T03:05:14.066Z",
-    "checkedAt": "2026-12-07T17:35:17.279Z"
-  },
-  {
     "id": "SP427457955-55359781665",
     "productId": "SP427457955-55359781665",
     "marketplace": "shopee",
@@ -4365,7 +4341,7 @@
     "lowest30d": false,
     "vendas": 675,
     "publishedAt": "2026-11-22T05:05:17.853Z",
-    "checkedAt": "2026-12-07T14:05:16.599Z"
+    "checkedAt": "2026-12-07T18:05:16.698Z"
   },
   {
     "id": "SP450664666-20497747354",
@@ -4485,7 +4461,7 @@
     "lowest30d": false,
     "vendas": 10541,
     "publishedAt": "2026-11-26T23:05:14.086Z",
-    "checkedAt": "2026-12-07T14:05:16.599Z"
+    "checkedAt": "2026-12-07T18:05:16.698Z"
   },
   {
     "id": "SP454997427-22999554154",
@@ -4509,7 +4485,7 @@
     "lowest30d": true,
     "vendas": 2582,
     "publishedAt": "2026-11-26T15:35:19.150Z",
-    "checkedAt": "2026-12-07T14:05:16.599Z"
+    "checkedAt": "2026-12-07T18:05:16.698Z"
   },
   {
     "id": "SP627750190-58200362396",
@@ -4725,7 +4701,7 @@
     "lowest30d": false,
     "vendas": 518,
     "publishedAt": "2026-12-02T12:35:29.607Z",
-    "checkedAt": "2026-12-07T14:05:16.599Z"
+    "checkedAt": "2026-12-07T18:05:16.698Z"
   },
   {
     "id": "SP1431327147-18299659089",
@@ -4773,7 +4749,7 @@
     "lowest30d": false,
     "vendas": 1766,
     "publishedAt": "2026-11-25T09:35:15.295Z",
-    "checkedAt": "2026-12-07T14:05:16.599Z"
+    "checkedAt": "2026-12-07T18:05:16.698Z"
   },
   {
     "id": "MLB4006196241",
@@ -4965,7 +4941,7 @@
     "lowest30d": false,
     "vendas": 297,
     "publishedAt": "2026-11-27T02:05:16.192Z",
-    "checkedAt": "2026-12-07T14:05:16.599Z"
+    "checkedAt": "2026-12-07T18:05:16.698Z"
   },
   {
     "id": "SP384005598-58208973330",
@@ -5109,7 +5085,7 @@
     "lowest30d": false,
     "vendas": 2558,
     "publishedAt": "2026-11-30T17:35:16.066Z",
-    "checkedAt": "2026-12-07T14:05:16.599Z"
+    "checkedAt": "2026-12-07T18:05:16.698Z"
   },
   {
     "id": "SP296363855-22197373105",
@@ -5133,7 +5109,7 @@
     "lowest30d": false,
     "vendas": 4194,
     "publishedAt": "2026-11-30T04:11:09.022Z",
-    "checkedAt": "2026-12-07T14:05:16.599Z"
+    "checkedAt": "2026-12-07T18:05:16.698Z"
   },
   {
     "id": "SP1064041485-22599875859",
@@ -5277,7 +5253,7 @@
     "lowest30d": true,
     "vendas": 1407,
     "publishedAt": "2026-11-21T11:35:16.881Z",
-    "checkedAt": "2026-12-07T14:05:16.599Z"
+    "checkedAt": "2026-12-07T18:05:16.698Z"
   },
   {
     "id": "SP1718373647-58221098438",
@@ -5325,7 +5301,7 @@
     "lowest30d": false,
     "vendas": 2647,
     "publishedAt": "2026-11-24T22:05:16.650Z",
-    "checkedAt": "2026-12-07T14:05:16.599Z"
+    "checkedAt": "2026-12-07T18:05:16.698Z"
   },
   {
     "id": "SP1823236335-23199664952",
@@ -5517,7 +5493,7 @@
     "lowest30d": false,
     "vendas": 2223,
     "publishedAt": "2026-11-01T04:35:13.337Z",
-    "checkedAt": "2026-12-07T14:05:16.599Z"
+    "checkedAt": "2026-12-07T18:05:16.698Z"
   },
   {
     "id": "SP1784744417-58211840201",
@@ -5541,7 +5517,7 @@
     "lowest30d": true,
     "vendas": 1224,
     "publishedAt": "2026-11-16T21:05:34.606Z",
-    "checkedAt": "2026-12-07T14:05:16.599Z"
+    "checkedAt": "2026-12-07T18:05:16.698Z"
   },
   {
     "id": "SP525497420-58207336152",
@@ -5565,7 +5541,7 @@
     "lowest30d": true,
     "vendas": 4040,
     "publishedAt": "2026-11-16T13:05:13.656Z",
-    "checkedAt": "2026-12-07T14:05:16.599Z"
+    "checkedAt": "2026-12-07T18:05:16.698Z"
   },
   {
     "id": "SP766187556-23899779442",
@@ -5686,6 +5662,30 @@
     "vendas": 614,
     "publishedAt": "2026-11-11T15:05:17.179Z",
     "checkedAt": "2026-12-07T14:35:15.828Z"
+  },
+  {
+    "id": "SP1719094091-58203878080",
+    "productId": "SP1719094091-58203878080",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:tenis",
+    "categoria": "Moda e Calçados",
+    "title": "tenis masculino esportivo para corrida treinos dia a dia",
+    "price": 30.55,
+    "originalPrice": 59.9,
+    "discount": 49,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjsvqgij01s677",
+    "url": "https://s.shopee.com.br/3g5nku8esc",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": false,
+    "vendas": 1388,
+    "publishedAt": "2026-12-07T14:05:16.599Z",
+    "checkedAt": "2026-12-07T18:05:16.698Z"
   },
   {
     "id": "SP1542924779-19099837636",
@@ -5853,7 +5853,7 @@
     "lowest30d": true,
     "vendas": 2912,
     "publishedAt": "2026-11-12T20:35:16.025Z",
-    "checkedAt": "2026-12-07T14:05:16.599Z"
+    "checkedAt": "2026-12-07T18:05:16.698Z"
   },
   {
     "id": "SP296363855-11249524489",
@@ -5877,31 +5877,7 @@
     "lowest30d": false,
     "vendas": 6855,
     "publishedAt": "2026-11-12T03:35:22.093Z",
-    "checkedAt": "2026-12-07T14:05:16.599Z"
-  },
-  {
-    "id": "SP1719094091-58203878080",
-    "productId": "SP1719094091-58203878080",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:tenis",
-    "categoria": "Moda e Calçados",
-    "title": "tenis masculino esportivo para corrida treinos dia a dia",
-    "price": 31.15,
-    "originalPrice": 59.9,
-    "discount": 48,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjsvqgij01s677",
-    "url": "https://s.shopee.com.br/3g5nku8esc",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": false,
-    "vendas": 1388,
-    "publishedAt": "2026-12-07T14:05:16.599Z",
-    "checkedAt": "2026-12-07T14:05:16.599Z"
+    "checkedAt": "2026-12-07T18:05:16.698Z"
   },
   {
     "id": "SP397374716-20597474892",
@@ -6021,7 +5997,7 @@
     "lowest30d": false,
     "vendas": 1774,
     "publishedAt": "2026-11-27T04:05:17.697Z",
-    "checkedAt": "2026-12-07T14:05:16.599Z"
+    "checkedAt": "2026-12-07T18:05:16.698Z"
   },
   {
     "id": "SP1719299238-58220655673",
@@ -6141,7 +6117,7 @@
     "lowest30d": false,
     "vendas": 1910,
     "publishedAt": "2026-11-01T23:35:16.616Z",
-    "checkedAt": "2026-12-07T14:05:16.599Z"
+    "checkedAt": "2026-12-07T18:05:16.698Z"
   },
   {
     "id": "SP457864097-8083342653",
@@ -6309,7 +6285,7 @@
     "lowest30d": true,
     "vendas": 2644,
     "publishedAt": "2026-11-22T16:05:20.924Z",
-    "checkedAt": "2026-12-07T14:05:16.599Z"
+    "checkedAt": "2026-12-07T18:05:16.698Z"
   },
   {
     "id": "SP1495607553-58253626879",
@@ -6333,7 +6309,7 @@
     "lowest30d": true,
     "vendas": 1478,
     "publishedAt": "2026-11-16T21:05:34.606Z",
-    "checkedAt": "2026-12-07T14:05:16.599Z"
+    "checkedAt": "2026-12-07T18:05:16.698Z"
   },
   {
     "id": "SP1462595809-23793879757",
@@ -6381,7 +6357,7 @@
     "lowest30d": false,
     "vendas": 2208,
     "publishedAt": "2026-12-05T01:35:16.496Z",
-    "checkedAt": "2026-12-07T14:05:16.599Z"
+    "checkedAt": "2026-12-07T18:05:16.698Z"
   },
   {
     "id": "SP1338454963-20899761631",
@@ -6429,7 +6405,7 @@
     "lowest30d": false,
     "vendas": 584,
     "publishedAt": "2026-11-14T01:35:27.341Z",
-    "checkedAt": "2026-12-07T14:05:16.599Z"
+    "checkedAt": "2026-12-07T18:05:16.698Z"
   },
   {
     "id": "SP1263132944-23393678294",
@@ -6885,7 +6861,7 @@
     "lowest30d": false,
     "vendas": 306,
     "publishedAt": "2026-11-30T20:35:15.405Z",
-    "checkedAt": "2026-12-07T14:05:16.599Z"
+    "checkedAt": "2026-12-07T18:05:16.698Z"
   },
   {
     "id": "SP465639879-22597426395",
@@ -6981,7 +6957,7 @@
     "lowest30d": false,
     "vendas": 147,
     "publishedAt": "2026-11-26T05:35:14.610Z",
-    "checkedAt": "2026-12-07T14:05:16.599Z"
+    "checkedAt": "2026-12-07T18:05:16.698Z"
   },
   {
     "id": "MLB4702964270",
@@ -7173,7 +7149,7 @@
     "lowest30d": false,
     "vendas": 3241,
     "publishedAt": "2026-12-06T04:05:16.268Z",
-    "checkedAt": "2026-12-07T14:05:16.599Z"
+    "checkedAt": "2026-12-07T18:05:16.698Z"
   },
   {
     "id": "SP347988064-23697731904",
@@ -7221,7 +7197,7 @@
     "lowest30d": true,
     "vendas": 2459,
     "publishedAt": "2026-12-01T04:35:16.325Z",
-    "checkedAt": "2026-12-07T14:05:16.599Z"
+    "checkedAt": "2026-12-07T18:05:16.698Z"
   },
   {
     "id": "MLB4548295287",
@@ -7317,7 +7293,7 @@
     "lowest30d": true,
     "vendas": 1427,
     "publishedAt": "2026-12-04T02:35:15.823Z",
-    "checkedAt": "2026-12-07T14:05:16.599Z"
+    "checkedAt": "2026-12-07T18:05:16.698Z"
   },
   {
     "id": "SP496965331-21705688558",
@@ -7728,6 +7704,30 @@
     "checkedAt": "2026-12-07T17:35:17.279Z"
   },
   {
+    "id": "SP293152127-20030133399",
+    "productId": "SP293152127-20030133399",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:pet",
+    "categoria": "Pet",
+    "title": "Ração Golden para Gatos Castrados – Sabor Salmão – 10,1kg",
+    "price": 154.9,
+    "originalPrice": 238.31,
+    "discount": 35,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m1ybjv489gm76a",
+    "url": "https://s.shopee.com.br/8VB62cDguV",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": false,
+    "vendas": 2219,
+    "publishedAt": "2026-12-07T17:35:17.279Z",
+    "checkedAt": "2026-12-07T17:35:17.279Z"
+  },
+  {
     "id": "SP919254450-22598910625",
     "productId": "SP919254450-22598910625",
     "marketplace": "shopee",
@@ -8061,7 +8061,7 @@
     "lowest30d": false,
     "vendas": 3759,
     "publishedAt": "2026-12-01T20:05:16.111Z",
-    "checkedAt": "2026-12-07T14:05:16.599Z"
+    "checkedAt": "2026-12-07T18:05:16.698Z"
   },
   {
     "id": "SP1575539765-52411189975",
@@ -8077,7 +8077,7 @@
     "averagePrice": null,
     "sellers": 1,
     "image": "https://cf.shopee.com.br/file/br-11134207-820lx-mujafig6wgznd5",
-    "url": "https://s.shopee.com.br/2qWfhZnIMY",
+    "url": "https://s.shopee.com.br/gSEi8f419",
     "freeShipping": false,
     "oficial": false,
     "lojaOficial": false,
@@ -8085,7 +8085,7 @@
     "lowest30d": false,
     "vendas": 618,
     "publishedAt": "2026-11-19T23:05:22.247Z",
-    "checkedAt": "2026-12-07T14:05:16.599Z"
+    "checkedAt": "2026-12-07T18:05:16.698Z"
   },
   {
     "id": "SP395166866-54359629558",
@@ -9501,7 +9501,7 @@
     "lowest30d": false,
     "vendas": 3081,
     "publishedAt": "2026-09-23T03:30:08.026Z",
-    "checkedAt": "2026-12-07T14:05:16.599Z"
+    "checkedAt": "2026-12-07T18:05:16.698Z"
   },
   {
     "id": "SP1136572611-53716575946",
@@ -9573,7 +9573,7 @@
     "lowest30d": false,
     "vendas": 5039,
     "publishedAt": "2026-10-23T21:35:12.996Z",
-    "checkedAt": "2026-12-07T14:05:16.599Z"
+    "checkedAt": "2026-12-07T18:05:16.698Z"
   },
   {
     "id": "SP1738169938-46311869185",
@@ -9909,7 +9909,7 @@
     "lowest30d": true,
     "vendas": 1241,
     "publishedAt": "2026-10-15T18:35:13.645Z",
-    "checkedAt": "2026-12-07T14:05:16.599Z"
+    "checkedAt": "2026-12-07T18:05:16.698Z"
   },
   {
     "id": "SP1451743836-20998028416",
@@ -10293,7 +10293,7 @@
     "lowest30d": true,
     "vendas": 2199,
     "publishedAt": "2026-10-28T15:35:28.135Z",
-    "checkedAt": "2026-12-07T14:05:16.599Z"
+    "checkedAt": "2026-12-07T18:05:16.698Z"
   },
   {
     "id": "SP508140700-58254276340",
@@ -10365,7 +10365,7 @@
     "lowest30d": true,
     "vendas": 370,
     "publishedAt": "2026-10-24T13:05:16.509Z",
-    "checkedAt": "2026-12-07T14:05:16.599Z"
+    "checkedAt": "2026-12-07T18:05:16.698Z"
   },
   {
     "id": "SP1638793253-23299239521",
@@ -10797,7 +10797,7 @@
     "lowest30d": true,
     "vendas": 1306,
     "publishedAt": "2026-10-29T17:35:14.753Z",
-    "checkedAt": "2026-12-07T14:05:16.599Z"
+    "checkedAt": "2026-12-07T18:05:16.698Z"
   },
   {
     "id": "SP1209650911-58259484943",
@@ -11229,7 +11229,7 @@
     "lowest30d": false,
     "vendas": 2017,
     "publishedAt": "2026-11-06T14:35:14.401Z",
-    "checkedAt": "2026-12-07T14:05:16.599Z"
+    "checkedAt": "2026-12-07T18:05:16.698Z"
   },
   {
     "id": "SP404648195-23993570865",
@@ -11496,30 +11496,6 @@
     "checkedAt": "2026-12-07T16:35:18.674Z"
   },
   {
-    "id": "SP1080919365-27095692379",
-    "productId": "SP1080919365-27095692379",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:garrafa termica",
-    "categoria": "Casa e Decoração",
-    "title": "Garrafa Térmica Inox 1,9L Apertar Pressão Bebidas Café Quente Água Pump Butter Cream",
-    "price": 62.98,
-    "originalPrice": 161.49,
-    "discount": 61,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820mg-mshgc45n9y4l51",
-    "url": "https://s.shopee.com.br/4fyKwvvGCf",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": false,
-    "vendas": 1177,
-    "publishedAt": "2026-11-07T15:35:13.012Z",
-    "checkedAt": "2026-12-07T17:35:17.279Z"
-  },
-  {
     "id": "SP1209650911-22394645339",
     "productId": "SP1209650911-22394645339",
     "marketplace": "shopee",
@@ -11685,6 +11661,30 @@
     "lowest30d": false,
     "vendas": 215,
     "publishedAt": "2026-09-28T18:05:15.508Z",
+    "checkedAt": "2026-12-07T15:05:19.710Z"
+  },
+  {
+    "id": "SP1350045638-52658057285",
+    "productId": "SP1350045638-52658057285",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:garrafa termica",
+    "categoria": "Casa e Decoração",
+    "title": "ROMANTIC CROWN Kit 2 Copo Térmico Inox Portátil 1200ml/600ml Garrafa Térmica Inoxidável com Tampa e Canudo",
+    "price": 79.99,
+    "originalPrice": 199.97,
+    "discount": 60,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820ln-ms9nflkeskck4f",
+    "url": "https://s.shopee.com.br/3B9XILYV7L",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": false,
+    "vendas": 1868,
+    "publishedAt": "2026-10-23T20:05:26.284Z",
     "checkedAt": "2026-12-07T15:05:19.710Z"
   },
   {
@@ -11904,6 +11904,30 @@
     "checkedAt": "2026-12-07T15:35:14.609Z"
   },
   {
+    "id": "SP1630928956-18598350302",
+    "productId": "SP1630928956-18598350302",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:caixa de som",
+    "categoria": "Eletrônicos",
+    "title": "Alaxe5 Generation Original Speaker Immediate Shipping Best Price",
+    "price": 46.99,
+    "originalPrice": 109.28,
+    "discount": 57,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mh4dohuahhc099",
+    "url": "https://s.shopee.com.br/7fbwWPKf3H",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": false,
+    "vendas": 7073,
+    "publishedAt": "2026-10-31T03:05:14.066Z",
+    "checkedAt": "2026-12-07T17:35:17.279Z"
+  },
+  {
     "id": "SP1491999374-23594308846",
     "productId": "SP1491999374-23594308846",
     "marketplace": "shopee",
@@ -11974,29 +11998,5 @@
     "vendas": 3204,
     "publishedAt": "2026-11-11T04:35:12.631Z",
     "checkedAt": "2026-12-07T17:05:18.894Z"
-  },
-  {
-    "id": "SP293152127-20030133399",
-    "productId": "SP293152127-20030133399",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:pet",
-    "categoria": "Pet",
-    "title": "Ração Golden para Gatos Castrados – Sabor Salmão – 10,1kg",
-    "price": 154.9,
-    "originalPrice": 238.31,
-    "discount": 35,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m1ybjv489gm76a",
-    "url": "https://s.shopee.com.br/8VB62cDguV",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": false,
-    "vendas": 2219,
-    "publishedAt": "2026-12-07T17:35:17.279Z",
-    "checkedAt": "2026-12-07T17:35:17.279Z"
   }
 ]
