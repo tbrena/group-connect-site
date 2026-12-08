@@ -69,7 +69,7 @@
     "lowest30d": true,
     "vendas": 742,
     "publishedAt": "2026-11-23T14:35:16.113Z",
-    "checkedAt": "2026-12-08T14:35:18.283Z"
+    "checkedAt": "2026-12-08T18:05:15.931Z"
   },
   {
     "id": "SP461633669-23091834352",
@@ -189,7 +189,7 @@
     "lowest30d": true,
     "vendas": 573,
     "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-12-08T14:35:18.283Z"
+    "checkedAt": "2026-12-08T18:05:15.931Z"
   },
   {
     "id": "MLB5556167483",
@@ -357,7 +357,7 @@
     "lowest30d": false,
     "vendas": 1426,
     "publishedAt": "2026-10-01T13:05:18.343Z",
-    "checkedAt": "2026-12-08T14:35:18.283Z"
+    "checkedAt": "2026-12-08T18:05:15.931Z"
   },
   {
     "id": "SP1635325604-46709325611",
@@ -405,7 +405,7 @@
     "lowest30d": false,
     "vendas": 3174,
     "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-12-08T14:35:18.283Z"
+    "checkedAt": "2026-12-08T18:05:15.931Z"
   },
   {
     "id": "SP1169146045-20799757649",
@@ -477,7 +477,7 @@
     "lowest30d": false,
     "vendas": 2001,
     "publishedAt": "2026-12-07T15:05:19.710Z",
-    "checkedAt": "2026-12-08T14:35:18.283Z"
+    "checkedAt": "2026-12-08T18:05:15.931Z"
   },
   {
     "id": "SP1557539807-58254601572",
@@ -621,7 +621,7 @@
     "lowest30d": false,
     "vendas": 2772,
     "publishedAt": "2026-11-29T14:35:16.333Z",
-    "checkedAt": "2026-12-08T14:35:18.283Z"
+    "checkedAt": "2026-12-08T18:05:15.931Z"
   },
   {
     "id": "SP1860098702-58266070880",
@@ -717,7 +717,7 @@
     "lowest30d": false,
     "vendas": 711,
     "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-12-08T14:35:18.283Z"
+    "checkedAt": "2026-12-08T18:05:15.931Z"
   },
   {
     "id": "SP391739739-22194555567",
@@ -765,7 +765,7 @@
     "lowest30d": false,
     "vendas": 859,
     "publishedAt": "2026-09-29T16:35:51.008Z",
-    "checkedAt": "2026-12-08T14:35:18.283Z"
+    "checkedAt": "2026-12-08T18:05:15.931Z"
   },
   {
     "id": "SP1761364246-23699410662",
@@ -1197,7 +1197,7 @@
     "lowest30d": true,
     "vendas": 2037,
     "publishedAt": "2026-11-04T16:35:18.906Z",
-    "checkedAt": "2026-12-08T14:35:18.283Z"
+    "checkedAt": "2026-12-08T18:05:15.931Z"
   },
   {
     "id": "SP376022922-22491394362",
@@ -1365,7 +1365,7 @@
     "lowest30d": false,
     "vendas": 1366,
     "publishedAt": "2026-11-16T12:35:13.210Z",
-    "checkedAt": "2026-12-08T14:35:18.283Z"
+    "checkedAt": "2026-12-08T18:05:15.931Z"
   },
   {
     "id": "MLB6162191874",
@@ -1653,7 +1653,7 @@
     "lowest30d": true,
     "vendas": 1717,
     "publishedAt": "2026-10-14T19:35:15.161Z",
-    "checkedAt": "2026-12-08T14:35:18.283Z"
+    "checkedAt": "2026-12-08T18:05:15.931Z"
   },
   {
     "id": "SP464824627-47855423393",
@@ -1749,7 +1749,7 @@
     "lowest30d": true,
     "vendas": 1698,
     "publishedAt": "2026-11-11T05:05:15.505Z",
-    "checkedAt": "2026-12-08T14:35:18.283Z"
+    "checkedAt": "2026-12-08T18:05:15.931Z"
   },
   {
     "id": "SP526625785-23694530523",
@@ -1869,7 +1869,7 @@
     "lowest30d": true,
     "vendas": 3106,
     "publishedAt": "2026-12-01T21:35:16.441Z",
-    "checkedAt": "2026-12-08T14:35:18.283Z"
+    "checkedAt": "2026-12-08T18:05:15.931Z"
   },
   {
     "id": "SP771750144-20797868953",
@@ -2061,7 +2061,7 @@
     "lowest30d": false,
     "vendas": 5713,
     "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-12-08T14:35:18.283Z"
+    "checkedAt": "2026-12-08T18:05:15.931Z"
   },
   {
     "id": "SP1432047820-44110609035",
@@ -2206,30 +2206,6 @@
     "vendas": 995,
     "publishedAt": "2026-11-13T05:05:14.770Z",
     "checkedAt": "2026-12-08T16:05:17.374Z"
-  },
-  {
-    "id": "SP1620616375-58252248202",
-    "productId": "SP1620616375-58252248202",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:caixa de som",
-    "categoria": "Eletrônicos",
-    "title": "Karaokê Portátil Bluetooth com Duplo Microfone Sem Fio Caixa de Som LED",
-    "price": 36.99,
-    "originalPrice": 99.97,
-    "discount": 63,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/sg-11134201-824ic-mpidogv1rg9941",
-    "url": "https://s.shopee.com.br/907MdS9L6U",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": false,
-    "vendas": 630,
-    "publishedAt": "2026-11-13T00:35:15.642Z",
-    "checkedAt": "2026-12-08T14:35:18.283Z"
   },
   {
     "id": "SP1345043704-22497773735",
@@ -3189,7 +3165,7 @@
     "lowest30d": false,
     "vendas": 1063,
     "publishedAt": "2026-12-02T03:35:16.400Z",
-    "checkedAt": "2026-12-08T14:05:19.367Z"
+    "checkedAt": "2026-12-08T18:05:15.931Z"
   },
   {
     "id": "SP857741670-22694714481",
@@ -3237,7 +3213,7 @@
     "lowest30d": false,
     "vendas": 2376,
     "publishedAt": "2026-11-30T03:35:16.904Z",
-    "checkedAt": "2026-12-08T14:05:19.367Z"
+    "checkedAt": "2026-12-08T18:05:15.931Z"
   },
   {
     "id": "SP1338454963-23898332843",
@@ -3261,7 +3237,7 @@
     "lowest30d": false,
     "vendas": 742,
     "publishedAt": "2026-11-28T01:35:15.188Z",
-    "checkedAt": "2026-12-08T14:35:18.283Z"
+    "checkedAt": "2026-12-08T18:05:15.931Z"
   },
   {
     "id": "SP1599568140-22099231871",
@@ -3285,7 +3261,7 @@
     "lowest30d": false,
     "vendas": 2117,
     "publishedAt": "2026-11-27T10:35:16.095Z",
-    "checkedAt": "2026-12-08T14:35:18.283Z"
+    "checkedAt": "2026-12-08T18:05:15.931Z"
   },
   {
     "id": "SP1203451725-22097436494",
@@ -3621,7 +3597,31 @@
     "lowest30d": true,
     "vendas": 885,
     "publishedAt": "2026-11-24T01:05:15.414Z",
-    "checkedAt": "2026-12-08T14:35:18.283Z"
+    "checkedAt": "2026-12-08T18:05:15.931Z"
+  },
+  {
+    "id": "SP1620616375-58252248202",
+    "productId": "SP1620616375-58252248202",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:caixa de som",
+    "categoria": "Eletrônicos",
+    "title": "Karaokê Portátil Bluetooth com Duplo Microfone Sem Fio Caixa de Som LED",
+    "price": 40.99,
+    "originalPrice": 99.98,
+    "discount": 59,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/sg-11134201-824ic-mpidogv1rg9941",
+    "url": "https://s.shopee.com.br/907MdS9L6U",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": false,
+    "vendas": 630,
+    "publishedAt": "2026-11-13T00:35:15.642Z",
+    "checkedAt": "2026-12-08T18:05:15.931Z"
   },
   {
     "id": "SP1432047820-29926409235",
@@ -4077,7 +4077,7 @@
     "lowest30d": false,
     "vendas": 3480,
     "publishedAt": "2026-12-08T14:05:19.367Z",
-    "checkedAt": "2026-12-08T14:05:19.367Z"
+    "checkedAt": "2026-12-08T18:05:15.931Z"
   },
   {
     "id": "SP427457955-55359781665",
@@ -4749,7 +4749,7 @@
     "lowest30d": true,
     "vendas": 837,
     "publishedAt": "2026-11-18T14:35:17.599Z",
-    "checkedAt": "2026-12-08T14:05:19.367Z"
+    "checkedAt": "2026-12-08T18:05:15.931Z"
   },
   {
     "id": "SP1566977006-58202231060",
@@ -6045,7 +6045,7 @@
     "lowest30d": false,
     "vendas": 8370,
     "publishedAt": "2026-11-23T13:35:18.069Z",
-    "checkedAt": "2026-12-08T14:05:19.367Z"
+    "checkedAt": "2026-12-08T18:05:15.931Z"
   },
   {
     "id": "SP1103918873-58267636006",
@@ -6069,7 +6069,7 @@
     "lowest30d": true,
     "vendas": 3311,
     "publishedAt": "2026-11-13T23:35:18.115Z",
-    "checkedAt": "2026-12-08T14:05:19.367Z"
+    "checkedAt": "2026-12-08T18:05:15.931Z"
   },
   {
     "id": "SP696313634-23592487207",
@@ -6141,7 +6141,7 @@
     "lowest30d": false,
     "vendas": 1649,
     "publishedAt": "2026-11-29T16:35:18.935Z",
-    "checkedAt": "2026-12-08T14:05:19.367Z"
+    "checkedAt": "2026-12-08T18:05:15.931Z"
   },
   {
     "id": "SP1826820149-58216131698",
@@ -6324,7 +6324,7 @@
     "base": "vendedor",
     "averagePrice": null,
     "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/sg-11134201-82600-mlbw7dkwakudc3",
+    "image": "https://cf.shopee.com.br/file/sg-11134201-81zwq-mimqz2ch6pkz1d",
     "url": "https://s.shopee.com.br/40ie9k68JN",
     "freeShipping": false,
     "oficial": false,
@@ -6333,7 +6333,7 @@
     "lowest30d": false,
     "vendas": 7605,
     "publishedAt": "2026-12-07T03:35:17.189Z",
-    "checkedAt": "2026-12-08T14:05:19.367Z"
+    "checkedAt": "2026-12-08T18:05:15.931Z"
   },
   {
     "id": "SP769529304-23193491200",
@@ -6381,7 +6381,7 @@
     "lowest30d": false,
     "vendas": 3147,
     "publishedAt": "2026-11-27T05:35:16.193Z",
-    "checkedAt": "2026-12-08T14:05:19.367Z"
+    "checkedAt": "2026-12-08T18:05:15.931Z"
   },
   {
     "id": "SP542974007-22599316691",
@@ -6477,7 +6477,7 @@
     "lowest30d": false,
     "vendas": 880,
     "publishedAt": "2026-12-03T12:35:18.011Z",
-    "checkedAt": "2026-12-08T14:05:19.367Z"
+    "checkedAt": "2026-12-08T18:05:15.931Z"
   },
   {
     "id": "SP1917773764-58268711948",
@@ -6501,7 +6501,7 @@
     "lowest30d": true,
     "vendas": 1050,
     "publishedAt": "2026-11-30T21:35:15.630Z",
-    "checkedAt": "2026-12-08T14:05:19.367Z"
+    "checkedAt": "2026-12-08T18:05:15.931Z"
   },
   {
     "id": "SP916652740-23598844056",
@@ -6597,7 +6597,7 @@
     "lowest30d": false,
     "vendas": 1754,
     "publishedAt": "2026-11-16T18:35:13.871Z",
-    "checkedAt": "2026-12-08T14:05:19.367Z"
+    "checkedAt": "2026-12-08T18:05:15.931Z"
   },
   {
     "id": "SP1408983950-23899688536",
@@ -6621,7 +6621,7 @@
     "lowest30d": false,
     "vendas": 2103,
     "publishedAt": "2026-11-14T03:35:27.473Z",
-    "checkedAt": "2026-12-08T14:05:19.367Z"
+    "checkedAt": "2026-12-08T18:05:15.931Z"
   },
   {
     "id": "SP1558233660-58259414667",
@@ -6789,7 +6789,7 @@
     "lowest30d": true,
     "vendas": 2654,
     "publishedAt": "2026-12-05T02:35:15.501Z",
-    "checkedAt": "2026-12-08T14:05:19.367Z"
+    "checkedAt": "2026-12-08T18:05:15.931Z"
   },
   {
     "id": "SP1630740918-58254342229",
@@ -7269,7 +7269,7 @@
     "lowest30d": true,
     "vendas": 1346,
     "publishedAt": "2026-12-07T00:05:16.717Z",
-    "checkedAt": "2026-12-08T14:05:19.367Z"
+    "checkedAt": "2026-12-08T18:05:15.931Z"
   },
   {
     "id": "SP1196161504-23094680434",
@@ -7677,7 +7677,7 @@
     "lowest30d": false,
     "vendas": 880,
     "publishedAt": "2026-12-06T01:35:20.924Z",
-    "checkedAt": "2026-12-08T14:05:19.367Z"
+    "checkedAt": "2026-12-08T18:05:15.931Z"
   },
   {
     "id": "SP740111576-18897980849",
@@ -7749,7 +7749,7 @@
     "lowest30d": false,
     "vendas": 3098,
     "publishedAt": "2026-11-19T18:05:15.122Z",
-    "checkedAt": "2026-12-08T14:05:19.367Z"
+    "checkedAt": "2026-12-08T18:05:15.931Z"
   },
   {
     "id": "SP1295467768-52311303643",
@@ -8445,7 +8445,7 @@
     "lowest30d": false,
     "vendas": 238,
     "publishedAt": "2026-11-01T13:05:14.704Z",
-    "checkedAt": "2026-12-08T14:05:19.367Z"
+    "checkedAt": "2026-12-08T18:05:15.931Z"
   },
   {
     "id": "SP1573558445-44307948736",
@@ -8469,7 +8469,7 @@
     "lowest30d": true,
     "vendas": 784,
     "publishedAt": "2026-10-29T17:35:14.753Z",
-    "checkedAt": "2026-12-08T14:05:19.367Z"
+    "checkedAt": "2026-12-08T18:05:15.931Z"
   },
   {
     "id": "SP1494273370-58215733484",
@@ -8493,7 +8493,7 @@
     "lowest30d": false,
     "vendas": 197,
     "publishedAt": "2026-09-28T23:35:18.557Z",
-    "checkedAt": "2026-12-08T14:05:19.367Z"
+    "checkedAt": "2026-12-08T18:05:15.931Z"
   },
   {
     "id": "SP1187975388-18297808572",
@@ -8733,7 +8733,7 @@
     "lowest30d": false,
     "vendas": 1915,
     "publishedAt": "2026-10-08T23:35:13.181Z",
-    "checkedAt": "2026-12-08T14:05:19.367Z"
+    "checkedAt": "2026-12-08T18:05:15.931Z"
   },
   {
     "id": "SP1043771437-58259669449",
@@ -9141,7 +9141,7 @@
     "lowest30d": false,
     "vendas": 1369,
     "publishedAt": "2026-10-07T13:55:18.295Z",
-    "checkedAt": "2026-12-08T14:05:19.367Z"
+    "checkedAt": "2026-12-08T18:05:15.931Z"
   },
   {
     "id": "SP1541994310-22098699572",
@@ -9213,7 +9213,7 @@
     "lowest30d": true,
     "vendas": 408,
     "publishedAt": "2026-10-24T13:17:49.617Z",
-    "checkedAt": "2026-12-08T14:05:19.367Z"
+    "checkedAt": "2026-12-08T18:05:15.931Z"
   },
   {
     "id": "SP1545195730-58253714822",
@@ -9717,7 +9717,7 @@
     "lowest30d": false,
     "vendas": 645,
     "publishedAt": "2026-09-23T22:15:45.856Z",
-    "checkedAt": "2026-12-08T14:05:19.367Z"
+    "checkedAt": "2026-12-08T18:05:15.931Z"
   },
   {
     "id": "SP1339412998-27035836352",
@@ -9789,7 +9789,7 @@
     "lowest30d": true,
     "vendas": 240,
     "publishedAt": "2026-10-10T02:19:45.697Z",
-    "checkedAt": "2026-12-08T14:05:19.367Z"
+    "checkedAt": "2026-12-08T18:05:15.931Z"
   },
   {
     "id": "SP1392831928-22594160172",
@@ -9813,7 +9813,7 @@
     "lowest30d": true,
     "vendas": 294,
     "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-12-08T14:05:19.367Z"
+    "checkedAt": "2026-12-08T18:05:15.931Z"
   },
   {
     "id": "SP1620496963-23598879635",
@@ -9837,7 +9837,7 @@
     "lowest30d": true,
     "vendas": 115,
     "publishedAt": "2026-10-29T00:24:09.917Z",
-    "checkedAt": "2026-12-08T14:05:19.367Z"
+    "checkedAt": "2026-12-08T18:05:15.931Z"
   },
   {
     "id": "SP1520177807-58251938132",
@@ -10077,7 +10077,7 @@
     "lowest30d": true,
     "vendas": 995,
     "publishedAt": "2026-10-02T12:05:14.623Z",
-    "checkedAt": "2026-12-08T14:05:19.367Z"
+    "checkedAt": "2026-12-08T18:05:15.931Z"
   },
   {
     "id": "SP1367408218-58209240255",
@@ -10125,7 +10125,7 @@
     "lowest30d": false,
     "vendas": 210,
     "publishedAt": "2026-10-05T06:59:31.081Z",
-    "checkedAt": "2026-12-08T14:05:19.367Z"
+    "checkedAt": "2026-12-08T18:05:15.931Z"
   },
   {
     "id": "SP1518769899-58202303858",
@@ -10557,7 +10557,7 @@
     "lowest30d": true,
     "vendas": 141,
     "publishedAt": "2026-11-10T19:05:14.724Z",
-    "checkedAt": "2026-12-08T14:05:19.367Z"
+    "checkedAt": "2026-12-08T18:05:15.931Z"
   },
   {
     "id": "SP1451743836-20998028416",
@@ -10749,7 +10749,7 @@
     "lowest30d": true,
     "vendas": 167,
     "publishedAt": "2026-10-31T19:35:14.295Z",
-    "checkedAt": "2026-12-08T14:05:19.367Z"
+    "checkedAt": "2026-12-08T18:05:15.931Z"
   },
   {
     "id": "SP1541590567-23399163578",
@@ -10845,7 +10845,7 @@
     "lowest30d": true,
     "vendas": 4914,
     "publishedAt": "2026-10-14T08:05:17.071Z",
-    "checkedAt": "2026-12-08T14:05:19.367Z"
+    "checkedAt": "2026-12-08T18:05:15.931Z"
   },
   {
     "id": "SP1024791137-23697984562",
@@ -11109,7 +11109,7 @@
     "lowest30d": true,
     "vendas": 654,
     "publishedAt": "2026-09-28T02:35:16.754Z",
-    "checkedAt": "2026-12-08T14:05:19.367Z"
+    "checkedAt": "2026-12-08T18:05:15.931Z"
   },
   {
     "id": "SP1314013169-22898807249",
@@ -11205,7 +11205,7 @@
     "lowest30d": true,
     "vendas": 509,
     "publishedAt": "2026-11-10T14:35:19.275Z",
-    "checkedAt": "2026-12-08T14:05:19.367Z"
+    "checkedAt": "2026-12-08T18:05:15.931Z"
   },
   {
     "id": "SP1224363395-58251614514",
@@ -11229,7 +11229,7 @@
     "lowest30d": false,
     "vendas": 260,
     "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-12-08T14:05:19.367Z"
+    "checkedAt": "2026-12-08T18:05:15.931Z"
   },
   {
     "id": "SP415175805-20103606180",
@@ -11253,7 +11253,7 @@
     "lowest30d": false,
     "vendas": 9242,
     "publishedAt": "2026-10-25T12:35:16.896Z",
-    "checkedAt": "2026-12-08T14:05:19.367Z"
+    "checkedAt": "2026-12-08T18:05:15.931Z"
   },
   {
     "id": "SP372103398-22593398069",
@@ -11517,7 +11517,7 @@
     "lowest30d": false,
     "vendas": 1835,
     "publishedAt": "2026-09-24T03:05:19.247Z",
-    "checkedAt": "2026-12-08T14:05:19.367Z"
+    "checkedAt": "2026-12-08T18:05:15.931Z"
   },
   {
     "id": "SP1178057475-52356270953",
@@ -11613,7 +11613,7 @@
     "lowest30d": false,
     "vendas": 222,
     "publishedAt": "2026-09-28T18:05:15.508Z",
-    "checkedAt": "2026-12-08T14:05:19.367Z"
+    "checkedAt": "2026-12-08T18:05:15.931Z"
   },
   {
     "id": "SP397374716-22697307193",
@@ -11685,7 +11685,7 @@
     "lowest30d": false,
     "vendas": 1845,
     "publishedAt": "2026-10-23T20:05:26.284Z",
-    "checkedAt": "2026-12-08T14:05:19.367Z"
+    "checkedAt": "2026-12-08T18:05:15.931Z"
   },
   {
     "id": "SP1594568364-58264681920",
@@ -11709,7 +11709,7 @@
     "lowest30d": false,
     "vendas": 1044,
     "publishedAt": "2026-11-10T15:05:16.159Z",
-    "checkedAt": "2026-12-08T14:05:19.367Z"
+    "checkedAt": "2026-12-08T18:05:15.931Z"
   },
   {
     "id": "SP408653169-46360468172",
@@ -11805,7 +11805,7 @@
     "lowest30d": false,
     "vendas": 530,
     "publishedAt": "2026-10-16T11:35:14.250Z",
-    "checkedAt": "2026-12-08T14:05:19.367Z"
+    "checkedAt": "2026-12-08T18:05:15.931Z"
   },
   {
     "id": "SP1311097443-19199559900",
@@ -11877,7 +11877,7 @@
     "lowest30d": false,
     "vendas": 339,
     "publishedAt": "2026-10-28T21:05:36.798Z",
-    "checkedAt": "2026-12-08T14:05:19.367Z"
+    "checkedAt": "2026-12-08T18:05:15.931Z"
   },
   {
     "id": "SP293097193-23994398489",
