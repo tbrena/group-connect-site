@@ -2,6 +2,62 @@
   {
     "loja": "ml",
     "codigos": [
+      "USMELI"
+    ],
+    "desconto": "10% OFF",
+    "limite": "R$ 40",
+    "minimo": "R$ 119",
+    "escopo": "Lojas Oficiais",
+    "origem": "avidaefeitadedesconto/18299",
+    "quando": "2026-12-08T12:05:15+00:00",
+    "id": "ml:USMELI",
+    "link": "https://www.mercadolivre.com.br/cupons?matt_word=promoninja&matt_tool=19839069"
+  },
+  {
+    "loja": "ml",
+    "codigos": [
+      "MELIIY"
+    ],
+    "desconto": "15% OFF",
+    "limite": null,
+    "minimo": null,
+    "escopo": null,
+    "origem": "avidaefeitadedesconto/18298",
+    "quando": "2026-12-08T12:05:07+00:00",
+    "id": "ml:MELIIY",
+    "link": "https://www.mercadolivre.com.br/cupons?matt_word=promoninja&matt_tool=19839069"
+  },
+  {
+    "loja": "ml",
+    "codigos": [
+      "OFFPRATECHCASA"
+    ],
+    "desconto": "10% OFF",
+    "limite": null,
+    "minimo": "R$ 199",
+    "escopo": "Tecnologia e Eletrodomésticos",
+    "origem": "avidaefeitadedesconto/18297",
+    "quando": "2026-12-08T12:00:20+00:00",
+    "id": "ml:OFFPRATECHCASA",
+    "link": "https://www.mercadolivre.com.br/cupons?matt_word=promoninja&matt_tool=19839069"
+  },
+  {
+    "loja": "ml",
+    "codigos": [
+      "OFERTAS"
+    ],
+    "desconto": "8% OFF",
+    "limite": "R$ 100",
+    "minimo": "R$ 199",
+    "escopo": "Tecnologia",
+    "origem": "avidaefeitadedesconto/18296",
+    "quando": "2026-12-08T12:00:14+00:00",
+    "id": "ml:OFERTAS",
+    "link": "https://www.mercadolivre.com.br/cupons?matt_word=promoninja&matt_tool=19839069"
+  },
+  {
+    "loja": "ml",
+    "codigos": [
       "MELIXY"
     ],
     "desconto": "R$ 40 OFF",
@@ -165,62 +221,6 @@
     "origem": "avidaefeitadedesconto/18268",
     "quando": "2026-12-07T12:20:59+00:00",
     "id": "ml:LOOKDODIA",
-    "link": "https://www.mercadolivre.com.br/cupons?matt_word=promoninja&matt_tool=19839069"
-  },
-  {
-    "loja": "ml",
-    "codigos": [
-      "UDMELI"
-    ],
-    "desconto": null,
-    "limite": null,
-    "minimo": null,
-    "escopo": null,
-    "origem": "avidaefeitadedesconto/18266",
-    "quando": "2026-12-07T12:03:33+00:00",
-    "id": "ml:UDMELI",
-    "link": "https://www.mercadolivre.com.br/cupons?matt_word=promoninja&matt_tool=19839069"
-  },
-  {
-    "loja": "ml",
-    "codigos": [
-      "OFERTATECHCASA"
-    ],
-    "desconto": "10% OFF",
-    "limite": null,
-    "minimo": "R$ 199",
-    "escopo": "Tecnologia e Eletrodomésticos",
-    "origem": "avidaefeitadedesconto/18265",
-    "quando": "2026-12-07T12:03:20+00:00",
-    "id": "ml:OFERTATECHCASA",
-    "link": "https://www.mercadolivre.com.br/cupons?matt_word=promoninja&matt_tool=19839069"
-  },
-  {
-    "loja": "ml",
-    "codigos": [
-      "VIDASAUDAVEL"
-    ],
-    "desconto": "10% OFF",
-    "limite": null,
-    "minimo": "R$ 129",
-    "escopo": "Saúde e Bem-Estar",
-    "origem": "avidaefeitadedesconto/18264",
-    "quando": "2026-12-07T12:03:12+00:00",
-    "id": "ml:VIDASAUDAVEL",
-    "link": "https://www.mercadolivre.com.br/cupons?matt_word=promoninja&matt_tool=19839069"
-  },
-  {
-    "loja": "ml",
-    "codigos": [
-      "GARAGEMPRO"
-    ],
-    "desconto": "8% OFF",
-    "limite": "R$ 30",
-    "minimo": "R$ 129",
-    "escopo": "Acessórios para Veículos",
-    "origem": "avidaefeitadedesconto/18263",
-    "quando": "2026-12-07T12:03:04+00:00",
-    "id": "ml:GARAGEMPRO",
     "link": "https://www.mercadolivre.com.br/cupons?matt_word=promoninja&matt_tool=19839069"
   }
 ]
