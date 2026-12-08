@@ -2,6 +2,20 @@
   {
     "loja": "ml",
     "codigos": [
+      "MELIXY"
+    ],
+    "desconto": "R$ 40 OFF",
+    "limite": null,
+    "minimo": "R$ 199",
+    "escopo": null,
+    "origem": "avidaefeitadedesconto/18295",
+    "quando": "2026-12-08T03:03:52+00:00",
+    "id": "ml:MELIXY",
+    "link": "https://www.mercadolivre.com.br/cupons?matt_word=promoninja&matt_tool=19839069"
+  },
+  {
+    "loja": "ml",
+    "codigos": [
       "KFMELI"
     ],
     "desconto": "R$ 200 OFF",
@@ -207,20 +221,6 @@
     "origem": "avidaefeitadedesconto/18263",
     "quando": "2026-12-07T12:03:04+00:00",
     "id": "ml:GARAGEMPRO",
-    "link": "https://www.mercadolivre.com.br/cupons?matt_word=promoninja&matt_tool=19839069"
-  },
-  {
-    "loja": "ml",
-    "codigos": [
-      "MELIEA"
-    ],
-    "desconto": "20% OFF",
-    "limite": "R$ 40",
-    "minimo": null,
-    "escopo": null,
-    "origem": "avidaefeitadedesconto/18262",
-    "quando": "2026-12-07T03:05:49+00:00",
-    "id": "ml:MELIEA",
     "link": "https://www.mercadolivre.com.br/cupons?matt_word=promoninja&matt_tool=19839069"
   }
 ]
