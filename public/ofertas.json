@@ -189,7 +189,7 @@
     "lowest30d": true,
     "vendas": 2496,
     "publishedAt": "2026-09-26T20:35:13.422Z",
-    "checkedAt": "2026-12-09T13:35:16.879Z"
+    "checkedAt": "2026-12-09T17:05:16.847Z"
   },
   {
     "id": "SP1735575008-58255873721",
@@ -453,7 +453,7 @@
     "lowest30d": true,
     "vendas": 2159,
     "publishedAt": "2026-11-12T04:35:13.128Z",
-    "checkedAt": "2026-12-09T13:35:16.879Z"
+    "checkedAt": "2026-12-09T17:05:16.847Z"
   },
   {
     "id": "SP964196467-58206595769",
@@ -909,7 +909,7 @@
     "lowest30d": false,
     "vendas": 8788,
     "publishedAt": "2026-12-03T03:35:20.816Z",
-    "checkedAt": "2026-12-09T13:35:16.879Z"
+    "checkedAt": "2026-12-09T17:05:16.847Z"
   },
   {
     "id": "SP1902202933-58220416461",
@@ -981,7 +981,7 @@
     "lowest30d": false,
     "vendas": 17655,
     "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-12-09T13:35:16.879Z"
+    "checkedAt": "2026-12-09T17:05:16.847Z"
   },
   {
     "id": "SP1662989296-58200253216",
@@ -1101,7 +1101,7 @@
     "lowest30d": false,
     "vendas": 1333,
     "publishedAt": "2026-10-22T11:45:05.435Z",
-    "checkedAt": "2026-12-09T13:35:16.879Z"
+    "checkedAt": "2026-12-09T17:05:16.847Z"
   },
   {
     "id": "SP499950777-23292945743",
@@ -1341,7 +1341,7 @@
     "lowest30d": true,
     "vendas": 1190,
     "publishedAt": "2026-12-01T05:35:20.105Z",
-    "checkedAt": "2026-12-09T13:35:16.879Z"
+    "checkedAt": "2026-12-09T17:05:16.847Z"
   },
   {
     "id": "SP771750144-20797868953",
@@ -1704,6 +1704,30 @@
     "checkedAt": "2026-12-09T15:35:20.962Z"
   },
   {
+    "id": "SP1488641545-23099195917",
+    "productId": "SP1488641545-23099195917",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:umidificador",
+    "categoria": "Eletrodomésticos",
+    "title": "KIT ESSÊNCIAS 20ML + UMIDIFICADOR MINI EGG 200ML - SILENCIOSO - HIDROSSOLÚVEL PERFUME QUALQUER AMBIENTE",
+    "price": 35.99,
+    "originalPrice": 99.97,
+    "discount": 64,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820lf-mtoipbe8qsqq7c",
+    "url": "https://s.shopee.com.br/1CaCsYIVI",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": false,
+    "vendas": 2856,
+    "publishedAt": "2026-11-18T17:05:20.281Z",
+    "checkedAt": "2026-12-09T17:05:16.847Z"
+  },
+  {
     "id": "SP421422443-23498040823",
     "productId": "SP421422443-23498040823",
     "marketplace": "shopee",
@@ -2064,30 +2088,6 @@
     "checkedAt": "2026-12-09T16:35:25.441Z"
   },
   {
-    "id": "SP1488641545-23099195917",
-    "productId": "SP1488641545-23099195917",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:umidificador",
-    "categoria": "Eletrodomésticos",
-    "title": "KIT ESSÊNCIAS 20ML + UMIDIFICADOR MINI EGG 200ML - SILENCIOSO - HIDROSSOLÚVEL PERFUME QUALQUER AMBIENTE",
-    "price": 37.49,
-    "originalPrice": 101.32,
-    "discount": 63,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820lf-mtoipbe8qsqq7c",
-    "url": "https://s.shopee.com.br/1CaCsYIVI",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": false,
-    "vendas": 2856,
-    "publishedAt": "2026-11-18T17:05:20.281Z",
-    "checkedAt": "2026-12-09T13:35:16.879Z"
-  },
-  {
     "id": "SP1794533612-58216648204",
     "productId": "SP1794533612-58216648204",
     "marketplace": "shopee",
@@ -2253,7 +2253,7 @@
     "lowest30d": false,
     "vendas": 1291,
     "publishedAt": "2026-11-01T22:05:18.952Z",
-    "checkedAt": "2026-12-09T13:35:16.879Z"
+    "checkedAt": "2026-12-09T17:05:16.847Z"
   },
   {
     "id": "SP391739739-18397808004",
@@ -2277,7 +2277,7 @@
     "lowest30d": false,
     "vendas": 1841,
     "publishedAt": "2026-11-29T20:05:27.911Z",
-    "checkedAt": "2026-12-09T13:35:16.879Z"
+    "checkedAt": "2026-12-09T17:05:16.847Z"
   },
   {
     "id": "SP1562642590-23899298854",
@@ -2469,7 +2469,7 @@
     "lowest30d": true,
     "vendas": 3074,
     "publishedAt": "2026-10-23T20:35:13.151Z",
-    "checkedAt": "2026-12-09T13:35:16.879Z"
+    "checkedAt": "2026-12-09T17:05:16.847Z"
   },
   {
     "id": "SP1132754268-23195153059",
@@ -2709,7 +2709,7 @@
     "lowest30d": false,
     "vendas": 773,
     "publishedAt": "2026-11-09T04:05:14.475Z",
-    "checkedAt": "2026-12-09T13:35:16.879Z"
+    "checkedAt": "2026-12-09T17:05:16.847Z"
   },
   {
     "id": "SP872424585-22491618254",
@@ -2997,7 +2997,7 @@
     "lowest30d": false,
     "vendas": 1192,
     "publishedAt": "2026-11-07T15:35:13.012Z",
-    "checkedAt": "2026-12-09T13:35:16.879Z"
+    "checkedAt": "2026-12-09T17:05:16.847Z"
   },
   {
     "id": "SP874603044-21199848485",
@@ -3021,7 +3021,7 @@
     "lowest30d": true,
     "vendas": 2783,
     "publishedAt": "2026-12-07T08:35:18.965Z",
-    "checkedAt": "2026-12-09T13:35:16.879Z"
+    "checkedAt": "2026-12-09T17:05:16.847Z"
   },
   {
     "id": "SP1259086167-54508095749",
@@ -3045,7 +3045,7 @@
     "lowest30d": true,
     "vendas": 6534,
     "publishedAt": "2026-12-07T03:05:17.731Z",
-    "checkedAt": "2026-12-09T13:35:16.879Z"
+    "checkedAt": "2026-12-09T17:05:16.847Z"
   },
   {
     "id": "SP1599453710-58268287031",
@@ -3069,7 +3069,7 @@
     "lowest30d": true,
     "vendas": 6049,
     "publishedAt": "2026-12-07T02:05:15.250Z",
-    "checkedAt": "2026-12-09T13:35:16.879Z"
+    "checkedAt": "2026-12-09T17:05:16.847Z"
   },
   {
     "id": "SP1104525762-23998143402",
@@ -3237,7 +3237,7 @@
     "lowest30d": true,
     "vendas": 1107,
     "publishedAt": "2026-11-24T04:05:29.022Z",
-    "checkedAt": "2026-12-09T13:05:15.764Z"
+    "checkedAt": "2026-12-09T17:05:16.847Z"
   },
   {
     "id": "SP1791620681-58261016170",
@@ -3261,7 +3261,7 @@
     "lowest30d": false,
     "vendas": 884,
     "publishedAt": "2026-11-22T22:35:14.998Z",
-    "checkedAt": "2026-12-09T13:35:16.879Z"
+    "checkedAt": "2026-12-09T17:05:16.847Z"
   },
   {
     "id": "SP1311372885-41809564883",
@@ -3285,7 +3285,7 @@
     "lowest30d": false,
     "vendas": 666,
     "publishedAt": "2026-11-22T05:05:17.853Z",
-    "checkedAt": "2026-12-09T13:35:16.879Z"
+    "checkedAt": "2026-12-09T17:05:16.847Z"
   },
   {
     "id": "SP1319830745-58268225112",
@@ -3309,7 +3309,7 @@
     "lowest30d": true,
     "vendas": 1088,
     "publishedAt": "2026-11-19T01:35:14.226Z",
-    "checkedAt": "2026-12-09T13:35:16.879Z"
+    "checkedAt": "2026-12-09T17:05:16.847Z"
   },
   {
     "id": "SP1641027419-22094490890",
@@ -3837,7 +3837,7 @@
     "lowest30d": false,
     "vendas": 2734,
     "publishedAt": "2026-10-28T20:35:17.024Z",
-    "checkedAt": "2026-12-09T13:05:15.764Z"
+    "checkedAt": "2026-12-09T17:05:16.847Z"
   },
   {
     "id": "SP1259086167-22793522469",
@@ -3981,7 +3981,7 @@
     "lowest30d": true,
     "vendas": 1567,
     "publishedAt": "2026-12-09T01:35:30.690Z",
-    "checkedAt": "2026-12-09T13:05:15.764Z"
+    "checkedAt": "2026-12-09T17:05:16.847Z"
   },
   {
     "id": "SP427457955-55359781665",
@@ -4725,7 +4725,7 @@
     "lowest30d": true,
     "vendas": 865,
     "publishedAt": "2026-11-18T14:35:17.599Z",
-    "checkedAt": "2026-12-09T13:05:15.764Z"
+    "checkedAt": "2026-12-09T17:05:16.847Z"
   },
   {
     "id": "SP1566977006-58202231060",
@@ -5982,8 +5982,8 @@
     "fonte": "shopee:q:ferramenta",
     "categoria": "Ferramentas",
     "title": "Escova De Limpeza Ajustável Janela Banheiro e Cozinha Ferramenta 9 EM 1 Recarregável",
-    "price": 67.89,
-    "originalPrice": 130.56,
+    "price": 67.99,
+    "originalPrice": 130.75,
     "discount": 48,
     "base": "vendedor",
     "averagePrice": null,
@@ -5994,10 +5994,10 @@
     "oficial": false,
     "lojaOficial": false,
     "loja": null,
-    "lowest30d": true,
+    "lowest30d": false,
     "vendas": 8371,
     "publishedAt": "2026-11-23T13:35:18.069Z",
-    "checkedAt": "2026-12-09T13:05:15.764Z"
+    "checkedAt": "2026-12-09T17:05:16.847Z"
   },
   {
     "id": "SP1103918873-58267636006",
@@ -6021,7 +6021,7 @@
     "lowest30d": true,
     "vendas": 3282,
     "publishedAt": "2026-11-13T23:35:18.115Z",
-    "checkedAt": "2026-12-09T13:05:15.764Z"
+    "checkedAt": "2026-12-09T17:05:16.847Z"
   },
   {
     "id": "SP696313634-23592487207",
@@ -6093,7 +6093,7 @@
     "lowest30d": false,
     "vendas": 1567,
     "publishedAt": "2026-11-29T16:35:18.935Z",
-    "checkedAt": "2026-12-09T13:05:15.764Z"
+    "checkedAt": "2026-12-09T17:05:16.847Z"
   },
   {
     "id": "SP1826820149-58216131698",
@@ -6285,7 +6285,7 @@
     "lowest30d": false,
     "vendas": 7404,
     "publishedAt": "2026-12-07T03:35:17.189Z",
-    "checkedAt": "2026-12-09T13:05:15.764Z"
+    "checkedAt": "2026-12-09T17:05:16.847Z"
   },
   {
     "id": "SP1338454963-20899761631",
@@ -6309,7 +6309,7 @@
     "lowest30d": false,
     "vendas": 3140,
     "publishedAt": "2026-11-27T05:35:16.193Z",
-    "checkedAt": "2026-12-09T13:05:15.764Z"
+    "checkedAt": "2026-12-09T17:05:16.847Z"
   },
   {
     "id": "SP339930623-23398947453",
@@ -6381,7 +6381,7 @@
     "lowest30d": false,
     "vendas": 849,
     "publishedAt": "2026-12-03T12:35:18.011Z",
-    "checkedAt": "2026-12-09T13:05:15.764Z"
+    "checkedAt": "2026-12-09T17:05:16.847Z"
   },
   {
     "id": "SP1917773764-58268711948",
@@ -6405,7 +6405,7 @@
     "lowest30d": true,
     "vendas": 1038,
     "publishedAt": "2026-11-30T21:35:15.630Z",
-    "checkedAt": "2026-12-09T13:05:15.764Z"
+    "checkedAt": "2026-12-09T17:05:16.847Z"
   },
   {
     "id": "SP916652740-23598844056",
@@ -6501,7 +6501,7 @@
     "lowest30d": false,
     "vendas": 1724,
     "publishedAt": "2026-11-16T18:35:13.871Z",
-    "checkedAt": "2026-12-09T13:05:15.764Z"
+    "checkedAt": "2026-12-09T17:05:16.847Z"
   },
   {
     "id": "SP1408983950-23899688536",
@@ -6525,7 +6525,7 @@
     "lowest30d": false,
     "vendas": 2037,
     "publishedAt": "2026-11-14T03:35:27.473Z",
-    "checkedAt": "2026-12-09T13:05:15.764Z"
+    "checkedAt": "2026-12-09T17:05:16.847Z"
   },
   {
     "id": "SP1558233660-58259414667",
@@ -6693,7 +6693,7 @@
     "lowest30d": true,
     "vendas": 2731,
     "publishedAt": "2026-12-05T02:35:15.501Z",
-    "checkedAt": "2026-12-09T13:05:15.764Z"
+    "checkedAt": "2026-12-09T17:05:16.847Z"
   },
   {
     "id": "SP1630740918-58254342229",
@@ -7245,7 +7245,7 @@
     "lowest30d": true,
     "vendas": 1335,
     "publishedAt": "2026-12-07T00:05:16.717Z",
-    "checkedAt": "2026-12-09T13:05:15.764Z"
+    "checkedAt": "2026-12-09T17:05:16.847Z"
   },
   {
     "id": "SP1742443094-58207777641",
@@ -7701,7 +7701,7 @@
     "lowest30d": false,
     "vendas": 874,
     "publishedAt": "2026-12-06T01:35:20.924Z",
-    "checkedAt": "2026-12-09T13:05:15.764Z"
+    "checkedAt": "2026-12-09T17:05:16.847Z"
   },
   {
     "id": "SP740111576-18897980849",
@@ -7773,7 +7773,7 @@
     "lowest30d": false,
     "vendas": 3122,
     "publishedAt": "2026-11-19T18:05:15.122Z",
-    "checkedAt": "2026-12-09T13:05:15.764Z"
+    "checkedAt": "2026-12-09T17:05:16.847Z"
   },
   {
     "id": "SP1295467768-52311303643",
@@ -8445,7 +8445,7 @@
     "lowest30d": true,
     "vendas": 248,
     "publishedAt": "2026-11-01T13:05:14.704Z",
-    "checkedAt": "2026-12-09T13:05:15.764Z"
+    "checkedAt": "2026-12-09T17:05:16.847Z"
   },
   {
     "id": "SP1573558445-44307948736",
@@ -8469,7 +8469,7 @@
     "lowest30d": true,
     "vendas": 771,
     "publishedAt": "2026-10-29T17:35:14.753Z",
-    "checkedAt": "2026-12-09T13:05:15.764Z"
+    "checkedAt": "2026-12-09T17:05:16.847Z"
   },
   {
     "id": "SP1494273370-58215733484",
@@ -8493,7 +8493,7 @@
     "lowest30d": false,
     "vendas": 190,
     "publishedAt": "2026-09-28T23:35:18.557Z",
-    "checkedAt": "2026-12-09T13:05:15.764Z"
+    "checkedAt": "2026-12-09T17:05:16.847Z"
   },
   {
     "id": "SP1187975388-18297808572",
@@ -8733,7 +8733,7 @@
     "lowest30d": false,
     "vendas": 1925,
     "publishedAt": "2026-10-08T23:35:13.181Z",
-    "checkedAt": "2026-12-09T13:05:15.764Z"
+    "checkedAt": "2026-12-09T17:05:16.847Z"
   },
   {
     "id": "SP1043771437-58259669449",
@@ -9117,7 +9117,7 @@
     "lowest30d": false,
     "vendas": 1400,
     "publishedAt": "2026-10-07T13:55:18.295Z",
-    "checkedAt": "2026-12-09T13:05:15.764Z"
+    "checkedAt": "2026-12-09T17:05:16.847Z"
   },
   {
     "id": "SP1541994310-22098699572",
@@ -9189,7 +9189,7 @@
     "lowest30d": true,
     "vendas": 425,
     "publishedAt": "2026-10-24T13:17:49.617Z",
-    "checkedAt": "2026-12-09T13:05:15.764Z"
+    "checkedAt": "2026-12-09T17:05:16.847Z"
   },
   {
     "id": "SP1545195730-58253714822",
@@ -9453,7 +9453,7 @@
     "lowest30d": true,
     "vendas": 557,
     "publishedAt": "2026-10-16T11:35:14.250Z",
-    "checkedAt": "2026-12-09T13:05:15.764Z"
+    "checkedAt": "2026-12-09T17:05:16.847Z"
   },
   {
     "id": "SP1136572611-53716575946",
@@ -9678,8 +9678,8 @@
     "fonte": "shopee:q:perfume",
     "categoria": "Beleza",
     "title": "Sabão Cápsula Hode 353g Lava Roupas 4 em 1 Em Cápsula Amaciante Perfume Delicado Suave Detergente",
-    "price": 43.89,
-    "originalPrice": 129.09,
+    "price": 43.9,
+    "originalPrice": 129.12,
     "discount": 66,
     "base": "vendedor",
     "averagePrice": null,
@@ -9693,7 +9693,7 @@
     "lowest30d": false,
     "vendas": 640,
     "publishedAt": "2026-09-23T22:15:45.856Z",
-    "checkedAt": "2026-12-09T13:05:15.764Z"
+    "checkedAt": "2026-12-09T17:05:16.847Z"
   },
   {
     "id": "SP1847771333-58214309634",
@@ -9741,7 +9741,7 @@
     "lowest30d": true,
     "vendas": 237,
     "publishedAt": "2026-10-10T02:19:45.697Z",
-    "checkedAt": "2026-12-09T13:05:15.764Z"
+    "checkedAt": "2026-12-09T17:05:16.847Z"
   },
   {
     "id": "SP1392831928-22594160172",
@@ -9765,7 +9765,7 @@
     "lowest30d": true,
     "vendas": 297,
     "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-12-09T13:05:15.764Z"
+    "checkedAt": "2026-12-09T17:05:16.847Z"
   },
   {
     "id": "SP1620496963-23598879635",
@@ -9789,7 +9789,7 @@
     "lowest30d": true,
     "vendas": 119,
     "publishedAt": "2026-10-29T00:24:09.917Z",
-    "checkedAt": "2026-12-09T13:05:15.764Z"
+    "checkedAt": "2026-12-09T17:05:16.847Z"
   },
   {
     "id": "SP1520177807-58251938132",
@@ -10077,7 +10077,7 @@
     "lowest30d": true,
     "vendas": 1026,
     "publishedAt": "2026-10-02T12:05:14.623Z",
-    "checkedAt": "2026-12-09T13:05:15.764Z"
+    "checkedAt": "2026-12-09T17:05:16.847Z"
   },
   {
     "id": "SP1367408218-58209240255",
@@ -10125,7 +10125,7 @@
     "lowest30d": false,
     "vendas": 230,
     "publishedAt": "2026-10-05T06:59:31.081Z",
-    "checkedAt": "2026-12-09T13:05:15.764Z"
+    "checkedAt": "2026-12-09T17:05:16.847Z"
   },
   {
     "id": "SP1518769899-58202303858",
@@ -10581,7 +10581,7 @@
     "lowest30d": true,
     "vendas": 147,
     "publishedAt": "2026-11-10T19:05:14.724Z",
-    "checkedAt": "2026-12-09T13:05:15.764Z"
+    "checkedAt": "2026-12-09T17:05:16.847Z"
   },
   {
     "id": "SP1658947107-22999054525",
@@ -10725,7 +10725,7 @@
     "lowest30d": true,
     "vendas": 144,
     "publishedAt": "2026-10-31T19:35:14.295Z",
-    "checkedAt": "2026-12-09T13:05:15.764Z"
+    "checkedAt": "2026-12-09T17:05:16.847Z"
   },
   {
     "id": "SP1541590567-23399163578",
@@ -10821,7 +10821,7 @@
     "lowest30d": true,
     "vendas": 4982,
     "publishedAt": "2026-10-14T08:05:17.071Z",
-    "checkedAt": "2026-12-09T13:05:15.764Z"
+    "checkedAt": "2026-12-09T17:05:16.847Z"
   },
   {
     "id": "SP1024791137-23697984562",
@@ -11157,7 +11157,7 @@
     "lowest30d": true,
     "vendas": 644,
     "publishedAt": "2026-09-28T02:35:16.754Z",
-    "checkedAt": "2026-12-09T13:05:15.764Z"
+    "checkedAt": "2026-12-09T17:05:16.847Z"
   },
   {
     "id": "SP1314013169-22898807249",
@@ -11253,7 +11253,7 @@
     "lowest30d": true,
     "vendas": 505,
     "publishedAt": "2026-11-10T14:35:19.275Z",
-    "checkedAt": "2026-12-09T13:05:15.764Z"
+    "checkedAt": "2026-12-09T17:05:16.847Z"
   },
   {
     "id": "SP1224363395-58251614514",
@@ -11277,7 +11277,7 @@
     "lowest30d": false,
     "vendas": 255,
     "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-12-09T13:05:15.764Z"
+    "checkedAt": "2026-12-09T17:05:16.847Z"
   },
   {
     "id": "SP415175805-20103606180",
@@ -11301,7 +11301,7 @@
     "lowest30d": false,
     "vendas": 9137,
     "publishedAt": "2026-10-25T12:35:16.896Z",
-    "checkedAt": "2026-12-09T13:05:15.764Z"
+    "checkedAt": "2026-12-09T17:05:16.847Z"
   },
   {
     "id": "SP372103398-22593398069",
@@ -11589,7 +11589,7 @@
     "lowest30d": false,
     "vendas": 1839,
     "publishedAt": "2026-09-24T03:05:19.247Z",
-    "checkedAt": "2026-12-09T13:05:15.764Z"
+    "checkedAt": "2026-12-09T17:05:16.847Z"
   },
   {
     "id": "SP1178057475-52356270953",
@@ -11685,7 +11685,7 @@
     "lowest30d": false,
     "vendas": 228,
     "publishedAt": "2026-09-28T18:05:15.508Z",
-    "checkedAt": "2026-12-09T13:05:15.764Z"
+    "checkedAt": "2026-12-09T17:05:16.847Z"
   },
   {
     "id": "SP452872883-23893335036",
@@ -11805,7 +11805,7 @@
     "lowest30d": false,
     "vendas": 1862,
     "publishedAt": "2026-10-23T20:05:26.284Z",
-    "checkedAt": "2026-12-09T13:05:15.764Z"
+    "checkedAt": "2026-12-09T17:05:16.847Z"
   },
   {
     "id": "SP1594568364-58264681920",
@@ -11829,7 +11829,7 @@
     "lowest30d": false,
     "vendas": 1042,
     "publishedAt": "2026-11-10T15:05:16.159Z",
-    "checkedAt": "2026-12-09T13:05:15.764Z"
+    "checkedAt": "2026-12-09T17:05:16.847Z"
   },
   {
     "id": "SP944725778-22199288225",
@@ -11949,7 +11949,7 @@
     "lowest30d": false,
     "vendas": 357,
     "publishedAt": "2026-10-28T21:05:36.798Z",
-    "checkedAt": "2026-12-09T13:05:15.764Z"
+    "checkedAt": "2026-12-09T17:05:16.847Z"
   },
   {
     "id": "SP293097193-23994398489",
