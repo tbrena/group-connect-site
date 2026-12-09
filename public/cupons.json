@@ -2,6 +2,20 @@
   {
     "loja": "ml",
     "codigos": [
+      "MELIM1"
+    ],
+    "desconto": "20% OFF",
+    "limite": "R$ 40",
+    "minimo": null,
+    "escopo": null,
+    "origem": "avidaefeitadedesconto/18323",
+    "quando": "2026-12-09T15:07:24+00:00",
+    "id": "ml:MELIM1",
+    "link": "https://www.mercadolivre.com.br/cupons?matt_word=promoninja&matt_tool=19839069"
+  },
+  {
+    "loja": "ml",
+    "codigos": [
       "MELI03"
     ],
     "desconto": "R$ 20 OFF",
@@ -123,34 +137,6 @@
     "origem": "avidaefeitadedesconto/18307",
     "quando": "2026-12-08T17:21:14+00:00",
     "id": "ml:BUMELI",
-    "link": "https://www.mercadolivre.com.br/cupons?matt_word=promoninja&matt_tool=19839069"
-  },
-  {
-    "loja": "ml",
-    "codigos": [
-      "SUPER15NATAL"
-    ],
-    "desconto": "15% OFF",
-    "limite": null,
-    "minimo": "R$ 199",
-    "escopo": null,
-    "origem": "avidaefeitadedesconto/18304",
-    "quando": "2026-12-08T15:29:47+00:00",
-    "id": "ml:SUPER15NATAL",
-    "link": "https://www.mercadolivre.com.br/cupons?matt_word=promoninja&matt_tool=19839069"
-  },
-  {
-    "loja": "ml",
-    "codigos": [
-      "5YMELI"
-    ],
-    "desconto": "R$ 100 OFF",
-    "limite": null,
-    "minimo": null,
-    "escopo": null,
-    "origem": "avidaefeitadedesconto/18303",
-    "quando": "2026-12-08T15:07:53+00:00",
-    "id": "ml:5YMELI",
     "link": "https://www.mercadolivre.com.br/cupons?matt_word=promoninja&matt_tool=19839069"
   }
 ]
