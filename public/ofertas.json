@@ -211,9 +211,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 2469,
+    "vendas": 2456,
     "publishedAt": "2026-09-26T20:35:13.422Z",
-    "checkedAt": "2026-12-10T16:35:16.976Z"
+    "checkedAt": "2026-12-10T20:05:16.928Z"
   },
   {
     "id": "SP1735575008-58255873721",
@@ -475,9 +475,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 2193,
+    "vendas": 2191,
     "publishedAt": "2026-11-12T04:35:13.128Z",
-    "checkedAt": "2026-12-10T16:35:16.976Z"
+    "checkedAt": "2026-12-10T20:05:16.928Z"
   },
   {
     "id": "SP1921300560-58267133232",
@@ -955,9 +955,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 8800,
+    "vendas": 8761,
     "publishedAt": "2026-12-03T03:35:20.816Z",
-    "checkedAt": "2026-12-10T16:35:16.976Z"
+    "checkedAt": "2026-12-10T20:05:16.928Z"
   },
   {
     "id": "SP1902202933-58220416461",
@@ -1027,9 +1027,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 17285,
+    "vendas": 16874,
     "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-12-10T16:35:16.976Z"
+    "checkedAt": "2026-12-10T20:05:16.928Z"
   },
   {
     "id": "SP1662989296-58200253216",
@@ -1126,30 +1126,6 @@
     "vendas": 1571,
     "publishedAt": "2026-11-24T00:35:19.662Z",
     "checkedAt": "2026-12-10T19:35:28.237Z"
-  },
-  {
-    "id": "SP1284769631-23097971890",
-    "productId": "SP1284769631-23097971890",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:luminaria",
-    "categoria": "Casa e Decoração",
-    "title": "Luminária LED USB 3 cores Regulável Recarregável Com sensor de movimento 60cm -F9",
-    "price": 33.99,
-    "originalPrice": 99.97,
-    "discount": 66,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820lq-mvzempr1xr0haf",
-    "url": "https://s.shopee.com.br/8KrkIHjbno",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": false,
-    "vendas": 1320,
-    "publishedAt": "2026-10-22T11:45:05.435Z",
-    "checkedAt": "2026-12-10T16:35:16.976Z"
   },
   {
     "id": "SP499950777-23292945743",
@@ -1416,6 +1392,30 @@
     "checkedAt": "2026-12-10T17:35:16.313Z"
   },
   {
+    "id": "SP1284769631-23097971890",
+    "productId": "SP1284769631-23097971890",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:luminaria",
+    "categoria": "Casa e Decoração",
+    "title": "Luminária LED USB 3 cores Regulável Recarregável Com sensor de movimento 60cm -F9",
+    "price": 36.99,
+    "originalPrice": 105.69,
+    "discount": 65,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820lq-mvzempr1xr0haf",
+    "url": "https://s.shopee.com.br/8KrkIHjbno",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": false,
+    "vendas": 1323,
+    "publishedAt": "2026-10-22T11:45:05.435Z",
+    "checkedAt": "2026-12-10T20:05:16.928Z"
+  },
+  {
     "id": "MLB5574611833",
     "productId": "MLB69559107",
     "marketplace": "ml",
@@ -1486,6 +1486,30 @@
     "vendas": 1407,
     "publishedAt": "2026-11-16T12:35:13.210Z",
     "checkedAt": "2026-12-10T17:05:17.728Z"
+  },
+  {
+    "id": "SP1272600089-18597998986",
+    "productId": "SP1272600089-18597998986",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:brinquedo",
+    "categoria": "Brinquedos",
+    "title": "Carrinho de Passeio Infantil Quadriciclo Musical com Empurrador Farol Brinquedo Andador Buggy UTV",
+    "price": 359.87,
+    "originalPrice": 999.64,
+    "discount": 64,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m2s5htox16fpfd",
+    "url": "https://s.shopee.com.br/9pgXZxhTS8",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": true,
+    "vendas": 951,
+    "publishedAt": "2026-11-10T19:35:14.557Z",
+    "checkedAt": "2026-12-10T20:05:16.928Z"
   },
   {
     "id": "SP1815920431-58270015623",
@@ -1747,9 +1771,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 2847,
+    "vendas": 2779,
     "publishedAt": "2026-11-18T17:05:20.281Z",
-    "checkedAt": "2026-12-10T16:35:16.976Z"
+    "checkedAt": "2026-12-10T20:05:16.928Z"
   },
   {
     "id": "SP421422443-23498040823",
@@ -2251,9 +2275,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 1291,
+    "vendas": 1282,
     "publishedAt": "2026-11-01T22:05:18.952Z",
-    "checkedAt": "2026-12-10T16:35:16.976Z"
+    "checkedAt": "2026-12-10T20:05:16.928Z"
   },
   {
     "id": "SP391739739-18397808004",
@@ -2275,9 +2299,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 1847,
+    "vendas": 1854,
     "publishedAt": "2026-11-29T20:05:27.911Z",
-    "checkedAt": "2026-12-10T16:35:16.976Z"
+    "checkedAt": "2026-12-10T20:05:16.928Z"
   },
   {
     "id": "SP1562642590-23899298854",
@@ -2443,9 +2467,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 1188,
+    "vendas": 1240,
     "publishedAt": "2026-10-23T19:35:14.191Z",
-    "checkedAt": "2026-12-10T16:35:16.976Z"
+    "checkedAt": "2026-12-10T20:05:16.928Z"
   },
   {
     "id": "SP1534000949-58252076983",
@@ -2467,9 +2491,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 3078,
+    "vendas": 3070,
     "publishedAt": "2026-10-23T20:35:13.151Z",
-    "checkedAt": "2026-12-10T16:35:16.976Z"
+    "checkedAt": "2026-12-10T20:05:16.928Z"
   },
   {
     "id": "SP1531826276-23494419761",
@@ -2755,9 +2779,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 769,
+    "vendas": 754,
     "publishedAt": "2026-11-09T04:05:14.475Z",
-    "checkedAt": "2026-12-10T16:35:16.976Z"
+    "checkedAt": "2026-12-10T20:05:16.928Z"
   },
   {
     "id": "SP872424585-22491618254",
@@ -2875,9 +2899,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 622,
+    "vendas": 625,
     "publishedAt": "2026-11-22T21:05:16.867Z",
-    "checkedAt": "2026-12-10T16:35:16.976Z"
+    "checkedAt": "2026-12-10T20:05:16.928Z"
   },
   {
     "id": "SP1327618289-21899576987",
@@ -2971,9 +2995,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 897,
+    "vendas": 936,
     "publishedAt": "2026-11-12T00:59:23.420Z",
-    "checkedAt": "2026-12-10T16:35:16.976Z"
+    "checkedAt": "2026-12-10T20:05:16.928Z"
   },
   {
     "id": "SP507645665-23194055670",
@@ -3067,9 +3091,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 8171,
+    "vendas": 8198,
     "publishedAt": "2026-11-09T04:35:12.237Z",
-    "checkedAt": "2026-12-10T16:35:16.976Z"
+    "checkedAt": "2026-12-10T20:05:16.928Z"
   },
   {
     "id": "SP1619145136-23694425028",
@@ -3091,9 +3115,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 10032,
+    "vendas": 10030,
     "publishedAt": "2026-11-09T04:35:12.237Z",
-    "checkedAt": "2026-12-10T16:35:16.976Z"
+    "checkedAt": "2026-12-10T20:05:16.928Z"
   },
   {
     "id": "SP1080919365-27095692379",
@@ -3115,9 +3139,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 1191,
+    "vendas": 1170,
     "publishedAt": "2026-11-07T15:35:13.012Z",
-    "checkedAt": "2026-12-10T16:35:16.976Z"
+    "checkedAt": "2026-12-10T20:05:16.928Z"
   },
   {
     "id": "SP874603044-21199848485",
@@ -3139,9 +3163,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 2786,
+    "vendas": 2754,
     "publishedAt": "2026-12-07T08:35:18.965Z",
-    "checkedAt": "2026-12-10T16:35:16.976Z"
+    "checkedAt": "2026-12-10T20:05:16.928Z"
   },
   {
     "id": "SP1259086167-54508095749",
@@ -3235,9 +3259,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 1111,
+    "vendas": 1139,
     "publishedAt": "2026-12-02T03:35:16.400Z",
-    "checkedAt": "2026-12-10T16:35:16.976Z"
+    "checkedAt": "2026-12-10T20:05:16.928Z"
   },
   {
     "id": "SP1371998281-58261975350",
@@ -3571,9 +3595,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 1219,
+    "vendas": 1238,
     "publishedAt": "2026-12-01T05:35:20.105Z",
-    "checkedAt": "2026-12-10T16:35:16.976Z"
+    "checkedAt": "2026-12-10T20:05:16.928Z"
   },
   {
     "id": "SP983645094-55114813058",
@@ -4099,9 +4123,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 5994,
+    "vendas": 5939,
     "publishedAt": "2026-12-05T03:35:15.104Z",
-    "checkedAt": "2026-12-10T16:35:16.976Z"
+    "checkedAt": "2026-12-10T20:05:16.928Z"
   },
   {
     "id": "SP1718373647-58221098438",
@@ -4117,15 +4141,15 @@
     "averagePrice": null,
     "sellers": 1,
     "image": "https://cf.shopee.com.br/file/br-11134207-820m1-mum6ab1hg5c284",
-    "url": "https://s.shopee.com.br/5qAPTwmzzj",
+    "url": "https://s.shopee.com.br/6L6gHB6rXg",
     "freeShipping": false,
     "oficial": false,
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 900,
+    "vendas": 861,
     "publishedAt": "2026-11-29T03:05:17.225Z",
-    "checkedAt": "2026-12-10T16:35:16.976Z"
+    "checkedAt": "2026-12-10T20:05:16.928Z"
   },
   {
     "id": "SP1229262903-22094514639",
@@ -4171,9 +4195,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 2059,
+    "vendas": 2016,
     "publishedAt": "2026-11-28T04:35:23.936Z",
-    "checkedAt": "2026-12-10T16:35:16.976Z"
+    "checkedAt": "2026-12-10T20:05:16.928Z"
   },
   {
     "id": "SP1686900498-58217856182",
@@ -6043,9 +6067,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 8484,
+    "vendas": 8567,
     "publishedAt": "2026-11-23T13:35:18.069Z",
-    "checkedAt": "2026-12-10T16:05:18.608Z"
+    "checkedAt": "2026-12-10T20:05:16.928Z"
   },
   {
     "id": "SP1103918873-58267636006",
@@ -6067,9 +6091,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 3277,
+    "vendas": 3233,
     "publishedAt": "2026-11-13T23:35:18.115Z",
-    "checkedAt": "2026-12-10T16:05:18.608Z"
+    "checkedAt": "2026-12-10T20:05:16.928Z"
   },
   {
     "id": "SP443663562-23398832215",
@@ -6139,9 +6163,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 1516,
+    "vendas": 1453,
     "publishedAt": "2026-11-29T16:35:18.935Z",
-    "checkedAt": "2026-12-10T16:05:18.608Z"
+    "checkedAt": "2026-12-10T20:05:16.928Z"
   },
   {
     "id": "SP1826820149-58216131698",
@@ -6324,16 +6348,16 @@
     "base": "vendedor",
     "averagePrice": null,
     "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/sg-11134201-81zvs-mimqyela89hg71",
+    "image": "https://cf.shopee.com.br/file/sg-11134201-81zvk-mimqyksts74070",
     "url": "https://s.shopee.com.br/BW22Lh4YN",
     "freeShipping": false,
     "oficial": false,
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 7277,
+    "vendas": 7188,
     "publishedAt": "2026-12-07T03:35:17.189Z",
-    "checkedAt": "2026-12-10T16:05:18.608Z"
+    "checkedAt": "2026-12-10T20:05:16.928Z"
   },
   {
     "id": "SP762383390-22597172030",
@@ -6379,9 +6403,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 3194,
+    "vendas": 3207,
     "publishedAt": "2026-11-27T05:35:16.193Z",
-    "checkedAt": "2026-12-10T16:05:18.608Z"
+    "checkedAt": "2026-12-10T20:05:16.928Z"
   },
   {
     "id": "SP983753255-23691204900",
@@ -6475,9 +6499,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 825,
+    "vendas": 791,
     "publishedAt": "2026-12-03T12:35:18.011Z",
-    "checkedAt": "2026-12-10T16:05:18.608Z"
+    "checkedAt": "2026-12-10T20:05:16.928Z"
   },
   {
     "id": "SP1917773764-58268711948",
@@ -6499,9 +6523,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 1033,
+    "vendas": 1035,
     "publishedAt": "2026-11-30T21:35:15.630Z",
-    "checkedAt": "2026-12-10T16:05:18.608Z"
+    "checkedAt": "2026-12-10T20:05:16.928Z"
   },
   {
     "id": "SP916652740-23598844056",
@@ -6619,9 +6643,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 1728,
+    "vendas": 1724,
     "publishedAt": "2026-11-16T18:35:13.871Z",
-    "checkedAt": "2026-12-10T16:05:18.608Z"
+    "checkedAt": "2026-12-10T20:05:16.928Z"
   },
   {
     "id": "SP1408983950-23899688536",
@@ -6643,9 +6667,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 1988,
+    "vendas": 1945,
     "publishedAt": "2026-11-14T03:35:27.473Z",
-    "checkedAt": "2026-12-10T16:05:18.608Z"
+    "checkedAt": "2026-12-10T20:05:16.928Z"
   },
   {
     "id": "SP1464833466-47666047771",
@@ -6691,9 +6715,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 4051,
+    "vendas": 4091,
     "publishedAt": "2026-10-31T02:05:12.485Z",
-    "checkedAt": "2026-12-10T16:05:18.608Z"
+    "checkedAt": "2026-12-10T20:05:16.928Z"
   },
   {
     "id": "MLB2743167754",
@@ -6763,9 +6787,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 2786,
+    "vendas": 2869,
     "publishedAt": "2026-12-05T02:35:15.501Z",
-    "checkedAt": "2026-12-10T16:05:18.608Z"
+    "checkedAt": "2026-12-10T20:05:16.928Z"
   },
   {
     "id": "SP1630740918-58254342229",
@@ -7291,9 +7315,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 1340,
+    "vendas": 1372,
     "publishedAt": "2026-12-07T00:05:16.717Z",
-    "checkedAt": "2026-12-10T16:05:18.608Z"
+    "checkedAt": "2026-12-10T20:05:16.928Z"
   },
   {
     "id": "SP1742443094-58207777641",
@@ -7723,9 +7747,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 881,
+    "vendas": 883,
     "publishedAt": "2026-12-06T01:35:20.924Z",
-    "checkedAt": "2026-12-10T16:05:18.608Z"
+    "checkedAt": "2026-12-10T20:05:16.928Z"
   },
   {
     "id": "SP740111576-18897980849",
@@ -7795,9 +7819,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 3162,
+    "vendas": 3221,
     "publishedAt": "2026-11-19T18:05:15.122Z",
-    "checkedAt": "2026-12-10T16:05:18.608Z"
+    "checkedAt": "2026-12-10T20:05:16.928Z"
   },
   {
     "id": "SP1295467768-52311303643",
@@ -8184,30 +8208,6 @@
     "checkedAt": "2026-11-23T17:05:15.580Z"
   },
   {
-    "id": "MLB4771398286",
-    "productId": "MLB37516784",
-    "marketplace": "ml",
-    "fonte": "MLB1132",
-    "categoria": "Brinquedos",
-    "title": "Bicicleta Infantil De Equilíbrio Sem Pedal Andador 4 Rodas Cor Azul",
-    "price": 72.9,
-    "originalPrice": 101.2,
-    "discount": 28,
-    "base": "media",
-    "averagePrice": 101.2,
-    "sellers": 5,
-    "image": "https://http2.mlstatic.com/D_NQ_NP_976719-MLA100007783665_122025-F.jpg",
-    "url": "https://produto.mercadolivre.com.br/MLB-4771398286?matt_word=promoninja&matt_tool=19839069",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": true,
-    "loja": "WEB UTILIDADES",
-    "lowest30d": false,
-    "vendas": null,
-    "publishedAt": "2026-11-11T23:35:29.366Z",
-    "checkedAt": "2026-11-23T17:05:15.580Z"
-  },
-  {
     "id": "MLB5295759634",
     "productId": "MLB46196451",
     "marketplace": "ml",
@@ -8443,9 +8443,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 253,
+    "vendas": 257,
     "publishedAt": "2026-11-01T13:05:14.704Z",
-    "checkedAt": "2026-12-10T16:05:18.608Z"
+    "checkedAt": "2026-12-10T20:05:16.928Z"
   },
   {
     "id": "SP1573558445-44307948736",
@@ -8467,9 +8467,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 760,
+    "vendas": 768,
     "publishedAt": "2026-10-29T17:35:14.753Z",
-    "checkedAt": "2026-12-10T16:05:18.608Z"
+    "checkedAt": "2026-12-10T20:05:16.928Z"
   },
   {
     "id": "SP1494273370-58215733484",
@@ -8491,9 +8491,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 183,
+    "vendas": 178,
     "publishedAt": "2026-09-28T23:35:18.557Z",
-    "checkedAt": "2026-12-10T16:05:18.608Z"
+    "checkedAt": "2026-12-10T20:05:16.928Z"
   },
   {
     "id": "SP1187975388-18297808572",
@@ -8733,7 +8733,7 @@
     "lowest30d": false,
     "vendas": 1933,
     "publishedAt": "2026-10-08T23:35:13.181Z",
-    "checkedAt": "2026-12-10T16:05:18.608Z"
+    "checkedAt": "2026-12-10T20:05:16.928Z"
   },
   {
     "id": "SP1043771437-58259669449",
@@ -9139,9 +9139,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 1458,
+    "vendas": 1488,
     "publishedAt": "2026-10-07T13:55:18.295Z",
-    "checkedAt": "2026-12-10T16:05:18.608Z"
+    "checkedAt": "2026-12-10T20:05:16.928Z"
   },
   {
     "id": "SP1541994310-22098699572",
@@ -9211,9 +9211,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 424,
+    "vendas": 427,
     "publishedAt": "2026-10-24T13:17:49.617Z",
-    "checkedAt": "2026-12-10T16:05:18.608Z"
+    "checkedAt": "2026-12-10T20:05:16.928Z"
   },
   {
     "id": "SP1545195730-58253714822",
@@ -9595,9 +9595,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 641,
+    "vendas": 645,
     "publishedAt": "2026-09-23T22:15:45.856Z",
-    "checkedAt": "2026-12-10T16:05:18.608Z"
+    "checkedAt": "2026-12-10T20:05:16.928Z"
   },
   {
     "id": "SP1847771333-58214309634",
@@ -9643,9 +9643,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 238,
+    "vendas": 231,
     "publishedAt": "2026-10-10T02:19:45.697Z",
-    "checkedAt": "2026-12-10T16:05:18.608Z"
+    "checkedAt": "2026-12-10T20:05:16.928Z"
   },
   {
     "id": "SP1392831928-22594160172",
@@ -9667,9 +9667,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 291,
+    "vendas": 289,
     "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-12-10T16:05:18.608Z"
+    "checkedAt": "2026-12-10T20:05:16.928Z"
   },
   {
     "id": "SP1620496963-23598879635",
@@ -9691,9 +9691,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 120,
+    "vendas": 123,
     "publishedAt": "2026-10-29T00:24:09.917Z",
-    "checkedAt": "2026-12-10T16:05:18.608Z"
+    "checkedAt": "2026-12-10T20:05:16.928Z"
   },
   {
     "id": "SP1520177807-58251938132",
@@ -10027,9 +10027,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 1050,
+    "vendas": 1052,
     "publishedAt": "2026-10-02T12:05:14.623Z",
-    "checkedAt": "2026-12-10T16:05:18.608Z"
+    "checkedAt": "2026-12-10T20:05:16.928Z"
   },
   {
     "id": "SP1367408218-58209240255",
@@ -10075,9 +10075,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 245,
+    "vendas": 256,
     "publishedAt": "2026-10-05T06:59:31.081Z",
-    "checkedAt": "2026-12-10T16:05:18.608Z"
+    "checkedAt": "2026-12-10T20:05:16.928Z"
   },
   {
     "id": "SP1518769899-58202303858",
@@ -10459,9 +10459,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 1835,
+    "vendas": 1918,
     "publishedAt": "2026-11-11T05:05:15.505Z",
-    "checkedAt": "2026-12-10T16:05:18.608Z"
+    "checkedAt": "2026-12-10T20:05:16.928Z"
   },
   {
     "id": "SP526625785-23694530523",
@@ -10534,30 +10534,6 @@
     "vendas": 420,
     "publishedAt": "2026-10-12T04:05:18.200Z",
     "checkedAt": "2026-12-10T17:05:17.728Z"
-  },
-  {
-    "id": "SP1272600089-18597998986",
-    "productId": "SP1272600089-18597998986",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:brinquedo",
-    "categoria": "Brinquedos",
-    "title": "Carrinho de Passeio Infantil Quadriciclo Musical com Empurrador Farol Brinquedo Andador Buggy UTV",
-    "price": 359.87,
-    "originalPrice": 999.64,
-    "discount": 64,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m2s5htox16fpfd",
-    "url": "https://s.shopee.com.br/9pgXZxhTS8",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": true,
-    "vendas": 993,
-    "publishedAt": "2026-11-10T19:35:14.557Z",
-    "checkedAt": "2026-12-10T16:35:16.976Z"
   },
   {
     "id": "SP1658947107-22999054525",
@@ -10675,9 +10651,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 130,
+    "vendas": 112,
     "publishedAt": "2026-10-31T19:35:14.295Z",
-    "checkedAt": "2026-12-10T16:05:18.608Z"
+    "checkedAt": "2026-12-10T20:05:16.928Z"
   },
   {
     "id": "SP1541590567-23399163578",
@@ -10939,9 +10915,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 561,
+    "vendas": 567,
     "publishedAt": "2026-10-16T11:35:14.250Z",
-    "checkedAt": "2026-12-10T16:05:18.608Z"
+    "checkedAt": "2026-12-10T20:05:16.928Z"
   },
   {
     "id": "SP837245818-45301021293",
@@ -11107,9 +11083,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 634,
+    "vendas": 616,
     "publishedAt": "2026-09-28T02:35:16.754Z",
-    "checkedAt": "2026-12-10T16:05:18.608Z"
+    "checkedAt": "2026-12-10T20:05:16.928Z"
   },
   {
     "id": "SP1314013169-22898807249",
@@ -11203,9 +11179,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 5068,
+    "vendas": 5125,
     "publishedAt": "2026-10-14T08:05:17.071Z",
-    "checkedAt": "2026-12-10T16:05:18.608Z"
+    "checkedAt": "2026-12-10T20:05:16.928Z"
   },
   {
     "id": "SP1224363395-58251614514",
@@ -11227,9 +11203,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 252,
+    "vendas": 243,
     "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-12-10T16:05:18.608Z"
+    "checkedAt": "2026-12-10T20:05:16.928Z"
   },
   {
     "id": "SP415175805-20103606180",
@@ -11251,9 +11227,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 9154,
+    "vendas": 9146,
     "publishedAt": "2026-10-25T12:35:16.896Z",
-    "checkedAt": "2026-12-10T16:05:18.608Z"
+    "checkedAt": "2026-12-10T20:05:16.928Z"
   },
   {
     "id": "SP372103398-22593398069",
@@ -11550,8 +11526,8 @@
     "fonte": "shopee:q:organizador",
     "categoria": "Casa e Decoração",
     "title": "Cesto De Roupa Suja Bambu 72 Litros Lavanderia Com Tampa e Alças Forrado Grande Organizador Banheiro",
-    "price": 67.99,
-    "originalPrice": 174.33,
+    "price": 68.99,
+    "originalPrice": 176.9,
     "discount": 61,
     "base": "vendedor",
     "averagePrice": null,
@@ -11563,9 +11539,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 1835,
+    "vendas": 1853,
     "publishedAt": "2026-09-24T03:05:19.247Z",
-    "checkedAt": "2026-12-10T16:05:18.608Z"
+    "checkedAt": "2026-12-10T20:05:16.928Z"
   },
   {
     "id": "SP1178057475-52356270953",
@@ -11659,9 +11635,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 235,
+    "vendas": 242,
     "publishedAt": "2026-09-28T18:05:15.508Z",
-    "checkedAt": "2026-12-10T16:05:18.608Z"
+    "checkedAt": "2026-12-10T20:05:16.928Z"
   },
   {
     "id": "SP452872883-23893335036",
@@ -11779,9 +11755,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 1854,
+    "vendas": 1844,
     "publishedAt": "2026-10-23T20:05:26.284Z",
-    "checkedAt": "2026-12-10T16:05:18.608Z"
+    "checkedAt": "2026-12-10T20:05:16.928Z"
   },
   {
     "id": "SP1594568364-58264681920",
@@ -11803,9 +11779,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 1058,
+    "vendas": 1057,
     "publishedAt": "2026-11-10T15:05:16.159Z",
-    "checkedAt": "2026-12-10T16:05:18.608Z"
+    "checkedAt": "2026-12-10T20:05:16.928Z"
   },
   {
     "id": "SP944725778-22199288225",
@@ -11947,9 +11923,33 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 364,
+    "vendas": 368,
     "publishedAt": "2026-10-28T21:05:36.798Z",
-    "checkedAt": "2026-12-10T16:05:18.608Z"
+    "checkedAt": "2026-12-10T20:05:16.928Z"
+  },
+  {
+    "id": "SP1784000566-58217472320",
+    "productId": "SP1784000566-58217472320",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:brinquedo",
+    "categoria": "Brinquedos",
+    "title": "Celular Infantil Telefone de Brinquedo Educativo Recarregável Interativo Musical para Bebês | Presente de Natal",
+    "price": 41,
+    "originalPrice": 100,
+    "discount": 59,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820lh-mw8agimmntoh1d",
+    "url": "https://s.shopee.com.br/6fjVhyPSfC",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": true,
+    "vendas": 3299,
+    "publishedAt": "2026-12-10T20:05:16.928Z",
+    "checkedAt": "2026-12-10T20:05:16.928Z"
   },
   {
     "id": "SP293097193-23994398489",
