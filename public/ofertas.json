@@ -115,9 +115,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 497,
+    "vendas": 478,
     "publishedAt": "2026-12-09T19:35:19.717Z",
-    "checkedAt": "2026-12-10T16:05:18.608Z"
+    "checkedAt": "2026-12-10T19:35:28.237Z"
   },
   {
     "id": "SP461633669-23091834352",
@@ -139,9 +139,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 220,
+    "vendas": 221,
     "publishedAt": "2026-11-30T05:35:24.686Z",
-    "checkedAt": "2026-12-10T16:05:18.608Z"
+    "checkedAt": "2026-12-10T19:35:28.237Z"
   },
   {
     "id": "SP1127030290-22999007704",
@@ -163,9 +163,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 1282,
+    "vendas": 1260,
     "publishedAt": "2026-11-25T14:35:16.377Z",
-    "checkedAt": "2026-12-10T16:05:18.608Z"
+    "checkedAt": "2026-12-10T19:35:28.237Z"
   },
   {
     "id": "SP883941882-23899159653",
@@ -307,9 +307,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 1927,
+    "vendas": 1882,
     "publishedAt": "2026-11-24T21:35:18.782Z",
-    "checkedAt": "2026-12-10T16:05:18.608Z"
+    "checkedAt": "2026-12-10T19:35:28.237Z"
   },
   {
     "id": "SP728389176-58217601055",
@@ -501,7 +501,7 @@
     "lowest30d": false,
     "vendas": 605,
     "publishedAt": "2026-12-10T16:05:18.608Z",
-    "checkedAt": "2026-12-10T16:05:18.608Z"
+    "checkedAt": "2026-12-10T19:35:28.237Z"
   },
   {
     "id": "SP964196467-58206595769",
@@ -595,9 +595,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 2905,
+    "vendas": 2947,
     "publishedAt": "2026-12-05T02:35:15.501Z",
-    "checkedAt": "2026-12-10T16:05:18.608Z"
+    "checkedAt": "2026-12-10T19:35:28.237Z"
   },
   {
     "id": "SP790605924-19499073421",
@@ -619,9 +619,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 2431,
+    "vendas": 2503,
     "publishedAt": "2026-12-03T20:35:15.708Z",
-    "checkedAt": "2026-12-10T16:05:18.608Z"
+    "checkedAt": "2026-12-10T19:35:28.237Z"
   },
   {
     "id": "SP1398196452-26044322175",
@@ -838,30 +838,6 @@
     "vendas": 1657,
     "publishedAt": "2026-11-24T12:05:18.912Z",
     "checkedAt": "2026-12-10T17:35:16.313Z"
-  },
-  {
-    "id": "SP1757833285-58256652658",
-    "productId": "SP1757833285-58256652658",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:relogio masculino",
-    "categoria": "Moda e Calçados",
-    "title": "Relógio Masculino De Pulso Social Clássico Casual Original com Pulseira de Couro",
-    "price": 50,
-    "originalPrice": 151.52,
-    "discount": 67,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820ln-mlcn0bttdczqf7",
-    "url": "https://s.shopee.com.br/LpS8NEr4s",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": false,
-    "vendas": 862,
-    "publishedAt": "2026-09-29T16:35:51.008Z",
-    "checkedAt": "2026-12-10T17:05:17.728Z"
   },
   {
     "id": "SP325008325-21798597083",
@@ -1123,9 +1099,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 2781,
+    "vendas": 2775,
     "publishedAt": "2026-10-24T06:05:13.805Z",
-    "checkedAt": "2026-12-10T16:05:18.608Z"
+    "checkedAt": "2026-12-10T19:35:28.237Z"
   },
   {
     "id": "SP1545189381-58263102378",
@@ -1149,7 +1125,7 @@
     "lowest30d": true,
     "vendas": 1571,
     "publishedAt": "2026-11-24T00:35:19.662Z",
-    "checkedAt": "2026-12-10T16:05:18.608Z"
+    "checkedAt": "2026-12-10T19:35:28.237Z"
   },
   {
     "id": "SP1284769631-23097971890",
@@ -1512,28 +1488,28 @@
     "checkedAt": "2026-12-10T17:05:17.728Z"
   },
   {
-    "id": "MLB6162191874",
-    "productId": "MLB64244402",
-    "marketplace": "ml",
-    "fonte": "MLB417704",
-    "categoria": "Smartwatches",
-    "title": "Relógio Inteligente Smartwatch Alexa Chamadas NOVANTE Masculino Feminino Esportivo IP68 Bluetooth Notificações Instantâneas Tela Hd 1.83 300mAh 10Dias Monitor Cardíaco Spo2 Sono Ecg Pagamento Offline",
-    "price": 121.99,
-    "originalPrice": 349.99,
-    "discount": 65,
-    "base": "media",
-    "averagePrice": 349.99,
-    "sellers": 4,
-    "image": "https://http2.mlstatic.com/D_NQ_NP_601086-MLA105614859580_012026-F.jpg",
-    "url": "https://produto.mercadolivre.com.br/MLB-6162191874?matt_word=promoninja&matt_tool=19839069",
-    "freeShipping": true,
+    "id": "SP1815920431-58270015623",
+    "productId": "SP1815920431-58270015623",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:suporte celular carro",
+    "categoria": "Celulares",
+    "title": "Hancdon Suporte Veicular Celular Carro Ventosa Vácuo 360° Giratório Universal Antiderrapante Promoção Envio Rápido",
+    "price": 35.9,
+    "originalPrice": 99.72,
+    "discount": 64,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820md-mw6y54ylvn5v7a",
+    "url": "https://s.shopee.com.br/50bIFvMrOS",
+    "freeShipping": false,
     "oficial": false,
     "lojaOficial": false,
     "loja": null,
-    "lowest30d": false,
-    "vendas": null,
-    "publishedAt": "2026-11-11T23:05:15.580Z",
-    "checkedAt": "2026-11-23T17:05:15.580Z"
+    "lowest30d": true,
+    "vendas": 157,
+    "publishedAt": "2026-11-10T19:05:14.724Z",
+    "checkedAt": "2026-12-10T19:35:28.237Z"
   },
   {
     "id": "SP1825887656-58266634964",
@@ -1651,9 +1627,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 3856,
+    "vendas": 3928,
     "publishedAt": "2026-10-28T23:05:14.831Z",
-    "checkedAt": "2026-12-10T16:05:18.608Z"
+    "checkedAt": "2026-12-10T19:35:28.237Z"
   },
   {
     "id": "SP1858087626-58215946864",
@@ -1869,7 +1845,7 @@
     "lowest30d": false,
     "vendas": 3564,
     "publishedAt": "2026-12-08T14:05:19.367Z",
-    "checkedAt": "2026-12-10T16:05:18.608Z"
+    "checkedAt": "2026-12-10T19:35:28.237Z"
   },
   {
     "id": "SP1017646777-22898838787",
@@ -1915,9 +1891,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 1009,
+    "vendas": 1033,
     "publishedAt": "2026-10-23T19:05:15.508Z",
-    "checkedAt": "2026-12-10T16:05:18.608Z"
+    "checkedAt": "2026-12-10T19:35:28.237Z"
   },
   {
     "id": "SP1187975388-20899215101",
@@ -2061,7 +2037,7 @@
     "lowest30d": false,
     "vendas": 705,
     "publishedAt": "2026-09-23T03:30:08.026Z",
-    "checkedAt": "2026-12-10T16:05:18.608Z"
+    "checkedAt": "2026-12-10T19:35:28.237Z"
   },
   {
     "id": "SP1362613236-27893329314",
@@ -2085,7 +2061,7 @@
     "lowest30d": false,
     "vendas": 1190,
     "publishedAt": "2026-09-23T03:30:08.026Z",
-    "checkedAt": "2026-12-10T16:05:18.608Z"
+    "checkedAt": "2026-12-10T19:35:28.237Z"
   },
   {
     "id": "SP1342600936-46401016247",
@@ -2107,9 +2083,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 1031,
+    "vendas": 1034,
     "publishedAt": "2026-11-17T01:05:14.682Z",
-    "checkedAt": "2026-12-10T16:05:18.608Z"
+    "checkedAt": "2026-12-10T19:35:28.237Z"
   },
   {
     "id": "SP464824627-47855423393",
@@ -2227,9 +2203,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 519,
+    "vendas": 522,
     "publishedAt": "2026-11-10T14:35:19.275Z",
-    "checkedAt": "2026-12-10T16:05:18.608Z"
+    "checkedAt": "2026-12-10T19:35:28.237Z"
   },
   {
     "id": "SP1397772996-58200979776",
@@ -2613,7 +2589,7 @@
     "lowest30d": false,
     "vendas": 2047,
     "publishedAt": "2026-10-01T20:05:19.306Z",
-    "checkedAt": "2026-12-10T16:05:18.608Z"
+    "checkedAt": "2026-12-10T19:35:28.237Z"
   },
   {
     "id": "SP447122151-22792005725",
@@ -2971,9 +2947,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 709,
+    "vendas": 724,
     "publishedAt": "2026-10-07T13:55:18.295Z",
-    "checkedAt": "2026-12-10T16:05:18.608Z"
+    "checkedAt": "2026-12-10T19:35:28.237Z"
   },
   {
     "id": "SP1625647300-58270203180",
@@ -3067,9 +3043,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 728,
+    "vendas": 746,
     "publishedAt": "2026-12-09T13:05:15.764Z",
-    "checkedAt": "2026-12-10T16:05:18.608Z"
+    "checkedAt": "2026-12-10T19:35:28.237Z"
   },
   {
     "id": "SP408653169-46360468172",
@@ -3979,9 +3955,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 2516,
+    "vendas": 2517,
     "publishedAt": "2026-11-28T16:35:19.351Z",
-    "checkedAt": "2026-12-10T15:35:16.797Z"
+    "checkedAt": "2026-12-10T19:35:28.237Z"
   },
   {
     "id": "SP1459307687-23698466561",
@@ -4005,7 +3981,7 @@
     "lowest30d": false,
     "vendas": 4267,
     "publishedAt": "2026-11-27T03:05:14.749Z",
-    "checkedAt": "2026-12-10T15:35:16.797Z"
+    "checkedAt": "2026-12-10T19:35:28.237Z"
   },
   {
     "id": "SP1240425443-20498022316",
@@ -4027,9 +4003,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 391,
+    "vendas": 377,
     "publishedAt": "2026-11-24T04:05:29.022Z",
-    "checkedAt": "2026-12-10T15:35:16.797Z"
+    "checkedAt": "2026-12-10T19:35:28.237Z"
   },
   {
     "id": "SP450664666-20497747334",
@@ -4051,9 +4027,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 3621,
+    "vendas": 3565,
     "publishedAt": "2026-11-17T16:05:20.002Z",
-    "checkedAt": "2026-12-10T16:05:18.608Z"
+    "checkedAt": "2026-12-10T19:35:28.237Z"
   },
   {
     "id": "SP1863032510-58268233715",
@@ -4075,9 +4051,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 3385,
+    "vendas": 3435,
     "publishedAt": "2026-11-10T14:35:19.275Z",
-    "checkedAt": "2026-12-10T16:05:18.608Z"
+    "checkedAt": "2026-12-10T19:35:28.237Z"
   },
   {
     "id": "SP400392100-22694672050",
@@ -4291,9 +4267,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 1090,
+    "vendas": 1028,
     "publishedAt": "2026-12-08T13:35:17.979Z",
-    "checkedAt": "2026-12-10T15:35:16.797Z"
+    "checkedAt": "2026-12-10T19:35:28.237Z"
   },
   {
     "id": "SP1494273370-22393933720",
@@ -4579,9 +4555,33 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 3674,
+    "vendas": 3696,
     "publishedAt": "2026-11-16T14:05:14.393Z",
-    "checkedAt": "2026-12-10T15:35:16.797Z"
+    "checkedAt": "2026-12-10T19:35:28.237Z"
+  },
+  {
+    "id": "SP1501349297-58217086158",
+    "productId": "SP1501349297-58217086158",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:camiseta",
+    "categoria": "Moda e Calçados",
+    "title": "Kit 10 ou 6 peças 5 ou 3 Conjunto Verão Roupa Menina Infantil Camiseta e Shorts/Bermudas Sortidos",
+    "price": 48.9,
+    "originalPrice": 106.3,
+    "discount": 54,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820m4-muxijxlyvf2a2f",
+    "url": "https://s.shopee.com.br/2qWn6yQvOF",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": true,
+    "vendas": 2415,
+    "publishedAt": "2026-12-10T19:05:19.091Z",
+    "checkedAt": "2026-12-10T19:05:19.091Z"
   },
   {
     "id": "SP340100214-50052464135",
@@ -4797,7 +4797,7 @@
     "lowest30d": true,
     "vendas": 874,
     "publishedAt": "2026-11-18T14:35:17.599Z",
-    "checkedAt": "2026-12-10T16:05:18.608Z"
+    "checkedAt": "2026-12-10T19:35:28.237Z"
   },
   {
     "id": "SP1024858829-23297548294",
@@ -4843,9 +4843,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 3337,
+    "vendas": 3396,
     "publishedAt": "2026-12-02T17:35:17.701Z",
-    "checkedAt": "2026-12-10T15:35:16.797Z"
+    "checkedAt": "2026-12-10T19:35:28.237Z"
   },
   {
     "id": "SP1857953125-58262984923",
@@ -5131,9 +5131,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 1395,
+    "vendas": 1419,
     "publishedAt": "2026-11-25T07:35:21.260Z",
-    "checkedAt": "2026-12-10T15:35:16.797Z"
+    "checkedAt": "2026-12-10T19:35:28.237Z"
   },
   {
     "id": "SP1501872703-58209823545",
@@ -5155,9 +5155,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 1579,
+    "vendas": 1627,
     "publishedAt": "2026-11-23T06:35:19.735Z",
-    "checkedAt": "2026-12-10T15:35:16.797Z"
+    "checkedAt": "2026-12-10T19:35:28.237Z"
   },
   {
     "id": "SP1687634475-58210385589",
@@ -5181,7 +5181,7 @@
     "lowest30d": true,
     "vendas": 2487,
     "publishedAt": "2026-11-12T23:35:14.917Z",
-    "checkedAt": "2026-12-10T15:35:16.797Z"
+    "checkedAt": "2026-12-10T19:35:28.237Z"
   },
   {
     "id": "SP1368887676-23694394818",
@@ -5323,9 +5323,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 10428,
+    "vendas": 10697,
     "publishedAt": "2026-11-29T13:35:19.395Z",
-    "checkedAt": "2026-12-10T15:35:16.797Z"
+    "checkedAt": "2026-12-10T19:35:28.237Z"
   },
   {
     "id": "SP1325610951-21297968280",
@@ -5565,7 +5565,7 @@
     "lowest30d": true,
     "vendas": 1273,
     "publishedAt": "2026-11-12T14:05:15.945Z",
-    "checkedAt": "2026-12-10T15:35:16.797Z"
+    "checkedAt": "2026-12-10T19:35:28.237Z"
   },
   {
     "id": "SP1441157744-40815571485",
@@ -5589,7 +5589,7 @@
     "lowest30d": false,
     "vendas": 15106,
     "publishedAt": "2026-11-12T03:35:22.093Z",
-    "checkedAt": "2026-12-10T15:35:16.797Z"
+    "checkedAt": "2026-12-10T19:35:28.237Z"
   },
   {
     "id": "SP1441157744-25946709329",
@@ -5611,9 +5611,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 25890,
+    "vendas": 25661,
     "publishedAt": "2026-11-12T03:35:22.093Z",
-    "checkedAt": "2026-12-10T15:35:16.797Z"
+    "checkedAt": "2026-12-10T19:35:28.237Z"
   },
   {
     "id": "SP1217782773-18897750442",
@@ -5661,7 +5661,7 @@
     "lowest30d": false,
     "vendas": 1568,
     "publishedAt": "2026-12-09T01:35:30.690Z",
-    "checkedAt": "2026-12-10T16:05:18.608Z"
+    "checkedAt": "2026-12-10T19:35:28.237Z"
   },
   {
     "id": "SP1719094091-58203878080",
@@ -5827,9 +5827,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 6854,
+    "vendas": 6932,
     "publishedAt": "2026-11-25T12:35:17.222Z",
-    "checkedAt": "2026-12-10T16:05:18.608Z"
+    "checkedAt": "2026-12-10T19:35:28.237Z"
   },
   {
     "id": "SP916652740-58207572793",
@@ -5923,9 +5923,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 3229,
+    "vendas": 3260,
     "publishedAt": "2026-11-30T23:05:16.036Z",
-    "checkedAt": "2026-12-10T15:35:16.797Z"
+    "checkedAt": "2026-12-10T19:35:28.237Z"
   },
   {
     "id": "SP811879342-20298661094",
@@ -5947,9 +5947,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 1090,
+    "vendas": 1093,
     "publishedAt": "2026-11-30T21:35:15.630Z",
-    "checkedAt": "2026-12-10T15:35:16.797Z"
+    "checkedAt": "2026-12-10T19:35:28.237Z"
   },
   {
     "id": "SP542974007-22599316691",
@@ -6883,9 +6883,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 568,
+    "vendas": 555,
     "publishedAt": "2026-12-01T03:35:20.382Z",
-    "checkedAt": "2026-12-10T15:35:16.797Z"
+    "checkedAt": "2026-12-10T19:35:28.237Z"
   },
   {
     "id": "SP1615213396-43276211812",
@@ -7363,9 +7363,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 1368,
+    "vendas": 1302,
     "publishedAt": "2026-12-03T15:35:21.519Z",
-    "checkedAt": "2026-12-10T15:35:16.797Z"
+    "checkedAt": "2026-12-10T19:35:28.237Z"
   },
   {
     "id": "SP811879342-20199322470",
@@ -7603,9 +7603,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 2173,
+    "vendas": 2183,
     "publishedAt": "2026-12-01T12:35:30.796Z",
-    "checkedAt": "2026-12-10T15:35:16.797Z"
+    "checkedAt": "2026-12-10T19:35:28.237Z"
   },
   {
     "id": "SP1573559062-47702868379",
@@ -7651,9 +7651,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 1496,
+    "vendas": 1525,
     "publishedAt": "2026-12-06T04:35:19.392Z",
-    "checkedAt": "2026-12-10T15:35:16.797Z"
+    "checkedAt": "2026-12-10T19:35:28.237Z"
   },
   {
     "id": "SP293152127-22393210542",
@@ -7917,7 +7917,7 @@
     "lowest30d": true,
     "vendas": 4014,
     "publishedAt": "2026-12-01T12:35:30.796Z",
-    "checkedAt": "2026-12-10T15:35:16.797Z"
+    "checkedAt": "2026-12-10T19:35:28.237Z"
   },
   {
     "id": "SP1658811417-22895162663",
@@ -7987,9 +7987,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 1057,
+    "vendas": 1043,
     "publishedAt": "2026-11-18T17:35:13.857Z",
-    "checkedAt": "2026-12-10T15:35:16.797Z"
+    "checkedAt": "2026-12-10T19:35:28.237Z"
   },
   {
     "id": "SP1874519098-58264712668",
@@ -8611,9 +8611,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 1620,
+    "vendas": 1697,
     "publishedAt": "2026-09-29T01:35:16.139Z",
-    "checkedAt": "2026-12-10T15:35:16.797Z"
+    "checkedAt": "2026-12-10T19:35:28.237Z"
   },
   {
     "id": "SP1412676921-58214074058",
@@ -8637,7 +8637,7 @@
     "lowest30d": true,
     "vendas": 346,
     "publishedAt": "2026-10-02T04:35:16.058Z",
-    "checkedAt": "2026-12-10T15:35:16.797Z"
+    "checkedAt": "2026-12-10T19:35:28.237Z"
   },
   {
     "id": "SP952371980-23093044729",
@@ -9072,6 +9072,30 @@
     "checkedAt": "2026-12-10T16:35:16.976Z"
   },
   {
+    "id": "SP1757833285-58256652658",
+    "productId": "SP1757833285-58256652658",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:relogio masculino",
+    "categoria": "Moda e Calçados",
+    "title": "Relógio Masculino De Pulso Social Clássico Casual Original com Pulseira de Couro",
+    "price": 50,
+    "originalPrice": 151.52,
+    "discount": 67,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820ln-mlcn0bttdczqf7",
+    "url": "https://s.shopee.com.br/LpS8NEr4s",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": false,
+    "vendas": 862,
+    "publishedAt": "2026-09-29T16:35:51.008Z",
+    "checkedAt": "2026-12-10T17:05:17.728Z"
+  },
+  {
     "id": "SP1325610951-58219140416",
     "productId": "SP1325610951-58219140416",
     "marketplace": "shopee",
@@ -9235,9 +9259,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 1090,
+    "vendas": 1076,
     "publishedAt": "2026-09-26T12:27:20.892Z",
-    "checkedAt": "2026-12-10T15:35:16.797Z"
+    "checkedAt": "2026-12-10T19:35:28.237Z"
   },
   {
     "id": "SP1662953250-58202630911",
@@ -9381,7 +9405,7 @@
     "lowest30d": true,
     "vendas": 1024,
     "publishedAt": "2026-11-18T10:43:36.839Z",
-    "checkedAt": "2026-12-10T15:35:16.797Z"
+    "checkedAt": "2026-12-10T19:35:28.237Z"
   },
   {
     "id": "SP400434768-58261196599",
@@ -9451,9 +9475,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 4518,
+    "vendas": 4481,
     "publishedAt": "2026-11-10T19:35:14.557Z",
-    "checkedAt": "2026-12-10T15:35:16.797Z"
+    "checkedAt": "2026-12-10T19:35:28.237Z"
   },
   {
     "id": "SP1339412998-27035836352",
@@ -9501,7 +9525,7 @@
     "lowest30d": false,
     "vendas": 1023,
     "publishedAt": "2026-10-30T12:35:12.892Z",
-    "checkedAt": "2026-12-10T15:35:16.797Z"
+    "checkedAt": "2026-12-10T19:35:28.237Z"
   },
   {
     "id": "SP1550654557-23298543447",
@@ -9549,7 +9573,7 @@
     "lowest30d": false,
     "vendas": 903,
     "publishedAt": "2026-10-29T22:35:14.597Z",
-    "checkedAt": "2026-12-10T15:35:16.797Z"
+    "checkedAt": "2026-12-10T19:35:28.237Z"
   },
   {
     "id": "SP1552402777-53602161553",
@@ -9766,6 +9790,30 @@
     "vendas": 500,
     "publishedAt": "2026-10-05T06:59:31.081Z",
     "checkedAt": "2026-12-10T18:05:16.380Z"
+  },
+  {
+    "id": "MLB6162191874",
+    "productId": "MLB64244402",
+    "marketplace": "ml",
+    "fonte": "MLB417704",
+    "categoria": "Smartwatches",
+    "title": "Relógio Inteligente Smartwatch Alexa Chamadas NOVANTE Masculino Feminino Esportivo IP68 Bluetooth Notificações Instantâneas Tela Hd 1.83 300mAh 10Dias Monitor Cardíaco Spo2 Sono Ecg Pagamento Offline",
+    "price": 121.99,
+    "originalPrice": 349.99,
+    "discount": 65,
+    "base": "media",
+    "averagePrice": 349.99,
+    "sellers": 4,
+    "image": "https://http2.mlstatic.com/D_NQ_NP_601086-MLA105614859580_012026-F.jpg",
+    "url": "https://produto.mercadolivre.com.br/MLB-6162191874?matt_word=promoninja&matt_tool=19839069",
+    "freeShipping": true,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": false,
+    "vendas": null,
+    "publishedAt": "2026-11-11T23:05:15.580Z",
+    "checkedAt": "2026-11-23T17:05:15.580Z"
   },
   {
     "id": "SP1097148583-23598482764",
@@ -10099,9 +10147,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 149,
+    "vendas": 153,
     "publishedAt": "2026-10-29T14:35:17.920Z",
-    "checkedAt": "2026-12-10T15:35:16.797Z"
+    "checkedAt": "2026-12-10T19:35:28.237Z"
   },
   {
     "id": "SP473616631-40528825167",
@@ -10267,9 +10315,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 207,
+    "vendas": 200,
     "publishedAt": "2026-10-07T12:35:14.917Z",
-    "checkedAt": "2026-12-10T15:35:16.797Z"
+    "checkedAt": "2026-12-10T19:35:28.237Z"
   },
   {
     "id": "SP1028459403-58258154242",
@@ -10512,30 +10560,6 @@
     "checkedAt": "2026-12-10T16:35:16.976Z"
   },
   {
-    "id": "SP1815920431-58270015623",
-    "productId": "SP1815920431-58270015623",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:suporte celular carro",
-    "categoria": "Celulares",
-    "title": "Hancdon Suporte Veicular Celular Carro Ventosa Vácuo 360° Giratório Universal Antiderrapante Promoção Envio Rápido",
-    "price": 35.9,
-    "originalPrice": 99.72,
-    "discount": 64,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820md-mw6y54ylvn5v7a",
-    "url": "https://s.shopee.com.br/50bIFvMrOS",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": true,
-    "vendas": 153,
-    "publishedAt": "2026-11-10T19:05:14.724Z",
-    "checkedAt": "2026-12-10T16:05:18.608Z"
-  },
-  {
     "id": "SP1658947107-22999054525",
     "productId": "SP1658947107-22999054525",
     "marketplace": "shopee",
@@ -10699,9 +10723,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 688,
+    "vendas": 685,
     "publishedAt": "2026-10-10T20:05:13.601Z",
-    "checkedAt": "2026-12-10T15:35:16.797Z"
+    "checkedAt": "2026-12-10T19:35:28.237Z"
   },
   {
     "id": "SP1598184222-23798833830",
@@ -10939,9 +10963,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 333,
+    "vendas": 348,
     "publishedAt": "2026-10-19T18:35:13.262Z",
-    "checkedAt": "2026-12-10T15:35:16.797Z"
+    "checkedAt": "2026-12-10T19:35:28.237Z"
   },
   {
     "id": "SP1339888238-23394402377",
@@ -10987,9 +11011,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 179,
+    "vendas": 171,
     "publishedAt": "2026-09-24T10:05:16.579Z",
-    "checkedAt": "2026-12-10T15:35:16.797Z"
+    "checkedAt": "2026-12-10T19:35:28.237Z"
   },
   {
     "id": "SP1632292406-22494419367",
@@ -11299,9 +11323,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 1645,
+    "vendas": 1595,
     "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-12-10T15:35:16.797Z"
+    "checkedAt": "2026-12-10T19:35:28.237Z"
   },
   {
     "id": "SP627750190-23097771262",
@@ -11493,7 +11517,7 @@
     "lowest30d": false,
     "vendas": 324,
     "publishedAt": "2026-10-08T18:05:13.753Z",
-    "checkedAt": "2026-12-10T15:35:16.797Z"
+    "checkedAt": "2026-12-10T19:35:28.237Z"
   },
   {
     "id": "MLB3798323167",
@@ -11563,9 +11587,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 2690,
+    "vendas": 2744,
     "publishedAt": "2026-10-28T15:35:28.135Z",
-    "checkedAt": "2026-12-10T15:35:16.797Z"
+    "checkedAt": "2026-12-10T19:35:28.237Z"
   },
   {
     "id": "SP1489642206-24194076610",
@@ -11974,29 +11998,5 @@
     "vendas": 2820,
     "publishedAt": "2026-10-12T16:05:13.807Z",
     "checkedAt": "2026-12-10T17:05:17.728Z"
-  },
-  {
-    "id": "SP1501349297-58217086158",
-    "productId": "SP1501349297-58217086158",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:camiseta",
-    "categoria": "Moda e Calçados",
-    "title": "Kit 10 ou 6 peças 5 ou 3 Conjunto Verão Roupa Menina Infantil Camiseta e Shorts/Bermudas Sortidos",
-    "price": 48.9,
-    "originalPrice": 106.3,
-    "discount": 54,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820m4-muxijxlyvf2a2f",
-    "url": "https://s.shopee.com.br/2qWn6yQvOF",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": true,
-    "vendas": 2415,
-    "publishedAt": "2026-12-10T19:05:19.091Z",
-    "checkedAt": "2026-12-10T19:05:19.091Z"
   }
 ]
