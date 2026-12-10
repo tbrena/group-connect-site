@@ -117,7 +117,7 @@
     "lowest30d": false,
     "vendas": 497,
     "publishedAt": "2026-12-09T19:35:19.717Z",
-    "checkedAt": "2026-12-10T12:35:16.423Z"
+    "checkedAt": "2026-12-10T16:05:18.608Z"
   },
   {
     "id": "SP461633669-23091834352",
@@ -141,7 +141,7 @@
     "lowest30d": true,
     "vendas": 220,
     "publishedAt": "2026-11-30T05:35:24.686Z",
-    "checkedAt": "2026-12-10T12:35:16.423Z"
+    "checkedAt": "2026-12-10T16:05:18.608Z"
   },
   {
     "id": "SP1127030290-22999007704",
@@ -165,7 +165,7 @@
     "lowest30d": false,
     "vendas": 1282,
     "publishedAt": "2026-11-25T14:35:16.377Z",
-    "checkedAt": "2026-12-10T12:35:16.423Z"
+    "checkedAt": "2026-12-10T16:05:18.608Z"
   },
   {
     "id": "SP935729147-22298450798",
@@ -333,7 +333,7 @@
     "lowest30d": true,
     "vendas": 1927,
     "publishedAt": "2026-11-24T21:35:18.782Z",
-    "checkedAt": "2026-12-10T12:35:16.423Z"
+    "checkedAt": "2026-12-10T16:05:18.608Z"
   },
   {
     "id": "SP728389176-58217601055",
@@ -573,7 +573,7 @@
     "lowest30d": false,
     "vendas": 2905,
     "publishedAt": "2026-12-05T02:35:15.501Z",
-    "checkedAt": "2026-12-10T12:35:16.423Z"
+    "checkedAt": "2026-12-10T16:05:18.608Z"
   },
   {
     "id": "SP790605924-19499073421",
@@ -597,7 +597,7 @@
     "lowest30d": false,
     "vendas": 2431,
     "publishedAt": "2026-12-03T20:35:15.708Z",
-    "checkedAt": "2026-12-10T12:35:16.423Z"
+    "checkedAt": "2026-12-10T16:05:18.608Z"
   },
   {
     "id": "SP1398196452-26044322175",
@@ -646,30 +646,6 @@
     "vendas": 1118,
     "publishedAt": "2026-09-24T22:35:36.805Z",
     "checkedAt": "2026-12-10T15:35:16.797Z"
-  },
-  {
-    "id": "SP771750144-20797868953",
-    "productId": "SP771750144-20797868953",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:organizador",
-    "categoria": "Casa e Decoração",
-    "title": "Guarda Roupa Portátil Desmontável Organizador Prático Solteiro e Casal",
-    "price": 53.97,
-    "originalPrice": 163.55,
-    "discount": 67,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m0epmdejhyn47a",
-    "url": "https://s.shopee.com.br/5qAOgS3WUM",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": true,
-    "vendas": 4051,
-    "publishedAt": "2026-10-31T02:05:12.485Z",
-    "checkedAt": "2026-12-10T12:35:16.423Z"
   },
   {
     "id": "SP1895461325-23899639170",
@@ -1125,7 +1101,7 @@
     "lowest30d": false,
     "vendas": 2781,
     "publishedAt": "2026-10-24T06:05:13.805Z",
-    "checkedAt": "2026-12-10T12:35:16.423Z"
+    "checkedAt": "2026-12-10T16:05:18.608Z"
   },
   {
     "id": "SP1545189381-58263102378",
@@ -1149,7 +1125,7 @@
     "lowest30d": true,
     "vendas": 1571,
     "publishedAt": "2026-11-24T00:35:19.662Z",
-    "checkedAt": "2026-12-10T12:35:16.423Z"
+    "checkedAt": "2026-12-10T16:05:18.608Z"
   },
   {
     "id": "SP1284769631-23097971890",
@@ -1677,7 +1653,7 @@
     "lowest30d": true,
     "vendas": 3856,
     "publishedAt": "2026-10-28T23:05:14.831Z",
-    "checkedAt": "2026-12-10T12:35:16.423Z"
+    "checkedAt": "2026-12-10T16:05:18.608Z"
   },
   {
     "id": "SP1858087626-58215946864",
@@ -1872,6 +1848,30 @@
     "checkedAt": "2026-12-10T15:35:16.797Z"
   },
   {
+    "id": "SP959010869-22294648786",
+    "productId": "SP959010869-22294648786",
+    "marketplace": "shopee",
+    "fonte": "shopee:lista:2",
+    "categoria": "Mais vendidos",
+    "title": "Balões Ano Novo Balão 2027 + 10 Bexigas + 2 Cortinas Metalizadas - Decoração Reveillon",
+    "price": 28.9,
+    "originalPrice": 78.11,
+    "discount": 63,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820lq-mu4wg7dhzvnn9e",
+    "url": "https://s.shopee.com.br/6L6fHFrFWs",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": false,
+    "vendas": 3564,
+    "publishedAt": "2026-12-08T14:05:19.367Z",
+    "checkedAt": "2026-12-10T16:05:18.608Z"
+  },
+  {
     "id": "SP1017646777-22898838787",
     "productId": "SP1017646777-22898838787",
     "marketplace": "shopee",
@@ -1917,7 +1917,7 @@
     "lowest30d": true,
     "vendas": 1009,
     "publishedAt": "2026-10-23T19:05:15.508Z",
-    "checkedAt": "2026-12-10T12:35:16.423Z"
+    "checkedAt": "2026-12-10T16:05:18.608Z"
   },
   {
     "id": "SP1187975388-20899215101",
@@ -2061,7 +2061,7 @@
     "lowest30d": false,
     "vendas": 705,
     "publishedAt": "2026-09-23T03:30:08.026Z",
-    "checkedAt": "2026-12-10T12:35:16.423Z"
+    "checkedAt": "2026-12-10T16:05:18.608Z"
   },
   {
     "id": "SP1362613236-27893329314",
@@ -2085,7 +2085,7 @@
     "lowest30d": false,
     "vendas": 1190,
     "publishedAt": "2026-09-23T03:30:08.026Z",
-    "checkedAt": "2026-12-10T12:35:16.423Z"
+    "checkedAt": "2026-12-10T16:05:18.608Z"
   },
   {
     "id": "SP1342600936-46401016247",
@@ -2109,7 +2109,7 @@
     "lowest30d": true,
     "vendas": 1031,
     "publishedAt": "2026-11-17T01:05:14.682Z",
-    "checkedAt": "2026-12-10T12:35:16.423Z"
+    "checkedAt": "2026-12-10T16:05:18.608Z"
   },
   {
     "id": "SP464824627-47855423393",
@@ -2182,6 +2182,30 @@
     "vendas": 660,
     "publishedAt": "2026-11-13T00:35:15.642Z",
     "checkedAt": "2026-12-10T14:05:29.468Z"
+  },
+  {
+    "id": "SP1710931672-58208790766",
+    "productId": "SP1710931672-58208790766",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:teclado",
+    "categoria": "Informática",
+    "title": "Capa Case para Tablet para iPad Galaxy Xiaomi 11 e 13 Polegadas Portátil com Alça de Mão teclados para tablet",
+    "price": 33.9,
+    "originalPrice": 89.21,
+    "discount": 62,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820lt-mn0wohrk8jcx41",
+    "url": "https://s.shopee.com.br/20xg9SWOna",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": true,
+    "vendas": 519,
+    "publishedAt": "2026-11-10T14:35:19.275Z",
+    "checkedAt": "2026-12-10T16:05:18.608Z"
   },
   {
     "id": "SP1397772996-58200979776",
@@ -2565,7 +2589,7 @@
     "lowest30d": false,
     "vendas": 2047,
     "publishedAt": "2026-10-01T20:05:19.306Z",
-    "checkedAt": "2026-12-10T12:35:16.423Z"
+    "checkedAt": "2026-12-10T16:05:18.608Z"
   },
   {
     "id": "SP447122151-22792005725",
@@ -2925,7 +2949,7 @@
     "lowest30d": false,
     "vendas": 709,
     "publishedAt": "2026-10-07T13:55:18.295Z",
-    "checkedAt": "2026-12-10T12:35:16.423Z"
+    "checkedAt": "2026-12-10T16:05:18.608Z"
   },
   {
     "id": "SP1625647300-58270203180",
@@ -3021,7 +3045,7 @@
     "lowest30d": false,
     "vendas": 728,
     "publishedAt": "2026-12-09T13:05:15.764Z",
-    "checkedAt": "2026-12-10T12:35:16.423Z"
+    "checkedAt": "2026-12-10T16:05:18.608Z"
   },
   {
     "id": "SP408653169-46360468172",
@@ -3600,54 +3624,6 @@
     "checkedAt": "2026-12-10T14:35:24.070Z"
   },
   {
-    "id": "SP1432047820-29926409235",
-    "productId": "SP1432047820-29926409235",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:smartwatch",
-    "categoria": "Smartwatches",
-    "title": "Smartwatch Watch 9 Pro W29 Série 9 45mm Relógio Inteligente , Lançamento Unissex 2026 Original",
-    "price": 46.88,
-    "originalPrice": 114.34,
-    "discount": 59,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/cn-11134207-820l4-mf2ec6yof56x58",
-    "url": "https://s.shopee.com.br/2VtxPVYm6D",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": false,
-    "vendas": 458,
-    "publishedAt": "2026-11-11T12:35:16.447Z",
-    "checkedAt": "2026-12-10T14:05:29.468Z"
-  },
-  {
-    "id": "SP959010869-22294648786",
-    "productId": "SP959010869-22294648786",
-    "marketplace": "shopee",
-    "fonte": "shopee:lista:2",
-    "categoria": "Mais vendidos",
-    "title": "Balões Ano Novo Balão 2027 + 10 Bexigas + 2 Cortinas Metalizadas - Decoração Reveillon",
-    "price": 32.9,
-    "originalPrice": 78.33,
-    "discount": 58,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820lq-mu4wg7dhzvnn9e",
-    "url": "https://s.shopee.com.br/6L6fHFrFWs",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": false,
-    "vendas": 3564,
-    "publishedAt": "2026-12-08T14:05:19.367Z",
-    "checkedAt": "2026-12-10T12:35:16.423Z"
-  },
-  {
     "id": "SP1343438067-58220015199",
     "productId": "SP1343438067-58220015199",
     "marketplace": "shopee",
@@ -4005,7 +3981,7 @@
     "lowest30d": false,
     "vendas": 3621,
     "publishedAt": "2026-11-17T16:05:20.002Z",
-    "checkedAt": "2026-12-10T12:35:16.423Z"
+    "checkedAt": "2026-12-10T16:05:18.608Z"
   },
   {
     "id": "SP1863032510-58268233715",
@@ -4029,31 +4005,7 @@
     "lowest30d": false,
     "vendas": 3385,
     "publishedAt": "2026-11-10T14:35:19.275Z",
-    "checkedAt": "2026-12-10T12:35:16.423Z"
-  },
-  {
-    "id": "SP1511430763-58217376195",
-    "productId": "SP1511430763-58217376195",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:garrafa termica",
-    "categoria": "Casa e Decoração",
-    "title": "Garrafa Térmica 350ml Aço Inoxidável com a base de silicone para Bebidas Quentes e Frias",
-    "price": 28.9,
-    "originalPrice": 65.68,
-    "discount": 56,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/sg-11134201-825ae-mslqwyajdeyqb3",
-    "url": "https://s.shopee.com.br/50bHj1kZn9",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": true,
-    "vendas": 1568,
-    "publishedAt": "2026-12-09T01:35:30.690Z",
-    "checkedAt": "2026-12-10T12:05:16.424Z"
+    "checkedAt": "2026-12-10T16:05:18.608Z"
   },
   {
     "id": "SP427457955-55359781665",
@@ -4749,7 +4701,7 @@
     "lowest30d": true,
     "vendas": 874,
     "publishedAt": "2026-11-18T14:35:17.599Z",
-    "checkedAt": "2026-12-10T12:05:16.424Z"
+    "checkedAt": "2026-12-10T16:05:18.608Z"
   },
   {
     "id": "SP443663562-23398832215",
@@ -5664,6 +5616,30 @@
     "checkedAt": "2026-12-10T14:35:24.070Z"
   },
   {
+    "id": "SP1511430763-58217376195",
+    "productId": "SP1511430763-58217376195",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:garrafa termica",
+    "categoria": "Casa e Decoração",
+    "title": "Garrafa Térmica 350ml Aço Inoxidável com a base de silicone para Bebidas Quentes e Frias",
+    "price": 32.9,
+    "originalPrice": 64.51,
+    "discount": 49,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/sg-11134201-825ae-mslqwyajdeyqb3",
+    "url": "https://s.shopee.com.br/50bHj1kZn9",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": false,
+    "vendas": 1568,
+    "publishedAt": "2026-12-09T01:35:30.690Z",
+    "checkedAt": "2026-12-10T16:05:18.608Z"
+  },
+  {
     "id": "SP1719094091-58203878080",
     "productId": "SP1719094091-58203878080",
     "marketplace": "shopee",
@@ -5806,6 +5782,30 @@
     "vendas": 7067,
     "publishedAt": "2026-11-12T03:35:22.093Z",
     "checkedAt": "2026-12-10T15:05:32.063Z"
+  },
+  {
+    "id": "SP1495626487-18198318921",
+    "productId": "SP1495626487-18198318921",
+    "marketplace": "shopee",
+    "fonte": "shopee:lista:2",
+    "categoria": "Mais vendidos",
+    "title": "Arvore De Natal Pinheiro 1,5m 1,8m 2,1m 2,4m Tamanho até 1500 Galhos Tradicional Decoração LuvinCo",
+    "price": 98.91,
+    "originalPrice": 190.21,
+    "discount": 48,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820l6-muuprasup1xc3a",
+    "url": "https://s.shopee.com.br/2qWn6p8Yn6",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": true,
+    "vendas": 6854,
+    "publishedAt": "2026-11-25T12:35:17.222Z",
+    "checkedAt": "2026-12-10T16:05:18.608Z"
   },
   {
     "id": "SP916652740-58207572793",
@@ -5982,8 +5982,8 @@
     "fonte": "shopee:q:ferramenta",
     "categoria": "Ferramentas",
     "title": "Escova De Limpeza Ajustável Janela Banheiro e Cozinha Ferramenta 9 EM 1 Recarregável",
-    "price": 67.89,
-    "originalPrice": 130.56,
+    "price": 67.99,
+    "originalPrice": 130.75,
     "discount": 48,
     "base": "vendedor",
     "averagePrice": null,
@@ -5994,10 +5994,10 @@
     "oficial": false,
     "lojaOficial": false,
     "loja": null,
-    "lowest30d": true,
+    "lowest30d": false,
     "vendas": 8484,
     "publishedAt": "2026-11-23T13:35:18.069Z",
-    "checkedAt": "2026-12-10T12:05:16.424Z"
+    "checkedAt": "2026-12-10T16:05:18.608Z"
   },
   {
     "id": "SP1103918873-58267636006",
@@ -6021,7 +6021,7 @@
     "lowest30d": true,
     "vendas": 3277,
     "publishedAt": "2026-11-13T23:35:18.115Z",
-    "checkedAt": "2026-12-10T12:05:16.424Z"
+    "checkedAt": "2026-12-10T16:05:18.608Z"
   },
   {
     "id": "SP457864097-8083342653",
@@ -6069,7 +6069,7 @@
     "lowest30d": false,
     "vendas": 1516,
     "publishedAt": "2026-11-29T16:35:18.935Z",
-    "checkedAt": "2026-12-10T12:05:16.424Z"
+    "checkedAt": "2026-12-10T16:05:18.608Z"
   },
   {
     "id": "SP1826820149-58216131698",
@@ -6252,7 +6252,7 @@
     "base": "vendedor",
     "averagePrice": null,
     "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/sg-11134201-81zto-mimqzrbp86is9a",
+    "image": "https://cf.shopee.com.br/file/sg-11134201-81zvs-mimqyela89hg71",
     "url": "https://s.shopee.com.br/BW22Lh4YN",
     "freeShipping": false,
     "oficial": false,
@@ -6261,7 +6261,7 @@
     "lowest30d": false,
     "vendas": 7277,
     "publishedAt": "2026-12-07T03:35:17.189Z",
-    "checkedAt": "2026-12-10T12:05:16.424Z"
+    "checkedAt": "2026-12-10T16:05:18.608Z"
   },
   {
     "id": "SP762383390-22597172030",
@@ -6309,7 +6309,7 @@
     "lowest30d": false,
     "vendas": 3194,
     "publishedAt": "2026-11-27T05:35:16.193Z",
-    "checkedAt": "2026-12-10T12:05:16.424Z"
+    "checkedAt": "2026-12-10T16:05:18.608Z"
   },
   {
     "id": "SP983753255-23691204900",
@@ -6429,7 +6429,7 @@
     "lowest30d": false,
     "vendas": 825,
     "publishedAt": "2026-12-03T12:35:18.011Z",
-    "checkedAt": "2026-12-10T12:05:16.424Z"
+    "checkedAt": "2026-12-10T16:05:18.608Z"
   },
   {
     "id": "SP1917773764-58268711948",
@@ -6453,7 +6453,7 @@
     "lowest30d": true,
     "vendas": 1033,
     "publishedAt": "2026-11-30T21:35:15.630Z",
-    "checkedAt": "2026-12-10T12:05:16.424Z"
+    "checkedAt": "2026-12-10T16:05:18.608Z"
   },
   {
     "id": "SP916652740-23598844056",
@@ -6573,7 +6573,7 @@
     "lowest30d": false,
     "vendas": 1728,
     "publishedAt": "2026-11-16T18:35:13.871Z",
-    "checkedAt": "2026-12-10T12:05:16.424Z"
+    "checkedAt": "2026-12-10T16:05:18.608Z"
   },
   {
     "id": "SP1408983950-23899688536",
@@ -6589,7 +6589,7 @@
     "averagePrice": null,
     "sellers": 1,
     "image": "https://cf.shopee.com.br/file/sg-11134201-82581-mt6q49fd6j9jbc",
-    "url": "https://s.shopee.com.br/50bHgzibqp",
+    "url": "https://s.shopee.com.br/W8sxvTjsq",
     "freeShipping": false,
     "oficial": false,
     "lojaOficial": false,
@@ -6597,7 +6597,7 @@
     "lowest30d": false,
     "vendas": 1988,
     "publishedAt": "2026-11-14T03:35:27.473Z",
-    "checkedAt": "2026-12-10T12:05:16.424Z"
+    "checkedAt": "2026-12-10T16:05:18.608Z"
   },
   {
     "id": "SP1558233660-58259414667",
@@ -6646,6 +6646,30 @@
     "vendas": 363,
     "publishedAt": "2026-12-01T22:05:17.363Z",
     "checkedAt": "2026-12-10T13:05:17.437Z"
+  },
+  {
+    "id": "SP771750144-20797868953",
+    "productId": "SP771750144-20797868953",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:organizador",
+    "categoria": "Casa e Decoração",
+    "title": "Guarda Roupa Portátil Desmontável Organizador Prático Solteiro e Casal",
+    "price": 99.99,
+    "originalPrice": 178.55,
+    "discount": 44,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m0epmdejhyn47a",
+    "url": "https://s.shopee.com.br/7fc3Z7lTco",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": false,
+    "vendas": 4051,
+    "publishedAt": "2026-10-31T02:05:12.485Z",
+    "checkedAt": "2026-12-10T16:05:18.608Z"
   },
   {
     "id": "MLB2743167754",
@@ -6717,7 +6741,7 @@
     "lowest30d": true,
     "vendas": 2786,
     "publishedAt": "2026-12-05T02:35:15.501Z",
-    "checkedAt": "2026-12-10T12:05:16.424Z"
+    "checkedAt": "2026-12-10T16:05:18.608Z"
   },
   {
     "id": "SP1630740918-58254342229",
@@ -6766,30 +6790,6 @@
     "vendas": 1944,
     "publishedAt": "2026-11-27T04:05:17.697Z",
     "checkedAt": "2026-12-10T15:05:32.063Z"
-  },
-  {
-    "id": "SP1495626487-18198318921",
-    "productId": "SP1495626487-18198318921",
-    "marketplace": "shopee",
-    "fonte": "shopee:lista:2",
-    "categoria": "Mais vendidos",
-    "title": "Arvore De Natal Pinheiro 1,5m 1,8m 2,1m 2,4m Tamanho até 1500 Galhos Tradicional Decoração LuvinCo",
-    "price": 109.9,
-    "originalPrice": 192.81,
-    "discount": 43,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820l6-muuprasup1xc3a",
-    "url": "https://s.shopee.com.br/2qWn6p8Yn6",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": false,
-    "vendas": 6854,
-    "publishedAt": "2026-11-25T12:35:17.222Z",
-    "checkedAt": "2026-12-10T13:35:18.838Z"
   },
   {
     "id": "MLB5405045768",
@@ -7261,7 +7261,7 @@
     "averagePrice": null,
     "sellers": 1,
     "image": "https://cf.shopee.com.br/file/sg-11134201-824jk-meszhgy8nshz38",
-    "url": "https://s.shopee.com.br/1LhzK5RXzv",
+    "url": "https://s.shopee.com.br/9KkHTvK72a",
     "freeShipping": false,
     "oficial": false,
     "lojaOficial": false,
@@ -7269,7 +7269,7 @@
     "lowest30d": true,
     "vendas": 1340,
     "publishedAt": "2026-12-07T00:05:16.717Z",
-    "checkedAt": "2026-12-10T12:05:16.424Z"
+    "checkedAt": "2026-12-10T16:05:18.608Z"
   },
   {
     "id": "SP1742443094-58207777641",
@@ -7701,7 +7701,7 @@
     "lowest30d": false,
     "vendas": 881,
     "publishedAt": "2026-12-06T01:35:20.924Z",
-    "checkedAt": "2026-12-10T12:05:16.424Z"
+    "checkedAt": "2026-12-10T16:05:18.608Z"
   },
   {
     "id": "SP740111576-18897980849",
@@ -7773,7 +7773,7 @@
     "lowest30d": false,
     "vendas": 3162,
     "publishedAt": "2026-11-19T18:05:15.122Z",
-    "checkedAt": "2026-12-10T12:05:16.424Z"
+    "checkedAt": "2026-12-10T16:05:18.608Z"
   },
   {
     "id": "SP1295467768-52311303643",
@@ -8445,7 +8445,7 @@
     "lowest30d": false,
     "vendas": 253,
     "publishedAt": "2026-11-01T13:05:14.704Z",
-    "checkedAt": "2026-12-10T12:05:16.424Z"
+    "checkedAt": "2026-12-10T16:05:18.608Z"
   },
   {
     "id": "SP1573558445-44307948736",
@@ -8469,7 +8469,7 @@
     "lowest30d": true,
     "vendas": 760,
     "publishedAt": "2026-10-29T17:35:14.753Z",
-    "checkedAt": "2026-12-10T12:05:16.424Z"
+    "checkedAt": "2026-12-10T16:05:18.608Z"
   },
   {
     "id": "SP1494273370-58215733484",
@@ -8493,7 +8493,7 @@
     "lowest30d": false,
     "vendas": 183,
     "publishedAt": "2026-09-28T23:35:18.557Z",
-    "checkedAt": "2026-12-10T12:05:16.424Z"
+    "checkedAt": "2026-12-10T16:05:18.608Z"
   },
   {
     "id": "SP1187975388-18297808572",
@@ -8733,7 +8733,7 @@
     "lowest30d": false,
     "vendas": 1933,
     "publishedAt": "2026-10-08T23:35:13.181Z",
-    "checkedAt": "2026-12-10T12:05:16.424Z"
+    "checkedAt": "2026-12-10T16:05:18.608Z"
   },
   {
     "id": "SP1043771437-58259669449",
@@ -9117,7 +9117,7 @@
     "lowest30d": false,
     "vendas": 1458,
     "publishedAt": "2026-10-07T13:55:18.295Z",
-    "checkedAt": "2026-12-10T12:05:16.424Z"
+    "checkedAt": "2026-12-10T16:05:18.608Z"
   },
   {
     "id": "SP1541994310-22098699572",
@@ -9189,7 +9189,7 @@
     "lowest30d": true,
     "vendas": 424,
     "publishedAt": "2026-10-24T13:17:49.617Z",
-    "checkedAt": "2026-12-10T12:05:16.424Z"
+    "checkedAt": "2026-12-10T16:05:18.608Z"
   },
   {
     "id": "SP1545195730-58253714822",
@@ -9432,6 +9432,30 @@
     "checkedAt": "2026-12-10T14:35:24.070Z"
   },
   {
+    "id": "SP1921300560-58267133232",
+    "productId": "SP1921300560-58267133232",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:mouse",
+    "categoria": "Informática",
+    "title": "Uniwity Mouse Gamer Sem Fio Bluetooth 2.4G RGB Recarregável 1600 DPI Estampado Silencioso para PC Notebook",
+    "price": 64.9,
+    "originalPrice": 196.67,
+    "discount": 67,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820m0-mtonighvpgqrb2",
+    "url": "https://s.shopee.com.br/3VmUlidXky",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": false,
+    "vendas": 605,
+    "publishedAt": "2026-12-10T16:05:18.608Z",
+    "checkedAt": "2026-12-10T16:05:18.608Z"
+  },
+  {
     "id": "SP305544748-23698781271",
     "productId": "SP305544748-23698781271",
     "marketplace": "shopee",
@@ -9573,7 +9597,7 @@
     "lowest30d": false,
     "vendas": 641,
     "publishedAt": "2026-09-23T22:15:45.856Z",
-    "checkedAt": "2026-12-10T12:05:16.424Z"
+    "checkedAt": "2026-12-10T16:05:18.608Z"
   },
   {
     "id": "SP1847771333-58214309634",
@@ -9621,7 +9645,7 @@
     "lowest30d": true,
     "vendas": 238,
     "publishedAt": "2026-10-10T02:19:45.697Z",
-    "checkedAt": "2026-12-10T12:05:16.424Z"
+    "checkedAt": "2026-12-10T16:05:18.608Z"
   },
   {
     "id": "SP1392831928-22594160172",
@@ -9645,7 +9669,7 @@
     "lowest30d": true,
     "vendas": 291,
     "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-12-10T12:05:16.424Z"
+    "checkedAt": "2026-12-10T16:05:18.608Z"
   },
   {
     "id": "SP1620496963-23598879635",
@@ -9669,7 +9693,7 @@
     "lowest30d": true,
     "vendas": 120,
     "publishedAt": "2026-10-29T00:24:09.917Z",
-    "checkedAt": "2026-12-10T12:05:16.424Z"
+    "checkedAt": "2026-12-10T16:05:18.608Z"
   },
   {
     "id": "SP1520177807-58251938132",
@@ -9981,7 +10005,7 @@
     "lowest30d": true,
     "vendas": 1050,
     "publishedAt": "2026-10-02T12:05:14.623Z",
-    "checkedAt": "2026-12-10T12:05:16.424Z"
+    "checkedAt": "2026-12-10T16:05:18.608Z"
   },
   {
     "id": "SP1367408218-58209240255",
@@ -10029,7 +10053,7 @@
     "lowest30d": false,
     "vendas": 245,
     "publishedAt": "2026-10-05T06:59:31.081Z",
-    "checkedAt": "2026-12-10T12:05:16.424Z"
+    "checkedAt": "2026-12-10T16:05:18.608Z"
   },
   {
     "id": "SP1518769899-58202303858",
@@ -10413,7 +10437,7 @@
     "lowest30d": true,
     "vendas": 1835,
     "publishedAt": "2026-11-11T05:05:15.505Z",
-    "checkedAt": "2026-12-10T12:05:16.424Z"
+    "checkedAt": "2026-12-10T16:05:18.608Z"
   },
   {
     "id": "SP526625785-23694530523",
@@ -10533,7 +10557,7 @@
     "lowest30d": true,
     "vendas": 153,
     "publishedAt": "2026-11-10T19:05:14.724Z",
-    "checkedAt": "2026-12-10T12:05:16.424Z"
+    "checkedAt": "2026-12-10T16:05:18.608Z"
   },
   {
     "id": "SP1658947107-22999054525",
@@ -10653,7 +10677,7 @@
     "lowest30d": true,
     "vendas": 130,
     "publishedAt": "2026-10-31T19:35:14.295Z",
-    "checkedAt": "2026-12-10T12:05:16.424Z"
+    "checkedAt": "2026-12-10T16:05:18.608Z"
   },
   {
     "id": "SP1541590567-23399163578",
@@ -10726,30 +10750,6 @@
     "vendas": 1129,
     "publishedAt": "2026-10-20T01:05:13.150Z",
     "checkedAt": "2026-12-10T13:05:17.437Z"
-  },
-  {
-    "id": "SP1438243592-22894353600",
-    "productId": "SP1438243592-22894353600",
-    "marketplace": "shopee",
-    "fonte": "shopee:lista:2",
-    "categoria": "Mais vendidos",
-    "title": "Calcinha Short Modeladora de Barriga Enchimento de Glúteos Levanta Bumbum Cor preta e bege",
-    "price": 35.9,
-    "originalPrice": 99.72,
-    "discount": 64,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820lj-mmbqmnkhlvk6e5",
-    "url": "https://s.shopee.com.br/7fc2y8IzRD",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": true,
-    "vendas": 5068,
-    "publishedAt": "2026-10-14T08:05:17.071Z",
-    "checkedAt": "2026-12-10T12:05:16.424Z"
   },
   {
     "id": "SP1024791137-23697984562",
@@ -10941,7 +10941,7 @@
     "lowest30d": false,
     "vendas": 561,
     "publishedAt": "2026-10-16T11:35:14.250Z",
-    "checkedAt": "2026-12-10T12:05:16.424Z"
+    "checkedAt": "2026-12-10T16:05:18.608Z"
   },
   {
     "id": "SP837245818-45301021293",
@@ -11109,7 +11109,7 @@
     "lowest30d": true,
     "vendas": 634,
     "publishedAt": "2026-09-28T02:35:16.754Z",
-    "checkedAt": "2026-12-10T12:05:16.424Z"
+    "checkedAt": "2026-12-10T16:05:18.608Z"
   },
   {
     "id": "SP1314013169-22898807249",
@@ -11208,28 +11208,28 @@
     "checkedAt": "2026-12-10T14:05:29.468Z"
   },
   {
-    "id": "SP1710931672-58208790766",
-    "productId": "SP1710931672-58208790766",
+    "id": "SP1438243592-22894353600",
+    "productId": "SP1438243592-22894353600",
     "marketplace": "shopee",
-    "fonte": "shopee:q:teclado",
-    "categoria": "Informática",
-    "title": "Capa Case para Tablet para iPad Galaxy Xiaomi 11 e 13 Polegadas Portátil com Alça de Mão teclados para tablet",
-    "price": 33.9,
-    "originalPrice": 89.21,
+    "fonte": "shopee:lista:2",
+    "categoria": "Mais vendidos",
+    "title": "Calcinha Short Modeladora de Barriga Enchimento de Glúteos Levanta Bumbum Cor preta e bege",
+    "price": 37.9,
+    "originalPrice": 99.74,
     "discount": 62,
     "base": "vendedor",
     "averagePrice": null,
     "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820lt-mn0wohrk8jcx41",
-    "url": "https://s.shopee.com.br/20xg9SWOna",
+    "image": "https://cf.shopee.com.br/file/br-11134207-820lj-mmbqmnkhlvk6e5",
+    "url": "https://s.shopee.com.br/7fc2y8IzRD",
     "freeShipping": false,
     "oficial": false,
     "lojaOficial": false,
     "loja": null,
-    "lowest30d": true,
-    "vendas": 519,
-    "publishedAt": "2026-11-10T14:35:19.275Z",
-    "checkedAt": "2026-12-10T12:05:16.424Z"
+    "lowest30d": false,
+    "vendas": 5068,
+    "publishedAt": "2026-10-14T08:05:17.071Z",
+    "checkedAt": "2026-12-10T16:05:18.608Z"
   },
   {
     "id": "SP1224363395-58251614514",
@@ -11253,7 +11253,7 @@
     "lowest30d": false,
     "vendas": 252,
     "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-12-10T12:05:16.424Z"
+    "checkedAt": "2026-12-10T16:05:18.608Z"
   },
   {
     "id": "SP415175805-20103606180",
@@ -11277,7 +11277,7 @@
     "lowest30d": false,
     "vendas": 9154,
     "publishedAt": "2026-10-25T12:35:16.896Z",
-    "checkedAt": "2026-12-10T12:05:16.424Z"
+    "checkedAt": "2026-12-10T16:05:18.608Z"
   },
   {
     "id": "SP372103398-22593398069",
@@ -11565,7 +11565,7 @@
     "lowest30d": false,
     "vendas": 1835,
     "publishedAt": "2026-09-24T03:05:19.247Z",
-    "checkedAt": "2026-12-10T12:05:16.424Z"
+    "checkedAt": "2026-12-10T16:05:18.608Z"
   },
   {
     "id": "SP1178057475-52356270953",
@@ -11661,7 +11661,7 @@
     "lowest30d": false,
     "vendas": 235,
     "publishedAt": "2026-09-28T18:05:15.508Z",
-    "checkedAt": "2026-12-10T12:05:16.424Z"
+    "checkedAt": "2026-12-10T16:05:18.608Z"
   },
   {
     "id": "SP452872883-23893335036",
@@ -11781,7 +11781,7 @@
     "lowest30d": false,
     "vendas": 1854,
     "publishedAt": "2026-10-23T20:05:26.284Z",
-    "checkedAt": "2026-12-10T12:05:16.424Z"
+    "checkedAt": "2026-12-10T16:05:18.608Z"
   },
   {
     "id": "SP1594568364-58264681920",
@@ -11805,7 +11805,7 @@
     "lowest30d": false,
     "vendas": 1058,
     "publishedAt": "2026-11-10T15:05:16.159Z",
-    "checkedAt": "2026-12-10T12:05:16.424Z"
+    "checkedAt": "2026-12-10T16:05:18.608Z"
   },
   {
     "id": "SP944725778-22199288225",
@@ -11880,6 +11880,30 @@
     "checkedAt": "2026-12-10T12:35:16.423Z"
   },
   {
+    "id": "SP1432047820-29926409235",
+    "productId": "SP1432047820-29926409235",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:smartwatch",
+    "categoria": "Smartwatches",
+    "title": "Smartwatch Watch 9 Pro W29 Série 9 45mm Relógio Inteligente , Lançamento Unissex 2026 Original",
+    "price": 46.88,
+    "originalPrice": 114.34,
+    "discount": 59,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/cn-11134207-820l4-mf2ec6yof56x58",
+    "url": "https://s.shopee.com.br/2VtxPVYm6D",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": false,
+    "vendas": 458,
+    "publishedAt": "2026-11-11T12:35:16.447Z",
+    "checkedAt": "2026-12-10T14:05:29.468Z"
+  },
+  {
     "id": "SP1311097443-19199559900",
     "productId": "SP1311097443-19199559900",
     "marketplace": "shopee",
@@ -11925,7 +11949,7 @@
     "lowest30d": false,
     "vendas": 364,
     "publishedAt": "2026-10-28T21:05:36.798Z",
-    "checkedAt": "2026-12-10T12:05:16.424Z"
+    "checkedAt": "2026-12-10T16:05:18.608Z"
   },
   {
     "id": "SP293097193-23994398489",
@@ -11974,29 +11998,5 @@
     "vendas": 5780,
     "publishedAt": "2026-11-11T04:35:12.631Z",
     "checkedAt": "2026-12-10T14:05:29.468Z"
-  },
-  {
-    "id": "SP1459307687-21799836330",
-    "productId": "SP1459307687-21799836330",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:ferramenta",
-    "categoria": "Ferramentas",
-    "title": "Parafusadeira Furadeira de Impacto Com 2 Bateria Recarregável Sem Fio 48v Com Maleta Completo",
-    "price": 120.99,
-    "originalPrice": 252.06,
-    "discount": 52,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/sg-11134201-823oc-moipjw1uysr064",
-    "url": "https://s.shopee.com.br/4LLb00E9Hh",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": false,
-    "vendas": 7986,
-    "publishedAt": "2026-11-11T10:48:57.969Z",
-    "checkedAt": "2026-12-10T15:35:16.797Z"
   }
 ]
