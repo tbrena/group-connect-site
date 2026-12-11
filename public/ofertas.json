@@ -237,7 +237,7 @@
     "lowest30d": true,
     "vendas": 584,
     "publishedAt": "2026-09-29T13:35:15.759Z",
-    "checkedAt": "2026-12-11T14:05:18.393Z"
+    "checkedAt": "2026-12-11T17:35:17.366Z"
   },
   {
     "id": "SP1725971117-58207922771",
@@ -381,7 +381,7 @@
     "lowest30d": false,
     "vendas": 1338,
     "publishedAt": "2026-10-02T13:49:41.861Z",
-    "checkedAt": "2026-12-11T14:05:18.393Z"
+    "checkedAt": "2026-12-11T17:35:17.366Z"
   },
   {
     "id": "SP935729147-22298450798",
@@ -672,30 +672,6 @@
     "checkedAt": "2026-12-11T15:35:17.395Z"
   },
   {
-    "id": "SP771750144-20797868953",
-    "productId": "SP771750144-20797868953",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:organizador",
-    "categoria": "Casa e Decoração",
-    "title": "Guarda Roupa Portátil Desmontável Organizador Prático Solteiro e Casal",
-    "price": 53.99,
-    "originalPrice": 163.61,
-    "discount": 67,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m0epmdejhyn47a",
-    "url": "https://s.shopee.com.br/7fc3Z7lTco",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": false,
-    "vendas": 4091,
-    "publishedAt": "2026-10-31T02:05:12.485Z",
-    "checkedAt": "2026-12-11T14:05:18.393Z"
-  },
-  {
     "id": "SP1895461325-23899639170",
     "productId": "SP1895461325-23899639170",
     "marketplace": "shopee",
@@ -877,7 +853,7 @@
     "averagePrice": null,
     "sellers": 1,
     "image": "https://cf.shopee.com.br/file/sg-11134201-825a1-mfwuniqgbuoc85",
-    "url": "https://s.shopee.com.br/9KkGuzANNN",
+    "url": "https://s.shopee.com.br/80Evcg6NW9",
     "freeShipping": false,
     "oficial": false,
     "lojaOficial": false,
@@ -885,7 +861,7 @@
     "lowest30d": false,
     "vendas": 1653,
     "publishedAt": "2026-11-24T12:05:18.912Z",
-    "checkedAt": "2026-12-11T14:05:18.393Z"
+    "checkedAt": "2026-12-11T17:35:17.366Z"
   },
   {
     "id": "SP1424248014-22094517850",
@@ -933,7 +909,7 @@
     "lowest30d": true,
     "vendas": 7753,
     "publishedAt": "2026-12-11T03:35:15.031Z",
-    "checkedAt": "2026-12-11T14:05:18.393Z"
+    "checkedAt": "2026-12-11T17:35:17.366Z"
   },
   {
     "id": "SP1043389652-23998793385",
@@ -1005,7 +981,7 @@
     "lowest30d": true,
     "vendas": 635,
     "publishedAt": "2026-09-23T03:30:08.026Z",
-    "checkedAt": "2026-12-11T14:05:18.393Z"
+    "checkedAt": "2026-12-11T17:35:17.366Z"
   },
   {
     "id": "SP1761364246-23699410662",
@@ -1053,7 +1029,7 @@
     "lowest30d": false,
     "vendas": 745,
     "publishedAt": "2026-12-03T11:35:18.426Z",
-    "checkedAt": "2026-12-11T14:05:18.393Z"
+    "checkedAt": "2026-12-11T17:35:17.366Z"
   },
   {
     "id": "SP987393610-23098440348",
@@ -1341,7 +1317,7 @@
     "lowest30d": false,
     "vendas": 2455,
     "publishedAt": "2026-10-17T23:25:22.284Z",
-    "checkedAt": "2026-12-11T14:05:18.393Z"
+    "checkedAt": "2026-12-11T17:35:17.366Z"
   },
   {
     "id": "MLB5535425895",
@@ -1461,7 +1437,7 @@
     "lowest30d": true,
     "vendas": 100,
     "publishedAt": "2026-11-05T19:35:16.196Z",
-    "checkedAt": "2026-12-11T14:05:18.393Z"
+    "checkedAt": "2026-12-11T17:35:17.366Z"
   },
   {
     "id": "SP758867324-58268254332",
@@ -1536,6 +1512,30 @@
     "checkedAt": "2026-12-11T15:35:17.395Z"
   },
   {
+    "id": "SP771750144-20797868953",
+    "productId": "SP771750144-20797868953",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:organizador",
+    "categoria": "Casa e Decoração",
+    "title": "Guarda Roupa Portátil Desmontável Organizador Prático Solteiro e Casal",
+    "price": 59.99,
+    "originalPrice": 171.4,
+    "discount": 65,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m0epmdejhyn47a",
+    "url": "https://s.shopee.com.br/7fc3Z7lTco",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": false,
+    "vendas": 4091,
+    "publishedAt": "2026-10-31T02:05:12.485Z",
+    "checkedAt": "2026-12-11T17:35:17.366Z"
+  },
+  {
     "id": "SP1180920205-23793172388",
     "productId": "SP1180920205-23793172388",
     "marketplace": "shopee",
@@ -1581,7 +1581,7 @@
     "lowest30d": false,
     "vendas": 1561,
     "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-12-11T14:05:18.393Z"
+    "checkedAt": "2026-12-11T17:35:17.366Z"
   },
   {
     "id": "SP466360966-56316175763",
@@ -1605,7 +1605,7 @@
     "lowest30d": true,
     "vendas": 633,
     "publishedAt": "2026-11-05T16:35:15.720Z",
-    "checkedAt": "2026-12-11T14:05:18.393Z"
+    "checkedAt": "2026-12-11T17:35:17.366Z"
   },
   {
     "id": "SP1284769631-23097971890",
@@ -2181,7 +2181,7 @@
     "lowest30d": true,
     "vendas": 2109,
     "publishedAt": "2026-12-11T03:05:21.759Z",
-    "checkedAt": "2026-12-11T14:05:18.393Z"
+    "checkedAt": "2026-12-11T17:35:17.366Z"
   },
   {
     "id": "SP787370863-22692818490",
@@ -2301,7 +2301,7 @@
     "lowest30d": true,
     "vendas": 3049,
     "publishedAt": "2026-12-01T21:35:16.441Z",
-    "checkedAt": "2026-12-11T14:05:18.393Z"
+    "checkedAt": "2026-12-11T17:35:17.366Z"
   },
   {
     "id": "SP409164022-23998115427",
@@ -2784,30 +2784,6 @@
     "checkedAt": "2026-12-11T15:35:17.395Z"
   },
   {
-    "id": "SP574679875-58269890210",
-    "productId": "SP574679875-58269890210",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:luminaria",
-    "categoria": "Casa e Decoração",
-    "title": "Ventilador de Teto com Luminária LED 3 Pás Moderno",
-    "price": 79.99,
-    "originalPrice": 210.5,
-    "discount": 62,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/sg-11134201-825ax-mtzn6xffn2m9f3",
-    "url": "https://s.shopee.com.br/6AnF54jq6h",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": true,
-    "vendas": 1157,
-    "publishedAt": "2026-11-17T15:05:13.842Z",
-    "checkedAt": "2026-12-11T16:05:20.153Z"
-  },
-  {
     "id": "SP1870747351-58215693918",
     "productId": "SP1870747351-58215693918",
     "marketplace": "shopee",
@@ -3165,7 +3141,7 @@
     "lowest30d": false,
     "vendas": 1473,
     "publishedAt": "2026-11-11T05:05:15.505Z",
-    "checkedAt": "2026-12-11T13:35:15.346Z"
+    "checkedAt": "2026-12-11T17:35:17.366Z"
   },
   {
     "id": "SP1350045638-52658057285",
@@ -3174,8 +3150,8 @@
     "fonte": "shopee:q:garrafa termica",
     "categoria": "Casa e Decoração",
     "title": "ROMANTIC CROWN Kit 2 Copo Térmico Inox Portátil 1200ml/600ml Garrafa Térmica Inoxidável com Tampa e Canudo",
-    "price": 79.98,
-    "originalPrice": 199.95,
+    "price": 79.99,
+    "originalPrice": 199.97,
     "discount": 60,
     "base": "vendedor",
     "averagePrice": null,
@@ -3189,7 +3165,7 @@
     "lowest30d": false,
     "vendas": 1844,
     "publishedAt": "2026-10-23T20:05:26.284Z",
-    "checkedAt": "2026-12-11T13:35:15.346Z"
+    "checkedAt": "2026-12-11T17:35:17.366Z"
   },
   {
     "id": "SP397374716-22697307193",
@@ -3381,7 +3357,7 @@
     "lowest30d": false,
     "vendas": 8198,
     "publishedAt": "2026-11-09T04:35:12.237Z",
-    "checkedAt": "2026-12-11T13:35:15.346Z"
+    "checkedAt": "2026-12-11T17:35:17.366Z"
   },
   {
     "id": "SP1619145136-23694425028",
@@ -3405,7 +3381,7 @@
     "lowest30d": false,
     "vendas": 10030,
     "publishedAt": "2026-11-09T04:35:12.237Z",
-    "checkedAt": "2026-12-11T13:35:15.346Z"
+    "checkedAt": "2026-12-11T17:35:17.366Z"
   },
   {
     "id": "SP1080919365-27095692379",
@@ -3429,7 +3405,7 @@
     "lowest30d": false,
     "vendas": 1170,
     "publishedAt": "2026-11-07T15:35:13.012Z",
-    "checkedAt": "2026-12-11T13:35:15.346Z"
+    "checkedAt": "2026-12-11T17:35:17.366Z"
   },
   {
     "id": "SP874603044-21199848485",
@@ -3453,7 +3429,7 @@
     "lowest30d": true,
     "vendas": 2754,
     "publishedAt": "2026-12-07T08:35:18.965Z",
-    "checkedAt": "2026-12-11T13:35:15.346Z"
+    "checkedAt": "2026-12-11T17:35:17.366Z"
   },
   {
     "id": "SP1259086167-54508095749",
@@ -3789,7 +3765,7 @@
     "lowest30d": true,
     "vendas": 1292,
     "publishedAt": "2026-12-10T18:05:16.380Z",
-    "checkedAt": "2026-12-11T13:35:15.346Z"
+    "checkedAt": "2026-12-11T17:35:17.366Z"
   },
   {
     "id": "SP1509845472-43029805037",
@@ -3813,7 +3789,7 @@
     "lowest30d": false,
     "vendas": 765,
     "publishedAt": "2026-12-02T02:05:16.043Z",
-    "checkedAt": "2026-12-11T13:35:15.346Z"
+    "checkedAt": "2026-12-11T17:35:17.366Z"
   },
   {
     "id": "SP1676487555-22499254439",
@@ -3837,7 +3813,7 @@
     "lowest30d": true,
     "vendas": 1000,
     "publishedAt": "2026-12-01T14:05:20.045Z",
-    "checkedAt": "2026-12-11T13:35:15.346Z"
+    "checkedAt": "2026-12-11T17:35:17.366Z"
   },
   {
     "id": "SP857741670-22694714481",
@@ -3949,7 +3925,7 @@
     "averagePrice": null,
     "sellers": 1,
     "image": "https://cf.shopee.com.br/file/br-11134207-820lk-mm8e1uokutc69b",
-    "url": "https://s.shopee.com.br/W8sOki0IX",
+    "url": "https://s.shopee.com.br/6fjY2EBSDl",
     "freeShipping": false,
     "oficial": false,
     "lojaOficial": false,
@@ -3957,7 +3933,7 @@
     "lowest30d": false,
     "vendas": 2414,
     "publishedAt": "2026-11-23T00:05:22.086Z",
-    "checkedAt": "2026-12-11T13:35:15.346Z"
+    "checkedAt": "2026-12-11T17:35:17.366Z"
   },
   {
     "id": "SP325008325-21071530577",
@@ -4005,7 +3981,7 @@
     "lowest30d": true,
     "vendas": 877,
     "publishedAt": "2026-11-24T01:05:15.414Z",
-    "checkedAt": "2026-12-11T13:35:15.346Z"
+    "checkedAt": "2026-12-11T17:35:17.366Z"
   },
   {
     "id": "SP1343438067-58220015199",
@@ -4029,7 +4005,7 @@
     "lowest30d": false,
     "vendas": 583,
     "publishedAt": "2026-12-07T14:35:15.828Z",
-    "checkedAt": "2026-12-11T13:35:15.346Z"
+    "checkedAt": "2026-12-11T17:35:17.366Z"
   },
   {
     "id": "SP1553811678-20799892548",
@@ -4077,7 +4053,7 @@
     "lowest30d": false,
     "vendas": 1238,
     "publishedAt": "2026-12-06T02:35:14.856Z",
-    "checkedAt": "2026-12-11T13:35:15.346Z"
+    "checkedAt": "2026-12-11T17:35:17.366Z"
   },
   {
     "id": "SP432069203-58206129432",
@@ -4101,7 +4077,7 @@
     "lowest30d": true,
     "vendas": 5184,
     "publishedAt": "2026-12-01T13:35:16.174Z",
-    "checkedAt": "2026-12-11T13:35:15.346Z"
+    "checkedAt": "2026-12-11T17:35:17.366Z"
   },
   {
     "id": "SP1863032510-58218259415",
@@ -4269,7 +4245,7 @@
     "lowest30d": false,
     "vendas": 221,
     "publishedAt": "2026-11-30T05:35:24.686Z",
-    "checkedAt": "2026-12-11T13:35:15.346Z"
+    "checkedAt": "2026-12-11T17:35:17.366Z"
   },
   {
     "id": "SP717542645-23394431789",
@@ -4653,7 +4629,7 @@
     "lowest30d": false,
     "vendas": 3414,
     "publishedAt": "2026-12-11T05:35:20.496Z",
-    "checkedAt": "2026-12-11T13:35:15.346Z"
+    "checkedAt": "2026-12-11T17:35:17.366Z"
   },
   {
     "id": "SP732034807-58259852687",
@@ -5061,7 +5037,7 @@
     "lowest30d": false,
     "vendas": 468,
     "publishedAt": "2026-11-27T04:05:17.697Z",
-    "checkedAt": "2026-12-11T13:35:15.346Z"
+    "checkedAt": "2026-12-11T17:35:17.366Z"
   },
   {
     "id": "SP1883939804-40883119882",
@@ -5925,7 +5901,7 @@
     "lowest30d": false,
     "vendas": 5510,
     "publishedAt": "2026-12-10T14:05:29.468Z",
-    "checkedAt": "2026-12-11T13:35:15.346Z"
+    "checkedAt": "2026-12-11T17:35:17.366Z"
   },
   {
     "id": "SP1823236335-23199664952",
@@ -6021,7 +5997,7 @@
     "lowest30d": true,
     "vendas": 1215,
     "publishedAt": "2026-11-26T14:35:17.300Z",
-    "checkedAt": "2026-12-11T13:35:15.346Z"
+    "checkedAt": "2026-12-11T17:35:17.366Z"
   },
   {
     "id": "SP747621203-23698300058",
@@ -6141,7 +6117,7 @@
     "lowest30d": false,
     "vendas": 3587,
     "publishedAt": "2026-12-11T05:35:20.496Z",
-    "checkedAt": "2026-12-11T13:35:15.346Z"
+    "checkedAt": "2026-12-11T17:35:17.366Z"
   },
   {
     "id": "SP1217782773-18897750442",
@@ -6261,7 +6237,7 @@
     "lowest30d": true,
     "vendas": 700,
     "publishedAt": "2026-11-19T21:35:13.041Z",
-    "checkedAt": "2026-12-11T13:35:15.346Z"
+    "checkedAt": "2026-12-11T17:35:17.366Z"
   },
   {
     "id": "SP1658183207-58262231858",
@@ -6333,7 +6309,7 @@
     "lowest30d": false,
     "vendas": 1383,
     "publishedAt": "2026-12-08T23:35:17.103Z",
-    "checkedAt": "2026-12-11T13:35:15.346Z"
+    "checkedAt": "2026-12-11T17:35:17.366Z"
   },
   {
     "id": "SP397374716-20597474892",
@@ -6357,7 +6333,7 @@
     "lowest30d": false,
     "vendas": 859,
     "publishedAt": "2026-12-02T22:35:29.296Z",
-    "checkedAt": "2026-12-11T13:35:15.346Z"
+    "checkedAt": "2026-12-11T17:35:17.366Z"
   },
   {
     "id": "SP1259086167-42226908068",
@@ -6621,7 +6597,7 @@
     "lowest30d": false,
     "vendas": 582,
     "publishedAt": "2026-11-17T02:26:36.085Z",
-    "checkedAt": "2026-12-11T13:35:15.346Z"
+    "checkedAt": "2026-12-11T17:35:17.366Z"
   },
   {
     "id": "SP384005598-58208973330",
@@ -6765,7 +6741,7 @@
     "lowest30d": false,
     "vendas": 1377,
     "publishedAt": "2026-11-26T04:05:27.475Z",
-    "checkedAt": "2026-12-11T13:35:15.346Z"
+    "checkedAt": "2026-12-11T17:35:17.366Z"
   },
   {
     "id": "SP339930623-23398947453",
@@ -7605,7 +7581,7 @@
     "lowest30d": false,
     "vendas": 1632,
     "publishedAt": "2026-11-30T19:35:16.983Z",
-    "checkedAt": "2026-12-11T13:35:15.346Z"
+    "checkedAt": "2026-12-11T17:35:17.366Z"
   },
   {
     "id": "SP1415627705-45568000882",
@@ -7701,7 +7677,7 @@
     "lowest30d": false,
     "vendas": 4309,
     "publishedAt": "2026-12-05T11:49:14.545Z",
-    "checkedAt": "2026-12-11T13:35:15.346Z"
+    "checkedAt": "2026-12-11T17:35:17.366Z"
   },
   {
     "id": "SP457864097-25293647491",
@@ -7869,7 +7845,7 @@
     "lowest30d": false,
     "vendas": 1783,
     "publishedAt": "2026-12-06T14:35:17.574Z",
-    "checkedAt": "2026-12-11T13:35:15.346Z"
+    "checkedAt": "2026-12-11T17:35:17.366Z"
   },
   {
     "id": "SP293152127-22393210542",
@@ -7894,6 +7870,30 @@
     "vendas": 2269,
     "publishedAt": "2026-12-03T16:35:19.297Z",
     "checkedAt": "2026-12-11T16:05:20.153Z"
+  },
+  {
+    "id": "SP418336777-11794350232",
+    "productId": "SP418336777-11794350232",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:tapete",
+    "categoria": "Casa e Decoração",
+    "title": "Tapete Passadeira Sala Quarto Cozinha Corredor Itália Geométrica Grande Antiderrapante Exclusivo",
+    "price": 49.99,
+    "originalPrice": 76.91,
+    "discount": 35,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m40apv7qe1px2b",
+    "url": "https://s.shopee.com.br/5VXaoO8DIH",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": false,
+    "vendas": 2729,
+    "publishedAt": "2026-12-11T17:05:15.451Z",
+    "checkedAt": "2026-12-11T17:05:15.451Z"
   },
   {
     "id": "SP919254450-22598910625",
@@ -7941,7 +7941,7 @@
     "lowest30d": true,
     "vendas": 4535,
     "publishedAt": "2026-11-30T15:35:17.860Z",
-    "checkedAt": "2026-12-11T13:35:15.346Z"
+    "checkedAt": "2026-12-11T17:35:17.366Z"
   },
   {
     "id": "SP1321488407-23593551607",
@@ -8157,7 +8157,7 @@
     "lowest30d": true,
     "vendas": 733,
     "publishedAt": "2026-11-30T19:35:16.983Z",
-    "checkedAt": "2026-12-11T13:35:15.346Z"
+    "checkedAt": "2026-12-11T17:35:17.366Z"
   },
   {
     "id": "SP1525644073-58259537206",
@@ -8181,7 +8181,7 @@
     "lowest30d": false,
     "vendas": 1849,
     "publishedAt": "2026-11-26T00:05:29.064Z",
-    "checkedAt": "2026-12-11T13:35:15.346Z"
+    "checkedAt": "2026-12-11T17:35:17.366Z"
   },
   {
     "id": "SP1575539765-52411189975",
@@ -8253,7 +8253,7 @@
     "lowest30d": false,
     "vendas": 2160,
     "publishedAt": "2026-12-01T11:05:19.670Z",
-    "checkedAt": "2026-12-11T13:35:15.346Z"
+    "checkedAt": "2026-12-11T17:35:17.366Z"
   },
   {
     "id": "MLB4590134133",
@@ -8733,7 +8733,7 @@
     "lowest30d": false,
     "vendas": 244,
     "publishedAt": "2026-10-30T14:05:12.702Z",
-    "checkedAt": "2026-12-11T13:35:15.346Z"
+    "checkedAt": "2026-12-11T17:35:17.366Z"
   },
   {
     "id": "SP1654822470-22799185652",
@@ -8757,7 +8757,7 @@
     "lowest30d": false,
     "vendas": 214,
     "publishedAt": "2026-10-30T14:05:12.702Z",
-    "checkedAt": "2026-12-11T13:35:15.346Z"
+    "checkedAt": "2026-12-11T17:35:17.366Z"
   },
   {
     "id": "SP1833219313-22095210353",
@@ -8781,7 +8781,7 @@
     "lowest30d": false,
     "vendas": 278,
     "publishedAt": "2026-10-30T14:05:12.702Z",
-    "checkedAt": "2026-12-11T13:35:15.346Z"
+    "checkedAt": "2026-12-11T17:35:17.366Z"
   },
   {
     "id": "SP1557539807-58204570395",
@@ -8925,7 +8925,7 @@
     "lowest30d": false,
     "vendas": 736,
     "publishedAt": "2026-09-24T10:05:16.579Z",
-    "checkedAt": "2026-12-11T13:35:15.346Z"
+    "checkedAt": "2026-12-11T17:35:17.366Z"
   },
   {
     "id": "SP283185672-23998573447",
@@ -9717,7 +9717,7 @@
     "lowest30d": false,
     "vendas": 493,
     "publishedAt": "2026-10-29T00:24:09.917Z",
-    "checkedAt": "2026-12-11T13:35:15.346Z"
+    "checkedAt": "2026-12-11T17:35:17.366Z"
   },
   {
     "id": "SP1618104873-22594653765",
@@ -9789,7 +9789,7 @@
     "lowest30d": false,
     "vendas": 503,
     "publishedAt": "2026-10-05T06:59:31.081Z",
-    "checkedAt": "2026-12-11T13:35:15.346Z"
+    "checkedAt": "2026-12-11T17:35:17.366Z"
   },
   {
     "id": "SP720952207-23092879057",
@@ -10056,30 +10056,6 @@
     "checkedAt": "2026-12-11T15:35:17.395Z"
   },
   {
-    "id": "SP1518769899-58202303858",
-    "productId": "SP1518769899-58202303858",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:garrafa termica",
-    "categoria": "Casa e Decoração",
-    "title": "Garrafa térmica 550ML/650ML de aço inoxidável de alta qualidade  com alça canudo VIGEM ESTUDANTE",
-    "price": 34.99,
-    "originalPrice": 99.97,
-    "discount": 65,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mija2qvg1czn3d",
-    "url": "https://s.shopee.com.br/1159A5nX8G",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": false,
-    "vendas": 652,
-    "publishedAt": "2026-10-19T17:28:35.453Z",
-    "checkedAt": "2026-12-11T13:35:15.346Z"
-  },
-  {
     "id": "SP1585429562-58201056244",
     "productId": "SP1585429562-58201056244",
     "marketplace": "shopee",
@@ -10197,7 +10173,7 @@
     "lowest30d": false,
     "vendas": 937,
     "publishedAt": "2026-10-29T23:16:03.870Z",
-    "checkedAt": "2026-12-11T13:35:15.346Z"
+    "checkedAt": "2026-12-11T17:35:17.366Z"
   },
   {
     "id": "SP1459307687-40624794433",
@@ -10341,7 +10317,7 @@
     "lowest30d": true,
     "vendas": 256,
     "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-12-11T13:35:15.346Z"
+    "checkedAt": "2026-12-11T17:35:17.366Z"
   },
   {
     "id": "SP441005685-54401956392",
@@ -10440,6 +10416,30 @@
     "checkedAt": "2026-12-11T14:05:18.393Z"
   },
   {
+    "id": "SP1518769899-58202303858",
+    "productId": "SP1518769899-58202303858",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:garrafa termica",
+    "categoria": "Casa e Decoração",
+    "title": "Garrafa térmica 550ML/650ML de aço inoxidável de alta qualidade  com alça canudo VIGEM ESTUDANTE",
+    "price": 35.99,
+    "originalPrice": 99.97,
+    "discount": 64,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mija2qvg1czn3d",
+    "url": "https://s.shopee.com.br/1159A5nX8G",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": false,
+    "vendas": 652,
+    "publishedAt": "2026-10-19T17:28:35.453Z",
+    "checkedAt": "2026-12-11T17:35:17.366Z"
+  },
+  {
     "id": "SP1468415010-18999841858",
     "productId": "SP1468415010-18999841858",
     "marketplace": "shopee",
@@ -10533,7 +10533,7 @@
     "lowest30d": false,
     "vendas": 4803,
     "publishedAt": "2026-11-04T01:05:12.618Z",
-    "checkedAt": "2026-12-11T13:35:15.346Z"
+    "checkedAt": "2026-12-11T17:35:17.366Z"
   },
   {
     "id": "SP407952755-58202184309",
@@ -10773,7 +10773,7 @@
     "lowest30d": true,
     "vendas": 1034,
     "publishedAt": "2026-11-17T01:05:14.682Z",
-    "checkedAt": "2026-12-11T13:35:15.346Z"
+    "checkedAt": "2026-12-11T17:35:17.366Z"
   },
   {
     "id": "SP464824627-47855423393",
@@ -10870,30 +10870,6 @@
     "vendas": 2191,
     "publishedAt": "2026-11-12T04:35:13.128Z",
     "checkedAt": "2026-12-11T15:05:20.323Z"
-  },
-  {
-    "id": "SP377194001-22521617642",
-    "productId": "SP377194001-22521617642",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:ferramenta",
-    "categoria": "Ferramentas",
-    "title": "Kit Unha Gel Completo Cabine Sun 5  ou Sun one 48W Lixadeira Caneta Pedicure e Manicure Extensão Unhas Porcelana Acrigel",
-    "price": 149.9,
-    "originalPrice": 405.14,
-    "discount": 63,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820lt-mn37jqlmve9we0",
-    "url": "https://s.shopee.com.br/1CbyFrgR3",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": false,
-    "vendas": 1668,
-    "publishedAt": "2026-11-01T23:05:15.005Z",
-    "checkedAt": "2026-12-11T13:35:15.346Z"
   },
   {
     "id": "SP837245818-45301021293",
@@ -11037,7 +11013,7 @@
     "lowest30d": false,
     "vendas": 413,
     "publishedAt": "2026-09-28T02:35:16.754Z",
-    "checkedAt": "2026-12-11T13:35:15.346Z"
+    "checkedAt": "2026-12-11T17:35:17.366Z"
   },
   {
     "id": "SP1735687593-58257435049",
@@ -11085,6 +11061,30 @@
     "lowest30d": true,
     "vendas": 854,
     "publishedAt": "2026-10-31T00:07:30.427Z",
+    "checkedAt": "2026-12-11T16:05:20.153Z"
+  },
+  {
+    "id": "SP574679875-58269890210",
+    "productId": "SP574679875-58269890210",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:luminaria",
+    "categoria": "Casa e Decoração",
+    "title": "Ventilador de Teto com Luminária LED 3 Pás Moderno",
+    "price": 79.99,
+    "originalPrice": 210.5,
+    "discount": 62,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/sg-11134201-825ax-mtzn6xffn2m9f3",
+    "url": "https://s.shopee.com.br/6AnF54jq6h",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": true,
+    "vendas": 1157,
+    "publishedAt": "2026-11-17T15:05:13.842Z",
     "checkedAt": "2026-12-11T16:05:20.153Z"
   },
   {
@@ -11376,6 +11376,30 @@
     "checkedAt": "2026-12-11T16:05:20.153Z"
   },
   {
+    "id": "SP377194001-22521617642",
+    "productId": "SP377194001-22521617642",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:ferramenta",
+    "categoria": "Ferramentas",
+    "title": "Kit Unha Gel Completo Cabine Sun 5  ou Sun one 48W Lixadeira Caneta Pedicure e Manicure Extensão Unhas Porcelana Acrigel",
+    "price": 154.9,
+    "originalPrice": 397.18,
+    "discount": 61,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820lt-mn37jqlmve9we0",
+    "url": "https://s.shopee.com.br/1CbyFrgR3",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": false,
+    "vendas": 1668,
+    "publishedAt": "2026-11-01T23:05:15.005Z",
+    "checkedAt": "2026-12-11T17:35:17.366Z"
+  },
+  {
     "id": "SP1420392453-58250419969",
     "productId": "SP1420392453-58250419969",
     "marketplace": "shopee",
@@ -11589,7 +11613,7 @@
     "lowest30d": true,
     "vendas": 217,
     "publishedAt": "2026-12-10T22:05:21.357Z",
-    "checkedAt": "2026-12-11T13:35:15.346Z"
+    "checkedAt": "2026-12-11T17:35:17.366Z"
   },
   {
     "id": "SP1641027419-22094490890",
@@ -11757,7 +11781,7 @@
     "lowest30d": false,
     "vendas": 471,
     "publishedAt": "2026-11-11T12:35:16.447Z",
-    "checkedAt": "2026-12-11T13:35:15.346Z"
+    "checkedAt": "2026-12-11T17:35:17.366Z"
   },
   {
     "id": "SP1311097443-19199559900",
@@ -11974,29 +11998,5 @@
     "vendas": 4520,
     "publishedAt": "2026-11-16T13:05:13.656Z",
     "checkedAt": "2026-12-11T14:35:19.892Z"
-  },
-  {
-    "id": "SP418336777-11794350232",
-    "productId": "SP418336777-11794350232",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:tapete",
-    "categoria": "Casa e Decoração",
-    "title": "Tapete Passadeira Sala Quarto Cozinha Corredor Itália Geométrica Grande Antiderrapante Exclusivo",
-    "price": 49.99,
-    "originalPrice": 76.91,
-    "discount": 35,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m40apv7qe1px2b",
-    "url": "https://s.shopee.com.br/5VXaoO8DIH",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": false,
-    "vendas": 2729,
-    "publishedAt": "2026-12-11T17:05:15.451Z",
-    "checkedAt": "2026-12-11T17:05:15.451Z"
   }
 ]
