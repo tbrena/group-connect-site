@@ -453,7 +453,7 @@
     "lowest30d": true,
     "vendas": 185,
     "publishedAt": "2026-11-24T02:05:16.087Z",
-    "checkedAt": "2026-12-11T04:35:16.317Z"
+    "checkedAt": "2026-12-11T08:05:18.652Z"
   },
   {
     "id": "SP902298974-19597455368",
@@ -981,7 +981,7 @@
     "lowest30d": true,
     "vendas": 257,
     "publishedAt": "2026-12-10T22:05:21.357Z",
-    "checkedAt": "2026-12-11T04:35:16.317Z"
+    "checkedAt": "2026-12-11T08:05:18.652Z"
   },
   {
     "id": "SP325008325-21798597083",
@@ -1053,7 +1053,7 @@
     "lowest30d": false,
     "vendas": 2193,
     "publishedAt": "2026-12-07T16:35:18.674Z",
-    "checkedAt": "2026-12-11T04:35:16.317Z"
+    "checkedAt": "2026-12-11T08:05:18.652Z"
   },
   {
     "id": "SP390307022-23098440434",
@@ -1149,7 +1149,7 @@
     "lowest30d": false,
     "vendas": 2441,
     "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-12-11T04:35:16.317Z"
+    "checkedAt": "2026-12-11T08:05:18.652Z"
   },
   {
     "id": "SP1408367819-23498780349",
@@ -1197,7 +1197,7 @@
     "lowest30d": true,
     "vendas": 25124,
     "publishedAt": "2026-10-31T15:35:12.865Z",
-    "checkedAt": "2026-12-11T04:35:16.317Z"
+    "checkedAt": "2026-12-11T08:05:18.652Z"
   },
   {
     "id": "SP1398191070-29028867072",
@@ -1317,7 +1317,7 @@
     "lowest30d": false,
     "vendas": 2605,
     "publishedAt": "2026-11-20T09:35:22.504Z",
-    "checkedAt": "2026-12-11T04:35:16.317Z"
+    "checkedAt": "2026-12-11T08:05:18.652Z"
   },
   {
     "id": "MLB6968033626",
@@ -1533,7 +1533,7 @@
     "lowest30d": true,
     "vendas": 2594,
     "publishedAt": "2026-10-27T13:35:14.823Z",
-    "checkedAt": "2026-12-11T04:35:16.317Z"
+    "checkedAt": "2026-12-11T08:05:18.652Z"
   },
   {
     "id": "SP1234991453-58262387784",
@@ -1680,6 +1680,30 @@
     "checkedAt": "2026-11-23T17:05:15.580Z"
   },
   {
+    "id": "SP284747389-22498839366",
+    "productId": "SP284747389-22498839366",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:relogio masculino",
+    "categoria": "Moda e Calçados",
+    "title": "Relógio Masculino Resistente a Água Uso Diário Estilo Esportivo Resistente",
+    "price": 39.9,
+    "originalPrice": 110.83,
+    "discount": 64,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-mdnii3r7hrcpc7",
+    "url": "https://s.shopee.com.br/8AYJSlXQFF",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": false,
+    "vendas": 1320,
+    "publishedAt": "2026-12-11T07:35:16.321Z",
+    "checkedAt": "2026-12-11T07:35:16.321Z"
+  },
+  {
     "id": "SP391739739-23694530565",
     "productId": "SP391739739-23694530565",
     "marketplace": "shopee",
@@ -1821,7 +1845,7 @@
     "lowest30d": true,
     "vendas": 197,
     "publishedAt": "2026-12-10T11:35:17.652Z",
-    "checkedAt": "2026-12-11T04:35:16.317Z"
+    "checkedAt": "2026-12-11T08:05:18.652Z"
   },
   {
     "id": "SP1412882242-58258950252",
@@ -2061,7 +2085,7 @@
     "lowest30d": true,
     "vendas": 3131,
     "publishedAt": "2026-10-22T22:35:18.344Z",
-    "checkedAt": "2026-12-11T04:35:16.317Z"
+    "checkedAt": "2026-12-11T08:05:18.652Z"
   },
   {
     "id": "SP1488641545-23099195917",
@@ -2157,7 +2181,7 @@
     "lowest30d": false,
     "vendas": 714,
     "publishedAt": "2026-09-26T13:05:16.077Z",
-    "checkedAt": "2026-12-11T04:35:16.317Z"
+    "checkedAt": "2026-12-11T08:05:18.652Z"
   },
   {
     "id": "SP1368787663-20298028495",
@@ -2205,7 +2229,7 @@
     "lowest30d": true,
     "vendas": 440,
     "publishedAt": "2026-10-11T13:35:13.060Z",
-    "checkedAt": "2026-12-11T04:35:16.317Z"
+    "checkedAt": "2026-12-11T08:05:18.652Z"
   },
   {
     "id": "SP1794533612-58216648204",
@@ -2445,30 +2469,6 @@
     "lowest30d": false,
     "vendas": 1205,
     "publishedAt": "2026-09-23T03:30:08.026Z",
-    "checkedAt": "2026-12-11T05:35:20.496Z"
-  },
-  {
-    "id": "SP1342600936-46401016247",
-    "productId": "SP1342600936-46401016247",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:protetor solar",
-    "categoria": "Beleza",
-    "title": "Protetor Solar Infantil FPS 50 Turminha da Bagunça UVA+UVB – Cheirinho de Uva",
-    "price": 23.4,
-    "originalPrice": 63.24,
-    "discount": 63,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/sg-11134201-821cx-mgsatybuavig6e",
-    "url": "https://s.shopee.com.br/8po0I97YLb",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": true,
-    "vendas": 1034,
-    "publishedAt": "2026-11-17T01:05:14.682Z",
     "checkedAt": "2026-12-11T05:35:20.496Z"
   },
   {
@@ -2805,7 +2805,7 @@
     "lowest30d": false,
     "vendas": 8503,
     "publishedAt": "2026-10-23T19:35:14.191Z",
-    "checkedAt": "2026-12-11T04:35:16.317Z"
+    "checkedAt": "2026-12-11T08:05:18.652Z"
   },
   {
     "id": "SP574679875-58269890210",
@@ -2829,7 +2829,7 @@
     "lowest30d": true,
     "vendas": 1157,
     "publishedAt": "2026-11-17T15:05:13.842Z",
-    "checkedAt": "2026-12-11T04:35:16.317Z"
+    "checkedAt": "2026-12-11T08:05:18.652Z"
   },
   {
     "id": "SP1870747351-58215693918",
@@ -2877,7 +2877,7 @@
     "lowest30d": true,
     "vendas": 1281,
     "publishedAt": "2026-11-29T14:35:16.333Z",
-    "checkedAt": "2026-12-11T04:35:16.317Z"
+    "checkedAt": "2026-12-11T08:05:18.652Z"
   },
   {
     "id": "SP1627969128-58205797063",
@@ -2925,7 +2925,7 @@
     "lowest30d": true,
     "vendas": 613,
     "publishedAt": "2026-11-27T20:05:15.446Z",
-    "checkedAt": "2026-12-11T04:35:16.317Z"
+    "checkedAt": "2026-12-11T08:05:18.652Z"
   },
   {
     "id": "SP1468415010-22899036423",
@@ -2949,7 +2949,7 @@
     "lowest30d": false,
     "vendas": 774,
     "publishedAt": "2026-11-27T04:35:17.722Z",
-    "checkedAt": "2026-12-11T04:35:16.317Z"
+    "checkedAt": "2026-12-11T08:05:18.652Z"
   },
   {
     "id": "SP457864097-42363772189",
@@ -3669,7 +3669,7 @@
     "lowest30d": true,
     "vendas": 2200,
     "publishedAt": "2026-11-26T14:35:17.300Z",
-    "checkedAt": "2026-12-11T04:35:16.317Z"
+    "checkedAt": "2026-12-11T08:05:18.652Z"
   },
   {
     "id": "SP676651970-23293814378",
@@ -3693,7 +3693,7 @@
     "lowest30d": false,
     "vendas": 1104,
     "publishedAt": "2026-11-24T04:05:29.022Z",
-    "checkedAt": "2026-12-11T04:35:16.317Z"
+    "checkedAt": "2026-12-11T08:05:18.652Z"
   },
   {
     "id": "SP1542724420-44918771443",
@@ -3741,7 +3741,7 @@
     "lowest30d": false,
     "vendas": 910,
     "publishedAt": "2026-11-22T22:35:14.998Z",
-    "checkedAt": "2026-12-11T04:35:16.317Z"
+    "checkedAt": "2026-12-11T08:05:18.652Z"
   },
   {
     "id": "SP1311372885-41809564883",
@@ -3765,7 +3765,7 @@
     "lowest30d": false,
     "vendas": 664,
     "publishedAt": "2026-11-22T05:05:17.853Z",
-    "checkedAt": "2026-12-11T04:35:16.317Z"
+    "checkedAt": "2026-12-11T08:05:18.652Z"
   },
   {
     "id": "SP1319830745-58268225112",
@@ -4125,7 +4125,7 @@
     "lowest30d": false,
     "vendas": 845,
     "publishedAt": "2026-12-06T03:35:19.545Z",
-    "checkedAt": "2026-12-11T04:35:16.317Z"
+    "checkedAt": "2026-12-11T08:05:18.652Z"
   },
   {
     "id": "SP1060793149-21999248147",
@@ -4317,7 +4317,7 @@
     "lowest30d": false,
     "vendas": 1915,
     "publishedAt": "2026-12-11T01:05:14.391Z",
-    "checkedAt": "2026-12-11T04:35:16.317Z"
+    "checkedAt": "2026-12-11T08:05:18.652Z"
   },
   {
     "id": "SP1259086167-22793522469",
@@ -5349,7 +5349,7 @@
     "lowest30d": false,
     "vendas": 657,
     "publishedAt": "2026-11-27T05:05:25.413Z",
-    "checkedAt": "2026-12-11T04:35:16.317Z"
+    "checkedAt": "2026-12-11T08:05:18.652Z"
   },
   {
     "id": "SP1541348350-19098205730",
@@ -5373,7 +5373,7 @@
     "lowest30d": false,
     "vendas": 1580,
     "publishedAt": "2026-11-14T05:35:13.911Z",
-    "checkedAt": "2026-12-11T04:35:16.317Z"
+    "checkedAt": "2026-12-11T08:05:18.652Z"
   },
   {
     "id": "SP898761179-55468658052",
@@ -5445,7 +5445,7 @@
     "lowest30d": false,
     "vendas": 2336,
     "publishedAt": "2026-12-05T01:35:16.496Z",
-    "checkedAt": "2026-12-11T04:05:20.197Z"
+    "checkedAt": "2026-12-11T08:05:18.652Z"
   },
   {
     "id": "SP1761882254-54608477384",
@@ -5518,30 +5518,6 @@
     "vendas": 4559,
     "publishedAt": "2026-11-30T04:11:09.022Z",
     "checkedAt": "2026-12-11T06:35:16.890Z"
-  },
-  {
-    "id": "SP1064041485-22599875859",
-    "productId": "SP1064041485-22599875859",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:umidificador",
-    "categoria": "Eletrodomésticos",
-    "title": "Difusor Aromatizador De Ambientes Automático Umidificador Ultra Premium",
-    "price": 24.99,
-    "originalPrice": 52.06,
-    "discount": 52,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/sg-11134201-8258o-musmcsosa7eq68",
-    "url": "https://s.shopee.com.br/5LE8FxlzLu",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": false,
-    "vendas": 2864,
-    "publishedAt": "2026-11-29T11:35:15.529Z",
-    "checkedAt": "2026-12-11T04:35:16.317Z"
   },
   {
     "id": "SP1485077747-58252016104",
@@ -5661,7 +5637,7 @@
     "lowest30d": false,
     "vendas": 8555,
     "publishedAt": "2026-12-07T16:05:34.229Z",
-    "checkedAt": "2026-12-11T04:35:16.317Z"
+    "checkedAt": "2026-12-11T08:05:18.652Z"
   },
   {
     "id": "SP1527388113-58258022876",
@@ -5688,6 +5664,30 @@
     "checkedAt": "2026-12-11T06:35:16.890Z"
   },
   {
+    "id": "SP1064041485-22599875859",
+    "productId": "SP1064041485-22599875859",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:umidificador",
+    "categoria": "Eletrodomésticos",
+    "title": "Difusor Aromatizador De Ambientes Automático Umidificador Ultra Premium",
+    "price": 24.99,
+    "originalPrice": 51,
+    "discount": 51,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/sg-11134201-8258o-musmcsosa7eq68",
+    "url": "https://s.shopee.com.br/5LE8FxlzLu",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": false,
+    "vendas": 2864,
+    "publishedAt": "2026-11-29T11:35:15.529Z",
+    "checkedAt": "2026-12-11T08:05:18.652Z"
+  },
+  {
     "id": "SP1265597786-43763851612",
     "productId": "SP1265597786-43763851612",
     "marketplace": "shopee",
@@ -5710,6 +5710,30 @@
     "vendas": 2286,
     "publishedAt": "2026-11-24T22:05:16.650Z",
     "checkedAt": "2026-12-11T06:35:16.890Z"
+  },
+  {
+    "id": "SP346235717-3175146832",
+    "productId": "SP346235717-3175146832",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:tapete",
+    "categoria": "Casa e Decoração",
+    "title": "Tapete Sala 2,00x1,50 Peludo 4 Cm De Altura Shaggy Promoção",
+    "price": 59.89,
+    "originalPrice": 119.78,
+    "discount": 50,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820me-mly2l74vy39cce",
+    "url": "https://s.shopee.com.br/20xg7QHmWg",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": false,
+    "vendas": 2444,
+    "publishedAt": "2026-12-11T07:35:16.321Z",
+    "checkedAt": "2026-12-11T07:35:16.321Z"
   },
   {
     "id": "SP1446901374-58200115600",
@@ -5877,7 +5901,7 @@
     "lowest30d": false,
     "vendas": 3709,
     "publishedAt": "2026-12-02T03:35:16.400Z",
-    "checkedAt": "2026-12-11T04:35:16.317Z"
+    "checkedAt": "2026-12-11T08:05:18.652Z"
   },
   {
     "id": "SP408653169-48852424107",
@@ -6549,7 +6573,7 @@
     "lowest30d": false,
     "vendas": 3941,
     "publishedAt": "2026-12-01T03:05:25.518Z",
-    "checkedAt": "2026-12-11T04:05:20.197Z"
+    "checkedAt": "2026-12-11T08:05:18.652Z"
   },
   {
     "id": "SP547426318-22398720647",
@@ -6933,7 +6957,7 @@
     "lowest30d": true,
     "vendas": 1626,
     "publishedAt": "2026-12-10T05:05:16.892Z",
-    "checkedAt": "2026-12-11T04:05:20.197Z"
+    "checkedAt": "2026-12-11T08:05:18.652Z"
   },
   {
     "id": "SP1464833466-47666047771",
@@ -7197,7 +7221,7 @@
     "lowest30d": true,
     "vendas": 738,
     "publishedAt": "2026-11-30T22:05:14.999Z",
-    "checkedAt": "2026-12-11T04:05:20.197Z"
+    "checkedAt": "2026-12-11T08:05:18.652Z"
   },
   {
     "id": "MLB4702964270",
@@ -7413,7 +7437,7 @@
     "lowest30d": true,
     "vendas": 917,
     "publishedAt": "2026-12-01T17:35:28.524Z",
-    "checkedAt": "2026-12-11T04:05:20.197Z"
+    "checkedAt": "2026-12-11T08:05:18.652Z"
   },
   {
     "id": "SP862332348-21198283179",
@@ -7485,7 +7509,7 @@
     "lowest30d": false,
     "vendas": 2597,
     "publishedAt": "2026-12-09T22:05:18.105Z",
-    "checkedAt": "2026-12-11T04:05:20.197Z"
+    "checkedAt": "2026-12-11T08:05:18.652Z"
   },
   {
     "id": "SP962993085-23594417268",
@@ -7845,31 +7869,7 @@
     "lowest30d": false,
     "vendas": 2269,
     "publishedAt": "2026-12-03T16:35:19.297Z",
-    "checkedAt": "2026-12-11T04:05:20.197Z"
-  },
-  {
-    "id": "MLB5750365944",
-    "productId": "MLB50024113",
-    "marketplace": "ml",
-    "fonte": "MLB438282",
-    "categoria": "Eletrodomésticos",
-    "title": "Lava-louça Electrolux 10 Serviços Inox Lava E Seca 50' Ls10e Prateado",
-    "price": 3137.23,
-    "originalPrice": 4893.85,
-    "discount": 36,
-    "base": "media",
-    "averagePrice": 4893.85,
-    "sellers": 7,
-    "image": "https://http2.mlstatic.com/D_NQ_NP_723686-MLA100004922283_112025-F.jpg",
-    "url": "https://produto.mercadolivre.com.br/MLB-5750365944?matt_word=promoninja&matt_tool=19839069",
-    "freeShipping": true,
-    "oficial": false,
-    "lojaOficial": true,
-    "loja": "Mercado Livre Eletronicos",
-    "lowest30d": false,
-    "vendas": null,
-    "publishedAt": "2026-11-17T01:35:14.503Z",
-    "checkedAt": "2026-11-23T17:05:15.580Z"
+    "checkedAt": "2026-12-11T08:05:18.652Z"
   },
   {
     "id": "SP919254450-22598910625",
@@ -7941,7 +7941,7 @@
     "lowest30d": false,
     "vendas": 3400,
     "publishedAt": "2026-11-25T02:05:18.079Z",
-    "checkedAt": "2026-12-11T04:05:20.197Z"
+    "checkedAt": "2026-12-11T08:05:18.652Z"
   },
   {
     "id": "SP1802473077-58210724935",
@@ -8013,7 +8013,7 @@
     "lowest30d": false,
     "vendas": 2304,
     "publishedAt": "2026-12-02T21:05:15.869Z",
-    "checkedAt": "2026-12-11T04:05:20.197Z"
+    "checkedAt": "2026-12-11T08:05:18.652Z"
   },
   {
     "id": "SP372729226-23393283391",
@@ -8709,7 +8709,7 @@
     "lowest30d": true,
     "vendas": 909,
     "publishedAt": "2026-11-13T18:05:15.349Z",
-    "checkedAt": "2026-12-11T04:05:20.197Z"
+    "checkedAt": "2026-12-11T08:05:18.652Z"
   },
   {
     "id": "SP1043771437-58259669449",
@@ -8901,7 +8901,7 @@
     "lowest30d": true,
     "vendas": 418,
     "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-12-11T04:05:20.197Z"
+    "checkedAt": "2026-12-11T08:05:18.652Z"
   },
   {
     "id": "SP1468415010-58201942490",
@@ -9045,7 +9045,7 @@
     "lowest30d": false,
     "vendas": 1160,
     "publishedAt": "2026-10-25T00:18:59.810Z",
-    "checkedAt": "2026-12-11T04:05:20.197Z"
+    "checkedAt": "2026-12-11T08:05:18.652Z"
   },
   {
     "id": "SP1757833285-58256652658",
@@ -9093,7 +9093,7 @@
     "lowest30d": true,
     "vendas": 2345,
     "publishedAt": "2026-11-10T17:35:17.311Z",
-    "checkedAt": "2026-12-11T04:05:20.197Z"
+    "checkedAt": "2026-12-11T08:05:18.652Z"
   },
   {
     "id": "SP790605924-22897149838",
@@ -9165,7 +9165,7 @@
     "lowest30d": false,
     "vendas": 650,
     "publishedAt": "2026-10-22T22:35:18.344Z",
-    "checkedAt": "2026-12-11T04:05:20.197Z"
+    "checkedAt": "2026-12-11T08:05:18.652Z"
   },
   {
     "id": "SP1870601214-22399680511",
@@ -9213,7 +9213,7 @@
     "lowest30d": true,
     "vendas": 299,
     "publishedAt": "2026-10-24T13:05:16.509Z",
-    "checkedAt": "2026-12-11T04:05:20.197Z"
+    "checkedAt": "2026-12-11T08:05:18.652Z"
   },
   {
     "id": "SP668573344-23094663798",
@@ -9261,7 +9261,7 @@
     "lowest30d": true,
     "vendas": 7052,
     "publishedAt": "2026-09-25T10:35:15.579Z",
-    "checkedAt": "2026-12-11T04:05:20.197Z"
+    "checkedAt": "2026-12-11T08:05:18.652Z"
   },
   {
     "id": "SP1557539807-58206309096",
@@ -9741,7 +9741,7 @@
     "lowest30d": false,
     "vendas": 508,
     "publishedAt": "2026-10-05T06:59:31.081Z",
-    "checkedAt": "2026-12-11T04:05:20.197Z"
+    "checkedAt": "2026-12-11T08:05:18.652Z"
   },
   {
     "id": "SP511410160-16386482120",
@@ -9933,7 +9933,7 @@
     "lowest30d": false,
     "vendas": 305,
     "publishedAt": "2026-09-30T22:05:15.385Z",
-    "checkedAt": "2026-12-11T04:05:20.197Z"
+    "checkedAt": "2026-12-11T08:05:18.652Z"
   },
   {
     "id": "SP1593878986-58251903986",
@@ -10101,7 +10101,7 @@
     "lowest30d": true,
     "vendas": 1606,
     "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-12-11T04:05:20.197Z"
+    "checkedAt": "2026-12-11T08:05:18.652Z"
   },
   {
     "id": "SP1408518151-22394524187",
@@ -10149,7 +10149,7 @@
     "lowest30d": false,
     "vendas": 190,
     "publishedAt": "2026-10-28T21:05:36.798Z",
-    "checkedAt": "2026-12-11T04:05:20.197Z"
+    "checkedAt": "2026-12-11T08:05:18.652Z"
   },
   {
     "id": "SP1253552940-23994836650",
@@ -10365,7 +10365,7 @@
     "lowest30d": false,
     "vendas": 2833,
     "publishedAt": "2026-10-16T12:35:17.271Z",
-    "checkedAt": "2026-12-11T04:05:20.197Z"
+    "checkedAt": "2026-12-11T08:05:18.652Z"
   },
   {
     "id": "SP806378220-19097985961",
@@ -10509,7 +10509,7 @@
     "lowest30d": false,
     "vendas": 1231,
     "publishedAt": "2026-09-23T15:05:15.192Z",
-    "checkedAt": "2026-12-11T04:05:20.197Z"
+    "checkedAt": "2026-12-11T08:05:18.652Z"
   },
   {
     "id": "SP379519619-23298173737",
@@ -10533,7 +10533,7 @@
     "lowest30d": false,
     "vendas": 409,
     "publishedAt": "2026-10-24T00:00:08.189Z",
-    "checkedAt": "2026-12-11T04:05:20.197Z"
+    "checkedAt": "2026-12-11T08:05:18.652Z"
   },
   {
     "id": "SP1485077747-58200879255",
@@ -10749,7 +10749,7 @@
     "lowest30d": false,
     "vendas": 272,
     "publishedAt": "2026-10-22T23:20:28.981Z",
-    "checkedAt": "2026-12-11T04:05:20.197Z"
+    "checkedAt": "2026-12-11T08:05:18.652Z"
   },
   {
     "id": "SP1512093724-22898395610",
@@ -10773,31 +10773,31 @@
     "lowest30d": false,
     "vendas": 628,
     "publishedAt": "2026-12-11T04:05:20.197Z",
-    "checkedAt": "2026-12-11T04:05:20.197Z"
+    "checkedAt": "2026-12-11T08:05:18.652Z"
   },
   {
-    "id": "SP284747389-22498839366",
-    "productId": "SP284747389-22498839366",
+    "id": "SP1342600936-46401016247",
+    "productId": "SP1342600936-46401016247",
     "marketplace": "shopee",
-    "fonte": "shopee:q:relogio masculino",
-    "categoria": "Moda e Calçados",
-    "title": "Relógio Masculino Resistente a Água Uso Diário Estilo Esportivo Resistente",
-    "price": 39.9,
-    "originalPrice": 110.83,
-    "discount": 64,
+    "fonte": "shopee:q:protetor solar",
+    "categoria": "Beleza",
+    "title": "Protetor Solar Infantil FPS 50 Turminha da Bagunça UVA+UVB – Cheirinho de Uva",
+    "price": 23.4,
+    "originalPrice": 63.24,
+    "discount": 63,
     "base": "vendedor",
     "averagePrice": null,
     "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-mdnii3r7hrcpc7",
-    "url": "https://s.shopee.com.br/8AYJSlXQFF",
+    "image": "https://cf.shopee.com.br/file/sg-11134201-821cx-mgsatybuavig6e",
+    "url": "https://s.shopee.com.br/8po0I97YLb",
     "freeShipping": false,
     "oficial": false,
     "lojaOficial": false,
     "loja": null,
-    "lowest30d": false,
-    "vendas": 1320,
-    "publishedAt": "2026-12-11T07:35:16.321Z",
-    "checkedAt": "2026-12-11T07:35:16.321Z"
+    "lowest30d": true,
+    "vendas": 1034,
+    "publishedAt": "2026-11-17T01:05:14.682Z",
+    "checkedAt": "2026-12-11T05:35:20.496Z"
   },
   {
     "id": "SP464824627-47855423393",
@@ -10821,7 +10821,7 @@
     "lowest30d": false,
     "vendas": 725,
     "publishedAt": "2026-10-01T20:05:19.306Z",
-    "checkedAt": "2026-12-11T04:05:20.197Z"
+    "checkedAt": "2026-12-11T08:05:18.652Z"
   },
   {
     "id": "SP397374716-23092475370",
@@ -11013,7 +11013,7 @@
     "lowest30d": false,
     "vendas": 605,
     "publishedAt": "2026-10-25T06:35:13.427Z",
-    "checkedAt": "2026-12-11T04:05:20.197Z"
+    "checkedAt": "2026-12-11T08:05:18.652Z"
   },
   {
     "id": "SP1286676196-58263880417",
@@ -11037,7 +11037,7 @@
     "lowest30d": true,
     "vendas": 1108,
     "publishedAt": "2026-10-04T19:05:13.218Z",
-    "checkedAt": "2026-12-11T04:05:20.197Z"
+    "checkedAt": "2026-12-11T08:05:18.652Z"
   },
   {
     "id": "SP1263962250-20897785759",
@@ -11109,7 +11109,7 @@
     "lowest30d": true,
     "vendas": 854,
     "publishedAt": "2026-10-31T00:07:30.427Z",
-    "checkedAt": "2026-12-11T04:05:20.197Z"
+    "checkedAt": "2026-12-11T08:05:18.652Z"
   },
   {
     "id": "SP1438243592-22894353600",
@@ -11373,7 +11373,7 @@
     "lowest30d": false,
     "vendas": 2845,
     "publishedAt": "2026-11-11T19:05:15.437Z",
-    "checkedAt": "2026-12-11T04:05:20.197Z"
+    "checkedAt": "2026-12-11T08:05:18.652Z"
   },
   {
     "id": "SP1420392453-58250419969",
@@ -11397,7 +11397,7 @@
     "lowest30d": false,
     "vendas": 442,
     "publishedAt": "2026-10-29T19:05:13.395Z",
-    "checkedAt": "2026-12-11T04:05:20.197Z"
+    "checkedAt": "2026-12-11T08:05:18.652Z"
   },
   {
     "id": "MLB4473399041",
@@ -11733,7 +11733,7 @@
     "lowest30d": false,
     "vendas": 446,
     "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-12-11T04:05:20.197Z"
+    "checkedAt": "2026-12-11T08:05:18.652Z"
   },
   {
     "id": "SP1587881970-18199888481",
@@ -11805,7 +11805,7 @@
     "lowest30d": false,
     "vendas": 1666,
     "publishedAt": "2026-09-30T15:32:03.838Z",
-    "checkedAt": "2026-12-11T04:05:20.197Z"
+    "checkedAt": "2026-12-11T08:05:18.652Z"
   },
   {
     "id": "SP1573953914-23195092122",
@@ -11976,27 +11976,27 @@
     "checkedAt": "2026-12-11T06:35:16.890Z"
   },
   {
-    "id": "SP346235717-3175146832",
-    "productId": "SP346235717-3175146832",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:tapete",
-    "categoria": "Casa e Decoração",
-    "title": "Tapete Sala 2,00x1,50 Peludo 4 Cm De Altura Shaggy Promoção",
-    "price": 59.89,
-    "originalPrice": 119.78,
-    "discount": 50,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820me-mly2l74vy39cce",
-    "url": "https://s.shopee.com.br/20xg7QHmWg",
-    "freeShipping": false,
+    "id": "MLB5750365944",
+    "productId": "MLB50024113",
+    "marketplace": "ml",
+    "fonte": "MLB438282",
+    "categoria": "Eletrodomésticos",
+    "title": "Lava-louça Electrolux 10 Serviços Inox Lava E Seca 50' Ls10e Prateado",
+    "price": 3137.23,
+    "originalPrice": 4893.85,
+    "discount": 36,
+    "base": "media",
+    "averagePrice": 4893.85,
+    "sellers": 7,
+    "image": "https://http2.mlstatic.com/D_NQ_NP_723686-MLA100004922283_112025-F.jpg",
+    "url": "https://produto.mercadolivre.com.br/MLB-5750365944?matt_word=promoninja&matt_tool=19839069",
+    "freeShipping": true,
     "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
+    "lojaOficial": true,
+    "loja": "Mercado Livre Eletronicos",
     "lowest30d": false,
-    "vendas": 2444,
-    "publishedAt": "2026-12-11T07:35:16.321Z",
-    "checkedAt": "2026-12-11T07:35:16.321Z"
+    "vendas": null,
+    "publishedAt": "2026-11-17T01:35:14.503Z",
+    "checkedAt": "2026-11-23T17:05:15.580Z"
   }
 ]
