@@ -261,7 +261,7 @@
     "lowest30d": true,
     "vendas": 2456,
     "publishedAt": "2026-09-26T20:35:13.422Z",
-    "checkedAt": "2026-12-11T13:05:19.507Z"
+    "checkedAt": "2026-12-11T16:35:17.716Z"
   },
   {
     "id": "SP1735575008-58255873721",
@@ -1077,7 +1077,7 @@
     "lowest30d": false,
     "vendas": 8761,
     "publishedAt": "2026-12-03T03:35:20.816Z",
-    "checkedAt": "2026-12-11T13:05:19.507Z"
+    "checkedAt": "2026-12-11T16:35:17.716Z"
   },
   {
     "id": "SP1902202933-58220416461",
@@ -1149,7 +1149,7 @@
     "lowest30d": false,
     "vendas": 16874,
     "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-12-11T13:05:19.507Z"
+    "checkedAt": "2026-12-11T16:35:17.716Z"
   },
   {
     "id": "SP1662989296-58200253216",
@@ -1246,30 +1246,6 @@
     "vendas": 1585,
     "publishedAt": "2026-11-24T00:35:19.662Z",
     "checkedAt": "2026-12-11T16:05:20.153Z"
-  },
-  {
-    "id": "SP1284769631-23097971890",
-    "productId": "SP1284769631-23097971890",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:luminaria",
-    "categoria": "Casa e Decoração",
-    "title": "Luminária LED USB 3 cores Regulável Recarregável Com sensor de movimento 60cm -F9",
-    "price": 33.99,
-    "originalPrice": 99.97,
-    "discount": 66,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820lq-mvzempr1xr0haf",
-    "url": "https://s.shopee.com.br/8KrkIHjbno",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": false,
-    "vendas": 1323,
-    "publishedAt": "2026-10-22T11:45:05.435Z",
-    "checkedAt": "2026-12-11T13:05:19.507Z"
   },
   {
     "id": "SP499950777-23292945743",
@@ -1632,6 +1608,30 @@
     "checkedAt": "2026-12-11T14:05:18.393Z"
   },
   {
+    "id": "SP1284769631-23097971890",
+    "productId": "SP1284769631-23097971890",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:luminaria",
+    "categoria": "Casa e Decoração",
+    "title": "Luminária LED USB 3 cores Regulável Recarregável Com sensor de movimento 60cm -F9",
+    "price": 36.99,
+    "originalPrice": 105.69,
+    "discount": 65,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820lq-mvzempr1xr0haf",
+    "url": "https://s.shopee.com.br/8KrkIHjbno",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": false,
+    "vendas": 1323,
+    "publishedAt": "2026-10-22T11:45:05.435Z",
+    "checkedAt": "2026-12-11T16:35:17.716Z"
+  },
+  {
     "id": "MLB5574611833",
     "productId": "MLB69559107",
     "marketplace": "ml",
@@ -1701,7 +1701,7 @@
     "lowest30d": true,
     "vendas": 1918,
     "publishedAt": "2026-11-11T05:05:15.505Z",
-    "checkedAt": "2026-12-11T13:05:19.507Z"
+    "checkedAt": "2026-12-11T16:35:17.716Z"
   },
   {
     "id": "SP526625785-23694530523",
@@ -1725,7 +1725,7 @@
     "lowest30d": true,
     "vendas": 1061,
     "publishedAt": "2026-11-11T05:05:15.505Z",
-    "checkedAt": "2026-12-11T13:05:19.507Z"
+    "checkedAt": "2026-12-11T16:35:17.716Z"
   },
   {
     "id": "SP1512108548-22898395702",
@@ -1773,7 +1773,7 @@
     "lowest30d": true,
     "vendas": 951,
     "publishedAt": "2026-11-10T19:35:14.557Z",
-    "checkedAt": "2026-12-11T13:05:19.507Z"
+    "checkedAt": "2026-12-11T16:35:17.716Z"
   },
   {
     "id": "SP1815920431-58270015623",
@@ -1797,7 +1797,7 @@
     "lowest30d": true,
     "vendas": 157,
     "publishedAt": "2026-11-10T19:05:14.724Z",
-    "checkedAt": "2026-12-11T13:05:19.507Z"
+    "checkedAt": "2026-12-11T16:35:17.716Z"
   },
   {
     "id": "SP1825887656-58266634964",
@@ -1893,7 +1893,7 @@
     "lowest30d": false,
     "vendas": 1854,
     "publishedAt": "2026-11-29T20:05:27.911Z",
-    "checkedAt": "2026-12-11T13:05:19.507Z"
+    "checkedAt": "2026-12-11T16:35:17.716Z"
   },
   {
     "id": "SP1103946075-58202615709",
@@ -1941,7 +1941,7 @@
     "lowest30d": false,
     "vendas": 3928,
     "publishedAt": "2026-10-28T23:05:14.831Z",
-    "checkedAt": "2026-12-11T13:05:19.507Z"
+    "checkedAt": "2026-12-11T16:35:17.716Z"
   },
   {
     "id": "SP1858087626-58215946864",
@@ -2085,7 +2085,7 @@
     "lowest30d": false,
     "vendas": 2779,
     "publishedAt": "2026-11-18T17:05:20.281Z",
-    "checkedAt": "2026-12-11T13:05:19.507Z"
+    "checkedAt": "2026-12-11T16:35:17.716Z"
   },
   {
     "id": "SP1345043704-22497773735",
@@ -2109,7 +2109,7 @@
     "lowest30d": false,
     "vendas": 6011,
     "publishedAt": "2026-10-29T03:35:12.623Z",
-    "checkedAt": "2026-12-11T13:05:19.507Z"
+    "checkedAt": "2026-12-11T16:35:17.716Z"
   },
   {
     "id": "SP1896459373-58214853983",
@@ -2349,7 +2349,7 @@
     "lowest30d": false,
     "vendas": 1607,
     "publishedAt": "2026-09-28T02:35:16.754Z",
-    "checkedAt": "2026-12-11T12:35:19.795Z"
+    "checkedAt": "2026-12-11T16:35:17.716Z"
   },
   {
     "id": "SP1847771333-58216516799",
@@ -2373,7 +2373,7 @@
     "lowest30d": false,
     "vendas": 3519,
     "publishedAt": "2026-10-25T12:05:12.250Z",
-    "checkedAt": "2026-12-11T12:35:19.795Z"
+    "checkedAt": "2026-12-11T16:35:17.716Z"
   },
   {
     "id": "SP238078335-20607193834",
@@ -2877,7 +2877,7 @@
     "lowest30d": true,
     "vendas": 1756,
     "publishedAt": "2026-11-28T19:56:18.523Z",
-    "checkedAt": "2026-12-11T12:35:19.795Z"
+    "checkedAt": "2026-12-11T16:35:17.716Z"
   },
   {
     "id": "SP493201475-21799026815",
@@ -2949,7 +2949,7 @@
     "lowest30d": false,
     "vendas": 4367,
     "publishedAt": "2026-11-27T03:35:15.222Z",
-    "checkedAt": "2026-12-11T12:35:19.795Z"
+    "checkedAt": "2026-12-11T16:35:17.716Z"
   },
   {
     "id": "SP458929927-23198020257",
@@ -2997,7 +2997,7 @@
     "lowest30d": false,
     "vendas": 4898,
     "publishedAt": "2026-11-25T08:35:16.087Z",
-    "checkedAt": "2026-12-11T12:35:19.795Z"
+    "checkedAt": "2026-12-11T16:35:17.716Z"
   },
   {
     "id": "SP1240425443-23893313838",
@@ -3021,7 +3021,7 @@
     "lowest30d": false,
     "vendas": 2685,
     "publishedAt": "2026-11-24T03:35:17.900Z",
-    "checkedAt": "2026-12-11T12:35:19.795Z"
+    "checkedAt": "2026-12-11T16:35:17.716Z"
   },
   {
     "id": "SP1510947962-28040999242",
@@ -3045,7 +3045,7 @@
     "lowest30d": true,
     "vendas": 1130,
     "publishedAt": "2026-11-22T21:05:16.867Z",
-    "checkedAt": "2026-12-11T12:35:19.795Z"
+    "checkedAt": "2026-12-11T16:35:17.716Z"
   },
   {
     "id": "SP1600125401-22194351604",
@@ -3093,7 +3093,7 @@
     "lowest30d": false,
     "vendas": 1911,
     "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-12-11T12:35:19.795Z"
+    "checkedAt": "2026-12-11T16:35:17.716Z"
   },
   {
     "id": "SP410705973-23792788692",
@@ -3117,30 +3117,6 @@
     "lowest30d": false,
     "vendas": 1457,
     "publishedAt": "2026-11-20T08:35:14.509Z",
-    "checkedAt": "2026-12-11T13:05:19.507Z"
-  },
-  {
-    "id": "SP1553752047-18499859533",
-    "productId": "SP1553752047-18499859533",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:aspirador",
-    "categoria": "Eletrodomésticos",
-    "title": "Mini Aspirador Soprador faz Vácuo 5 Em 1 Ar Portátil Usb",
-    "price": 33.99,
-    "originalPrice": 87.15,
-    "discount": 61,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/sg-11134201-82580-msuzyeohdgxx36",
-    "url": "https://s.shopee.com.br/3g5u6S7mB1",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": false,
-    "vendas": 724,
-    "publishedAt": "2026-10-07T13:55:18.295Z",
     "checkedAt": "2026-12-11T13:05:19.507Z"
   },
   {
@@ -3237,7 +3213,7 @@
     "lowest30d": false,
     "vendas": 1321,
     "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-12-11T12:35:19.795Z"
+    "checkedAt": "2026-12-11T16:35:17.716Z"
   },
   {
     "id": "SP717396632-20997608223",
@@ -3261,7 +3237,7 @@
     "lowest30d": false,
     "vendas": 4059,
     "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-12-11T12:35:19.795Z"
+    "checkedAt": "2026-12-11T16:35:17.716Z"
   },
   {
     "id": "SP997025684-22893941716",
@@ -3318,8 +3294,8 @@
     "fonte": "shopee:lista:2",
     "categoria": "Mais vendidos",
     "title": "Kit 12 Marmitas Potes 800ml com Travas Laterais BPA FREE - Alimentos organizadores de congelador PLASTICOS",
-    "price": 39.99,
-    "originalPrice": 99.98,
+    "price": 40,
+    "originalPrice": 100,
     "discount": 60,
     "base": "vendedor",
     "averagePrice": null,
@@ -3330,10 +3306,10 @@
     "oficial": false,
     "lojaOficial": false,
     "loja": null,
-    "lowest30d": true,
+    "lowest30d": false,
     "vendas": 4896,
     "publishedAt": "2026-12-10T18:35:20.573Z",
-    "checkedAt": "2026-12-11T12:35:19.795Z"
+    "checkedAt": "2026-12-11T16:35:17.716Z"
   },
   {
     "id": "SP1459307687-43721455022",
@@ -3765,7 +3741,7 @@
     "lowest30d": true,
     "vendas": 1084,
     "publishedAt": "2026-11-19T01:35:14.226Z",
-    "checkedAt": "2026-12-11T12:35:19.795Z"
+    "checkedAt": "2026-12-11T16:35:17.716Z"
   },
   {
     "id": "SP1784000566-58217472320",
@@ -3933,7 +3909,7 @@
     "lowest30d": false,
     "vendas": 3246,
     "publishedAt": "2026-11-27T04:05:17.697Z",
-    "checkedAt": "2026-12-11T12:35:19.795Z"
+    "checkedAt": "2026-12-11T16:35:17.716Z"
   },
   {
     "id": "SP1114645438-44015095345",
@@ -3957,7 +3933,7 @@
     "lowest30d": false,
     "vendas": 185,
     "publishedAt": "2026-11-27T04:05:17.697Z",
-    "checkedAt": "2026-12-11T12:35:19.795Z"
+    "checkedAt": "2026-12-11T16:35:17.716Z"
   },
   {
     "id": "SP1493421921-21998324835",
@@ -4221,30 +4197,6 @@
     "lowest30d": false,
     "vendas": 1323,
     "publishedAt": "2026-11-27T17:35:16.174Z",
-    "checkedAt": "2026-12-11T14:05:18.393Z"
-  },
-  {
-    "id": "SP1863032510-58268769932",
-    "productId": "SP1863032510-58268769932",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:protetor solar",
-    "categoria": "Beleza",
-    "title": "Protetor Solar Facial Anasol Todo Santo Dia Antioleosidade + Antibrilho FPS 60 - 40g",
-    "price": 39.9,
-    "originalPrice": 95,
-    "discount": 58,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820m0-mtfx86iam80155",
-    "url": "https://s.shopee.com.br/gSIZ8cdvG",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": false,
-    "vendas": 1089,
-    "publishedAt": "2026-11-17T03:05:15.693Z",
     "checkedAt": "2026-12-11T14:05:18.393Z"
   },
   {
@@ -5592,6 +5544,30 @@
     "checkedAt": "2026-12-11T15:05:20.323Z"
   },
   {
+    "id": "SP1368787663-23595158306",
+    "productId": "SP1368787663-23595158306",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:mouse",
+    "categoria": "Informática",
+    "title": "Tablet N17 Wifi com chip 10.1 8000mah Android, 6GB RAM 128GB Teclado+Mouse+Fones de ouvido Bluetooth Câmera",
+    "price": 589.98,
+    "originalPrice": 1204.04,
+    "discount": 51,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820lv-mrigq1p6ark4b7",
+    "url": "https://s.shopee.com.br/2VtwkNUUmf",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": true,
+    "vendas": 479,
+    "publishedAt": "2026-12-11T16:05:20.153Z",
+    "checkedAt": "2026-12-11T16:05:20.153Z"
+  },
+  {
     "id": "SP1284795277-23594826253",
     "productId": "SP1284795277-23594826253",
     "marketplace": "shopee",
@@ -5710,6 +5686,54 @@
     "vendas": 2286,
     "publishedAt": "2026-11-24T22:05:16.650Z",
     "checkedAt": "2026-12-11T14:35:19.892Z"
+  },
+  {
+    "id": "SP1350045638-43133655210",
+    "productId": "SP1350045638-43133655210",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:garrafa termica",
+    "categoria": "Casa e Decoração",
+    "title": "ROMANTIC CROWN Copo Térmico Inox 1200ml com Bico Flip e Alça Garrafa Térmica para Viagem e Carro",
+    "price": 49.99,
+    "originalPrice": 99.98,
+    "discount": 50,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820mc-msz051f1n4lg47",
+    "url": "https://s.shopee.com.br/9zzxgDRXdZ",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": false,
+    "vendas": 2153,
+    "publishedAt": "2026-12-11T16:05:20.153Z",
+    "checkedAt": "2026-12-11T16:35:17.716Z"
+  },
+  {
+    "id": "SP1350045638-45963749827",
+    "productId": "SP1350045638-45963749827",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:garrafa termica",
+    "categoria": "Casa e Decoração",
+    "title": "ROMANTIC CROWN Copo Térmico Inox Portátil 1200ml/600ml com Tampa e Canudo Garrafa Térmica Inoxidável",
+    "price": 34.98,
+    "originalPrice": 69.96,
+    "discount": 50,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820lh-mtgcw2meqoeac6",
+    "url": "https://s.shopee.com.br/6L6fJTfV4l",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": false,
+    "vendas": 8004,
+    "publishedAt": "2026-12-11T16:05:20.153Z",
+    "checkedAt": "2026-12-11T16:05:20.153Z"
   },
   {
     "id": "SP346235717-3175146832",
@@ -6021,7 +6045,7 @@
     "lowest30d": false,
     "vendas": 21587,
     "publishedAt": "2026-11-22T04:35:15.356Z",
-    "checkedAt": "2026-12-11T12:35:19.795Z"
+    "checkedAt": "2026-12-11T16:35:17.716Z"
   },
   {
     "id": "MLB2794699684",
@@ -6118,30 +6142,6 @@
     "vendas": 2582,
     "publishedAt": "2026-12-10T14:35:24.070Z",
     "checkedAt": "2026-12-11T14:05:18.393Z"
-  },
-  {
-    "id": "SP1542924779-19099837636",
-    "productId": "SP1542924779-19099837636",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:perfume",
-    "categoria": "Beleza",
-    "title": "Kit 4 Body Splash Árabe Importado Luxury Attaff Rose Royal Blanc Allibah Rouge Perfumes",
-    "price": 49.99,
-    "originalPrice": 98.02,
-    "discount": 49,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820lm-mlnjovwekr2dd2",
-    "url": "https://s.shopee.com.br/4fyTUAFIPM",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": false,
-    "vendas": 2576,
-    "publishedAt": "2026-12-06T19:35:13.696Z",
-    "checkedAt": "2026-12-11T12:35:19.795Z"
   },
   {
     "id": "SP1719094091-58203878080",
@@ -6286,30 +6286,6 @@
     "vendas": 6932,
     "publishedAt": "2026-11-25T12:35:17.222Z",
     "checkedAt": "2026-12-11T15:05:20.323Z"
-  },
-  {
-    "id": "SP916652740-58207572793",
-    "productId": "SP916652740-58207572793",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:luminaria",
-    "categoria": "Casa e Decoração",
-    "title": "Luminária Retrô de Mesa LED Recarregável com Cúpula Transparente e Controle por Toque Dourada",
-    "price": 52,
-    "originalPrice": 100,
-    "discount": 48,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/sg-11134201-825zm-mm89tcutvnyg28",
-    "url": "https://s.shopee.com.br/60TpY1tuPk",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": false,
-    "vendas": 955,
-    "publishedAt": "2026-12-10T13:05:17.437Z",
-    "checkedAt": "2026-12-11T12:35:19.795Z"
   },
   {
     "id": "SP1639558656-23394523052",
@@ -6525,7 +6501,7 @@
     "lowest30d": false,
     "vendas": 4742,
     "publishedAt": "2026-12-07T01:05:15.442Z",
-    "checkedAt": "2026-12-11T12:35:19.795Z"
+    "checkedAt": "2026-12-11T16:35:17.716Z"
   },
   {
     "id": "SP457864097-8083342653",
@@ -6957,7 +6933,7 @@
     "lowest30d": false,
     "vendas": 321,
     "publishedAt": "2026-12-01T22:05:17.363Z",
-    "checkedAt": "2026-12-11T12:35:19.795Z"
+    "checkedAt": "2026-12-11T16:35:17.716Z"
   },
   {
     "id": "SP504754787-23793169776",
@@ -7341,7 +7317,7 @@
     "lowest30d": false,
     "vendas": 6323,
     "publishedAt": "2026-11-20T03:05:14.550Z",
-    "checkedAt": "2026-12-11T12:35:19.795Z"
+    "checkedAt": "2026-12-11T16:35:17.716Z"
   },
   {
     "id": "SP717396632-23999245522",
@@ -7413,7 +7389,7 @@
     "lowest30d": false,
     "vendas": 5621,
     "publishedAt": "2026-12-01T18:05:16.064Z",
-    "checkedAt": "2026-12-11T12:35:19.795Z"
+    "checkedAt": "2026-12-11T16:35:17.716Z"
   },
   {
     "id": "SP347988064-23697731904",
@@ -7557,7 +7533,7 @@
     "lowest30d": false,
     "vendas": 887,
     "publishedAt": "2026-12-04T03:35:15.268Z",
-    "checkedAt": "2026-12-11T12:35:19.795Z"
+    "checkedAt": "2026-12-11T16:35:17.716Z"
   },
   {
     "id": "SP496965331-21705688558",
@@ -7629,7 +7605,7 @@
     "lowest30d": false,
     "vendas": 3690,
     "publishedAt": "2026-11-28T18:35:15.373Z",
-    "checkedAt": "2026-12-11T12:35:19.795Z"
+    "checkedAt": "2026-12-11T16:35:17.716Z"
   },
   {
     "id": "SP446247790-23199363095",
@@ -7653,7 +7629,31 @@
     "lowest30d": false,
     "vendas": 3876,
     "publishedAt": "2026-12-08T19:05:16.129Z",
-    "checkedAt": "2026-12-11T12:35:19.795Z"
+    "checkedAt": "2026-12-11T16:35:17.716Z"
+  },
+  {
+    "id": "SP1542924779-19099837636",
+    "productId": "SP1542924779-19099837636",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:perfume",
+    "categoria": "Beleza",
+    "title": "Kit 4 Body Splash Árabe Importado Luxury Attaff Rose Royal Blanc Allibah Rouge Perfumes",
+    "price": 59.99,
+    "originalPrice": 96.76,
+    "discount": 38,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820lm-mlnjovwekr2dd2",
+    "url": "https://s.shopee.com.br/4fyTUAFIPM",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": false,
+    "vendas": 2576,
+    "publishedAt": "2026-12-06T19:35:13.696Z",
+    "checkedAt": "2026-12-11T16:35:17.716Z"
   },
   {
     "id": "SP389806204-58270391856",
@@ -7749,7 +7749,7 @@
     "lowest30d": false,
     "vendas": 1508,
     "publishedAt": "2026-11-09T10:35:18.603Z",
-    "checkedAt": "2026-12-11T12:35:19.795Z"
+    "checkedAt": "2026-12-11T16:35:17.716Z"
   },
   {
     "id": "SP427471230-58216012662",
@@ -7989,7 +7989,7 @@
     "lowest30d": false,
     "vendas": 589,
     "publishedAt": "2026-11-24T01:35:18.515Z",
-    "checkedAt": "2026-12-11T12:35:19.795Z"
+    "checkedAt": "2026-12-11T16:35:17.716Z"
   },
   {
     "id": "SP1551412164-58210681509",
@@ -8517,7 +8517,7 @@
     "lowest30d": false,
     "vendas": 519,
     "publishedAt": "2026-10-28T21:05:36.798Z",
-    "checkedAt": "2026-12-11T12:35:19.795Z"
+    "checkedAt": "2026-12-11T16:35:17.716Z"
   },
   {
     "id": "SP1241585188-22994310607",
@@ -8541,7 +8541,7 @@
     "lowest30d": true,
     "vendas": 825,
     "publishedAt": "2026-10-16T11:35:14.250Z",
-    "checkedAt": "2026-12-11T12:35:19.795Z"
+    "checkedAt": "2026-12-11T16:35:17.716Z"
   },
   {
     "id": "SP1140256586-22894027215",
@@ -8829,7 +8829,7 @@
     "lowest30d": true,
     "vendas": 1898,
     "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-12-11T12:35:19.795Z"
+    "checkedAt": "2026-12-11T16:35:17.716Z"
   },
   {
     "id": "SP1275005853-58262654503",
@@ -8949,7 +8949,7 @@
     "lowest30d": true,
     "vendas": 538,
     "publishedAt": "2026-10-30T14:05:12.702Z",
-    "checkedAt": "2026-12-11T12:35:19.795Z"
+    "checkedAt": "2026-12-11T16:35:17.716Z"
   },
   {
     "id": "SP305206138-47762711109",
@@ -9021,7 +9021,7 @@
     "lowest30d": false,
     "vendas": 193,
     "publishedAt": "2026-10-01T16:35:14.298Z",
-    "checkedAt": "2026-12-11T12:35:19.795Z"
+    "checkedAt": "2026-12-11T16:35:17.716Z"
   },
   {
     "id": "SP1127030290-22497983911",
@@ -9069,7 +9069,7 @@
     "lowest30d": false,
     "vendas": 878,
     "publishedAt": "2026-09-29T16:35:51.008Z",
-    "checkedAt": "2026-12-11T12:35:19.795Z"
+    "checkedAt": "2026-12-11T16:35:17.716Z"
   },
   {
     "id": "SP1325610951-58219140416",
@@ -9285,7 +9285,7 @@
     "lowest30d": true,
     "vendas": 942,
     "publishedAt": "2026-10-05T22:05:16.407Z",
-    "checkedAt": "2026-12-11T12:35:19.795Z"
+    "checkedAt": "2026-12-11T16:35:17.716Z"
   },
   {
     "id": "SP1557539807-58209648764",
@@ -9309,7 +9309,7 @@
     "lowest30d": true,
     "vendas": 314,
     "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-12-11T12:35:19.795Z"
+    "checkedAt": "2026-12-11T16:35:17.716Z"
   },
   {
     "id": "SP1557539807-58256314491",
@@ -9405,7 +9405,7 @@
     "lowest30d": true,
     "vendas": 104,
     "publishedAt": "2026-10-06T12:05:13.247Z",
-    "checkedAt": "2026-12-11T12:35:19.795Z"
+    "checkedAt": "2026-12-11T16:35:17.716Z"
   },
   {
     "id": "SP1598954691-22198852865",
@@ -9597,7 +9597,7 @@
     "lowest30d": false,
     "vendas": 132,
     "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-12-11T12:35:19.795Z"
+    "checkedAt": "2026-12-11T16:35:17.716Z"
   },
   {
     "id": "SP1381352643-22598668596",
@@ -10317,7 +10317,7 @@
     "lowest30d": true,
     "vendas": 760,
     "publishedAt": "2026-09-29T16:35:51.008Z",
-    "checkedAt": "2026-12-11T12:35:19.795Z"
+    "checkedAt": "2026-12-11T16:35:17.716Z"
   },
   {
     "id": "SP1835108407-58264295508",
@@ -10389,7 +10389,7 @@
     "lowest30d": true,
     "vendas": 3104,
     "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-12-11T12:35:19.795Z"
+    "checkedAt": "2026-12-11T16:35:17.716Z"
   },
   {
     "id": "SP421422443-23498040823",
@@ -10461,7 +10461,7 @@
     "lowest30d": false,
     "vendas": 413,
     "publishedAt": "2026-10-12T04:05:18.200Z",
-    "checkedAt": "2026-12-11T12:35:19.795Z"
+    "checkedAt": "2026-12-11T16:35:17.716Z"
   },
   {
     "id": "SP1658947107-22999054525",
@@ -10557,7 +10557,7 @@
     "lowest30d": true,
     "vendas": 146,
     "publishedAt": "2026-09-25T19:05:15.802Z",
-    "checkedAt": "2026-12-11T12:35:19.795Z"
+    "checkedAt": "2026-12-11T16:35:17.716Z"
   },
   {
     "id": "SP1924699036-58270758042",
@@ -10653,7 +10653,7 @@
     "lowest30d": false,
     "vendas": 1134,
     "publishedAt": "2026-10-20T01:05:13.150Z",
-    "checkedAt": "2026-12-11T12:35:19.795Z"
+    "checkedAt": "2026-12-11T16:35:17.716Z"
   },
   {
     "id": "SP1024791137-23697984562",
@@ -10677,7 +10677,7 @@
     "lowest30d": true,
     "vendas": 491,
     "publishedAt": "2026-10-25T22:49:15.180Z",
-    "checkedAt": "2026-12-11T12:35:19.795Z"
+    "checkedAt": "2026-12-11T16:35:17.716Z"
   },
   {
     "id": "SP832468369-18299761674",
@@ -10821,7 +10821,7 @@
     "lowest30d": false,
     "vendas": 936,
     "publishedAt": "2026-11-13T05:05:14.770Z",
-    "checkedAt": "2026-12-11T12:35:19.795Z"
+    "checkedAt": "2026-12-11T16:35:17.716Z"
   },
   {
     "id": "SP1620616375-58252248202",
@@ -10941,7 +10941,7 @@
     "lowest30d": true,
     "vendas": 981,
     "publishedAt": "2026-10-28T21:05:36.798Z",
-    "checkedAt": "2026-12-11T12:35:19.795Z"
+    "checkedAt": "2026-12-11T16:35:17.716Z"
   },
   {
     "id": "SP1620522107-21799889380",
@@ -11181,7 +11181,7 @@
     "lowest30d": true,
     "vendas": 2181,
     "publishedAt": "2026-11-08T04:05:12.544Z",
-    "checkedAt": "2026-12-11T12:35:19.795Z"
+    "checkedAt": "2026-12-11T16:35:17.716Z"
   },
   {
     "id": "SP1448484843-23493920781",
@@ -11277,7 +11277,7 @@
     "lowest30d": false,
     "vendas": 839,
     "publishedAt": "2026-10-24T21:05:17.504Z",
-    "checkedAt": "2026-12-11T12:35:19.795Z"
+    "checkedAt": "2026-12-11T16:35:17.716Z"
   },
   {
     "id": "SP1362857362-19899608876",
@@ -11302,6 +11302,30 @@
     "vendas": 264,
     "publishedAt": "2026-10-24T18:05:15.825Z",
     "checkedAt": "2026-12-11T14:05:18.393Z"
+  },
+  {
+    "id": "SP1553752047-18499859533",
+    "productId": "SP1553752047-18499859533",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:aspirador",
+    "categoria": "Eletrodomésticos",
+    "title": "Mini Aspirador Soprador faz Vácuo 5 Em 1 Ar Portátil Usb",
+    "price": 33.99,
+    "originalPrice": 87.15,
+    "discount": 61,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/sg-11134201-82580-msuzyeohdgxx36",
+    "url": "https://s.shopee.com.br/3g5u6S7mB1",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": false,
+    "vendas": 724,
+    "publishedAt": "2026-10-07T13:55:18.295Z",
+    "checkedAt": "2026-12-11T13:05:19.507Z"
   },
   {
     "id": "SP1625647300-58270203180",
@@ -11517,7 +11541,7 @@
     "lowest30d": false,
     "vendas": 265,
     "publishedAt": "2026-10-01T16:35:14.298Z",
-    "checkedAt": "2026-12-11T12:35:19.795Z"
+    "checkedAt": "2026-12-11T16:35:17.716Z"
   },
   {
     "id": "SP717396632-16326176621",
@@ -11709,7 +11733,7 @@
     "lowest30d": false,
     "vendas": 422,
     "publishedAt": "2026-12-11T01:05:14.391Z",
-    "checkedAt": "2026-12-11T12:35:19.795Z"
+    "checkedAt": "2026-12-11T16:35:17.716Z"
   },
   {
     "id": "SP1432047820-29926409235",
@@ -11782,6 +11806,30 @@
     "vendas": 368,
     "publishedAt": "2026-10-28T21:05:36.798Z",
     "checkedAt": "2026-12-11T15:35:17.395Z"
+  },
+  {
+    "id": "SP1863032510-58268769932",
+    "productId": "SP1863032510-58268769932",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:protetor solar",
+    "categoria": "Beleza",
+    "title": "Protetor Solar Facial Anasol Todo Santo Dia Antioleosidade + Antibrilho FPS 60 - 40g",
+    "price": 39.9,
+    "originalPrice": 95,
+    "discount": 58,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820m0-mtfx86iam80155",
+    "url": "https://s.shopee.com.br/gSIZ8cdvG",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": false,
+    "vendas": 1089,
+    "publishedAt": "2026-11-17T03:05:15.693Z",
+    "checkedAt": "2026-12-11T14:05:18.393Z"
   },
   {
     "id": "SP1195036331-28115949214",
@@ -11880,30 +11928,6 @@
     "checkedAt": "2026-12-11T15:05:20.323Z"
   },
   {
-    "id": "SP1368787663-23595158306",
-    "productId": "SP1368787663-23595158306",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:mouse",
-    "categoria": "Informática",
-    "title": "Tablet N17 Wifi com chip 10.1 8000mah Android, 6GB RAM 128GB Teclado+Mouse+Fones de ouvido Bluetooth Câmera",
-    "price": 589.98,
-    "originalPrice": 1204.04,
-    "discount": 51,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820lv-mrigq1p6ark4b7",
-    "url": "https://s.shopee.com.br/2VtwkNUUmf",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": true,
-    "vendas": 479,
-    "publishedAt": "2026-12-11T16:05:20.153Z",
-    "checkedAt": "2026-12-11T16:05:20.153Z"
-  },
-  {
     "id": "SP1784744417-58211840201",
     "productId": "SP1784744417-58211840201",
     "marketplace": "shopee",
@@ -11952,51 +11976,27 @@
     "checkedAt": "2026-12-11T14:35:19.892Z"
   },
   {
-    "id": "SP1350045638-45963749827",
-    "productId": "SP1350045638-45963749827",
+    "id": "SP1333507062-58217052865",
+    "productId": "SP1333507062-58217052865",
     "marketplace": "shopee",
-    "fonte": "shopee:q:garrafa termica",
-    "categoria": "Casa e Decoração",
-    "title": "ROMANTIC CROWN Copo Térmico Inox Portátil 1200ml/600ml com Tampa e Canudo Garrafa Térmica Inoxidável",
-    "price": 34.98,
-    "originalPrice": 69.96,
+    "fonte": "shopee:q:teclado",
+    "categoria": "Informática",
+    "title": "Teclado Sem Fio Gamer Magnético Rapid Trigger 0,01mm 8000hz Rgb Fire Phoenix",
+    "price": 252.99,
+    "originalPrice": 505.98,
     "discount": 50,
     "base": "vendedor",
     "averagePrice": null,
     "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820lh-mtgcw2meqoeac6",
-    "url": "https://s.shopee.com.br/6L6fJTfV4l",
+    "image": "https://cf.shopee.com.br/file/br-11134207-820m7-mu0s6queups397",
+    "url": "https://s.shopee.com.br/5VXYHnRvxC",
     "freeShipping": false,
     "oficial": false,
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 8004,
-    "publishedAt": "2026-12-11T16:05:20.153Z",
-    "checkedAt": "2026-12-11T16:05:20.153Z"
-  },
-  {
-    "id": "SP1350045638-43133655210",
-    "productId": "SP1350045638-43133655210",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:garrafa termica",
-    "categoria": "Casa e Decoração",
-    "title": "ROMANTIC CROWN Copo Térmico Inox 1200ml com Bico Flip e Alça Garrafa Térmica para Viagem e Carro",
-    "price": 49.99,
-    "originalPrice": 99.98,
-    "discount": 50,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820mc-msz051f1n4lg47",
-    "url": "https://s.shopee.com.br/9zzxgDRXdZ",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": false,
-    "vendas": 2153,
-    "publishedAt": "2026-12-11T16:05:20.153Z",
-    "checkedAt": "2026-12-11T16:05:20.153Z"
+    "vendas": 565,
+    "publishedAt": "2026-12-11T16:35:17.716Z",
+    "checkedAt": "2026-12-11T16:35:17.716Z"
   }
 ]
