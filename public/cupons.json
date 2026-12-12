@@ -2,6 +2,20 @@
   {
     "loja": "ml",
     "codigos": [
+      "BTMELI"
+    ],
+    "desconto": "20% OFF",
+    "limite": null,
+    "minimo": null,
+    "escopo": "Entregas Full",
+    "origem": "avidaefeitadedesconto/18439",
+    "quando": "2026-12-12T21:03:19+00:00",
+    "id": "ml:BTMELI",
+    "link": "https://www.mercadolivre.com.br/cupons?matt_word=promoninja&matt_tool=19839069"
+  },
+  {
+    "loja": "ml",
+    "codigos": [
       "QEMELI1"
     ],
     "desconto": "R$ 190 OFF",
@@ -543,34 +557,6 @@
     "origem": "avidaefeitadedesconto/18371",
     "quando": "2026-12-12T03:09:26+00:00",
     "id": "ml:QKMELI",
-    "link": "https://www.mercadolivre.com.br/cupons?matt_word=promoninja&matt_tool=19839069"
-  },
-  {
-    "loja": "ml",
-    "codigos": [
-      "SHARK5"
-    ],
-    "desconto": "5% OFF",
-    "limite": null,
-    "minimo": null,
-    "escopo": "Shark Beauty",
-    "origem": "avidaefeitadedesconto/18365",
-    "quando": "2026-12-11T20:38:44+00:00",
-    "id": "ml:SHARK5",
-    "link": "https://www.mercadolivre.com.br/cupons?matt_word=promoninja&matt_tool=19839069"
-  },
-  {
-    "loja": "ml",
-    "codigos": [
-      "NINJA5"
-    ],
-    "desconto": "5% OFF",
-    "limite": null,
-    "minimo": null,
-    "escopo": "Portáteis Ninja",
-    "origem": "avidaefeitadedesconto/18364",
-    "quando": "2026-12-11T20:38:36+00:00",
-    "id": "ml:NINJA5",
     "link": "https://www.mercadolivre.com.br/cupons?matt_word=promoninja&matt_tool=19839069"
   }
 ]

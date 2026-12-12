@@ -91,9 +91,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 8743,
+    "vendas": 8701,
     "publishedAt": "2026-12-03T03:35:20.816Z",
-    "checkedAt": "2026-12-12T17:05:17.261Z"
+    "checkedAt": "2026-12-12T21:05:17.214Z"
   },
   {
     "id": "SP1345043704-22693513091",
@@ -211,9 +211,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 2292,
+    "vendas": 2281,
     "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-12-12T17:05:17.261Z"
+    "checkedAt": "2026-12-12T21:05:17.214Z"
   },
   {
     "id": "SP457864097-42363772189",
@@ -451,9 +451,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 2440,
+    "vendas": 2386,
     "publishedAt": "2026-09-26T20:35:13.422Z",
-    "checkedAt": "2026-12-12T17:05:17.261Z"
+    "checkedAt": "2026-12-12T21:05:17.214Z"
   },
   {
     "id": "SP1284769631-23097971890",
@@ -475,9 +475,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 1304,
+    "vendas": 1308,
     "publishedAt": "2026-10-22T11:45:05.435Z",
-    "checkedAt": "2026-12-12T17:05:17.261Z"
+    "checkedAt": "2026-12-12T21:05:17.214Z"
   },
   {
     "id": "SP1735575008-58255873721",
@@ -502,30 +502,6 @@
     "vendas": 574,
     "publishedAt": "2026-09-23T14:29:46.639Z",
     "checkedAt": "2026-12-12T18:05:18.014Z"
-  },
-  {
-    "id": "SP526625785-23694530523",
-    "productId": "SP526625785-23694530523",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:mouse",
-    "categoria": "Informática",
-    "title": "Tablet 10.1” com Teclado+Mouse 6GB RAM 128GB Android 13 Câmera 50MP ming",
-    "price": 484.19,
-    "originalPrice": 1513.09,
-    "discount": 68,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/sg-11134201-825at-mfy8drkp0s971e",
-    "url": "https://s.shopee.com.br/AUwEEz8to4",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": true,
-    "vendas": 1079,
-    "publishedAt": "2026-11-11T05:05:15.505Z",
-    "checkedAt": "2026-12-12T17:05:17.261Z"
   },
   {
     "id": "SP296745639-23092459335",
@@ -1363,9 +1339,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 16500,
+    "vendas": 15829,
     "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-12-12T17:05:17.261Z"
+    "checkedAt": "2026-12-12T21:05:17.214Z"
   },
   {
     "id": "SP1662989296-58200253216",
@@ -1459,9 +1435,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 1071,
+    "vendas": 1112,
     "publishedAt": "2026-11-10T17:05:15.744Z",
-    "checkedAt": "2026-12-12T17:05:17.261Z"
+    "checkedAt": "2026-12-12T21:05:17.214Z"
   },
   {
     "id": "SP1543643896-23594449816",
@@ -1603,9 +1579,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 6110,
+    "vendas": 6148,
     "publishedAt": "2026-10-29T03:35:12.623Z",
-    "checkedAt": "2026-12-12T17:05:17.261Z"
+    "checkedAt": "2026-12-12T21:05:17.214Z"
   },
   {
     "id": "SP408653169-46360468172",
@@ -1896,6 +1872,30 @@
     "checkedAt": "2026-11-23T17:05:15.580Z"
   },
   {
+    "id": "SP526625785-23694530523",
+    "productId": "SP526625785-23694530523",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:mouse",
+    "categoria": "Informática",
+    "title": "Tablet 10.1” com Teclado+Mouse 6GB RAM 128GB Android 13 Câmera 50MP ming",
+    "price": 538.19,
+    "originalPrice": 1494.97,
+    "discount": 64,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/sg-11134201-825at-mfy8drkp0s971e",
+    "url": "https://s.shopee.com.br/AUwEEz8to4",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": true,
+    "vendas": 1103,
+    "publishedAt": "2026-11-11T05:05:15.505Z",
+    "checkedAt": "2026-12-12T21:05:17.214Z"
+  },
+  {
     "id": "SP391739739-23694530565",
     "productId": "SP391739739-23694530565",
     "marketplace": "shopee",
@@ -1915,9 +1915,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 2018,
+    "vendas": 2128,
     "publishedAt": "2026-11-11T05:05:15.505Z",
-    "checkedAt": "2026-12-12T17:05:17.261Z"
+    "checkedAt": "2026-12-12T21:05:17.214Z"
   },
   {
     "id": "SP1520177807-23093899800",
@@ -1987,9 +1987,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 1326,
+    "vendas": 1330,
     "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-12-12T17:05:17.261Z"
+    "checkedAt": "2026-12-12T21:05:17.214Z"
   },
   {
     "id": "SP1673514861-58252475087",
@@ -2251,9 +2251,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 7312,
+    "vendas": 7346,
     "publishedAt": "2026-10-16T14:05:16.330Z",
-    "checkedAt": "2026-12-12T17:05:17.261Z"
+    "checkedAt": "2026-12-12T21:05:17.214Z"
   },
   {
     "id": "SP1086436777-58200880530",
@@ -2275,9 +2275,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 1497,
+    "vendas": 1538,
     "publishedAt": "2026-09-25T13:35:20.026Z",
-    "checkedAt": "2026-12-12T17:05:17.261Z"
+    "checkedAt": "2026-12-12T21:05:17.214Z"
   },
   {
     "id": "SP421422443-20999319242",
@@ -2760,30 +2760,6 @@
     "checkedAt": "2026-12-12T17:35:15.971Z"
   },
   {
-    "id": "SP762383390-22597172030",
-    "productId": "SP762383390-22597172030",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:jogo de cama",
-    "categoria": "Casa e Decoração",
-    "title": "Cama Elástica Infantil Pula Pula Trampolim 1,40 M Colorida",
-    "price": 249.9,
-    "originalPrice": 657.63,
-    "discount": 62,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/sg-11134201-8258x-mslpf9tfottx2b",
-    "url": "https://s.shopee.com.br/9fN7Hb6sl7",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": false,
-    "vendas": 1583,
-    "publishedAt": "2026-11-17T04:05:13.767Z",
-    "checkedAt": "2026-12-12T17:05:17.261Z"
-  },
-  {
     "id": "SP983645094-57113764077",
     "productId": "SP983645094-57113764077",
     "marketplace": "shopee",
@@ -2923,9 +2899,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 9361,
+    "vendas": 9212,
     "publishedAt": "2026-11-26T23:05:14.086Z",
-    "checkedAt": "2026-12-12T17:05:17.261Z"
+    "checkedAt": "2026-12-12T21:05:17.214Z"
   },
   {
     "id": "MLB5389969200",
@@ -3067,9 +3043,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 8002,
+    "vendas": 8288,
     "publishedAt": "2026-12-12T05:35:14.691Z",
-    "checkedAt": "2026-12-12T17:05:17.261Z"
+    "checkedAt": "2026-12-12T21:05:17.214Z"
   },
   {
     "id": "SP1771091495-58212573737",
@@ -3211,9 +3187,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 6013,
+    "vendas": 5987,
     "publishedAt": "2026-12-07T02:05:15.250Z",
-    "checkedAt": "2026-12-12T17:05:17.261Z"
+    "checkedAt": "2026-12-12T21:05:17.214Z"
   },
   {
     "id": "SP1870747351-58215693918",
@@ -3259,9 +3235,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 2548,
+    "vendas": 2599,
     "publishedAt": "2026-11-30T03:35:16.904Z",
-    "checkedAt": "2026-12-12T17:05:17.261Z"
+    "checkedAt": "2026-12-12T21:05:17.214Z"
   },
   {
     "id": "SP447122151-22792005725",
@@ -3787,9 +3763,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 911,
+    "vendas": 891,
     "publishedAt": "2026-10-23T17:35:13.764Z",
-    "checkedAt": "2026-12-12T17:05:17.261Z"
+    "checkedAt": "2026-12-12T21:05:17.214Z"
   },
   {
     "id": "SP983645094-55114813058",
@@ -4029,7 +4005,7 @@
     "lowest30d": false,
     "vendas": 472,
     "publishedAt": "2026-11-11T12:35:16.447Z",
-    "checkedAt": "2026-12-12T17:05:17.261Z"
+    "checkedAt": "2026-12-12T21:05:17.214Z"
   },
   {
     "id": "SP1500399435-23699354590",
@@ -4171,9 +4147,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 1234,
+    "vendas": 1262,
     "publishedAt": "2026-12-01T05:35:20.105Z",
-    "checkedAt": "2026-12-12T17:05:17.261Z"
+    "checkedAt": "2026-12-12T21:05:17.214Z"
   },
   {
     "id": "SP1338454963-23898332843",
@@ -4198,6 +4174,30 @@
     "vendas": 844,
     "publishedAt": "2026-11-28T01:35:15.188Z",
     "checkedAt": "2026-12-12T17:35:15.971Z"
+  },
+  {
+    "id": "SP762383390-22597172030",
+    "productId": "SP762383390-22597172030",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:jogo de cama",
+    "categoria": "Casa e Decoração",
+    "title": "Cama Elástica Infantil Pula Pula Trampolim 1,40 M Colorida",
+    "price": 263.9,
+    "originalPrice": 643.66,
+    "discount": 59,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/sg-11134201-8258x-mslpf9tfottx2b",
+    "url": "https://s.shopee.com.br/9fN7Hb6sl7",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": false,
+    "vendas": 1592,
+    "publishedAt": "2026-11-17T04:05:13.767Z",
+    "checkedAt": "2026-12-12T21:05:17.214Z"
   },
   {
     "id": "SP1541348350-19098205730",
@@ -4483,9 +4483,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 2157,
+    "vendas": 2095,
     "publishedAt": "2026-12-12T13:05:16.802Z",
-    "checkedAt": "2026-12-12T17:05:17.261Z"
+    "checkedAt": "2026-12-12T21:05:17.214Z"
   },
   {
     "id": "SP1371984973-23893867117",
@@ -4603,9 +4603,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 368,
+    "vendas": 355,
     "publishedAt": "2026-11-24T04:05:29.022Z",
-    "checkedAt": "2026-12-12T17:05:17.261Z"
+    "checkedAt": "2026-12-12T21:05:17.214Z"
   },
   {
     "id": "SP1863032510-58218169635",
@@ -4723,9 +4723,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 1575,
+    "vendas": 1562,
     "publishedAt": "2026-12-09T01:35:30.690Z",
-    "checkedAt": "2026-12-12T17:05:17.261Z"
+    "checkedAt": "2026-12-12T21:05:17.214Z"
   },
   {
     "id": "SP427457955-55359781665",
@@ -5083,9 +5083,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 303,
+    "vendas": 308,
     "publishedAt": "2026-12-11T02:35:17.105Z",
-    "checkedAt": "2026-12-12T17:05:17.261Z"
+    "checkedAt": "2026-12-12T21:05:17.214Z"
   },
   {
     "id": "SP1784000566-58217472320",
@@ -5155,9 +5155,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 406,
+    "vendas": 410,
     "publishedAt": "2026-11-17T18:35:21.440Z",
-    "checkedAt": "2026-12-12T17:05:17.261Z"
+    "checkedAt": "2026-12-12T21:05:17.214Z"
   },
   {
     "id": "SP1114645438-23097741874",
@@ -5323,9 +5323,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 667,
+    "vendas": 691,
     "publishedAt": "2026-11-23T20:05:17.977Z",
-    "checkedAt": "2026-12-12T17:05:17.261Z"
+    "checkedAt": "2026-12-12T21:05:17.214Z"
   },
   {
     "id": "SP1114645438-44213872297",
@@ -5395,9 +5395,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 1833,
+    "vendas": 1798,
     "publishedAt": "2026-12-11T06:05:18.556Z",
-    "checkedAt": "2026-12-12T17:05:17.261Z"
+    "checkedAt": "2026-12-12T21:05:17.214Z"
   },
   {
     "id": "SP340100214-50052464135",
@@ -5443,9 +5443,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 400,
+    "vendas": 393,
     "publishedAt": "2026-12-07T03:05:17.731Z",
-    "checkedAt": "2026-12-12T17:05:17.261Z"
+    "checkedAt": "2026-12-12T21:05:17.214Z"
   },
   {
     "id": "SP397374716-20597474892",
@@ -5635,9 +5635,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 1098,
+    "vendas": 1097,
     "publishedAt": "2026-12-11T06:05:18.556Z",
-    "checkedAt": "2026-12-12T17:05:17.261Z"
+    "checkedAt": "2026-12-12T21:05:17.214Z"
   },
   {
     "id": "SP1024858829-23297548294",
@@ -5683,9 +5683,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 533,
+    "vendas": 550,
     "publishedAt": "2026-12-02T03:05:18.784Z",
-    "checkedAt": "2026-12-12T17:05:17.261Z"
+    "checkedAt": "2026-12-12T21:05:17.214Z"
   },
   {
     "id": "SP1857953125-58262984923",
@@ -6187,9 +6187,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 774,
+    "vendas": 706,
     "publishedAt": "2026-12-11T02:05:30.085Z",
-    "checkedAt": "2026-12-12T17:05:17.261Z"
+    "checkedAt": "2026-12-12T21:05:17.214Z"
   },
   {
     "id": "SP627750190-22997611303",
@@ -6475,9 +6475,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 2734,
+    "vendas": 2863,
     "publishedAt": "2026-12-10T14:35:24.070Z",
-    "checkedAt": "2026-12-12T17:05:17.261Z"
+    "checkedAt": "2026-12-12T21:05:17.214Z"
   },
   {
     "id": "SP1368887676-23694394818",
@@ -6739,9 +6739,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 923,
+    "vendas": 981,
     "publishedAt": "2026-11-24T23:35:19.345Z",
-    "checkedAt": "2026-12-12T17:05:17.261Z"
+    "checkedAt": "2026-12-12T21:05:17.214Z"
   },
   {
     "id": "SP451332066-23197759025",
@@ -6907,9 +6907,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 1457,
+    "vendas": 1475,
     "publishedAt": "2026-11-29T01:05:26.500Z",
-    "checkedAt": "2026-12-12T17:05:17.261Z"
+    "checkedAt": "2026-12-12T21:05:17.214Z"
   },
   {
     "id": "SP1338454963-20899761631",
@@ -7195,9 +7195,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 4099,
+    "vendas": 4260,
     "publishedAt": "2026-11-30T04:05:15.527Z",
-    "checkedAt": "2026-12-12T17:05:17.261Z"
+    "checkedAt": "2026-12-12T21:05:17.214Z"
   },
   {
     "id": "SP504754787-23793169776",
@@ -7243,9 +7243,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 1557,
+    "vendas": 1602,
     "publishedAt": "2026-12-11T18:05:43.886Z",
-    "checkedAt": "2026-12-12T17:05:17.261Z"
+    "checkedAt": "2026-12-12T21:05:17.214Z"
   },
   {
     "id": "SP1464833466-47666047771",
@@ -7387,9 +7387,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 306,
+    "vendas": 298,
     "publishedAt": "2026-12-12T05:35:14.691Z",
-    "checkedAt": "2026-12-12T17:05:17.261Z"
+    "checkedAt": "2026-12-12T21:05:17.214Z"
   },
   {
     "id": "SP1680391460-58253985380",
@@ -7435,9 +7435,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 14514,
+    "vendas": 14249,
     "publishedAt": "2026-11-04T00:05:16.817Z",
-    "checkedAt": "2026-12-12T17:05:17.261Z"
+    "checkedAt": "2026-12-12T21:05:17.214Z"
   },
   {
     "id": "SP1365819178-23094699741",
@@ -7483,9 +7483,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 5755,
+    "vendas": 5898,
     "publishedAt": "2026-12-01T18:05:16.064Z",
-    "checkedAt": "2026-12-12T17:05:17.261Z"
+    "checkedAt": "2026-12-12T21:05:17.214Z"
   },
   {
     "id": "SP946161700-50670971229",
@@ -7939,9 +7939,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 2231,
+    "vendas": 2215,
     "publishedAt": "2026-12-02T03:05:18.784Z",
-    "checkedAt": "2026-12-12T17:05:17.261Z"
+    "checkedAt": "2026-12-12T21:05:17.214Z"
   },
   {
     "id": "SP418336777-11794350232",
@@ -8203,9 +8203,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 913,
+    "vendas": 910,
     "publishedAt": "2026-11-09T16:35:13.630Z",
-    "checkedAt": "2026-12-12T17:05:17.261Z"
+    "checkedAt": "2026-12-12T21:05:17.214Z"
   },
   {
     "id": "SP1397772996-23198212585",
@@ -8683,9 +8683,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 740,
+    "vendas": 731,
     "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-12-12T17:05:17.261Z"
+    "checkedAt": "2026-12-12T21:05:17.214Z"
   },
   {
     "id": "SP1541994310-22098699572",
@@ -8851,9 +8851,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 379,
+    "vendas": 383,
     "publishedAt": "2026-10-30T14:05:12.702Z",
-    "checkedAt": "2026-12-12T17:05:17.261Z"
+    "checkedAt": "2026-12-12T21:05:17.214Z"
   },
   {
     "id": "SP777798362-43461643565",
@@ -8923,9 +8923,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 721,
+    "vendas": 728,
     "publishedAt": "2026-10-16T11:35:14.250Z",
-    "checkedAt": "2026-12-12T17:05:17.261Z"
+    "checkedAt": "2026-12-12T21:05:17.214Z"
   },
   {
     "id": "SP1157950131-26184366541",
@@ -9091,9 +9091,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 140,
+    "vendas": 138,
     "publishedAt": "2026-09-29T16:05:17.624Z",
-    "checkedAt": "2026-12-12T17:05:17.261Z"
+    "checkedAt": "2026-12-12T21:05:17.214Z"
   },
   {
     "id": "SP1127030290-22497983911",
@@ -9163,9 +9163,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 219,
+    "vendas": 210,
     "publishedAt": "2026-10-06T22:35:15.355Z",
-    "checkedAt": "2026-12-12T17:05:17.261Z"
+    "checkedAt": "2026-12-12T21:05:17.214Z"
   },
   {
     "id": "SP1459307687-40624794433",
@@ -9187,9 +9187,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 3453,
+    "vendas": 3502,
     "publishedAt": "2026-10-13T04:05:13.221Z",
-    "checkedAt": "2026-12-12T17:05:17.261Z"
+    "checkedAt": "2026-12-12T21:05:17.214Z"
   },
   {
     "id": "SP1863032510-58219280541",
@@ -9595,9 +9595,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 2284,
+    "vendas": 2192,
     "publishedAt": "2026-10-02T12:05:14.623Z",
-    "checkedAt": "2026-12-12T17:05:17.261Z"
+    "checkedAt": "2026-12-12T21:05:17.214Z"
   },
   {
     "id": "SP1367408218-58209240255",
@@ -9715,9 +9715,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 831,
+    "vendas": 856,
     "publishedAt": "2026-10-30T11:05:13.469Z",
-    "checkedAt": "2026-12-12T17:05:17.261Z"
+    "checkedAt": "2026-12-12T21:05:17.214Z"
   },
   {
     "id": "SP1638793253-23299239521",
@@ -9739,9 +9739,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 1249,
+    "vendas": 1257,
     "publishedAt": "2026-10-13T13:35:17.997Z",
-    "checkedAt": "2026-12-12T17:05:17.261Z"
+    "checkedAt": "2026-12-12T21:05:17.214Z"
   },
   {
     "id": "SP328666563-23794371672",
@@ -9790,6 +9790,30 @@
     "vendas": 3382,
     "publishedAt": "2026-09-23T14:29:46.639Z",
     "checkedAt": "2026-12-12T19:35:15.821Z"
+  },
+  {
+    "id": "SP373745451-18851676374",
+    "productId": "SP373745451-18851676374",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:capinha celular",
+    "categoria": "Celulares",
+    "title": "Suporte Case Capa Celular P Bike Moto Prova D'agua Magnetico",
+    "price": 33,
+    "originalPrice": 100,
+    "discount": 67,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/sg-11134201-7rbmd-m5lk5t0voi9g28",
+    "url": "https://s.shopee.com.br/2BH6JeegUq",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": false,
+    "vendas": 1451,
+    "publishedAt": "2026-12-12T21:05:17.214Z",
+    "checkedAt": "2026-12-12T21:05:17.214Z"
   },
   {
     "id": "SP1022889520-29058857695",
@@ -10219,9 +10243,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 332,
+    "vendas": 347,
     "publishedAt": "2026-10-08T14:05:17.537Z",
-    "checkedAt": "2026-12-12T17:05:17.261Z"
+    "checkedAt": "2026-12-12T21:05:17.214Z"
   },
   {
     "id": "SP1627872094-58200782275",
@@ -10459,9 +10483,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 267,
+    "vendas": 300,
     "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-12-12T16:35:15.431Z"
+    "checkedAt": "2026-12-12T21:05:17.214Z"
   },
   {
     "id": "SP441005685-54401956392",
@@ -10627,9 +10651,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 4832,
+    "vendas": 4833,
     "publishedAt": "2026-11-04T01:05:12.618Z",
-    "checkedAt": "2026-12-12T16:35:15.431Z"
+    "checkedAt": "2026-12-12T21:05:17.214Z"
   },
   {
     "id": "SP1223506816-58251518035",
@@ -10651,9 +10675,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 958,
+    "vendas": 898,
     "publishedAt": "2026-09-23T03:30:08.026Z",
-    "checkedAt": "2026-12-12T17:05:17.261Z"
+    "checkedAt": "2026-12-12T21:05:17.214Z"
   },
   {
     "id": "SP1518769899-58202303858",
@@ -10675,9 +10699,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 673,
+    "vendas": 702,
     "publishedAt": "2026-10-19T17:28:35.453Z",
-    "checkedAt": "2026-12-12T16:35:15.431Z"
+    "checkedAt": "2026-12-12T21:05:17.214Z"
   },
   {
     "id": "SP1658947107-22999054525",
@@ -10891,9 +10915,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 442,
+    "vendas": 439,
     "publishedAt": "2026-09-27T13:05:16.528Z",
-    "checkedAt": "2026-12-12T17:05:17.261Z"
+    "checkedAt": "2026-12-12T21:05:17.214Z"
   },
   {
     "id": "SP1432047820-44110609035",
@@ -10963,9 +10987,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 1049,
+    "vendas": 1082,
     "publishedAt": "2026-11-17T01:05:14.682Z",
-    "checkedAt": "2026-12-12T16:35:15.431Z"
+    "checkedAt": "2026-12-12T21:05:17.214Z"
   },
   {
     "id": "SP1620616375-58252248202",
@@ -11155,9 +11179,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 399,
+    "vendas": 392,
     "publishedAt": "2026-09-28T02:35:16.754Z",
-    "checkedAt": "2026-12-12T17:05:17.261Z"
+    "checkedAt": "2026-12-12T21:05:17.214Z"
   },
   {
     "id": "SP1735687593-58257435049",
@@ -11323,9 +11347,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 1918,
+    "vendas": 1896,
     "publishedAt": "2026-11-23T12:05:19.483Z",
-    "checkedAt": "2026-12-12T17:05:17.261Z"
+    "checkedAt": "2026-12-12T21:05:17.214Z"
   },
   {
     "id": "SP627750190-23097771262",
@@ -11803,9 +11827,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 436,
+    "vendas": 457,
     "publishedAt": "2026-12-11T01:05:14.391Z",
-    "checkedAt": "2026-12-12T16:35:15.431Z"
+    "checkedAt": "2026-12-12T21:05:17.214Z"
   },
   {
     "id": "SP1420392453-58250419969",
