@@ -2,6 +2,20 @@
   {
     "loja": "ml",
     "codigos": [
+      "TECHPRACASA"
+    ],
+    "desconto": "R$ 300 OFF",
+    "limite": null,
+    "minimo": null,
+    "escopo": null,
+    "origem": "avidaefeitadedesconto/18427",
+    "quando": "2026-12-12T17:00:38+00:00",
+    "id": "ml:TECHPRACASA",
+    "link": "https://www.mercadolivre.com.br/cupons?matt_word=promoninja&matt_tool=19839069"
+  },
+  {
+    "loja": "ml",
+    "codigos": [
       "BELEZA15"
     ],
     "desconto": "15% OFF",
@@ -501,20 +515,6 @@
     "origem": "avidaefeitadedesconto/18360",
     "quando": "2026-12-11T17:08:30+00:00",
     "id": "ml:MELHORESPRECOS",
-    "link": "https://www.mercadolivre.com.br/cupons?matt_word=promoninja&matt_tool=19839069"
-  },
-  {
-    "loja": "ml",
-    "codigos": [
-      "GAMESELLER11"
-    ],
-    "desconto": "20% OFF",
-    "limite": "R$ 150",
-    "minimo": null,
-    "escopo": "Achados Aleatórios",
-    "origem": "avidaefeitadedesconto/18359",
-    "quando": "2026-12-11T16:51:02+00:00",
-    "id": "ml:GAMESELLER11",
     "link": "https://www.mercadolivre.com.br/cupons?matt_word=promoninja&matt_tool=19839069"
   }
 ]
