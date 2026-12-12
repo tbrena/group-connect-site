@@ -2,6 +2,20 @@
   {
     "loja": "ml",
     "codigos": [
+      "MELIMO1"
+    ],
+    "desconto": "20% OFF",
+    "limite": "R$ 40",
+    "minimo": null,
+    "escopo": "Auto e Ferramentas",
+    "origem": "avidaefeitadedesconto/18428",
+    "quando": "2026-12-12T17:10:17+00:00",
+    "id": "ml:MELIMO1",
+    "link": "https://www.mercadolivre.com.br/cupons?matt_word=promoninja&matt_tool=19839069"
+  },
+  {
+    "loja": "ml",
+    "codigos": [
       "TECHPRACASA"
     ],
     "desconto": "R$ 300 OFF",
@@ -501,20 +515,6 @@
     "origem": "avidaefeitadedesconto/18362",
     "quando": "2026-12-11T18:05:25+00:00",
     "id": "ml:GBMELI",
-    "link": "https://www.mercadolivre.com.br/cupons?matt_word=promoninja&matt_tool=19839069"
-  },
-  {
-    "loja": "ml",
-    "codigos": [
-      "MELHORESPRECOS"
-    ],
-    "desconto": "R$ 300 OFF",
-    "limite": null,
-    "minimo": "R$ 2.699",
-    "escopo": null,
-    "origem": "avidaefeitadedesconto/18360",
-    "quando": "2026-12-11T17:08:30+00:00",
-    "id": "ml:MELHORESPRECOS",
     "link": "https://www.mercadolivre.com.br/cupons?matt_word=promoninja&matt_tool=19839069"
   }
 ]
