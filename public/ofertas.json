@@ -45,7 +45,7 @@
     "lowest30d": false,
     "vendas": 1679,
     "publishedAt": "2026-11-28T03:16:26.027Z",
-    "checkedAt": "2026-12-12T03:05:19.233Z"
+    "checkedAt": "2026-12-12T06:35:17.570Z"
   },
   {
     "id": "SP740111576-23392973710",
@@ -69,7 +69,7 @@
     "lowest30d": true,
     "vendas": 16514,
     "publishedAt": "2026-12-12T03:05:19.233Z",
-    "checkedAt": "2026-12-12T03:05:19.233Z"
+    "checkedAt": "2026-12-12T06:35:17.570Z"
   },
   {
     "id": "SP1636434489-58254763741",
@@ -165,7 +165,7 @@
     "lowest30d": true,
     "vendas": 758,
     "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-12-12T03:05:19.233Z"
+    "checkedAt": "2026-12-12T06:35:17.570Z"
   },
   {
     "id": "SP853233263-22694165614",
@@ -189,7 +189,7 @@
     "lowest30d": true,
     "vendas": 713,
     "publishedAt": "2026-11-23T14:35:16.113Z",
-    "checkedAt": "2026-12-12T03:05:19.233Z"
+    "checkedAt": "2026-12-12T06:35:17.570Z"
   },
   {
     "id": "SP451945494-23898670446",
@@ -309,7 +309,7 @@
     "lowest30d": false,
     "vendas": 1217,
     "publishedAt": "2026-12-12T03:05:19.233Z",
-    "checkedAt": "2026-12-12T03:05:19.233Z"
+    "checkedAt": "2026-12-12T06:35:17.570Z"
   },
   {
     "id": "SP544374309-58270107598",
@@ -453,7 +453,7 @@
     "lowest30d": true,
     "vendas": 1443,
     "publishedAt": "2026-10-01T13:05:18.343Z",
-    "checkedAt": "2026-12-12T03:05:19.233Z"
+    "checkedAt": "2026-12-12T06:35:17.570Z"
   },
   {
     "id": "SP883941882-23899159653",
@@ -549,7 +549,7 @@
     "lowest30d": true,
     "vendas": 574,
     "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-12-12T03:05:19.233Z"
+    "checkedAt": "2026-12-12T06:35:17.570Z"
   },
   {
     "id": "SP391739739-23694530565",
@@ -717,7 +717,7 @@
     "lowest30d": false,
     "vendas": 3621,
     "publishedAt": "2026-11-29T14:35:16.333Z",
-    "checkedAt": "2026-12-12T03:05:19.233Z"
+    "checkedAt": "2026-12-12T06:35:17.570Z"
   },
   {
     "id": "SP1635325604-46709325611",
@@ -765,7 +765,7 @@
     "lowest30d": false,
     "vendas": 3295,
     "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-12-12T03:05:19.233Z"
+    "checkedAt": "2026-12-12T06:35:17.570Z"
   },
   {
     "id": "SP391739739-18397808004",
@@ -789,7 +789,7 @@
     "lowest30d": false,
     "vendas": 1834,
     "publishedAt": "2026-11-29T20:05:27.911Z",
-    "checkedAt": "2026-12-12T03:05:19.233Z"
+    "checkedAt": "2026-12-12T06:35:17.570Z"
   },
   {
     "id": "SP1103946075-58202615709",
@@ -813,7 +813,7 @@
     "lowest30d": false,
     "vendas": 5083,
     "publishedAt": "2026-11-28T23:35:16.122Z",
-    "checkedAt": "2026-12-12T03:05:19.233Z"
+    "checkedAt": "2026-12-12T06:35:17.570Z"
   },
   {
     "id": "SP1757833285-58256652658",
@@ -933,7 +933,7 @@
     "lowest30d": false,
     "vendas": 2008,
     "publishedAt": "2026-12-07T15:05:19.710Z",
-    "checkedAt": "2026-12-12T03:05:19.233Z"
+    "checkedAt": "2026-12-12T06:35:17.570Z"
   },
   {
     "id": "SP1557539807-58254601572",
@@ -1080,6 +1080,30 @@
     "checkedAt": "2026-12-12T03:35:19.087Z"
   },
   {
+    "id": "SP1114645438-44213872297",
+    "productId": "SP1114645438-44213872297",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:smartwatch",
+    "categoria": "Smartwatches",
+    "title": "Smartwatch GPS BETTDOW com aplicativo de IA integrado, 100 modos esportivos, resistência à água de 3 ATM e tela AMOLED",
+    "price": 237.99,
+    "originalPrice": 699.97,
+    "discount": 66,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820lp-msjcgt0pai9we6",
+    "url": "https://s.shopee.com.br/1CblhTFKO",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": true,
+    "vendas": 2352,
+    "publishedAt": "2026-12-11T06:05:18.556Z",
+    "checkedAt": "2026-12-12T06:35:17.570Z"
+  },
+  {
     "id": "SP717396632-20997608223",
     "productId": "SP717396632-20997608223",
     "marketplace": "shopee",
@@ -1149,31 +1173,7 @@
     "lowest30d": true,
     "vendas": 1030,
     "publishedAt": "2026-10-23T19:05:15.508Z",
-    "checkedAt": "2026-12-12T03:05:19.233Z"
-  },
-  {
-    "id": "SP1114645438-44213872297",
-    "productId": "SP1114645438-44213872297",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:smartwatch",
-    "categoria": "Smartwatches",
-    "title": "Smartwatch GPS BETTDOW com aplicativo de IA integrado, 100 modos esportivos, resistência à água de 3 ATM e tela AMOLED",
-    "price": 237.99,
-    "originalPrice": 699.97,
-    "discount": 66,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820lp-msjcgt0pai9we6",
-    "url": "https://s.shopee.com.br/1CblhTFKO",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": true,
-    "vendas": 2352,
-    "publishedAt": "2026-12-11T06:05:18.556Z",
-    "checkedAt": "2026-12-12T05:35:14.691Z"
+    "checkedAt": "2026-12-12T06:35:17.570Z"
   },
   {
     "id": "SP1926490670-58267468674",
@@ -1629,7 +1629,7 @@
     "lowest30d": false,
     "vendas": 8198,
     "publishedAt": "2026-11-09T04:35:12.237Z",
-    "checkedAt": "2026-12-12T03:05:19.233Z"
+    "checkedAt": "2026-12-12T06:35:17.570Z"
   },
   {
     "id": "SP916652740-58208164736",
@@ -1701,7 +1701,7 @@
     "lowest30d": true,
     "vendas": 3073,
     "publishedAt": "2026-10-23T20:35:13.151Z",
-    "checkedAt": "2026-12-12T03:05:19.233Z"
+    "checkedAt": "2026-12-12T06:35:17.570Z"
   },
   {
     "id": "SP421422443-20999319242",
@@ -1917,7 +1917,7 @@
     "lowest30d": true,
     "vendas": 699,
     "publishedAt": "2026-10-24T19:05:19.081Z",
-    "checkedAt": "2026-12-12T03:05:19.233Z"
+    "checkedAt": "2026-12-12T06:35:17.570Z"
   },
   {
     "id": "MLB5574611833",
@@ -2229,7 +2229,7 @@
     "lowest30d": false,
     "vendas": 4057,
     "publishedAt": "2026-10-28T23:05:14.831Z",
-    "checkedAt": "2026-12-12T03:05:19.233Z"
+    "checkedAt": "2026-12-12T06:35:17.570Z"
   },
   {
     "id": "SP1779568981-58212580166",
@@ -2397,7 +2397,7 @@
     "lowest30d": true,
     "vendas": 1152,
     "publishedAt": "2026-12-12T03:05:19.233Z",
-    "checkedAt": "2026-12-12T03:05:19.233Z"
+    "checkedAt": "2026-12-12T06:35:17.570Z"
   },
   {
     "id": "SP1368787663-20298028495",
@@ -2469,7 +2469,7 @@
     "lowest30d": false,
     "vendas": 1627,
     "publishedAt": "2026-11-10T16:35:27.121Z",
-    "checkedAt": "2026-12-12T03:05:19.233Z"
+    "checkedAt": "2026-12-12T06:35:17.570Z"
   },
   {
     "id": "SP1794533612-58216648204",
@@ -2589,7 +2589,7 @@
     "lowest30d": false,
     "vendas": 1592,
     "publishedAt": "2026-09-28T02:35:16.754Z",
-    "checkedAt": "2026-12-12T03:05:19.233Z"
+    "checkedAt": "2026-12-12T06:35:17.570Z"
   },
   {
     "id": "SP1847771333-58216516799",
@@ -2805,7 +2805,7 @@
     "lowest30d": false,
     "vendas": 4871,
     "publishedAt": "2026-11-10T17:05:15.744Z",
-    "checkedAt": "2026-12-12T03:05:19.233Z"
+    "checkedAt": "2026-12-12T06:35:17.570Z"
   },
   {
     "id": "SP1710931672-58208790766",
@@ -2925,7 +2925,7 @@
     "lowest30d": false,
     "vendas": 977,
     "publishedAt": "2026-10-23T04:35:12.967Z",
-    "checkedAt": "2026-12-12T03:05:19.233Z"
+    "checkedAt": "2026-12-12T06:35:17.570Z"
   },
   {
     "id": "SP1557539807-58208104098",
@@ -2949,7 +2949,7 @@
     "lowest30d": false,
     "vendas": 876,
     "publishedAt": "2026-11-13T20:35:14.089Z",
-    "checkedAt": "2026-12-12T03:05:19.233Z"
+    "checkedAt": "2026-12-12T06:35:17.570Z"
   },
   {
     "id": "SP1459307687-23698466561",
@@ -3069,7 +3069,7 @@
     "lowest30d": false,
     "vendas": 2803,
     "publishedAt": "2026-09-24T10:05:16.579Z",
-    "checkedAt": "2026-12-12T03:05:19.233Z"
+    "checkedAt": "2026-12-12T06:35:17.570Z"
   },
   {
     "id": "SP1398610040-58253687690",
@@ -3117,7 +3117,7 @@
     "lowest30d": false,
     "vendas": 3781,
     "publishedAt": "2026-11-22T21:35:13.923Z",
-    "checkedAt": "2026-12-12T03:05:19.233Z"
+    "checkedAt": "2026-12-12T06:35:17.570Z"
   },
   {
     "id": "SP1531826276-23494419761",
@@ -3141,7 +3141,7 @@
     "lowest30d": false,
     "vendas": 8562,
     "publishedAt": "2026-10-23T19:35:14.191Z",
-    "checkedAt": "2026-12-12T03:05:19.233Z"
+    "checkedAt": "2026-12-12T06:35:17.570Z"
   },
   {
     "id": "SP1630928956-18598350302",
@@ -3189,7 +3189,7 @@
     "lowest30d": false,
     "vendas": 2727,
     "publishedAt": "2026-10-28T20:35:17.024Z",
-    "checkedAt": "2026-12-12T03:05:19.233Z"
+    "checkedAt": "2026-12-12T06:35:17.570Z"
   },
   {
     "id": "SP1625647300-58270203180",
@@ -3261,7 +3261,7 @@
     "lowest30d": false,
     "vendas": 2970,
     "publishedAt": "2026-11-11T19:05:15.437Z",
-    "checkedAt": "2026-12-12T03:05:19.233Z"
+    "checkedAt": "2026-12-12T06:35:17.570Z"
   },
   {
     "id": "SP1055269003-22998482488",
@@ -3453,7 +3453,7 @@
     "lowest30d": true,
     "vendas": 1334,
     "publishedAt": "2026-11-29T14:35:16.333Z",
-    "checkedAt": "2026-12-12T03:05:19.233Z"
+    "checkedAt": "2026-12-12T06:35:17.570Z"
   },
   {
     "id": "SP1627969128-58205797063",
@@ -3501,7 +3501,7 @@
     "lowest30d": true,
     "vendas": 608,
     "publishedAt": "2026-11-27T20:05:15.446Z",
-    "checkedAt": "2026-12-12T03:05:19.233Z"
+    "checkedAt": "2026-12-12T06:35:17.570Z"
   },
   {
     "id": "SP1114645438-44015095345",
@@ -3741,7 +3741,7 @@
     "lowest30d": true,
     "vendas": 1327,
     "publishedAt": "2026-11-27T17:35:16.174Z",
-    "checkedAt": "2026-12-12T03:05:19.233Z"
+    "checkedAt": "2026-12-12T06:35:17.570Z"
   },
   {
     "id": "SP1641027419-22094490890",
@@ -3909,7 +3909,7 @@
     "lowest30d": true,
     "vendas": 1808,
     "publishedAt": "2026-12-10T14:35:24.070Z",
-    "checkedAt": "2026-12-12T03:05:19.233Z"
+    "checkedAt": "2026-12-12T06:35:17.570Z"
   },
   {
     "id": "SP1451743836-23498207303",
@@ -4101,7 +4101,7 @@
     "lowest30d": true,
     "vendas": 1651,
     "publishedAt": "2026-11-27T04:35:17.722Z",
-    "checkedAt": "2026-12-12T03:05:19.233Z"
+    "checkedAt": "2026-12-12T06:35:17.570Z"
   },
   {
     "id": "SP1203451725-22097436494",
@@ -5061,7 +5061,7 @@
     "lowest30d": false,
     "vendas": 597,
     "publishedAt": "2026-11-24T12:05:18.912Z",
-    "checkedAt": "2026-12-12T03:05:19.233Z"
+    "checkedAt": "2026-12-12T06:35:17.570Z"
   },
   {
     "id": "SP438141773-20999848095",
@@ -5565,7 +5565,7 @@
     "lowest30d": false,
     "vendas": 1219,
     "publishedAt": "2026-12-10T17:05:17.728Z",
-    "checkedAt": "2026-12-12T03:05:19.233Z"
+    "checkedAt": "2026-12-12T06:35:17.570Z"
   },
   {
     "id": "SP1511724455-40001847693",
@@ -6768,30 +6768,6 @@
     "checkedAt": "2026-12-12T04:35:21.822Z"
   },
   {
-    "id": "MLB3360911233",
-    "productId": "MLB19918914",
-    "marketplace": "ml",
-    "fonte": "MLB199407",
-    "categoria": "Beleza",
-    "title": "Cetaphil Loção Advanced Hidratante Corporal para Pele Seca e Sensível 473ml - Hidratação 48h",
-    "price": 81.99,
-    "originalPrice": 161.7,
-    "discount": 49,
-    "base": "media",
-    "averagePrice": 161.7,
-    "sellers": 23,
-    "image": "https://http2.mlstatic.com/D_NQ_NP_824819-MLA116564958030_092026-F.jpg",
-    "url": "https://produto.mercadolivre.com.br/MLB-3360911233?matt_word=promoninja&matt_tool=19839069",
-    "freeShipping": true,
-    "oficial": false,
-    "lojaOficial": true,
-    "loja": "Mercado Livre Brasil",
-    "lowest30d": false,
-    "vendas": null,
-    "publishedAt": "2026-11-21T15:35:16.987Z",
-    "checkedAt": "2026-11-23T17:05:15.580Z"
-  },
-  {
     "id": "SP1615213396-43276211812",
     "productId": "SP1615213396-43276211812",
     "marketplace": "shopee",
@@ -6862,6 +6838,30 @@
     "vendas": 2270,
     "publishedAt": "2026-12-03T16:35:19.297Z",
     "checkedAt": "2026-12-12T03:35:19.087Z"
+  },
+  {
+    "id": "SP1059412251-20397809626",
+    "productId": "SP1059412251-20397809626",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:aspirador",
+    "categoria": "Eletrodomésticos",
+    "title": "Aspirador de Pó e Água Wap GTW 10 1400W 10 Litros Amarelo/Preto 220V FW005706",
+    "price": 261,
+    "originalPrice": 501.92,
+    "discount": 48,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/sg-11134201-7rdy2-m0x8mifcbk0oc9",
+    "url": "https://s.shopee.com.br/1LhzKAGeuT",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": false,
+    "vendas": 546,
+    "publishedAt": "2026-12-01T03:35:20.382Z",
+    "checkedAt": "2026-12-12T06:35:17.570Z"
   },
   {
     "id": "SP1259086167-42226908068",
@@ -7413,7 +7413,7 @@
     "lowest30d": false,
     "vendas": 1119,
     "publishedAt": "2026-11-30T21:35:15.630Z",
-    "checkedAt": "2026-12-12T02:35:17.559Z"
+    "checkedAt": "2026-12-12T06:35:17.570Z"
   },
   {
     "id": "MLB5405045768",
@@ -7440,30 +7440,6 @@
     "checkedAt": "2026-11-23T17:05:15.580Z"
   },
   {
-    "id": "SP1059412251-20397809626",
-    "productId": "SP1059412251-20397809626",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:aspirador",
-    "categoria": "Eletrodomésticos",
-    "title": "Aspirador de Pó e Água Wap GTW 10 1400W 10 Litros Amarelo/Preto 220V FW005706",
-    "price": 289,
-    "originalPrice": 498.28,
-    "discount": 42,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/sg-11134201-7rdy2-m0x8mifcbk0oc9",
-    "url": "https://s.shopee.com.br/1LhzKAGeuT",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": false,
-    "vendas": 546,
-    "publishedAt": "2026-12-01T03:35:20.382Z",
-    "checkedAt": "2026-12-12T02:35:17.559Z"
-  },
-  {
     "id": "SP1680391460-58253985380",
     "productId": "SP1680391460-58253985380",
     "marketplace": "shopee",
@@ -7485,7 +7461,7 @@
     "lowest30d": false,
     "vendas": 2201,
     "publishedAt": "2026-12-01T12:35:30.796Z",
-    "checkedAt": "2026-12-12T02:35:17.559Z"
+    "checkedAt": "2026-12-12T06:35:17.570Z"
   },
   {
     "id": "SP457864097-25293647491",
@@ -7749,7 +7725,7 @@
     "lowest30d": true,
     "vendas": 1240,
     "publishedAt": "2026-12-03T15:35:21.519Z",
-    "checkedAt": "2026-12-12T02:35:17.559Z"
+    "checkedAt": "2026-12-12T06:35:17.570Z"
   },
   {
     "id": "SP811879342-20199322470",
@@ -7869,7 +7845,7 @@
     "lowest30d": false,
     "vendas": 7012,
     "publishedAt": "2026-11-25T12:35:17.222Z",
-    "checkedAt": "2026-12-12T02:35:17.559Z"
+    "checkedAt": "2026-12-12T06:35:17.570Z"
   },
   {
     "id": "SP473616631-43050661409",
@@ -7893,7 +7869,7 @@
     "lowest30d": true,
     "vendas": 1594,
     "publishedAt": "2026-12-06T04:35:19.392Z",
-    "checkedAt": "2026-12-12T02:35:17.559Z"
+    "checkedAt": "2026-12-12T06:35:17.570Z"
   },
   {
     "id": "SP1573559062-47702868379",
@@ -8088,6 +8064,54 @@
     "checkedAt": "2026-12-12T04:05:17.408Z"
   },
   {
+    "id": "SP373261329-23398951924",
+    "productId": "SP373261329-23398951924",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:protetor solar",
+    "categoria": "Beleza",
+    "title": "Principia Kit Dupla Diária Todo Tipo de Pele c/ Protetor Solar Facial PS-01 FPS 60 + Creme Hidratante CH-01",
+    "price": 64.91,
+    "originalPrice": 96.88,
+    "discount": 33,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfeat3mz3h1j58",
+    "url": "https://s.shopee.com.br/60Touw9sox",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": false,
+    "vendas": 2100,
+    "publishedAt": "2026-12-12T06:05:16.274Z",
+    "checkedAt": "2026-12-12T06:35:17.570Z"
+  },
+  {
+    "id": "SP1085831546-28989018404",
+    "productId": "SP1085831546-28989018404",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:smartwatch",
+    "categoria": "Smartwatches",
+    "title": "Smartwatch Samsung Galaxy Fit 3 Sm-R390 Relógio Digital 40mm Grafite",
+    "price": 190.85,
+    "originalPrice": 284.85,
+    "discount": 33,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/sg-11134201-7rdwf-mcjnhbqzlmww8c",
+    "url": "https://s.shopee.com.br/qlilEdLCf",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": false,
+    "vendas": 598,
+    "publishedAt": "2026-12-12T06:05:16.274Z",
+    "checkedAt": "2026-12-12T06:05:16.274Z"
+  },
+  {
     "id": "SP1551412164-58210681509",
     "productId": "SP1551412164-58210681509",
     "marketplace": "shopee",
@@ -8133,7 +8157,7 @@
     "lowest30d": true,
     "vendas": 3841,
     "publishedAt": "2026-12-01T12:35:30.796Z",
-    "checkedAt": "2026-12-12T02:35:17.559Z"
+    "checkedAt": "2026-12-12T06:35:17.570Z"
   },
   {
     "id": "SP1658811417-22895162663",
@@ -8181,7 +8205,7 @@
     "lowest30d": true,
     "vendas": 1022,
     "publishedAt": "2026-11-18T17:35:13.857Z",
-    "checkedAt": "2026-12-12T02:35:17.559Z"
+    "checkedAt": "2026-12-12T06:35:17.570Z"
   },
   {
     "id": "SP1874519098-58264712668",
@@ -8278,30 +8302,6 @@
     "vendas": 2133,
     "publishedAt": "2026-12-01T11:05:19.670Z",
     "checkedAt": "2026-12-12T05:05:18.158Z"
-  },
-  {
-    "id": "MLB4590134133",
-    "productId": "MLB47044981",
-    "marketplace": "ml",
-    "fonte": "MLB447778",
-    "categoria": "Informática",
-    "title": "Fone de Ouvido Gamer com Fio - Quantum 100M2 - Driver de 40mm, Microfone Boom Removível, Compatível com PC e Consoles, JBL QuantumSOUND Signature - Preto",
-    "price": 153.83,
-    "originalPrice": 218.71,
-    "discount": 30,
-    "base": "media",
-    "averagePrice": 218.71,
-    "sellers": 37,
-    "image": "https://http2.mlstatic.com/D_NQ_NP_913023-MLA110131689717_042026-F.jpg",
-    "url": "https://produto.mercadolivre.com.br/MLB-4590134133?matt_word=promoninja&matt_tool=19839069",
-    "freeShipping": true,
-    "oficial": false,
-    "lojaOficial": true,
-    "loja": "Mercado Livre Eletronicos",
-    "lowest30d": false,
-    "vendas": null,
-    "publishedAt": "2026-11-21T17:05:17.153Z",
-    "checkedAt": "2026-11-23T17:05:15.580Z"
   },
   {
     "id": "MLB5295759634",
@@ -8622,8 +8622,8 @@
     "fonte": "shopee:q:fone bluetooth",
     "categoria": "Eletrônicos",
     "title": "Clipe De Orelha Bluetooth Fones De Ouvido LED Display Inteligente On-Ear Mini Fone Cancelamento De Ruído TWS BT",
-    "price": 29.98,
-    "originalPrice": 99.93,
+    "price": 29.99,
+    "originalPrice": 99.97,
     "discount": 70,
     "base": "vendedor",
     "averagePrice": null,
@@ -8634,10 +8634,10 @@
     "oficial": false,
     "lojaOficial": false,
     "loja": null,
-    "lowest30d": true,
+    "lowest30d": false,
     "vendas": 1732,
     "publishedAt": "2026-09-29T01:35:16.139Z",
-    "checkedAt": "2026-12-12T02:35:17.559Z"
+    "checkedAt": "2026-12-12T06:35:17.570Z"
   },
   {
     "id": "SP1412676921-58214074058",
@@ -8661,7 +8661,7 @@
     "lowest30d": true,
     "vendas": 414,
     "publishedAt": "2026-10-02T04:35:16.058Z",
-    "checkedAt": "2026-12-12T02:35:17.559Z"
+    "checkedAt": "2026-12-12T06:35:17.570Z"
   },
   {
     "id": "SP952371980-23093044729",
@@ -9024,6 +9024,30 @@
     "checkedAt": "2026-12-12T04:35:21.822Z"
   },
   {
+    "id": "SP720952207-23092879057",
+    "productId": "SP720952207-23092879057",
+    "marketplace": "shopee",
+    "fonte": "shopee:lista:2",
+    "categoria": "Mais vendidos",
+    "title": "Triturador Inox  Processador De Alimentos Carne e Legumes Multiprocessador Elétrico",
+    "price": 63,
+    "originalPrice": 196.88,
+    "discount": 68,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m6764e92l8wgc4",
+    "url": "https://s.shopee.com.br/2qWn98uOD4",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": false,
+    "vendas": 1441,
+    "publishedAt": "2026-11-16T12:35:13.210Z",
+    "checkedAt": "2026-12-12T06:35:17.570Z"
+  },
+  {
     "id": "SP283185672-23998573447",
     "productId": "SP283185672-23998573447",
     "marketplace": "shopee",
@@ -9192,6 +9216,78 @@
     "checkedAt": "2026-12-12T05:35:14.691Z"
   },
   {
+    "id": "SP1863032510-58219280541",
+    "productId": "SP1863032510-58219280541",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:protetor solar",
+    "categoria": "Beleza",
+    "title": "Protetor Solar Facial Anasol FPS 50 Oil Free Toque Seco Hidratante 60g Proteção UVA UVB Anti-Oleosidade",
+    "price": 29.9,
+    "originalPrice": 93.44,
+    "discount": 68,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820mf-mtplxbgm1e6b53",
+    "url": "https://s.shopee.com.br/2BH6NwPyJo",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": true,
+    "vendas": 1064,
+    "publishedAt": "2026-11-18T10:43:36.839Z",
+    "checkedAt": "2026-12-12T06:35:17.570Z"
+  },
+  {
+    "id": "SP574679875-58215606510",
+    "productId": "SP574679875-58215606510",
+    "marketplace": "shopee",
+    "fonte": "shopee:lista:2",
+    "categoria": "Mais vendidos",
+    "title": "Moedor Elérico Multifuncional de Café e Especiarias 110V  Aço Inoxidável 4 Lâminas",
+    "price": 31.49,
+    "originalPrice": 98.41,
+    "discount": 68,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/sg-11134201-823pt-molhwbuqrrwsa8",
+    "url": "https://s.shopee.com.br/9V3h7Pxi9y",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": true,
+    "vendas": 212,
+    "publishedAt": "2026-10-07T12:35:14.917Z",
+    "checkedAt": "2026-12-12T06:35:17.570Z"
+  },
+  {
+    "id": "SP1169146045-20799757649",
+    "productId": "SP1169146045-20799757649",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:camiseta",
+    "categoria": "Moda e Calçados",
+    "title": "Jaqueta Blusa Jogger Masculina com Capuz Para Frio Com Refletivo",
+    "price": 28.96,
+    "originalPrice": 90.5,
+    "discount": 68,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m9xmicgozq6150",
+    "url": "https://s.shopee.com.br/LpS8NsS4x",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": true,
+    "vendas": 2191,
+    "publishedAt": "2026-11-12T04:35:13.128Z",
+    "checkedAt": "2026-12-12T06:35:17.570Z"
+  },
+  {
     "id": "SP397374716-23092475370",
     "productId": "SP397374716-23092475370",
     "marketplace": "shopee",
@@ -9357,7 +9453,7 @@
     "lowest30d": false,
     "vendas": 1066,
     "publishedAt": "2026-09-26T12:27:20.892Z",
-    "checkedAt": "2026-12-12T02:35:17.559Z"
+    "checkedAt": "2026-12-12T06:35:17.570Z"
   },
   {
     "id": "SP1662953250-58202630911",
@@ -9478,30 +9574,6 @@
     "vendas": 262,
     "publishedAt": "2026-10-22T23:20:28.981Z",
     "checkedAt": "2026-12-12T04:35:21.822Z"
-  },
-  {
-    "id": "SP1863032510-58219280541",
-    "productId": "SP1863032510-58219280541",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:protetor solar",
-    "categoria": "Beleza",
-    "title": "Protetor Solar Facial Anasol FPS 50 Oil Free Toque Seco Hidratante 60g Proteção UVA UVB Anti-Oleosidade",
-    "price": 32.9,
-    "originalPrice": 99.7,
-    "discount": 67,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820mf-mtplxbgm1e6b53",
-    "url": "https://s.shopee.com.br/2BH6NwPyJo",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": true,
-    "vendas": 1064,
-    "publishedAt": "2026-11-18T10:43:36.839Z",
-    "checkedAt": "2026-12-12T02:35:17.559Z"
   },
   {
     "id": "SP400434768-58261196599",
@@ -9696,6 +9768,30 @@
     "checkedAt": "2026-12-12T05:35:14.691Z"
   },
   {
+    "id": "SP328666563-23794371672",
+    "productId": "SP328666563-23794371672",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:carregador",
+    "categoria": "Celulares",
+    "title": "Carregador de carro retrátil, carregador rápido de para carro 4 em 1 para iPhone e Android",
+    "price": 42.99,
+    "originalPrice": 130.27,
+    "discount": 67,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-medq3132jp4y45",
+    "url": "https://s.shopee.com.br/W8sMglj1i",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": true,
+    "vendas": 1556,
+    "publishedAt": "2026-09-23T14:29:46.639Z",
+    "checkedAt": "2026-12-12T06:35:17.570Z"
+  },
+  {
     "id": "SP1022889520-29058857695",
     "productId": "SP1022889520-29058857695",
     "marketplace": "shopee",
@@ -9789,7 +9885,7 @@
     "lowest30d": false,
     "vendas": 993,
     "publishedAt": "2026-10-30T12:35:12.892Z",
-    "checkedAt": "2026-12-12T02:35:17.559Z"
+    "checkedAt": "2026-12-12T06:35:17.570Z"
   },
   {
     "id": "SP376022922-21027986476",
@@ -9813,7 +9909,7 @@
     "lowest30d": false,
     "vendas": 906,
     "publishedAt": "2026-10-29T22:35:14.597Z",
-    "checkedAt": "2026-12-12T02:35:17.559Z"
+    "checkedAt": "2026-12-12T06:35:17.570Z"
   },
   {
     "id": "SP1552402777-53602161553",
@@ -10032,30 +10128,6 @@
     "checkedAt": "2026-12-12T05:05:18.158Z"
   },
   {
-    "id": "SP720952207-23092879057",
-    "productId": "SP720952207-23092879057",
-    "marketplace": "shopee",
-    "fonte": "shopee:lista:2",
-    "categoria": "Mais vendidos",
-    "title": "Triturador Inox  Processador De Alimentos Carne e Legumes Multiprocessador Elétrico",
-    "price": 69.99,
-    "originalPrice": 199.97,
-    "discount": 65,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m6764e92l8wgc4",
-    "url": "https://s.shopee.com.br/2qWn98uOD4",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": false,
-    "vendas": 1441,
-    "publishedAt": "2026-11-16T12:35:13.210Z",
-    "checkedAt": "2026-12-12T02:35:17.559Z"
-  },
-  {
     "id": "MLB6162191874",
     "productId": "MLB64244402",
     "marketplace": "ml",
@@ -10269,7 +10341,7 @@
     "lowest30d": true,
     "vendas": 152,
     "publishedAt": "2026-10-29T14:35:17.920Z",
-    "checkedAt": "2026-12-12T02:35:17.559Z"
+    "checkedAt": "2026-12-12T06:35:17.570Z"
   },
   {
     "id": "SP473616631-40528825167",
@@ -10342,30 +10414,6 @@
     "vendas": 963,
     "publishedAt": "2026-10-29T23:16:03.870Z",
     "checkedAt": "2026-12-12T05:05:18.158Z"
-  },
-  {
-    "id": "SP574679875-58215606510",
-    "productId": "SP574679875-58215606510",
-    "marketplace": "shopee",
-    "fonte": "shopee:lista:2",
-    "categoria": "Mais vendidos",
-    "title": "Moedor Elérico Multifuncional de Café e Especiarias 110V  Aço Inoxidável 4 Lâminas",
-    "price": 34.99,
-    "originalPrice": 99.97,
-    "discount": 65,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/sg-11134201-823pt-molhwbuqrrwsa8",
-    "url": "https://s.shopee.com.br/9V3h7Pxi9y",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": true,
-    "vendas": 212,
-    "publishedAt": "2026-10-07T12:35:14.917Z",
-    "checkedAt": "2026-12-12T02:35:17.559Z"
   },
   {
     "id": "SP1028459403-58258154242",
@@ -10533,7 +10581,7 @@
     "lowest30d": true,
     "vendas": 1572,
     "publishedAt": "2026-10-14T19:35:15.161Z",
-    "checkedAt": "2026-12-12T02:35:17.559Z"
+    "checkedAt": "2026-12-12T06:35:17.570Z"
   },
   {
     "id": "SP464824627-47855423393",
@@ -10773,7 +10821,7 @@
     "lowest30d": false,
     "vendas": 669,
     "publishedAt": "2026-10-10T20:05:13.601Z",
-    "checkedAt": "2026-12-12T02:35:17.559Z"
+    "checkedAt": "2026-12-12T06:35:17.570Z"
   },
   {
     "id": "SP1598184222-23798833830",
@@ -10896,30 +10944,6 @@
     "checkedAt": "2026-12-12T03:05:19.233Z"
   },
   {
-    "id": "SP1169146045-20799757649",
-    "productId": "SP1169146045-20799757649",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:camiseta",
-    "categoria": "Moda e Calçados",
-    "title": "Jaqueta Blusa Jogger Masculina com Capuz Para Frio Com Refletivo",
-    "price": 32.97,
-    "originalPrice": 89.11,
-    "discount": 63,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m9xmicgozq6150",
-    "url": "https://s.shopee.com.br/LpS8NsS4x",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": false,
-    "vendas": 2191,
-    "publishedAt": "2026-11-12T04:35:13.128Z",
-    "checkedAt": "2026-12-12T02:35:17.559Z"
-  },
-  {
     "id": "SP1468415010-18999841858",
     "productId": "SP1468415010-18999841858",
     "marketplace": "shopee",
@@ -10965,7 +10989,7 @@
     "lowest30d": true,
     "vendas": 360,
     "publishedAt": "2026-10-19T18:35:13.262Z",
-    "checkedAt": "2026-12-12T02:35:17.559Z"
+    "checkedAt": "2026-12-12T06:35:17.570Z"
   },
   {
     "id": "SP1339888238-23394402377",
@@ -11013,7 +11037,7 @@
     "lowest30d": false,
     "vendas": 168,
     "publishedAt": "2026-09-24T10:05:16.579Z",
-    "checkedAt": "2026-12-12T02:35:17.559Z"
+    "checkedAt": "2026-12-12T06:35:17.570Z"
   },
   {
     "id": "SP1632292406-22494419367",
@@ -11280,30 +11304,6 @@
     "checkedAt": "2026-12-12T05:35:14.691Z"
   },
   {
-    "id": "SP328666563-23794371672",
-    "productId": "SP328666563-23794371672",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:carregador",
-    "categoria": "Celulares",
-    "title": "Carregador de carro retrátil, carregador rápido de para carro 4 em 1 para iPhone e Android",
-    "price": 48.99,
-    "originalPrice": 128.92,
-    "discount": 62,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-medq3132jp4y45",
-    "url": "https://s.shopee.com.br/W8sMglj1i",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": false,
-    "vendas": 1556,
-    "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-12-12T02:35:17.559Z"
-  },
-  {
     "id": "SP627750190-23097771262",
     "productId": "SP627750190-23097771262",
     "marketplace": "shopee",
@@ -11541,7 +11541,7 @@
     "lowest30d": false,
     "vendas": 330,
     "publishedAt": "2026-10-08T18:05:13.753Z",
-    "checkedAt": "2026-12-12T02:35:17.559Z"
+    "checkedAt": "2026-12-12T06:35:17.570Z"
   },
   {
     "id": "MLB3798323167",
@@ -11832,6 +11832,30 @@
     "checkedAt": "2026-12-12T06:05:16.274Z"
   },
   {
+    "id": "SP1397772996-23198212585",
+    "productId": "SP1397772996-23198212585",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:whey",
+    "categoria": "Esportes",
+    "title": "Whey Ultra Protein Concentrado Pote 900g - FTW",
+    "price": 48.9,
+    "originalPrice": 111.14,
+    "discount": 56,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/br-11134207-81ztc-mj9vukr0feo684",
+    "url": "https://s.shopee.com.br/3VmTuE23kd",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": true,
+    "vendas": 3133,
+    "publishedAt": "2026-12-12T06:35:17.570Z",
+    "checkedAt": "2026-12-12T06:35:17.570Z"
+  },
+  {
     "id": "SP1661007426-58267485793",
     "productId": "SP1661007426-58267485793",
     "marketplace": "shopee",
@@ -11877,7 +11901,31 @@
     "lowest30d": false,
     "vendas": 3639,
     "publishedAt": "2026-11-16T14:05:14.393Z",
-    "checkedAt": "2026-12-12T02:35:17.559Z"
+    "checkedAt": "2026-12-12T06:35:17.570Z"
+  },
+  {
+    "id": "SP450664666-18978598136",
+    "productId": "SP450664666-18978598136",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:pet",
+    "categoria": "Pet",
+    "title": "Antipulgas E Carrapatos Nexgard Cão 10 A 25kg Com 1 Nex Gard",
+    "price": 65.9,
+    "originalPrice": 146.44,
+    "discount": 55,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/sg-11134201-7qven-lfr1uqjsbdl8fe",
+    "url": "https://s.shopee.com.br/9V3hgSvTcV",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": false,
+    "vendas": 2178,
+    "publishedAt": "2026-12-12T06:35:17.570Z",
+    "checkedAt": "2026-12-12T06:35:17.570Z"
   },
   {
     "id": "SP1363037345-58255887007",
@@ -11904,6 +11952,30 @@
     "checkedAt": "2026-12-12T04:05:17.408Z"
   },
   {
+    "id": "MLB3360911233",
+    "productId": "MLB19918914",
+    "marketplace": "ml",
+    "fonte": "MLB199407",
+    "categoria": "Beleza",
+    "title": "Cetaphil Loção Advanced Hidratante Corporal para Pele Seca e Sensível 473ml - Hidratação 48h",
+    "price": 81.99,
+    "originalPrice": 161.7,
+    "discount": 49,
+    "base": "media",
+    "averagePrice": 161.7,
+    "sellers": 23,
+    "image": "https://http2.mlstatic.com/D_NQ_NP_824819-MLA116564958030_092026-F.jpg",
+    "url": "https://produto.mercadolivre.com.br/MLB-3360911233?matt_word=promoninja&matt_tool=19839069",
+    "freeShipping": true,
+    "oficial": false,
+    "lojaOficial": true,
+    "loja": "Mercado Livre Brasil",
+    "lowest30d": false,
+    "vendas": null,
+    "publishedAt": "2026-11-21T15:35:16.987Z",
+    "checkedAt": "2026-11-23T17:05:15.580Z"
+  },
+  {
     "id": "SP393634986-3580493544",
     "productId": "SP393634986-3580493544",
     "marketplace": "shopee",
@@ -11926,77 +11998,5 @@
     "vendas": 705,
     "publishedAt": "2026-11-19T21:35:13.041Z",
     "checkedAt": "2026-12-12T05:05:18.158Z"
-  },
-  {
-    "id": "SP1263132944-23393678294",
-    "productId": "SP1263132944-23393678294",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:jogo de cama",
-    "categoria": "Casa e Decoração",
-    "title": "Jogo de Passadeira Natal 3 Peças de Tear Tapete de Cozinha Decoração Natal",
-    "price": 45.9,
-    "originalPrice": 86.6,
-    "discount": 47,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820lc-msylagr0sdmt92",
-    "url": "https://s.shopee.com.br/8AYJUqCany",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": false,
-    "vendas": 1455,
-    "publishedAt": "2026-11-21T01:35:16.005Z",
-    "checkedAt": "2026-12-12T04:35:21.822Z"
-  },
-  {
-    "id": "SP1085831546-28989018404",
-    "productId": "SP1085831546-28989018404",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:smartwatch",
-    "categoria": "Smartwatches",
-    "title": "Smartwatch Samsung Galaxy Fit 3 Sm-R390 Relógio Digital 40mm Grafite",
-    "price": 190.85,
-    "originalPrice": 284.85,
-    "discount": 33,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/sg-11134201-7rdwf-mcjnhbqzlmww8c",
-    "url": "https://s.shopee.com.br/qlilEdLCf",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": false,
-    "vendas": 598,
-    "publishedAt": "2026-12-12T06:05:16.274Z",
-    "checkedAt": "2026-12-12T06:05:16.274Z"
-  },
-  {
-    "id": "SP373261329-23398951924",
-    "productId": "SP373261329-23398951924",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:protetor solar",
-    "categoria": "Beleza",
-    "title": "Principia Kit Dupla Diária Todo Tipo de Pele c/ Protetor Solar Facial PS-01 FPS 60 + Creme Hidratante CH-01",
-    "price": 64.91,
-    "originalPrice": 96.88,
-    "discount": 33,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfeat3mz3h1j58",
-    "url": "https://s.shopee.com.br/60Touw9sox",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": false,
-    "vendas": 2100,
-    "publishedAt": "2026-12-12T06:05:16.274Z",
-    "checkedAt": "2026-12-12T06:05:16.274Z"
   }
 ]
