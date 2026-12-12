@@ -285,7 +285,7 @@
     "lowest30d": true,
     "vendas": 1631,
     "publishedAt": "2026-11-24T00:35:19.662Z",
-    "checkedAt": "2026-12-12T03:35:19.087Z"
+    "checkedAt": "2026-12-12T07:05:20.146Z"
   },
   {
     "id": "SP1847771333-58214340084",
@@ -477,7 +477,7 @@
     "lowest30d": true,
     "vendas": 594,
     "publishedAt": "2026-09-29T13:35:15.759Z",
-    "checkedAt": "2026-12-12T03:35:19.087Z"
+    "checkedAt": "2026-12-12T07:05:20.146Z"
   },
   {
     "id": "SP1725971117-58207922771",
@@ -693,7 +693,7 @@
     "lowest30d": false,
     "vendas": 1368,
     "publishedAt": "2026-10-02T13:49:41.861Z",
-    "checkedAt": "2026-12-12T03:35:19.087Z"
+    "checkedAt": "2026-12-12T07:05:20.146Z"
   },
   {
     "id": "SP1895461325-23899639170",
@@ -766,6 +766,30 @@
     "vendas": 3295,
     "publishedAt": "2026-09-23T14:29:46.639Z",
     "checkedAt": "2026-12-12T06:35:17.570Z"
+  },
+  {
+    "id": "SP1258878023-22393165052",
+    "productId": "SP1258878023-22393165052",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:luminaria",
+    "categoria": "Casa e Decoração",
+    "title": "Luminária para maquina de costura com imã - BNVT",
+    "price": 29.9,
+    "originalPrice": 90.61,
+    "discount": 67,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m2cl5o1fqyx25d",
+    "url": "https://s.shopee.com.br/8po0tChhmt",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": false,
+    "vendas": 2208,
+    "publishedAt": "2026-12-12T03:35:19.087Z",
+    "checkedAt": "2026-12-12T07:05:20.146Z"
   },
   {
     "id": "SP391739739-18397808004",
@@ -990,8 +1014,8 @@
     "fonte": "shopee:q:organizador",
     "categoria": "Casa e Decoração",
     "title": "Guarda Roupa Portátil Desmontável Organizador Prático Solteiro e Casal",
-    "price": 53.99,
-    "originalPrice": 163.61,
+    "price": 53.97,
+    "originalPrice": 163.55,
     "discount": 67,
     "base": "vendedor",
     "averagePrice": null,
@@ -1002,10 +1026,10 @@
     "oficial": false,
     "lojaOficial": false,
     "loja": null,
-    "lowest30d": false,
+    "lowest30d": true,
     "vendas": 4069,
     "publishedAt": "2026-10-31T02:05:12.485Z",
-    "checkedAt": "2026-12-12T03:35:19.087Z"
+    "checkedAt": "2026-12-12T07:05:20.146Z"
   },
   {
     "id": "SP1339065761-19199870733",
@@ -1077,7 +1101,7 @@
     "lowest30d": false,
     "vendas": 1649,
     "publishedAt": "2026-11-24T12:05:18.912Z",
-    "checkedAt": "2026-12-12T03:35:19.087Z"
+    "checkedAt": "2026-12-12T07:05:20.146Z"
   },
   {
     "id": "SP1114645438-44213872297",
@@ -1197,7 +1221,7 @@
     "lowest30d": true,
     "vendas": 7667,
     "publishedAt": "2026-12-11T03:35:15.031Z",
-    "checkedAt": "2026-12-12T03:35:19.087Z"
+    "checkedAt": "2026-12-12T07:05:20.146Z"
   },
   {
     "id": "SP1043389652-23998793385",
@@ -1245,7 +1269,7 @@
     "lowest30d": true,
     "vendas": 663,
     "publishedAt": "2026-09-23T03:30:08.026Z",
-    "checkedAt": "2026-12-12T03:35:19.087Z"
+    "checkedAt": "2026-12-12T07:05:20.146Z"
   },
   {
     "id": "SP1761364246-23699410662",
@@ -1293,7 +1317,7 @@
     "lowest30d": false,
     "vendas": 758,
     "publishedAt": "2026-12-03T11:35:18.426Z",
-    "checkedAt": "2026-12-12T03:35:19.087Z"
+    "checkedAt": "2026-12-12T07:05:20.146Z"
   },
   {
     "id": "SP1902202933-58220416461",
@@ -1461,7 +1485,7 @@
     "lowest30d": false,
     "vendas": 1616,
     "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-12-12T03:35:19.087Z"
+    "checkedAt": "2026-12-12T07:05:20.146Z"
   },
   {
     "id": "SP1686900498-58217856182",
@@ -1773,7 +1797,7 @@
     "lowest30d": true,
     "vendas": 2042,
     "publishedAt": "2026-11-04T16:35:18.906Z",
-    "checkedAt": "2026-12-12T03:35:19.087Z"
+    "checkedAt": "2026-12-12T07:05:20.146Z"
   },
   {
     "id": "SP376022922-22491394362",
@@ -2037,7 +2061,7 @@
     "lowest30d": false,
     "vendas": 1281,
     "publishedAt": "2026-11-01T22:05:18.952Z",
-    "checkedAt": "2026-12-12T03:35:19.087Z"
+    "checkedAt": "2026-12-12T07:05:20.146Z"
   },
   {
     "id": "SP1553811678-20799892548",
@@ -2061,7 +2085,7 @@
     "lowest30d": true,
     "vendas": 880,
     "publishedAt": "2026-12-06T03:35:19.545Z",
-    "checkedAt": "2026-12-12T03:35:19.087Z"
+    "checkedAt": "2026-12-12T07:05:20.146Z"
   },
   {
     "id": "SP284747389-22498839366",
@@ -2517,7 +2541,7 @@
     "lowest30d": false,
     "vendas": 3700,
     "publishedAt": "2026-12-08T14:05:19.367Z",
-    "checkedAt": "2026-12-12T03:35:19.087Z"
+    "checkedAt": "2026-12-12T07:05:20.146Z"
   },
   {
     "id": "SP1060793149-21999248147",
@@ -2613,7 +2637,7 @@
     "lowest30d": false,
     "vendas": 3447,
     "publishedAt": "2026-10-25T12:05:12.250Z",
-    "checkedAt": "2026-12-12T03:35:19.087Z"
+    "checkedAt": "2026-12-12T07:05:20.146Z"
   },
   {
     "id": "SP238078335-20607193834",
@@ -2733,7 +2757,7 @@
     "lowest30d": true,
     "vendas": 1801,
     "publishedAt": "2026-11-28T03:35:15.579Z",
-    "checkedAt": "2026-12-12T03:35:19.087Z"
+    "checkedAt": "2026-12-12T07:05:20.146Z"
   },
   {
     "id": "SP1459307687-21799836330",
@@ -3237,7 +3261,7 @@
     "lowest30d": true,
     "vendas": 212,
     "publishedAt": "2026-12-10T22:05:21.357Z",
-    "checkedAt": "2026-12-12T03:35:19.087Z"
+    "checkedAt": "2026-12-12T07:05:20.146Z"
   },
   {
     "id": "SP1725099888-58255989668",
@@ -3309,7 +3333,7 @@
     "lowest30d": true,
     "vendas": 2548,
     "publishedAt": "2026-12-09T22:05:18.105Z",
-    "checkedAt": "2026-12-12T03:35:19.087Z"
+    "checkedAt": "2026-12-12T07:05:20.146Z"
   },
   {
     "id": "SP1619145136-23694425028",
@@ -3477,7 +3501,7 @@
     "lowest30d": true,
     "vendas": 1790,
     "publishedAt": "2026-11-28T19:56:18.523Z",
-    "checkedAt": "2026-12-12T03:35:19.087Z"
+    "checkedAt": "2026-12-12T07:05:20.146Z"
   },
   {
     "id": "SP493201475-21799026815",
@@ -4077,7 +4101,7 @@
     "lowest30d": false,
     "vendas": 788,
     "publishedAt": "2026-11-27T04:35:17.722Z",
-    "checkedAt": "2026-12-12T03:35:19.087Z"
+    "checkedAt": "2026-12-12T07:05:20.146Z"
   },
   {
     "id": "SP1166391508-22099559666",
@@ -4149,7 +4173,7 @@
     "lowest30d": true,
     "vendas": 2199,
     "publishedAt": "2026-11-26T14:35:17.300Z",
-    "checkedAt": "2026-12-12T03:35:19.087Z"
+    "checkedAt": "2026-12-12T07:05:20.146Z"
   },
   {
     "id": "SP676651970-23293814378",
@@ -4173,7 +4197,7 @@
     "lowest30d": false,
     "vendas": 1118,
     "publishedAt": "2026-11-24T04:05:29.022Z",
-    "checkedAt": "2026-12-12T03:35:19.087Z"
+    "checkedAt": "2026-12-12T07:05:20.146Z"
   },
   {
     "id": "SP1791620681-58261016170",
@@ -4197,7 +4221,7 @@
     "lowest30d": false,
     "vendas": 921,
     "publishedAt": "2026-11-22T22:35:14.998Z",
-    "checkedAt": "2026-12-12T03:35:19.087Z"
+    "checkedAt": "2026-12-12T07:05:20.146Z"
   },
   {
     "id": "SP1311372885-41809564883",
@@ -4221,7 +4245,7 @@
     "lowest30d": false,
     "vendas": 671,
     "publishedAt": "2026-11-22T05:05:17.853Z",
-    "checkedAt": "2026-12-12T03:35:19.087Z"
+    "checkedAt": "2026-12-12T07:05:20.146Z"
   },
   {
     "id": "SP338537405-52352168399",
@@ -4245,7 +4269,7 @@
     "lowest30d": true,
     "vendas": 2960,
     "publishedAt": "2026-12-12T03:35:19.087Z",
-    "checkedAt": "2026-12-12T03:35:19.087Z"
+    "checkedAt": "2026-12-12T07:05:20.146Z"
   },
   {
     "id": "SP1432047820-29926409235",
@@ -4461,7 +4485,7 @@
     "lowest30d": true,
     "vendas": 1583,
     "publishedAt": "2026-11-14T05:35:13.911Z",
-    "checkedAt": "2026-12-12T03:35:19.087Z"
+    "checkedAt": "2026-12-12T07:05:20.146Z"
   },
   {
     "id": "SP1493421921-21998324835",
@@ -4632,30 +4656,6 @@
     "checkedAt": "2026-12-12T05:05:18.158Z"
   },
   {
-    "id": "SP1258878023-22393165052",
-    "productId": "SP1258878023-22393165052",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:luminaria",
-    "categoria": "Casa e Decoração",
-    "title": "Luminária para maquina de costura com imã - BNVT",
-    "price": 52.9,
-    "originalPrice": 123.02,
-    "discount": 57,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m2cl5o1fqyx25d",
-    "url": "https://s.shopee.com.br/8po0tChhmt",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": false,
-    "vendas": 2208,
-    "publishedAt": "2026-12-12T03:35:19.087Z",
-    "checkedAt": "2026-12-12T03:35:19.087Z"
-  },
-  {
     "id": "SP1371984973-23893867117",
     "productId": "SP1371984973-23893867117",
     "marketplace": "shopee",
@@ -4677,7 +4677,7 @@
     "lowest30d": false,
     "vendas": 1918,
     "publishedAt": "2026-12-11T01:05:14.391Z",
-    "checkedAt": "2026-12-12T03:35:19.087Z"
+    "checkedAt": "2026-12-12T07:05:20.146Z"
   },
   {
     "id": "SP1259086167-22793522469",
@@ -4800,6 +4800,30 @@
     "checkedAt": "2026-12-12T05:35:14.691Z"
   },
   {
+    "id": "SP1397772996-23198212585",
+    "productId": "SP1397772996-23198212585",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:whey",
+    "categoria": "Esportes",
+    "title": "Whey Ultra Protein Concentrado Pote 900g - FTW",
+    "price": 48.9,
+    "originalPrice": 111.14,
+    "discount": 56,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/br-11134207-81ztc-mj9vukr0feo684",
+    "url": "https://s.shopee.com.br/3VmTuE23kd",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": true,
+    "vendas": 3133,
+    "publishedAt": "2026-12-12T06:35:17.570Z",
+    "checkedAt": "2026-12-12T06:35:17.570Z"
+  },
+  {
     "id": "SP392202270-19697980846",
     "productId": "SP392202270-19697980846",
     "marketplace": "shopee",
@@ -4821,7 +4845,7 @@
     "lowest30d": true,
     "vendas": 13972,
     "publishedAt": "2026-12-12T03:05:19.233Z",
-    "checkedAt": "2026-12-12T03:35:19.087Z"
+    "checkedAt": "2026-12-12T07:05:20.146Z"
   },
   {
     "id": "SP1432237183-23198670920",
@@ -4845,7 +4869,7 @@
     "lowest30d": true,
     "vendas": 845,
     "publishedAt": "2026-12-12T03:05:19.233Z",
-    "checkedAt": "2026-12-12T03:35:19.087Z"
+    "checkedAt": "2026-12-12T07:05:20.146Z"
   },
   {
     "id": "SP528261467-49108107903",
@@ -5086,6 +5110,30 @@
     "vendas": 4704,
     "publishedAt": "2026-11-23T04:05:19.639Z",
     "checkedAt": "2026-12-12T04:35:21.822Z"
+  },
+  {
+    "id": "SP450664666-18978598136",
+    "productId": "SP450664666-18978598136",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:pet",
+    "categoria": "Pet",
+    "title": "Antipulgas E Carrapatos Nexgard Cão 10 A 25kg Com 1 Nex Gard",
+    "price": 65.9,
+    "originalPrice": 146.44,
+    "discount": 55,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/sg-11134201-7qven-lfr1uqjsbdl8fe",
+    "url": "https://s.shopee.com.br/9V3hgSvTcV",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": false,
+    "vendas": 2178,
+    "publishedAt": "2026-12-12T06:35:17.570Z",
+    "checkedAt": "2026-12-12T06:35:17.570Z"
   },
   {
     "id": "SP1508522691-58203229098",
@@ -5853,7 +5901,7 @@
     "lowest30d": true,
     "vendas": 187,
     "publishedAt": "2026-11-27T20:35:17.098Z",
-    "checkedAt": "2026-12-12T03:05:19.233Z"
+    "checkedAt": "2026-12-12T07:05:20.146Z"
   },
   {
     "id": "SP898761179-55468658052",
@@ -6333,7 +6381,7 @@
     "lowest30d": false,
     "vendas": 2432,
     "publishedAt": "2026-12-11T07:35:16.321Z",
-    "checkedAt": "2026-12-12T03:05:19.233Z"
+    "checkedAt": "2026-12-12T07:05:20.146Z"
   },
   {
     "id": "SP1658183207-58262231858",
@@ -6909,7 +6957,7 @@
     "lowest30d": false,
     "vendas": 3155,
     "publishedAt": "2026-11-27T05:35:16.193Z",
-    "checkedAt": "2026-12-12T03:05:19.233Z"
+    "checkedAt": "2026-12-12T07:05:20.146Z"
   },
   {
     "id": "SP1109263850-25697506853",
@@ -7188,7 +7236,7 @@
     "base": "vendedor",
     "averagePrice": null,
     "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/sg-11134201-81zvr-mimqzej64v0h61",
+    "image": "https://cf.shopee.com.br/file/sg-11134201-82600-mlbw7dkwakudc3",
     "url": "https://s.shopee.com.br/BW22Lh4YN",
     "freeShipping": false,
     "oficial": false,
@@ -7197,7 +7245,7 @@
     "lowest30d": false,
     "vendas": 7134,
     "publishedAt": "2026-12-07T03:35:17.189Z",
-    "checkedAt": "2026-12-12T03:05:19.233Z"
+    "checkedAt": "2026-12-12T07:05:20.146Z"
   },
   {
     "id": "SP339930623-23398947453",
@@ -7245,7 +7293,7 @@
     "lowest30d": false,
     "vendas": 760,
     "publishedAt": "2026-12-03T12:35:18.011Z",
-    "checkedAt": "2026-12-12T03:05:19.233Z"
+    "checkedAt": "2026-12-12T07:05:20.146Z"
   },
   {
     "id": "SP1917773764-58268711948",
@@ -7269,7 +7317,7 @@
     "lowest30d": true,
     "vendas": 1019,
     "publishedAt": "2026-11-30T21:35:15.630Z",
-    "checkedAt": "2026-12-12T03:05:19.233Z"
+    "checkedAt": "2026-12-12T07:05:20.146Z"
   },
   {
     "id": "SP916652740-23598844056",
@@ -7389,7 +7437,7 @@
     "lowest30d": true,
     "vendas": 2939,
     "publishedAt": "2026-12-05T02:35:15.501Z",
-    "checkedAt": "2026-12-12T03:05:19.233Z"
+    "checkedAt": "2026-12-12T07:05:20.146Z"
   },
   {
     "id": "SP811879342-20298661094",
@@ -7510,30 +7558,6 @@
     "vendas": 348,
     "publishedAt": "2026-11-25T22:35:16.326Z",
     "checkedAt": "2026-12-12T04:35:21.822Z"
-  },
-  {
-    "id": "MLB4755857128",
-    "productId": "MLB37257779",
-    "marketplace": "ml",
-    "fonte": "MLB1263",
-    "categoria": "Beleza",
-    "title": "Shampoo Anticaspa Cabelos Normais a Oleosos, Dercos DS Vichy, 300g",
-    "price": 94.39,
-    "originalPrice": 158.9,
-    "discount": 41,
-    "base": "media",
-    "averagePrice": 158.9,
-    "sellers": 4,
-    "image": "https://http2.mlstatic.com/D_NQ_NP_646464-MLA112810161826_072026-F.jpg",
-    "url": "https://produto.mercadolivre.com.br/MLB-4755857128?matt_word=promoninja&matt_tool=19839069",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": true,
-    "loja": "Mercado Livre Brasil",
-    "lowest30d": false,
-    "vendas": null,
-    "publishedAt": "2026-11-22T00:35:21.276Z",
-    "checkedAt": "2026-11-23T17:05:15.580Z"
   },
   {
     "id": "SP946161700-50670971229",
@@ -7677,7 +7701,7 @@
     "lowest30d": true,
     "vendas": 1387,
     "publishedAt": "2026-12-07T00:05:16.717Z",
-    "checkedAt": "2026-12-12T03:05:19.233Z"
+    "checkedAt": "2026-12-12T07:05:20.146Z"
   },
   {
     "id": "SP1742443094-58207777641",
@@ -7965,7 +7989,7 @@
     "lowest30d": false,
     "vendas": 776,
     "publishedAt": "2026-12-06T01:35:20.924Z",
-    "checkedAt": "2026-12-12T03:05:19.233Z"
+    "checkedAt": "2026-12-12T07:05:20.146Z"
   },
   {
     "id": "SP740111576-18897980849",
@@ -8304,30 +8328,6 @@
     "checkedAt": "2026-12-12T05:05:18.158Z"
   },
   {
-    "id": "MLB5295759634",
-    "productId": "MLB46196451",
-    "marketplace": "ml",
-    "fonte": "MLB14370",
-    "categoria": "Informática",
-    "title": "Monitor Gamer Samsung Odyssey G5, 32 ,qhd, 165hz,1ms,hdmi,dp Preto",
-    "price": 1159,
-    "originalPrice": 1542.79,
-    "discount": 25,
-    "base": "media",
-    "averagePrice": 1542.79,
-    "sellers": 31,
-    "image": "https://http2.mlstatic.com/D_NQ_NP_987462-MLA99509630578_112025-F.jpg",
-    "url": "https://produto.mercadolivre.com.br/MLB-5295759634?matt_word=promoninja&matt_tool=19839069",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": true,
-    "loja": "SAMSUNGLOJAOFICIAL",
-    "lowest30d": false,
-    "vendas": null,
-    "publishedAt": "2026-11-22T00:35:21.276Z",
-    "checkedAt": "2026-11-23T17:05:15.580Z"
-  },
-  {
     "id": "MLB5341600425",
     "productId": "MLB18610706",
     "marketplace": "ml",
@@ -8469,7 +8469,7 @@
     "lowest30d": false,
     "vendas": 258,
     "publishedAt": "2026-11-01T13:05:14.704Z",
-    "checkedAt": "2026-12-12T03:05:19.233Z"
+    "checkedAt": "2026-12-12T07:05:20.146Z"
   },
   {
     "id": "SP1573558445-44307948736",
@@ -8493,7 +8493,7 @@
     "lowest30d": true,
     "vendas": 763,
     "publishedAt": "2026-10-29T17:35:14.753Z",
-    "checkedAt": "2026-12-12T03:05:19.233Z"
+    "checkedAt": "2026-12-12T07:05:20.146Z"
   },
   {
     "id": "SP1494273370-58215733484",
@@ -8517,7 +8517,7 @@
     "lowest30d": true,
     "vendas": 163,
     "publishedAt": "2026-09-28T23:35:18.557Z",
-    "checkedAt": "2026-12-12T03:05:19.233Z"
+    "checkedAt": "2026-12-12T07:05:20.146Z"
   },
   {
     "id": "SP1187975388-18297808572",
@@ -9357,7 +9357,7 @@
     "lowest30d": false,
     "vendas": 1530,
     "publishedAt": "2026-10-07T13:55:18.295Z",
-    "checkedAt": "2026-12-12T03:05:19.233Z"
+    "checkedAt": "2026-12-12T07:05:20.146Z"
   },
   {
     "id": "SP1345043704-23694913872",
@@ -9405,7 +9405,7 @@
     "lowest30d": true,
     "vendas": 420,
     "publishedAt": "2026-10-24T13:17:49.617Z",
-    "checkedAt": "2026-12-12T03:05:19.233Z"
+    "checkedAt": "2026-12-12T07:05:20.146Z"
   },
   {
     "id": "SP1545195730-58253714822",
@@ -9669,7 +9669,7 @@
     "lowest30d": true,
     "vendas": 9102,
     "publishedAt": "2026-10-25T12:35:16.896Z",
-    "checkedAt": "2026-12-12T03:05:19.233Z"
+    "checkedAt": "2026-12-12T07:05:20.146Z"
   },
   {
     "id": "SP1339412998-27035836352",
@@ -9861,7 +9861,7 @@
     "lowest30d": false,
     "vendas": 572,
     "publishedAt": "2026-10-16T11:35:14.250Z",
-    "checkedAt": "2026-12-12T03:05:19.233Z"
+    "checkedAt": "2026-12-12T07:05:20.146Z"
   },
   {
     "id": "SP1738169938-46311869185",
@@ -9933,7 +9933,7 @@
     "lowest30d": false,
     "vendas": 631,
     "publishedAt": "2026-09-23T22:15:45.856Z",
-    "checkedAt": "2026-12-12T03:05:19.233Z"
+    "checkedAt": "2026-12-12T07:05:20.146Z"
   },
   {
     "id": "SP1847771333-58214309634",
@@ -9981,7 +9981,7 @@
     "lowest30d": true,
     "vendas": 232,
     "publishedAt": "2026-10-10T02:19:45.697Z",
-    "checkedAt": "2026-12-12T03:05:19.233Z"
+    "checkedAt": "2026-12-12T07:05:20.146Z"
   },
   {
     "id": "SP1392831928-22594160172",
@@ -10005,7 +10005,7 @@
     "lowest30d": true,
     "vendas": 283,
     "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-12-12T03:05:19.233Z"
+    "checkedAt": "2026-12-12T07:05:20.146Z"
   },
   {
     "id": "SP1620496963-23598879635",
@@ -10029,7 +10029,7 @@
     "lowest30d": true,
     "vendas": 129,
     "publishedAt": "2026-10-29T00:24:09.917Z",
-    "checkedAt": "2026-12-12T03:05:19.233Z"
+    "checkedAt": "2026-12-12T07:05:20.146Z"
   },
   {
     "id": "SP1520177807-58251938132",
@@ -10269,7 +10269,7 @@
     "lowest30d": true,
     "vendas": 1066,
     "publishedAt": "2026-10-02T12:05:14.623Z",
-    "checkedAt": "2026-12-12T03:05:19.233Z"
+    "checkedAt": "2026-12-12T07:05:20.146Z"
   },
   {
     "id": "SP1634545368-23194887722",
@@ -10293,7 +10293,7 @@
     "lowest30d": false,
     "vendas": 276,
     "publishedAt": "2026-10-05T06:59:31.081Z",
-    "checkedAt": "2026-12-12T03:05:19.233Z"
+    "checkedAt": "2026-12-12T07:05:20.146Z"
   },
   {
     "id": "SP1585429562-58201056244",
@@ -10533,7 +10533,7 @@
     "lowest30d": false,
     "vendas": 381,
     "publishedAt": "2026-10-28T21:05:36.798Z",
-    "checkedAt": "2026-12-12T03:05:19.233Z"
+    "checkedAt": "2026-12-12T07:05:20.146Z"
   },
   {
     "id": "SP1488641545-23099195917",
@@ -10773,7 +10773,7 @@
     "lowest30d": true,
     "vendas": 103,
     "publishedAt": "2026-10-31T19:35:14.295Z",
-    "checkedAt": "2026-12-12T03:05:19.233Z"
+    "checkedAt": "2026-12-12T07:05:20.146Z"
   },
   {
     "id": "SP1541590567-23399163578",
@@ -10941,7 +10941,7 @@
     "lowest30d": false,
     "vendas": 698,
     "publishedAt": "2026-11-13T00:35:15.642Z",
-    "checkedAt": "2026-12-12T03:05:19.233Z"
+    "checkedAt": "2026-12-12T07:05:20.146Z"
   },
   {
     "id": "SP1468415010-18999841858",
@@ -11133,7 +11133,7 @@
     "lowest30d": true,
     "vendas": 616,
     "publishedAt": "2026-09-28T02:35:16.754Z",
-    "checkedAt": "2026-12-12T03:05:19.233Z"
+    "checkedAt": "2026-12-12T07:05:20.146Z"
   },
   {
     "id": "SP1314013169-22898807249",
@@ -11229,7 +11229,7 @@
     "lowest30d": false,
     "vendas": 5183,
     "publishedAt": "2026-10-14T08:05:17.071Z",
-    "checkedAt": "2026-12-12T03:05:19.233Z"
+    "checkedAt": "2026-12-12T07:05:20.146Z"
   },
   {
     "id": "SP1224363395-58251614514",
@@ -11253,7 +11253,7 @@
     "lowest30d": false,
     "vendas": 243,
     "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-12-12T03:05:19.233Z"
+    "checkedAt": "2026-12-12T07:05:20.146Z"
   },
   {
     "id": "SP372103398-22593398069",
@@ -11589,7 +11589,7 @@
     "lowest30d": false,
     "vendas": 1841,
     "publishedAt": "2026-09-24T03:05:19.247Z",
-    "checkedAt": "2026-12-12T03:05:19.233Z"
+    "checkedAt": "2026-12-12T07:05:20.146Z"
   },
   {
     "id": "SP627750190-22798914047",
@@ -11637,7 +11637,7 @@
     "lowest30d": false,
     "vendas": 252,
     "publishedAt": "2026-09-28T18:05:15.508Z",
-    "checkedAt": "2026-12-12T03:05:19.233Z"
+    "checkedAt": "2026-12-12T07:05:20.146Z"
   },
   {
     "id": "SP1319830745-58268225112",
@@ -11685,7 +11685,7 @@
     "lowest30d": false,
     "vendas": 1042,
     "publishedAt": "2026-11-10T15:05:16.159Z",
-    "checkedAt": "2026-12-12T03:05:19.233Z"
+    "checkedAt": "2026-12-12T07:05:20.146Z"
   },
   {
     "id": "SP944725778-22199288225",
@@ -11832,30 +11832,6 @@
     "checkedAt": "2026-12-12T06:05:16.274Z"
   },
   {
-    "id": "SP1397772996-23198212585",
-    "productId": "SP1397772996-23198212585",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:whey",
-    "categoria": "Esportes",
-    "title": "Whey Ultra Protein Concentrado Pote 900g - FTW",
-    "price": 48.9,
-    "originalPrice": 111.14,
-    "discount": 56,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/br-11134207-81ztc-mj9vukr0feo684",
-    "url": "https://s.shopee.com.br/3VmTuE23kd",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": true,
-    "vendas": 3133,
-    "publishedAt": "2026-12-12T06:35:17.570Z",
-    "checkedAt": "2026-12-12T06:35:17.570Z"
-  },
-  {
     "id": "SP1661007426-58267485793",
     "productId": "SP1661007426-58267485793",
     "marketplace": "shopee",
@@ -11901,30 +11877,6 @@
     "lowest30d": false,
     "vendas": 3639,
     "publishedAt": "2026-11-16T14:05:14.393Z",
-    "checkedAt": "2026-12-12T06:35:17.570Z"
-  },
-  {
-    "id": "SP450664666-18978598136",
-    "productId": "SP450664666-18978598136",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:pet",
-    "categoria": "Pet",
-    "title": "Antipulgas E Carrapatos Nexgard Cão 10 A 25kg Com 1 Nex Gard",
-    "price": 65.9,
-    "originalPrice": 146.44,
-    "discount": 55,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/sg-11134201-7qven-lfr1uqjsbdl8fe",
-    "url": "https://s.shopee.com.br/9V3hgSvTcV",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": false,
-    "vendas": 2178,
-    "publishedAt": "2026-12-12T06:35:17.570Z",
     "checkedAt": "2026-12-12T06:35:17.570Z"
   },
   {
@@ -11998,5 +11950,53 @@
     "vendas": 705,
     "publishedAt": "2026-11-19T21:35:13.041Z",
     "checkedAt": "2026-12-12T05:05:18.158Z"
+  },
+  {
+    "id": "SP1295467768-52311303643",
+    "productId": "SP1295467768-52311303643",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:perfume",
+    "categoria": "Beleza",
+    "title": "BODY SPLASH MASCULINO VIBRATION 200ML - PRIMACIAL PERFUME CÍTRICO",
+    "price": 36.46,
+    "originalPrice": 70.12,
+    "discount": 48,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820ld-mukmdt0ea1hec7",
+    "url": "https://s.shopee.com.br/3B9dhoRvGS",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": true,
+    "vendas": 5494,
+    "publishedAt": "2026-12-12T07:05:20.146Z",
+    "checkedAt": "2026-12-12T07:05:20.146Z"
+  },
+  {
+    "id": "MLB4755857128",
+    "productId": "MLB37257779",
+    "marketplace": "ml",
+    "fonte": "MLB1263",
+    "categoria": "Beleza",
+    "title": "Shampoo Anticaspa Cabelos Normais a Oleosos, Dercos DS Vichy, 300g",
+    "price": 94.39,
+    "originalPrice": 158.9,
+    "discount": 41,
+    "base": "media",
+    "averagePrice": 158.9,
+    "sellers": 4,
+    "image": "https://http2.mlstatic.com/D_NQ_NP_646464-MLA112810161826_072026-F.jpg",
+    "url": "https://produto.mercadolivre.com.br/MLB-4755857128?matt_word=promoninja&matt_tool=19839069",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": true,
+    "loja": "Mercado Livre Brasil",
+    "lowest30d": false,
+    "vendas": null,
+    "publishedAt": "2026-11-22T00:35:21.276Z",
+    "checkedAt": "2026-11-23T17:05:15.580Z"
   }
 ]
