@@ -117,7 +117,7 @@
     "lowest30d": false,
     "vendas": 3642,
     "publishedAt": "2026-11-27T03:35:15.222Z",
-    "checkedAt": "2026-12-12T23:05:16.288Z"
+    "checkedAt": "2026-12-13T02:35:15.178Z"
   },
   {
     "id": "SP1232299933-57358236213",
@@ -189,7 +189,7 @@
     "lowest30d": true,
     "vendas": 2501,
     "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-12-12T23:05:16.288Z"
+    "checkedAt": "2026-12-13T02:35:15.178Z"
   },
   {
     "id": "SP1127030290-22993817264",
@@ -333,7 +333,7 @@
     "lowest30d": true,
     "vendas": 4778,
     "publishedAt": "2026-09-25T02:35:16.133Z",
-    "checkedAt": "2026-12-12T23:05:16.288Z"
+    "checkedAt": "2026-12-13T02:35:15.178Z"
   },
   {
     "id": "SP1386802886-58206192037",
@@ -549,7 +549,7 @@
     "lowest30d": true,
     "vendas": 7302,
     "publishedAt": "2026-10-06T02:30:18.499Z",
-    "checkedAt": "2026-12-12T23:05:16.288Z"
+    "checkedAt": "2026-12-13T02:35:15.178Z"
   },
   {
     "id": "SP1065370199-58217236158",
@@ -861,7 +861,7 @@
     "lowest30d": true,
     "vendas": 247,
     "publishedAt": "2026-09-25T00:35:15.497Z",
-    "checkedAt": "2026-12-12T23:05:16.288Z"
+    "checkedAt": "2026-12-13T02:35:15.178Z"
   },
   {
     "id": "SP1451743836-22098374055",
@@ -885,7 +885,7 @@
     "lowest30d": false,
     "vendas": 1612,
     "publishedAt": "2026-11-23T21:35:14.553Z",
-    "checkedAt": "2026-12-12T23:05:16.288Z"
+    "checkedAt": "2026-12-13T02:35:15.178Z"
   },
   {
     "id": "SP1663123000-58213548831",
@@ -1029,7 +1029,7 @@
     "lowest30d": false,
     "vendas": 1778,
     "publishedAt": "2026-09-27T13:35:14.120Z",
-    "checkedAt": "2026-12-12T23:05:16.288Z"
+    "checkedAt": "2026-12-13T02:35:15.178Z"
   },
   {
     "id": "SP992612253-41368657771",
@@ -1749,7 +1749,7 @@
     "lowest30d": true,
     "vendas": 5408,
     "publishedAt": "2026-11-25T08:35:16.087Z",
-    "checkedAt": "2026-12-12T23:05:16.288Z"
+    "checkedAt": "2026-12-13T02:35:15.178Z"
   },
   {
     "id": "SP466360966-56316175763",
@@ -1773,7 +1773,7 @@
     "lowest30d": true,
     "vendas": 616,
     "publishedAt": "2026-11-05T16:35:15.720Z",
-    "checkedAt": "2026-12-12T23:05:16.288Z"
+    "checkedAt": "2026-12-13T02:35:15.178Z"
   },
   {
     "id": "SP1542724420-44918771443",
@@ -2013,7 +2013,7 @@
     "lowest30d": false,
     "vendas": 4324,
     "publishedAt": "2026-11-10T19:35:14.557Z",
-    "checkedAt": "2026-12-12T23:05:16.288Z"
+    "checkedAt": "2026-12-13T02:35:15.178Z"
   },
   {
     "id": "SP1272600089-18597998986",
@@ -2157,7 +2157,7 @@
     "lowest30d": false,
     "vendas": 916,
     "publishedAt": "2026-10-23T04:05:19.715Z",
-    "checkedAt": "2026-12-12T23:05:16.288Z"
+    "checkedAt": "2026-12-13T02:35:15.178Z"
   },
   {
     "id": "SP1858087626-58215946864",
@@ -2278,30 +2278,6 @@
     "vendas": 1200,
     "publishedAt": "2026-11-11T05:05:15.505Z",
     "checkedAt": "2026-12-13T01:33:50.033Z"
-  },
-  {
-    "id": "SP997025684-22893941716",
-    "productId": "SP997025684-22893941716",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:caixa de som",
-    "categoria": "Eletrônicos",
-    "title": "Alaxe5 Geração Alto Falante Original Envio Imediato Melhor Preço",
-    "price": 41.05,
-    "originalPrice": 110.95,
-    "discount": 63,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m9atij8fgjspcb",
-    "url": "https://s.shopee.com.br/9zzxgAWk0u",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": true,
-    "vendas": 725,
-    "publishedAt": "2026-12-11T01:05:14.391Z",
-    "checkedAt": "2026-12-12T23:05:16.288Z"
   },
   {
     "id": "SP1925695008-22199711018",
@@ -2544,6 +2520,30 @@
     "checkedAt": "2026-12-13T01:33:50.033Z"
   },
   {
+    "id": "SP997025684-22893941716",
+    "productId": "SP997025684-22893941716",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:caixa de som",
+    "categoria": "Eletrônicos",
+    "title": "Alaxe5 Geração Alto Falante Original Envio Imediato Melhor Preço",
+    "price": 44.65,
+    "originalPrice": 117.5,
+    "discount": 62,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m9atij8fgjspcb",
+    "url": "https://s.shopee.com.br/9zzxgAWk0u",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": false,
+    "vendas": 725,
+    "publishedAt": "2026-12-11T01:05:14.391Z",
+    "checkedAt": "2026-12-13T02:35:15.178Z"
+  },
+  {
     "id": "SP397374716-22094981741",
     "productId": "SP397374716-22094981741",
     "marketplace": "shopee",
@@ -2565,7 +2565,7 @@
     "lowest30d": true,
     "vendas": 1473,
     "publishedAt": "2026-12-12T04:05:17.408Z",
-    "checkedAt": "2026-12-12T23:05:16.288Z"
+    "checkedAt": "2026-12-13T02:35:15.178Z"
   },
   {
     "id": "SP790605924-57707127537",
@@ -2637,7 +2637,7 @@
     "lowest30d": true,
     "vendas": 521,
     "publishedAt": "2026-11-10T14:35:19.275Z",
-    "checkedAt": "2026-12-12T23:05:16.288Z"
+    "checkedAt": "2026-12-13T02:35:15.178Z"
   },
   {
     "id": "SP1562642590-23899298854",
@@ -2682,10 +2682,10 @@
     "oficial": false,
     "lojaOficial": false,
     "loja": null,
-    "lowest30d": false,
+    "lowest30d": true,
     "vendas": 3186,
     "publishedAt": "2026-11-27T04:05:17.697Z",
-    "checkedAt": "2026-12-12T23:05:16.288Z"
+    "checkedAt": "2026-12-13T02:35:15.178Z"
   },
   {
     "id": "SP1209650911-22693741525",
@@ -2877,7 +2877,7 @@
     "lowest30d": false,
     "vendas": 1302,
     "publishedAt": "2026-10-23T19:35:14.191Z",
-    "checkedAt": "2026-12-12T23:05:16.288Z"
+    "checkedAt": "2026-12-13T02:35:15.178Z"
   },
   {
     "id": "SP1132754268-23195153059",
@@ -3117,7 +3117,7 @@
     "lowest30d": false,
     "vendas": 2192,
     "publishedAt": "2026-10-01T20:05:19.306Z",
-    "checkedAt": "2026-12-12T23:05:16.288Z"
+    "checkedAt": "2026-12-13T02:35:15.178Z"
   },
   {
     "id": "SP1371998281-58261975350",
@@ -3261,7 +3261,7 @@
     "lowest30d": false,
     "vendas": 184,
     "publishedAt": "2026-11-27T04:05:17.697Z",
-    "checkedAt": "2026-12-12T23:05:16.288Z"
+    "checkedAt": "2026-12-13T02:35:15.178Z"
   },
   {
     "id": "SP458929927-23198020257",
@@ -3405,7 +3405,7 @@
     "lowest30d": true,
     "vendas": 1031,
     "publishedAt": "2026-12-11T01:35:18.162Z",
-    "checkedAt": "2026-12-12T23:05:16.288Z"
+    "checkedAt": "2026-12-13T02:35:15.178Z"
   },
   {
     "id": "SP1240652277-58266394932",
@@ -4629,7 +4629,7 @@
     "lowest30d": true,
     "vendas": 6415,
     "publishedAt": "2026-12-12T03:35:19.087Z",
-    "checkedAt": "2026-12-12T23:05:16.288Z"
+    "checkedAt": "2026-12-13T02:35:15.178Z"
   },
   {
     "id": "SP866679071-23199528877",
@@ -4725,7 +4725,7 @@
     "lowest30d": true,
     "vendas": 2531,
     "publishedAt": "2026-11-29T11:35:15.529Z",
-    "checkedAt": "2026-12-12T23:05:16.288Z"
+    "checkedAt": "2026-12-13T02:35:15.178Z"
   },
   {
     "id": "SP1718373647-58221098438",
@@ -4869,7 +4869,7 @@
     "lowest30d": false,
     "vendas": 5743,
     "publishedAt": "2026-12-11T10:35:16.830Z",
-    "checkedAt": "2026-12-12T23:05:16.288Z"
+    "checkedAt": "2026-12-13T02:35:15.178Z"
   },
   {
     "id": "SP1508522691-58203229098",
@@ -4992,38 +4992,14 @@
     "checkedAt": "2026-12-12T23:35:25.227Z"
   },
   {
-    "id": "SP1368787663-58201279644",
-    "productId": "SP1368787663-58201279644",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:lampada led",
-    "categoria": "Eletrônicos",
-    "title": "KIT 2  Luz Noturna com Sensor Movimento LED Lâmpada Magnética Recarregável-Parede/Cabeceira para Corredor/Quarto/Escadas",
-    "price": 31.99,
-    "originalPrice": 71.09,
-    "discount": 55,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820mh-mnb9pd8so6pt53",
-    "url": "https://s.shopee.com.br/AUwEH5rFWK",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": true,
-    "vendas": 2709,
-    "publishedAt": "2026-12-12T03:05:19.233Z",
-    "checkedAt": "2026-12-12T23:05:16.288Z"
-  },
-  {
     "id": "SP1350045638-45963749827",
     "productId": "SP1350045638-45963749827",
     "marketplace": "shopee",
     "fonte": "shopee:q:garrafa termica",
     "categoria": "Casa e Decoração",
     "title": "ROMANTIC CROWN Copo Térmico Inox Portátil 1200ml/600ml com Tampa e Canudo Garrafa Térmica Inoxidável",
-    "price": 34.99,
-    "originalPrice": 77.76,
+    "price": 44.99,
+    "originalPrice": 99.98,
     "discount": 55,
     "base": "vendedor",
     "averagePrice": null,
@@ -5037,7 +5013,7 @@
     "lowest30d": false,
     "vendas": 8495,
     "publishedAt": "2026-12-11T16:05:20.153Z",
-    "checkedAt": "2026-12-12T23:05:16.288Z"
+    "checkedAt": "2026-12-13T02:35:15.178Z"
   },
   {
     "id": "SP732034807-58259852687",
@@ -5157,7 +5133,7 @@
     "lowest30d": false,
     "vendas": 682,
     "publishedAt": "2026-11-27T05:05:25.413Z",
-    "checkedAt": "2026-12-12T23:05:16.288Z"
+    "checkedAt": "2026-12-13T02:35:15.178Z"
   },
   {
     "id": "SP1431327147-18299659089",
@@ -5517,7 +5493,7 @@
     "lowest30d": true,
     "vendas": 3708,
     "publishedAt": "2026-12-01T03:05:25.518Z",
-    "checkedAt": "2026-12-12T23:05:16.288Z"
+    "checkedAt": "2026-12-13T02:35:15.178Z"
   },
   {
     "id": "SP983753255-19197033229",
@@ -5589,7 +5565,7 @@
     "lowest30d": true,
     "vendas": 1566,
     "publishedAt": "2026-11-21T11:35:16.881Z",
-    "checkedAt": "2026-12-12T23:05:16.288Z"
+    "checkedAt": "2026-12-13T02:35:15.178Z"
   },
   {
     "id": "SP1566977006-58202231060",
@@ -5901,7 +5877,7 @@
     "lowest30d": true,
     "vendas": 504,
     "publishedAt": "2026-12-11T16:05:20.153Z",
-    "checkedAt": "2026-12-12T23:05:16.288Z"
+    "checkedAt": "2026-12-13T02:35:15.178Z"
   },
   {
     "id": "SP1265597786-43763851612",
@@ -5973,7 +5949,7 @@
     "lowest30d": true,
     "vendas": 1167,
     "publishedAt": "2026-12-12T15:05:17.619Z",
-    "checkedAt": "2026-12-12T23:05:16.288Z"
+    "checkedAt": "2026-12-13T02:35:15.178Z"
   },
   {
     "id": "SP332059670-42983658852",
@@ -6285,7 +6261,7 @@
     "lowest30d": false,
     "vendas": 3684,
     "publishedAt": "2026-12-02T03:35:16.400Z",
-    "checkedAt": "2026-12-12T23:05:16.288Z"
+    "checkedAt": "2026-12-13T02:35:15.178Z"
   },
   {
     "id": "SP408653169-48852424107",
@@ -6453,7 +6429,7 @@
     "lowest30d": false,
     "vendas": 8416,
     "publishedAt": "2026-12-07T16:05:34.229Z",
-    "checkedAt": "2026-12-12T23:05:16.288Z"
+    "checkedAt": "2026-12-13T02:35:15.178Z"
   },
   {
     "id": "SP1719094091-58203878080",
@@ -6936,30 +6912,6 @@
     "checkedAt": "2026-12-13T00:05:16.083Z"
   },
   {
-    "id": "SP409329996-22291628478",
-    "productId": "SP409329996-22291628478",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:tapete",
-    "categoria": "Casa e Decoração",
-    "title": "Tapete Grande 3,00 M X 2,00 M Navalhado Bege Sala Quarto Escritório Moderno Elegante Antiderrapante",
-    "price": 141.35,
-    "originalPrice": 261.76,
-    "discount": 46,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m9du2jlizwg2e2",
-    "url": "https://s.shopee.com.br/AUwEF2lQH3",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": true,
-    "vendas": 3959,
-    "publishedAt": "2026-12-12T07:35:20.069Z",
-    "checkedAt": "2026-12-12T23:05:16.288Z"
-  },
-  {
     "id": "SP717396632-23999245522",
     "productId": "SP717396632-23999245522",
     "marketplace": "shopee",
@@ -7200,6 +7152,30 @@
     "checkedAt": "2026-12-13T00:05:16.083Z"
   },
   {
+    "id": "SP1368787663-58201279644",
+    "productId": "SP1368787663-58201279644",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:lampada led",
+    "categoria": "Eletrônicos",
+    "title": "KIT 2  Luz Noturna com Sensor Movimento LED Lâmpada Magnética Recarregável-Parede/Cabeceira para Corredor/Quarto/Escadas",
+    "price": 41.99,
+    "originalPrice": 74.98,
+    "discount": 44,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820mh-mnb9pd8so6pt53",
+    "url": "https://s.shopee.com.br/AUwEH5rFWK",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": false,
+    "vendas": 2709,
+    "publishedAt": "2026-12-12T03:05:19.233Z",
+    "checkedAt": "2026-12-13T02:35:15.178Z"
+  },
+  {
     "id": "SP1055269003-22998482488",
     "productId": "SP1055269003-22998482488",
     "marketplace": "shopee",
@@ -7269,7 +7245,7 @@
     "lowest30d": false,
     "vendas": 2388,
     "publishedAt": "2026-12-05T01:35:16.496Z",
-    "checkedAt": "2026-12-12T23:05:16.288Z"
+    "checkedAt": "2026-12-13T02:35:15.178Z"
   },
   {
     "id": "SP845996343-17288420955",
@@ -7557,7 +7533,7 @@
     "lowest30d": true,
     "vendas": 975,
     "publishedAt": "2026-12-01T17:35:28.524Z",
-    "checkedAt": "2026-12-12T23:05:16.288Z"
+    "checkedAt": "2026-12-13T02:35:15.178Z"
   },
   {
     "id": "SP862332348-21198283179",
@@ -7605,7 +7581,7 @@
     "lowest30d": false,
     "vendas": 837,
     "publishedAt": "2026-11-30T22:05:14.999Z",
-    "checkedAt": "2026-12-12T23:05:16.288Z"
+    "checkedAt": "2026-12-13T02:35:15.178Z"
   },
   {
     "id": "SP1295467768-55050251437",
@@ -7917,7 +7893,7 @@
     "lowest30d": false,
     "vendas": 2292,
     "publishedAt": "2026-12-03T16:35:19.297Z",
-    "checkedAt": "2026-12-12T23:05:16.288Z"
+    "checkedAt": "2026-12-13T02:35:15.178Z"
   },
   {
     "id": "SP684093273-22996168840",
@@ -8061,7 +8037,7 @@
     "lowest30d": false,
     "vendas": 3315,
     "publishedAt": "2026-11-25T02:05:18.079Z",
-    "checkedAt": "2026-12-12T23:05:16.288Z"
+    "checkedAt": "2026-12-13T02:35:15.178Z"
   },
   {
     "id": "SP1296642221-23797969162",
@@ -8181,7 +8157,7 @@
     "lowest30d": false,
     "vendas": 2327,
     "publishedAt": "2026-12-02T21:05:15.869Z",
-    "checkedAt": "2026-12-12T23:05:16.288Z"
+    "checkedAt": "2026-12-13T02:35:15.178Z"
   },
   {
     "id": "SP372729226-23393283391",
@@ -8326,6 +8302,30 @@
     "vendas": 1966,
     "publishedAt": "2026-11-26T00:05:29.064Z",
     "checkedAt": "2026-12-13T00:35:19.623Z"
+  },
+  {
+    "id": "SP1593864538-55957404904",
+    "productId": "SP1593864538-55957404904",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:perfume",
+    "categoria": "Beleza",
+    "title": "Perfume Deo Colônia Lescent N2 DELICATE LONDRES  Feminino",
+    "price": 39.9,
+    "originalPrice": 57,
+    "discount": 30,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/br-11134201-820ln-mr7eqciov3lz66",
+    "url": "https://s.shopee.com.br/2gDP6UMuT2",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": false,
+    "vendas": 3119,
+    "publishedAt": "2026-12-13T02:05:22.192Z",
+    "checkedAt": "2026-12-13T02:05:22.192Z"
   },
   {
     "id": "SP935991633-43261605860",
@@ -8757,7 +8757,7 @@
     "lowest30d": true,
     "vendas": 882,
     "publishedAt": "2026-11-13T18:05:15.349Z",
-    "checkedAt": "2026-12-12T23:05:16.288Z"
+    "checkedAt": "2026-12-13T02:35:15.178Z"
   },
   {
     "id": "SP1043771437-58259669449",
@@ -8949,7 +8949,7 @@
     "lowest30d": true,
     "vendas": 430,
     "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-12-12T23:05:16.288Z"
+    "checkedAt": "2026-12-13T02:35:15.178Z"
   },
   {
     "id": "SP1468415010-58201942490",
@@ -9141,7 +9141,7 @@
     "lowest30d": false,
     "vendas": 1113,
     "publishedAt": "2026-10-25T00:18:59.810Z",
-    "checkedAt": "2026-12-12T23:05:16.288Z"
+    "checkedAt": "2026-12-13T02:35:15.178Z"
   },
   {
     "id": "SP1257628820-29200230546",
@@ -9162,10 +9162,10 @@
     "oficial": false,
     "lojaOficial": false,
     "loja": null,
-    "lowest30d": false,
+    "lowest30d": true,
     "vendas": 304,
     "publishedAt": "2026-09-30T22:05:15.385Z",
-    "checkedAt": "2026-12-12T23:05:16.288Z"
+    "checkedAt": "2026-12-13T02:35:15.178Z"
   },
   {
     "id": "SP1593878986-58251903986",
@@ -9333,7 +9333,7 @@
     "lowest30d": true,
     "vendas": 2468,
     "publishedAt": "2026-11-10T17:35:17.311Z",
-    "checkedAt": "2026-12-12T23:05:16.288Z"
+    "checkedAt": "2026-12-13T02:35:15.178Z"
   },
   {
     "id": "SP790605924-22897149838",
@@ -9381,7 +9381,7 @@
     "lowest30d": false,
     "vendas": 679,
     "publishedAt": "2026-10-22T22:35:18.344Z",
-    "checkedAt": "2026-12-12T23:05:16.288Z"
+    "checkedAt": "2026-12-13T02:35:15.178Z"
   },
   {
     "id": "SP1870601214-22399680511",
@@ -9429,7 +9429,7 @@
     "lowest30d": true,
     "vendas": 319,
     "publishedAt": "2026-10-24T13:05:16.509Z",
-    "checkedAt": "2026-12-12T23:05:16.288Z"
+    "checkedAt": "2026-12-13T02:35:15.178Z"
   },
   {
     "id": "SP668573344-23094663798",
@@ -9477,7 +9477,7 @@
     "lowest30d": true,
     "vendas": 7346,
     "publishedAt": "2026-09-25T10:35:15.579Z",
-    "checkedAt": "2026-12-12T23:05:16.288Z"
+    "checkedAt": "2026-12-13T02:35:15.178Z"
   },
   {
     "id": "SP1557539807-58206309096",
@@ -9816,6 +9816,30 @@
     "checkedAt": "2026-12-12T23:35:25.227Z"
   },
   {
+    "id": "SP1927337589-58217716573",
+    "productId": "SP1927337589-58217716573",
+    "marketplace": "shopee",
+    "fonte": "shopee:lista:2",
+    "categoria": "Mais vendidos",
+    "title": "Bicicleta EléTrica DobráVel Para Adultos 9Cavalo, Pedal Tripulado, Compras Ao Ar Livre, Viagem Bicicleta Scooter EléTric",
+    "price": 2299.88,
+    "originalPrice": 6969.33,
+    "discount": 67,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820l8-msuupcouf405c7",
+    "url": "https://s.shopee.com.br/6q30clpdgc",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": false,
+    "vendas": 377,
+    "publishedAt": "2026-12-13T02:35:15.178Z",
+    "checkedAt": "2026-12-13T02:35:15.178Z"
+  },
+  {
     "id": "SP1022889520-29058857695",
     "productId": "SP1022889520-29058857695",
     "marketplace": "shopee",
@@ -9837,7 +9861,7 @@
     "lowest30d": true,
     "vendas": 2434,
     "publishedAt": "2026-10-17T23:25:22.284Z",
-    "checkedAt": "2026-12-12T23:05:16.288Z"
+    "checkedAt": "2026-12-13T02:35:15.178Z"
   },
   {
     "id": "MLB5535425895",
@@ -10149,7 +10173,7 @@
     "lowest30d": false,
     "vendas": 528,
     "publishedAt": "2026-10-05T06:59:31.081Z",
-    "checkedAt": "2026-12-12T23:05:16.288Z"
+    "checkedAt": "2026-12-13T02:35:15.178Z"
   },
   {
     "id": "MLB6162191874",
@@ -10341,7 +10365,7 @@
     "lowest30d": true,
     "vendas": 1653,
     "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-12-12T23:05:16.288Z"
+    "checkedAt": "2026-12-13T02:35:15.178Z"
   },
   {
     "id": "SP1408518151-22394524187",
@@ -10386,10 +10410,10 @@
     "oficial": false,
     "lojaOficial": false,
     "loja": null,
-    "lowest30d": false,
+    "lowest30d": true,
     "vendas": 151,
     "publishedAt": "2026-10-28T21:05:36.798Z",
-    "checkedAt": "2026-12-12T23:05:16.288Z"
+    "checkedAt": "2026-12-13T02:35:15.178Z"
   },
   {
     "id": "SP1253552940-23994836650",
@@ -10509,7 +10533,7 @@
     "lowest30d": false,
     "vendas": 2997,
     "publishedAt": "2026-10-16T12:35:17.271Z",
-    "checkedAt": "2026-12-12T23:05:16.288Z"
+    "checkedAt": "2026-12-13T02:35:15.178Z"
   },
   {
     "id": "SP1573953914-23195092122",
@@ -10533,7 +10557,7 @@
     "lowest30d": false,
     "vendas": 377,
     "publishedAt": "2026-10-28T21:05:36.798Z",
-    "checkedAt": "2026-12-12T22:35:23.664Z"
+    "checkedAt": "2026-12-13T02:35:15.178Z"
   },
   {
     "id": "SP303419140-57563387424",
@@ -10581,7 +10605,7 @@
     "lowest30d": false,
     "vendas": 2608,
     "publishedAt": "2026-11-18T17:05:20.281Z",
-    "checkedAt": "2026-12-12T23:05:16.288Z"
+    "checkedAt": "2026-12-13T02:35:15.178Z"
   },
   {
     "id": "SP421422443-23498040823",
@@ -10605,7 +10629,7 @@
     "lowest30d": true,
     "vendas": 1531,
     "publishedAt": "2026-10-14T19:35:15.161Z",
-    "checkedAt": "2026-12-12T22:35:23.664Z"
+    "checkedAt": "2026-12-13T02:35:15.178Z"
   },
   {
     "id": "SP464824627-47855423393",
@@ -10629,7 +10653,7 @@
     "lowest30d": false,
     "vendas": 685,
     "publishedAt": "2026-10-01T20:05:19.306Z",
-    "checkedAt": "2026-12-12T23:05:16.288Z"
+    "checkedAt": "2026-12-13T02:35:15.178Z"
   },
   {
     "id": "SP1485077747-58200879255",
@@ -10725,7 +10749,7 @@
     "lowest30d": false,
     "vendas": 1252,
     "publishedAt": "2026-09-23T15:05:15.192Z",
-    "checkedAt": "2026-12-12T23:05:16.288Z"
+    "checkedAt": "2026-12-13T02:35:15.178Z"
   },
   {
     "id": "SP379519619-23298173737",
@@ -10782,8 +10806,8 @@
     "fonte": "shopee:q:tapete",
     "categoria": "Casa e Decoração",
     "title": "78 x 62cm Tapete Higiênico EVA Coletor de Areia Para Gato Lavável Dupla Camada Compatível com Caixa de Areia",
-    "price": 32.99,
-    "originalPrice": 91.64,
+    "price": 34.99,
+    "originalPrice": 97.19,
     "discount": 64,
     "base": "vendedor",
     "averagePrice": null,
@@ -10794,10 +10818,10 @@
     "oficial": false,
     "lojaOficial": false,
     "loja": null,
-    "lowest30d": true,
+    "lowest30d": false,
     "vendas": 1487,
     "publishedAt": "2026-10-29T17:35:14.753Z",
-    "checkedAt": "2026-12-12T22:35:23.664Z"
+    "checkedAt": "2026-12-13T02:35:15.178Z"
   },
   {
     "id": "SP1209650911-58259484943",
@@ -10821,7 +10845,7 @@
     "lowest30d": false,
     "vendas": 643,
     "publishedAt": "2026-10-10T20:05:13.601Z",
-    "checkedAt": "2026-12-12T22:35:23.664Z"
+    "checkedAt": "2026-12-13T02:35:15.178Z"
   },
   {
     "id": "SP1598184222-23798833830",
@@ -11013,7 +11037,7 @@
     "lowest30d": true,
     "vendas": 384,
     "publishedAt": "2026-10-19T18:35:13.262Z",
-    "checkedAt": "2026-12-12T23:05:16.288Z"
+    "checkedAt": "2026-12-13T02:35:15.178Z"
   },
   {
     "id": "SP1339888238-23394402377",
@@ -11877,7 +11901,7 @@
     "lowest30d": false,
     "vendas": 2587,
     "publishedAt": "2026-11-12T03:35:22.093Z",
-    "checkedAt": "2026-12-12T22:35:23.664Z"
+    "checkedAt": "2026-12-13T02:35:15.178Z"
   },
   {
     "id": "SP450664666-20497747334",
@@ -11974,29 +11998,5 @@
     "vendas": 2939,
     "publishedAt": "2026-11-22T16:05:20.924Z",
     "checkedAt": "2026-12-13T01:36:31.283Z"
-  },
-  {
-    "id": "SP1593864538-55957404904",
-    "productId": "SP1593864538-55957404904",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:perfume",
-    "categoria": "Beleza",
-    "title": "Perfume Deo Colônia Lescent N2 DELICATE LONDRES  Feminino",
-    "price": 39.9,
-    "originalPrice": 57,
-    "discount": 30,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/br-11134201-820ln-mr7eqciov3lz66",
-    "url": "https://s.shopee.com.br/2gDP6UMuT2",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": false,
-    "vendas": 3119,
-    "publishedAt": "2026-12-13T02:05:22.192Z",
-    "checkedAt": "2026-12-13T02:05:22.192Z"
   }
 ]
