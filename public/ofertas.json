@@ -309,7 +309,7 @@
     "lowest30d": true,
     "vendas": 2273,
     "publishedAt": "2026-09-26T20:35:13.422Z",
-    "checkedAt": "2026-12-14T00:05:16.196Z"
+    "checkedAt": "2026-12-14T04:05:16.910Z"
   },
   {
     "id": "SP296745639-23092459335",
@@ -501,7 +501,7 @@
     "lowest30d": false,
     "vendas": 1448,
     "publishedAt": "2026-12-12T21:05:17.214Z",
-    "checkedAt": "2026-12-14T00:05:16.196Z"
+    "checkedAt": "2026-12-14T04:05:16.910Z"
   },
   {
     "id": "SP1097148583-23598482764",
@@ -526,30 +526,6 @@
     "vendas": 3282,
     "publishedAt": "2026-11-11T04:35:12.631Z",
     "checkedAt": "2026-12-14T03:35:16.815Z"
-  },
-  {
-    "id": "SP1127030290-22993817264",
-    "productId": "SP1127030290-22993817264",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:bolsa feminina",
-    "categoria": "Moda e Calçados",
-    "title": "Bolsa Feminina Baú Transversal Média com Lenço Alça Tiracolo Estruturada e Espaçosa",
-    "price": 39.98,
-    "originalPrice": 121.15,
-    "discount": 67,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/sg-11134201-825av-mrgkchcezqpu43",
-    "url": "https://s.shopee.com.br/1qeLMvVrHE",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": false,
-    "vendas": 2244,
-    "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-12-14T00:05:16.196Z"
   },
   {
     "id": "SP1860098702-58266070880",
@@ -1125,7 +1101,7 @@
     "lowest30d": false,
     "vendas": 8607,
     "publishedAt": "2026-12-03T03:35:20.816Z",
-    "checkedAt": "2026-12-14T00:05:16.196Z"
+    "checkedAt": "2026-12-14T04:05:16.910Z"
   },
   {
     "id": "SP1902202933-58220416461",
@@ -1197,7 +1173,7 @@
     "lowest30d": false,
     "vendas": 14823,
     "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-12-14T00:05:16.196Z"
+    "checkedAt": "2026-12-14T04:05:16.910Z"
   },
   {
     "id": "SP1662989296-58200253216",
@@ -1270,6 +1246,30 @@
     "vendas": 2875,
     "publishedAt": "2026-10-24T06:05:13.805Z",
     "checkedAt": "2026-12-14T03:35:16.815Z"
+  },
+  {
+    "id": "SP1284769631-23097971890",
+    "productId": "SP1284769631-23097971890",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:luminaria",
+    "categoria": "Casa e Decoração",
+    "title": "Luminária LED USB 3 cores Regulável Recarregável Com sensor de movimento 60cm -F9",
+    "price": 33.99,
+    "originalPrice": 99.97,
+    "discount": 66,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820lq-mvzempr1xr0haf",
+    "url": "https://s.shopee.com.br/1Li4q6ap1z",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": false,
+    "vendas": 1292,
+    "publishedAt": "2026-10-22T11:45:05.435Z",
+    "checkedAt": "2026-12-14T04:05:16.910Z"
   },
   {
     "id": "SP883941882-23898535097",
@@ -1512,6 +1512,30 @@
     "checkedAt": "2026-12-14T02:35:16.891Z"
   },
   {
+    "id": "SP1127030290-22993817264",
+    "productId": "SP1127030290-22993817264",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:bolsa feminina",
+    "categoria": "Moda e Calçados",
+    "title": "Bolsa Feminina Baú Transversal Média com Lenço Alça Tiracolo Estruturada e Espaçosa",
+    "price": 42.99,
+    "originalPrice": 119.42,
+    "discount": 64,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/sg-11134201-825av-mrgkchcezqpu43",
+    "url": "https://s.shopee.com.br/1qeLMvVrHE",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": false,
+    "vendas": 2244,
+    "publishedAt": "2026-09-23T14:29:46.639Z",
+    "checkedAt": "2026-12-14T04:05:16.910Z"
+  },
+  {
     "id": "SP526625785-23694530523",
     "productId": "SP526625785-23694530523",
     "marketplace": "shopee",
@@ -1533,7 +1557,7 @@
     "lowest30d": false,
     "vendas": 1106,
     "publishedAt": "2026-11-11T05:05:15.505Z",
-    "checkedAt": "2026-12-14T00:05:16.196Z"
+    "checkedAt": "2026-12-14T04:05:16.910Z"
   },
   {
     "id": "SP391739739-23694530565",
@@ -1557,7 +1581,7 @@
     "lowest30d": false,
     "vendas": 2203,
     "publishedAt": "2026-11-11T05:05:15.505Z",
-    "checkedAt": "2026-12-14T00:05:16.196Z"
+    "checkedAt": "2026-12-14T04:05:16.910Z"
   },
   {
     "id": "SP1512108548-22898395702",
@@ -1893,7 +1917,7 @@
     "lowest30d": false,
     "vendas": 7280,
     "publishedAt": "2026-10-16T14:05:16.330Z",
-    "checkedAt": "2026-12-14T00:05:16.196Z"
+    "checkedAt": "2026-12-14T04:05:16.910Z"
   },
   {
     "id": "SP1086436777-58200880530",
@@ -1917,7 +1941,7 @@
     "lowest30d": true,
     "vendas": 1555,
     "publishedAt": "2026-09-25T13:35:20.026Z",
-    "checkedAt": "2026-12-14T00:05:16.196Z"
+    "checkedAt": "2026-12-14T04:05:16.910Z"
   },
   {
     "id": "SP464824627-47855423393",
@@ -1989,7 +2013,7 @@
     "lowest30d": false,
     "vendas": 726,
     "publishedAt": "2026-11-13T00:35:15.642Z",
-    "checkedAt": "2026-12-14T00:05:16.196Z"
+    "checkedAt": "2026-12-14T04:05:16.910Z"
   },
   {
     "id": "SP421422443-20999319242",
@@ -2022,8 +2046,8 @@
     "fonte": "shopee:q:bolsa feminina",
     "categoria": "Moda e Calçados",
     "title": "ROMANTIC CROWN Mochila Viagem Feminina Masculina Multifuncional Reforçada Impermeável Expansível, Notebook Antifurto USB",
-    "price": 109.98,
-    "originalPrice": 297.24,
+    "price": 109.99,
+    "originalPrice": 297.27,
     "discount": 63,
     "base": "vendedor",
     "averagePrice": null,
@@ -2037,7 +2061,7 @@
     "lowest30d": false,
     "vendas": 6155,
     "publishedAt": "2026-10-29T03:35:12.623Z",
-    "checkedAt": "2026-12-14T00:05:16.196Z"
+    "checkedAt": "2026-12-14T04:05:16.910Z"
   },
   {
     "id": "SP409164022-23998115427",
@@ -2158,30 +2182,6 @@
     "vendas": 1548,
     "publishedAt": "2026-09-28T02:35:16.754Z",
     "checkedAt": "2026-12-14T01:05:24.220Z"
-  },
-  {
-    "id": "SP1284769631-23097971890",
-    "productId": "SP1284769631-23097971890",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:luminaria",
-    "categoria": "Casa e Decoração",
-    "title": "Luminária LED USB 3 cores Regulável Recarregável Com sensor de movimento 60cm -F9",
-    "price": 36.99,
-    "originalPrice": 99.97,
-    "discount": 63,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820lq-mvzempr1xr0haf",
-    "url": "https://s.shopee.com.br/1Li4q6ap1z",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": false,
-    "vendas": 1292,
-    "publishedAt": "2026-10-22T11:45:05.435Z",
-    "checkedAt": "2026-12-14T00:05:16.196Z"
   },
   {
     "id": "SP328666563-23794371672",
@@ -2877,7 +2877,7 @@
     "lowest30d": false,
     "vendas": 1317,
     "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-12-14T00:05:16.196Z"
+    "checkedAt": "2026-12-14T04:05:16.910Z"
   },
   {
     "id": "SP717396632-20997608223",
@@ -3213,7 +3213,7 @@
     "lowest30d": false,
     "vendas": 5902,
     "publishedAt": "2026-12-07T02:05:15.250Z",
-    "checkedAt": "2026-12-14T00:05:16.196Z"
+    "checkedAt": "2026-12-14T04:05:16.910Z"
   },
   {
     "id": "SP1104525762-23998143402",
@@ -3237,7 +3237,7 @@
     "lowest30d": false,
     "vendas": 870,
     "publishedAt": "2026-10-23T17:35:13.764Z",
-    "checkedAt": "2026-12-14T00:05:16.196Z"
+    "checkedAt": "2026-12-14T04:05:16.910Z"
   },
   {
     "id": "SP1371998281-58261975350",
@@ -3261,7 +3261,7 @@
     "lowest30d": false,
     "vendas": 2636,
     "publishedAt": "2026-11-30T03:35:16.904Z",
-    "checkedAt": "2026-12-14T00:05:16.196Z"
+    "checkedAt": "2026-12-14T04:05:16.910Z"
   },
   {
     "id": "SP1599568140-22099231871",
@@ -3429,7 +3429,7 @@
     "lowest30d": false,
     "vendas": 476,
     "publishedAt": "2026-11-11T12:35:16.447Z",
-    "checkedAt": "2026-12-14T00:05:16.196Z"
+    "checkedAt": "2026-12-14T04:05:16.910Z"
   },
   {
     "id": "SP293152127-45054396139",
@@ -3549,7 +3549,7 @@
     "lowest30d": false,
     "vendas": 1254,
     "publishedAt": "2026-12-01T05:35:20.105Z",
-    "checkedAt": "2026-12-14T00:05:16.196Z"
+    "checkedAt": "2026-12-14T04:05:16.910Z"
   },
   {
     "id": "SP1338454963-23898332843",
@@ -3645,7 +3645,7 @@
     "lowest30d": false,
     "vendas": 8894,
     "publishedAt": "2026-11-26T23:05:14.086Z",
-    "checkedAt": "2026-12-14T00:05:16.196Z"
+    "checkedAt": "2026-12-14T04:05:16.910Z"
   },
   {
     "id": "SP1543712029-57955156907",
@@ -3888,6 +3888,30 @@
     "checkedAt": "2026-12-14T03:35:16.815Z"
   },
   {
+    "id": "SP1511724455-40001847693",
+    "productId": "SP1511724455-40001847693",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:mouse",
+    "categoria": "Informática",
+    "title": "Teclado para jogos com fio 61-Key RGB Backlight Mini Compact USB-C Cabo de alimentação plugável",
+    "price": 84.99,
+    "originalPrice": 202.36,
+    "discount": 58,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/cn-11134207-7ras8-ma2l09c2ztmk6e",
+    "url": "https://s.shopee.com.br/5fr3Mzr55V",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": false,
+    "vendas": 373,
+    "publishedAt": "2026-12-07T03:05:17.731Z",
+    "checkedAt": "2026-12-14T04:05:16.910Z"
+  },
+  {
     "id": "SP432069203-58206129432",
     "productId": "SP432069203-58206129432",
     "marketplace": "shopee",
@@ -3981,7 +4005,7 @@
     "lowest30d": false,
     "vendas": 8440,
     "publishedAt": "2026-12-12T05:35:14.691Z",
-    "checkedAt": "2026-12-14T00:05:16.196Z"
+    "checkedAt": "2026-12-14T04:05:16.910Z"
   },
   {
     "id": "SP983645094-56815620080",
@@ -4197,7 +4221,7 @@
     "lowest30d": true,
     "vendas": 340,
     "publishedAt": "2026-11-24T04:05:29.022Z",
-    "checkedAt": "2026-12-14T00:05:16.196Z"
+    "checkedAt": "2026-12-14T04:05:16.910Z"
   },
   {
     "id": "SP1863032510-58218169635",
@@ -4293,7 +4317,7 @@
     "lowest30d": true,
     "vendas": 1517,
     "publishedAt": "2026-12-09T01:35:30.690Z",
-    "checkedAt": "2026-12-14T00:05:16.196Z"
+    "checkedAt": "2026-12-14T04:05:16.910Z"
   },
   {
     "id": "SP427457955-55359781665",
@@ -4389,7 +4413,7 @@
     "lowest30d": false,
     "vendas": 1129,
     "publishedAt": "2026-11-10T17:05:15.744Z",
-    "checkedAt": "2026-12-14T00:05:16.196Z"
+    "checkedAt": "2026-12-14T04:05:16.910Z"
   },
   {
     "id": "SP1847771333-58216516799",
@@ -4629,7 +4653,7 @@
     "lowest30d": false,
     "vendas": 408,
     "publishedAt": "2026-11-17T18:35:21.440Z",
-    "checkedAt": "2026-12-14T00:05:16.196Z"
+    "checkedAt": "2026-12-14T04:05:16.910Z"
   },
   {
     "id": "SP1166391508-22099559666",
@@ -4749,7 +4773,7 @@
     "lowest30d": false,
     "vendas": 684,
     "publishedAt": "2026-11-23T20:05:17.977Z",
-    "checkedAt": "2026-12-14T00:05:16.196Z"
+    "checkedAt": "2026-12-14T04:05:16.910Z"
   },
   {
     "id": "SP438141773-20999848095",
@@ -4822,30 +4846,6 @@
     "vendas": 1176,
     "publishedAt": "2026-12-10T17:05:17.728Z",
     "checkedAt": "2026-12-14T01:05:24.220Z"
-  },
-  {
-    "id": "SP1511724455-40001847693",
-    "productId": "SP1511724455-40001847693",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:mouse",
-    "categoria": "Informática",
-    "title": "Teclado para jogos com fio 61-Key RGB Backlight Mini Compact USB-C Cabo de alimentação plugável",
-    "price": 92.98,
-    "originalPrice": 202.13,
-    "discount": 54,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/cn-11134207-7ras8-ma2l09c2ztmk6e",
-    "url": "https://s.shopee.com.br/5fr3Mzr55V",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": false,
-    "vendas": 373,
-    "publishedAt": "2026-12-07T03:05:17.731Z",
-    "checkedAt": "2026-12-14T00:05:16.196Z"
   },
   {
     "id": "SP1060793149-21999248147",
@@ -4992,30 +4992,6 @@
     "checkedAt": "2026-12-14T03:05:18.214Z"
   },
   {
-    "id": "SP696313634-23592487207",
-    "productId": "SP696313634-23592487207",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:bolsa feminina",
-    "categoria": "Moda e Calçados",
-    "title": "Mochila Feminino Resistente Reforçada com chaveiro Faculdade e Viagens YIHAN",
-    "price": 37.99,
-    "originalPrice": 80.83,
-    "discount": 53,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/sg-11134201-824ha-mfmrxjljij2m25",
-    "url": "https://s.shopee.com.br/8AYOuZ7kQc",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": false,
-    "vendas": 1734,
-    "publishedAt": "2026-12-11T06:05:18.556Z",
-    "checkedAt": "2026-12-14T00:05:16.196Z"
-  },
-  {
     "id": "SP732034807-58259852687",
     "productId": "SP732034807-58259852687",
     "marketplace": "shopee",
@@ -5037,7 +5013,7 @@
     "lowest30d": false,
     "vendas": 305,
     "publishedAt": "2026-12-11T02:35:17.105Z",
-    "checkedAt": "2026-12-14T00:05:16.196Z"
+    "checkedAt": "2026-12-14T04:05:16.910Z"
   },
   {
     "id": "SP1024858829-23297548294",
@@ -5301,7 +5277,7 @@
     "lowest30d": false,
     "vendas": 556,
     "publishedAt": "2026-12-02T03:05:18.784Z",
-    "checkedAt": "2026-12-14T00:05:16.196Z"
+    "checkedAt": "2026-12-14T04:05:16.910Z"
   },
   {
     "id": "SP1408367819-23394279595",
@@ -5541,7 +5517,7 @@
     "lowest30d": false,
     "vendas": 1102,
     "publishedAt": "2026-12-11T06:05:18.556Z",
-    "checkedAt": "2026-12-14T00:05:16.196Z"
+    "checkedAt": "2026-12-14T04:05:16.910Z"
   },
   {
     "id": "SP1265597786-43763851612",
@@ -5661,7 +5637,7 @@
     "lowest30d": false,
     "vendas": 2056,
     "publishedAt": "2026-12-12T13:05:16.802Z",
-    "checkedAt": "2026-12-14T00:05:16.196Z"
+    "checkedAt": "2026-12-14T04:05:16.910Z"
   },
   {
     "id": "SP325008325-23197371764",
@@ -5949,7 +5925,7 @@
     "lowest30d": false,
     "vendas": 639,
     "publishedAt": "2026-12-11T02:05:30.085Z",
-    "checkedAt": "2026-12-14T00:05:16.196Z"
+    "checkedAt": "2026-12-14T04:05:16.910Z"
   },
   {
     "id": "SP627750190-22997611303",
@@ -5998,6 +5974,30 @@
     "vendas": 1980,
     "publishedAt": "2026-12-10T19:05:19.091Z",
     "checkedAt": "2026-12-14T00:35:14.146Z"
+  },
+  {
+    "id": "SP1217782773-18897750442",
+    "productId": "SP1217782773-18897750442",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:umidificador",
+    "categoria": "Eletrodomésticos",
+    "title": "Aromatizador Automática Difusor de Essencia Aroma e Umidificador de Ar Multifuncional alice bijou-F2",
+    "price": 29.99,
+    "originalPrice": 59.98,
+    "discount": 50,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-lwwv49nnsgqn48",
+    "url": "https://s.shopee.com.br/5AumfubqDK",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": true,
+    "vendas": 2950,
+    "publishedAt": "2026-12-10T14:35:24.070Z",
+    "checkedAt": "2026-12-14T04:05:16.910Z"
   },
   {
     "id": "SP1240425443-22794306940",
@@ -6192,30 +6192,6 @@
     "checkedAt": "2026-12-14T03:35:16.815Z"
   },
   {
-    "id": "SP1217782773-18897750442",
-    "productId": "SP1217782773-18897750442",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:umidificador",
-    "categoria": "Eletrodomésticos",
-    "title": "Aromatizador Automática Difusor de Essencia Aroma e Umidificador de Ar Multifuncional alice bijou-F2",
-    "price": 55.99,
-    "originalPrice": 109.78,
-    "discount": 49,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-lwwv49nnsgqn48",
-    "url": "https://s.shopee.com.br/5AumfubqDK",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": false,
-    "vendas": 2950,
-    "publishedAt": "2026-12-10T14:35:24.070Z",
-    "checkedAt": "2026-12-14T00:05:16.196Z"
-  },
-  {
     "id": "SP1368887676-23694394818",
     "productId": "SP1368887676-23694394818",
     "marketplace": "shopee",
@@ -6360,6 +6336,30 @@
     "checkedAt": "2026-12-14T00:35:14.146Z"
   },
   {
+    "id": "SP696313634-23592487207",
+    "productId": "SP696313634-23592487207",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:bolsa feminina",
+    "categoria": "Moda e Calçados",
+    "title": "Mochila Feminino Resistente Reforçada com chaveiro Faculdade e Viagens YIHAN",
+    "price": 41.99,
+    "originalPrice": 80.75,
+    "discount": 48,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/sg-11134201-824ha-mfmrxjljij2m25",
+    "url": "https://s.shopee.com.br/8AYOuZ7kQc",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": false,
+    "vendas": 1734,
+    "publishedAt": "2026-12-11T06:05:18.556Z",
+    "checkedAt": "2026-12-14T04:05:16.910Z"
+  },
+  {
     "id": "SP1639558656-23394523052",
     "productId": "SP1639558656-23394523052",
     "marketplace": "shopee",
@@ -6477,7 +6477,7 @@
     "lowest30d": false,
     "vendas": 1030,
     "publishedAt": "2026-11-24T23:35:19.345Z",
-    "checkedAt": "2026-12-14T00:05:16.196Z"
+    "checkedAt": "2026-12-14T04:05:16.910Z"
   },
   {
     "id": "SP451332066-23197759025",
@@ -6717,7 +6717,7 @@
     "lowest30d": true,
     "vendas": 1450,
     "publishedAt": "2026-11-29T01:05:26.500Z",
-    "checkedAt": "2026-12-14T00:05:16.196Z"
+    "checkedAt": "2026-12-14T04:05:16.910Z"
   },
   {
     "id": "SP983753255-19197033229",
@@ -6837,7 +6837,7 @@
     "lowest30d": false,
     "vendas": 1597,
     "publishedAt": "2026-11-17T04:05:13.767Z",
-    "checkedAt": "2026-12-14T00:05:16.196Z"
+    "checkedAt": "2026-12-14T04:05:16.910Z"
   },
   {
     "id": "SP1338454963-20899761631",
@@ -7005,7 +7005,7 @@
     "lowest30d": true,
     "vendas": 4326,
     "publishedAt": "2026-11-30T04:05:15.527Z",
-    "checkedAt": "2026-12-14T00:05:16.196Z"
+    "checkedAt": "2026-12-14T04:05:16.910Z"
   },
   {
     "id": "SP1242044379-23094334327",
@@ -7077,7 +7077,7 @@
     "lowest30d": false,
     "vendas": 1683,
     "publishedAt": "2026-12-11T18:05:43.886Z",
-    "checkedAt": "2026-12-14T00:05:16.196Z"
+    "checkedAt": "2026-12-14T04:05:16.910Z"
   },
   {
     "id": "SP1464833466-47666047771",
@@ -7245,7 +7245,7 @@
     "lowest30d": false,
     "vendas": 291,
     "publishedAt": "2026-12-12T05:35:14.691Z",
-    "checkedAt": "2026-12-14T00:05:16.196Z"
+    "checkedAt": "2026-12-14T04:05:16.910Z"
   },
   {
     "id": "SP1615213396-43276211812",
@@ -7317,7 +7317,7 @@
     "lowest30d": false,
     "vendas": 13800,
     "publishedAt": "2026-11-04T00:05:16.817Z",
-    "checkedAt": "2026-12-14T00:05:16.196Z"
+    "checkedAt": "2026-12-14T04:05:16.910Z"
   },
   {
     "id": "SP983753255-23791204929",
@@ -7437,7 +7437,7 @@
     "lowest30d": false,
     "vendas": 5942,
     "publishedAt": "2026-12-01T18:05:16.064Z",
-    "checkedAt": "2026-12-14T00:05:16.196Z"
+    "checkedAt": "2026-12-14T04:05:16.910Z"
   },
   {
     "id": "SP1368787663-20298028495",
@@ -7941,7 +7941,7 @@
     "lowest30d": false,
     "vendas": 2188,
     "publishedAt": "2026-12-02T03:05:18.784Z",
-    "checkedAt": "2026-12-14T00:05:16.196Z"
+    "checkedAt": "2026-12-14T04:05:16.910Z"
   },
   {
     "id": "SP418336777-11794350232",
@@ -8229,7 +8229,7 @@
     "lowest30d": false,
     "vendas": 887,
     "publishedAt": "2026-11-09T16:35:13.630Z",
-    "checkedAt": "2026-12-14T00:05:16.196Z"
+    "checkedAt": "2026-12-14T04:05:16.910Z"
   },
   {
     "id": "SP342086228-40830814218",
@@ -8709,7 +8709,7 @@
     "lowest30d": true,
     "vendas": 714,
     "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-12-14T00:05:16.196Z"
+    "checkedAt": "2026-12-14T04:05:16.910Z"
   },
   {
     "id": "SP1735575008-58255873721",
@@ -8853,7 +8853,7 @@
     "lowest30d": true,
     "vendas": 379,
     "publishedAt": "2026-10-30T14:05:12.702Z",
-    "checkedAt": "2026-12-14T00:05:16.196Z"
+    "checkedAt": "2026-12-14T04:05:16.910Z"
   },
   {
     "id": "SP777798362-43461643565",
@@ -8910,8 +8910,8 @@
     "fonte": "shopee:q:fone bluetooth",
     "categoria": "Eletrônicos",
     "title": "Fone de Ouvido Sem Fio Bluetooth Esportivo 15h Bateria Gancho de Orelha Original C/ Redução de ruído",
-    "price": 76.98,
-    "originalPrice": 248.32,
+    "price": 76.99,
+    "originalPrice": 248.35,
     "discount": 69,
     "base": "vendedor",
     "averagePrice": null,
@@ -8922,10 +8922,10 @@
     "oficial": false,
     "lojaOficial": false,
     "loja": null,
-    "lowest30d": true,
+    "lowest30d": false,
     "vendas": 732,
     "publishedAt": "2026-10-16T11:35:14.250Z",
-    "checkedAt": "2026-12-14T00:05:16.196Z"
+    "checkedAt": "2026-12-14T04:05:16.910Z"
   },
   {
     "id": "SP1157950131-26184366541",
@@ -9045,7 +9045,7 @@
     "lowest30d": true,
     "vendas": 138,
     "publishedAt": "2026-09-29T16:05:17.624Z",
-    "checkedAt": "2026-12-14T00:05:16.196Z"
+    "checkedAt": "2026-12-14T04:05:16.910Z"
   },
   {
     "id": "SP1127030290-22497983911",
@@ -9093,7 +9093,7 @@
     "lowest30d": false,
     "vendas": 192,
     "publishedAt": "2026-10-06T22:35:15.355Z",
-    "checkedAt": "2026-12-14T00:05:16.196Z"
+    "checkedAt": "2026-12-14T04:05:16.910Z"
   },
   {
     "id": "SP1169146045-20799757649",
@@ -9453,7 +9453,7 @@
     "lowest30d": false,
     "vendas": 2097,
     "publishedAt": "2026-10-02T12:05:14.623Z",
-    "checkedAt": "2026-12-14T00:05:16.196Z"
+    "checkedAt": "2026-12-14T04:05:16.910Z"
   },
   {
     "id": "SP1367408218-58209240255",
@@ -9478,30 +9478,6 @@
     "vendas": 1241,
     "publishedAt": "2026-10-21T16:35:13.635Z",
     "checkedAt": "2026-12-14T03:05:18.214Z"
-  },
-  {
-    "id": "SP1550654557-23298543447",
-    "productId": "SP1550654557-23298543447",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:skincare",
-    "categoria": "Beleza",
-    "title": "Kit Skincare Vitamina C Sabonete+Esfoliante+Gel Hidratante+Serum Clareador Dermachem",
-    "price": 39.99,
-    "originalPrice": 121.18,
-    "discount": 67,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-mbp86kciva6x15",
-    "url": "https://s.shopee.com.br/AAJSjPfBNa",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": true,
-    "vendas": 881,
-    "publishedAt": "2026-10-30T11:05:13.469Z",
-    "checkedAt": "2026-12-14T00:05:16.196Z"
   },
   {
     "id": "SP1087983137-22094000249",
@@ -9549,7 +9525,7 @@
     "lowest30d": false,
     "vendas": 364,
     "publishedAt": "2026-10-08T14:05:17.537Z",
-    "checkedAt": "2026-12-14T00:05:16.196Z"
+    "checkedAt": "2026-12-14T04:05:16.910Z"
   },
   {
     "id": "SP499950777-23292945743",
@@ -9646,6 +9622,30 @@
     "vendas": null,
     "publishedAt": "2026-11-19T10:35:16.558Z",
     "checkedAt": "2026-11-23T17:05:15.580Z"
+  },
+  {
+    "id": "SP1550654557-23298543447",
+    "productId": "SP1550654557-23298543447",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:skincare",
+    "categoria": "Beleza",
+    "title": "Kit Skincare Vitamina C Sabonete+Esfoliante+Gel Hidratante+Serum Clareador Dermachem",
+    "price": 40.9,
+    "originalPrice": 120.29,
+    "discount": 66,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-mbp86kciva6x15",
+    "url": "https://s.shopee.com.br/AAJSjPfBNa",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": false,
+    "vendas": 881,
+    "publishedAt": "2026-10-30T11:05:13.469Z",
+    "checkedAt": "2026-12-14T04:05:16.910Z"
   },
   {
     "id": "SP1468415010-58201942490",
@@ -9981,7 +9981,7 @@
     "lowest30d": false,
     "vendas": 3527,
     "publishedAt": "2026-10-13T04:05:13.221Z",
-    "checkedAt": "2026-12-14T00:05:16.196Z"
+    "checkedAt": "2026-12-14T04:05:16.910Z"
   },
   {
     "id": "SP1638793253-23299239521",
@@ -10077,7 +10077,7 @@
     "lowest30d": false,
     "vendas": 183,
     "publishedAt": "2026-11-04T20:35:14.814Z",
-    "checkedAt": "2026-12-13T23:35:14.854Z"
+    "checkedAt": "2026-12-14T04:05:16.910Z"
   },
   {
     "id": "SP1136572611-50362394762",
@@ -10341,7 +10341,7 @@
     "lowest30d": false,
     "vendas": 986,
     "publishedAt": "2026-10-29T23:16:03.870Z",
-    "checkedAt": "2026-12-14T00:05:16.196Z"
+    "checkedAt": "2026-12-14T04:05:16.910Z"
   },
   {
     "id": "SP1028459403-58258154242",
@@ -10821,7 +10821,7 @@
     "lowest30d": false,
     "vendas": 838,
     "publishedAt": "2026-09-23T03:30:08.026Z",
-    "checkedAt": "2026-12-13T23:35:14.854Z"
+    "checkedAt": "2026-12-14T04:05:16.910Z"
   },
   {
     "id": "SP1362613236-27893329314",
@@ -11064,6 +11064,54 @@
     "checkedAt": "2026-12-14T01:35:14.214Z"
   },
   {
+    "id": "SP415175805-20103606180",
+    "productId": "SP415175805-20103606180",
+    "marketplace": "shopee",
+    "fonte": "shopee:lista:2",
+    "categoria": "Mais vendidos",
+    "title": "Maquina De Barbear e Aparador Pelos Elétrico 3 Em 1",
+    "price": 48.39,
+    "originalPrice": 130.78,
+    "discount": 63,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/04527aa2d9d6a2e8d2b68d715f079947",
+    "url": "https://s.shopee.com.br/LpX7Xsg2e",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": false,
+    "vendas": 8870,
+    "publishedAt": "2026-10-25T12:35:16.896Z",
+    "checkedAt": "2026-12-14T04:05:16.910Z"
+  },
+  {
+    "id": "SP1511724455-43203256115",
+    "productId": "SP1511724455-43203256115",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:fone bluetooth",
+    "categoria": "Eletrônicos",
+    "title": "Fone de ouvido TWS com condução óssea, sem fio, Bluetooth 5.3, clip-on, display digital, redução de ruído verdadeira -LU",
+    "price": 36.99,
+    "originalPrice": 99.97,
+    "discount": 63,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/cn-11134207-820l4-motd9a2j42dre4",
+    "url": "https://s.shopee.com.br/3g5z5fgOrA",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": false,
+    "vendas": 566,
+    "publishedAt": "2026-10-16T11:35:14.250Z",
+    "checkedAt": "2026-12-14T04:05:16.910Z"
+  },
+  {
     "id": "SP1398610040-58253687690",
     "productId": "SP1398610040-58253687690",
     "marketplace": "shopee",
@@ -11208,30 +11256,6 @@
     "checkedAt": "2026-12-14T01:05:24.220Z"
   },
   {
-    "id": "SP415175805-20103606180",
-    "productId": "SP415175805-20103606180",
-    "marketplace": "shopee",
-    "fonte": "shopee:lista:2",
-    "categoria": "Mais vendidos",
-    "title": "Maquina De Barbear e Aparador Pelos Elétrico 3 Em 1",
-    "price": 48.99,
-    "originalPrice": 128.92,
-    "discount": 62,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/04527aa2d9d6a2e8d2b68d715f079947",
-    "url": "https://s.shopee.com.br/LpX7Xsg2e",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": false,
-    "vendas": 8870,
-    "publishedAt": "2026-10-25T12:35:16.896Z",
-    "checkedAt": "2026-12-13T23:35:14.854Z"
-  },
-  {
     "id": "SP1438243592-22894353600",
     "productId": "SP1438243592-22894353600",
     "marketplace": "shopee",
@@ -11373,7 +11397,7 @@
     "lowest30d": false,
     "vendas": 253,
     "publishedAt": "2026-10-24T18:05:15.825Z",
-    "checkedAt": "2026-12-13T23:35:14.854Z"
+    "checkedAt": "2026-12-14T04:05:16.910Z"
   },
   {
     "id": "SP1510947962-28040999242",
@@ -11397,7 +11421,7 @@
     "lowest30d": true,
     "vendas": 1150,
     "publishedAt": "2026-11-22T21:05:16.867Z",
-    "checkedAt": "2026-12-13T23:35:14.854Z"
+    "checkedAt": "2026-12-14T04:05:16.910Z"
   },
   {
     "id": "SP1600125401-22194351604",
@@ -11446,30 +11470,6 @@
     "vendas": 1493,
     "publishedAt": "2026-11-20T08:35:14.509Z",
     "checkedAt": "2026-12-14T03:35:16.815Z"
-  },
-  {
-    "id": "SP1553752047-18499859533",
-    "productId": "SP1553752047-18499859533",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:aspirador",
-    "categoria": "Eletrodomésticos",
-    "title": "Mini Aspirador Soprador faz Vácuo 5 Em 1 Ar Portátil Usb",
-    "price": 33.99,
-    "originalPrice": 87.15,
-    "discount": 61,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/sg-11134201-82580-msuzyeohdgxx36",
-    "url": "https://s.shopee.com.br/W8xqYIT3R",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": false,
-    "vendas": 733,
-    "publishedAt": "2026-10-07T13:55:18.295Z",
-    "checkedAt": "2026-12-13T23:35:14.854Z"
   },
   {
     "id": "SP402093902-16610423861",
@@ -11784,30 +11784,6 @@
     "checkedAt": "2026-12-14T03:35:16.815Z"
   },
   {
-    "id": "SP1511724455-43203256115",
-    "productId": "SP1511724455-43203256115",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:fone bluetooth",
-    "categoria": "Eletrônicos",
-    "title": "Fone de ouvido TWS com condução óssea, sem fio, Bluetooth 5.3, clip-on, display digital, redução de ruído verdadeira -LU",
-    "price": 39.89,
-    "originalPrice": 99.73,
-    "discount": 60,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/cn-11134207-820l4-motd9a2j42dre4",
-    "url": "https://s.shopee.com.br/3g5z5fgOrA",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": false,
-    "vendas": 566,
-    "publishedAt": "2026-10-16T11:35:14.250Z",
-    "checkedAt": "2026-12-13T23:35:14.854Z"
-  },
-  {
     "id": "SP1594568364-58264681920",
     "productId": "SP1594568364-58264681920",
     "marketplace": "shopee",
@@ -11998,5 +11974,29 @@
     "vendas": 1743,
     "publishedAt": "2026-09-30T15:32:03.838Z",
     "checkedAt": "2026-12-14T03:05:18.214Z"
+  },
+  {
+    "id": "SP612306550-23798735982",
+    "productId": "SP612306550-23798735982",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:lampada led",
+    "categoria": "Eletrônicos",
+    "title": "Luz LED para Armário 60cm com Sensor - 3 Cores (Branco/Quente/Natural) Ultra Fina e Recarregável",
+    "price": 36.99,
+    "originalPrice": 90.22,
+    "discount": 59,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-mdbhrl9n114xce",
+    "url": "https://s.shopee.com.br/6L6lj0ORDK",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": false,
+    "vendas": 1940,
+    "publishedAt": "2026-12-14T04:05:16.910Z",
+    "checkedAt": "2026-12-14T04:05:16.910Z"
   }
 ]
