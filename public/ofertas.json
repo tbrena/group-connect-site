@@ -189,7 +189,7 @@
     "lowest30d": true,
     "vendas": 4852,
     "publishedAt": "2026-09-25T02:35:16.133Z",
-    "checkedAt": "2026-12-14T02:05:23.738Z"
+    "checkedAt": "2026-12-14T05:40:01.001Z"
   },
   {
     "id": "SP1386802886-58206192037",
@@ -357,7 +357,7 @@
     "lowest30d": true,
     "vendas": 7369,
     "publishedAt": "2026-10-06T02:30:18.499Z",
-    "checkedAt": "2026-12-14T02:05:23.738Z"
+    "checkedAt": "2026-12-14T05:40:01.001Z"
   },
   {
     "id": "SP1065370199-58217236158",
@@ -454,30 +454,6 @@
     "vendas": 2566,
     "publishedAt": "2026-11-12T03:35:22.093Z",
     "checkedAt": "2026-12-14T05:35:13.930Z"
-  },
-  {
-    "id": "SP1927337589-58217716573",
-    "productId": "SP1927337589-58217716573",
-    "marketplace": "shopee",
-    "fonte": "shopee:lista:2",
-    "categoria": "Mais vendidos",
-    "title": "Bicicleta EléTrica DobráVel Para Adultos 9Cavalo, Pedal Tripulado, Compras Ao Ar Livre, Viagem Bicicleta Scooter EléTric",
-    "price": 2299.88,
-    "originalPrice": 6969.33,
-    "discount": 67,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820l8-msuupcouf405c7",
-    "url": "https://s.shopee.com.br/3qPP7NTya1",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": false,
-    "vendas": 359,
-    "publishedAt": "2026-12-13T02:35:15.178Z",
-    "checkedAt": "2026-12-14T02:05:23.738Z"
   },
   {
     "id": "SP373745451-18851676374",
@@ -645,7 +621,7 @@
     "lowest30d": true,
     "vendas": 236,
     "publishedAt": "2026-09-25T00:35:15.497Z",
-    "checkedAt": "2026-12-14T02:05:23.738Z"
+    "checkedAt": "2026-12-14T05:40:01.001Z"
   },
   {
     "id": "SP1451743836-22098374055",
@@ -669,7 +645,7 @@
     "lowest30d": false,
     "vendas": 1697,
     "publishedAt": "2026-11-23T21:35:14.553Z",
-    "checkedAt": "2026-12-14T02:05:23.738Z"
+    "checkedAt": "2026-12-14T05:40:01.001Z"
   },
   {
     "id": "SP1663123000-58213548831",
@@ -813,7 +789,7 @@
     "lowest30d": false,
     "vendas": 1781,
     "publishedAt": "2026-09-27T13:35:14.120Z",
-    "checkedAt": "2026-12-14T02:05:23.738Z"
+    "checkedAt": "2026-12-14T05:40:01.001Z"
   },
   {
     "id": "SP1345043704-22693513091",
@@ -822,8 +798,8 @@
     "fonte": "shopee:q:bolsa feminina",
     "categoria": "Moda e Calçados",
     "title": "ROMANTIC CROWN Boisa de Ombro Feminino com Alça Ajustável, Bolsa Feminina Elegante com Couro Sintetico Preto, Presente",
-    "price": 69.98,
-    "originalPrice": 212.06,
+    "price": 69.99,
+    "originalPrice": 212.09,
     "discount": 67,
     "base": "vendedor",
     "averagePrice": null,
@@ -837,7 +813,7 @@
     "lowest30d": false,
     "vendas": 3652,
     "publishedAt": "2026-11-27T03:35:15.222Z",
-    "checkedAt": "2026-12-14T02:05:23.738Z"
+    "checkedAt": "2026-12-14T05:40:01.001Z"
   },
   {
     "id": "SP1779568981-58212580166",
@@ -861,7 +837,7 @@
     "lowest30d": false,
     "vendas": 896,
     "publishedAt": "2026-10-23T04:05:19.715Z",
-    "checkedAt": "2026-12-14T02:05:23.738Z"
+    "checkedAt": "2026-12-14T05:40:01.001Z"
   },
   {
     "id": "SP1232299933-57358236213",
@@ -912,6 +888,30 @@
     "checkedAt": "2026-12-14T05:35:13.930Z"
   },
   {
+    "id": "SP1927337589-58217716573",
+    "productId": "SP1927337589-58217716573",
+    "marketplace": "shopee",
+    "fonte": "shopee:lista:2",
+    "categoria": "Mais vendidos",
+    "title": "Bicicleta EléTrica DobráVel Para Adultos 9Cavalo, Pedal Tripulado, Compras Ao Ar Livre, Viagem Bicicleta Scooter EléTric",
+    "price": 2299.88,
+    "originalPrice": 6764.35,
+    "discount": 66,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820l8-msuupcouf405c7",
+    "url": "https://s.shopee.com.br/3qPP7NTya1",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": false,
+    "vendas": 359,
+    "publishedAt": "2026-12-13T02:35:15.178Z",
+    "checkedAt": "2026-12-14T05:40:01.001Z"
+  },
+  {
     "id": "SP1545189381-58263102378",
     "productId": "SP1545189381-58263102378",
     "marketplace": "shopee",
@@ -934,30 +934,6 @@
     "vendas": 1670,
     "publishedAt": "2026-11-24T00:35:19.662Z",
     "checkedAt": "2026-12-14T05:35:13.930Z"
-  },
-  {
-    "id": "SP305544748-23698781271",
-    "productId": "SP305544748-23698781271",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:legging",
-    "categoria": "Moda e Calçados",
-    "title": "Calça Pantalona Alfaiataria Feminina Cintura Alta com Cinto Zíper Lateral Flare Social Bolsos",
-    "price": 37.9,
-    "originalPrice": 111.47,
-    "discount": 66,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820l9-mqyzghl27d3b41",
-    "url": "https://s.shopee.com.br/50bMTeoSnS",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": false,
-    "vendas": 4205,
-    "publishedAt": "2026-11-10T19:35:14.557Z",
-    "checkedAt": "2026-12-14T02:05:23.738Z"
   },
   {
     "id": "SP1043389652-23998793385",
@@ -1437,7 +1413,7 @@
     "lowest30d": true,
     "vendas": 591,
     "publishedAt": "2026-11-05T16:35:15.720Z",
-    "checkedAt": "2026-12-14T02:05:23.738Z"
+    "checkedAt": "2026-12-14T05:40:01.001Z"
   },
   {
     "id": "MLB5574611833",
@@ -1654,6 +1630,30 @@
     "vendas": 1393,
     "publishedAt": "2026-12-11T07:35:16.321Z",
     "checkedAt": "2026-12-14T02:35:16.891Z"
+  },
+  {
+    "id": "SP305544748-23698781271",
+    "productId": "SP305544748-23698781271",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:legging",
+    "categoria": "Moda e Calçados",
+    "title": "Calça Pantalona Alfaiataria Feminina Cintura Alta com Cinto Zíper Lateral Flare Social Bolsos",
+    "price": 39.89,
+    "originalPrice": 110.81,
+    "discount": 64,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820l9-mqyzghl27d3b41",
+    "url": "https://s.shopee.com.br/50bMTeoSnS",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": false,
+    "vendas": 4205,
+    "publishedAt": "2026-11-10T19:35:14.557Z",
+    "checkedAt": "2026-12-14T05:40:01.001Z"
   },
   {
     "id": "SP1272600089-18597998986",
@@ -2229,7 +2229,7 @@
     "lowest30d": false,
     "vendas": 1432,
     "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-12-14T02:05:23.738Z"
+    "checkedAt": "2026-12-14T05:40:01.001Z"
   },
   {
     "id": "SP391739739-18397808004",
@@ -2325,7 +2325,7 @@
     "lowest30d": true,
     "vendas": 508,
     "publishedAt": "2026-11-10T14:35:19.275Z",
-    "checkedAt": "2026-12-14T02:05:23.738Z"
+    "checkedAt": "2026-12-14T05:40:01.001Z"
   },
   {
     "id": "SP1562642590-23899298854",
@@ -2446,6 +2446,30 @@
     "vendas": 2636,
     "publishedAt": "2026-09-24T10:05:16.579Z",
     "checkedAt": "2026-12-14T05:05:16.724Z"
+  },
+  {
+    "id": "SP1552414821-58265110232",
+    "productId": "SP1552414821-58265110232",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:brinquedo",
+    "categoria": "Brinquedos",
+    "title": "Mini Geladeira Mini brands Brinquedo Infantil Minis",
+    "price": 77.9,
+    "originalPrice": 199.74,
+    "discount": 61,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/sg-11134201-82589-mr6nxtpjmfphe3",
+    "url": "https://s.shopee.com.br/7AfrBjawHo",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": false,
+    "vendas": 2485,
+    "publishedAt": "2026-12-14T05:35:13.930Z",
+    "checkedAt": "2026-12-14T05:35:13.930Z"
   },
   {
     "id": "SP959010869-22294648786",
@@ -2589,7 +2613,7 @@
     "lowest30d": false,
     "vendas": 2245,
     "publishedAt": "2026-10-01T20:05:19.306Z",
-    "checkedAt": "2026-12-14T02:05:23.738Z"
+    "checkedAt": "2026-12-14T05:40:01.001Z"
   },
   {
     "id": "SP447122151-22792005725",
@@ -2685,7 +2709,7 @@
     "lowest30d": false,
     "vendas": 3179,
     "publishedAt": "2026-11-27T04:05:17.697Z",
-    "checkedAt": "2026-12-14T02:05:23.738Z"
+    "checkedAt": "2026-12-14T05:40:01.001Z"
   },
   {
     "id": "SP1557539807-58208104098",
@@ -2757,7 +2781,7 @@
     "lowest30d": false,
     "vendas": 5606,
     "publishedAt": "2026-11-25T08:35:16.087Z",
-    "checkedAt": "2026-12-14T02:05:23.738Z"
+    "checkedAt": "2026-12-14T05:40:01.001Z"
   },
   {
     "id": "SP1240425443-23893313838",
@@ -2949,7 +2973,7 @@
     "lowest30d": false,
     "vendas": 732,
     "publishedAt": "2026-12-11T01:05:14.391Z",
-    "checkedAt": "2026-12-14T02:05:23.738Z"
+    "checkedAt": "2026-12-14T05:40:01.001Z"
   },
   {
     "id": "SP408653169-46360468172",
@@ -3621,7 +3645,7 @@
     "lowest30d": false,
     "vendas": 174,
     "publishedAt": "2026-11-27T04:05:17.697Z",
-    "checkedAt": "2026-12-14T02:05:23.738Z"
+    "checkedAt": "2026-12-14T05:40:01.001Z"
   },
   {
     "id": "SP1493421921-21998324835",
@@ -3741,7 +3765,7 @@
     "lowest30d": false,
     "vendas": 1464,
     "publishedAt": "2026-12-12T04:05:17.408Z",
-    "checkedAt": "2026-12-14T02:05:23.738Z"
+    "checkedAt": "2026-12-14T05:40:01.001Z"
   },
   {
     "id": "SP1553811678-20799892548",
@@ -4509,7 +4533,7 @@
     "lowest30d": false,
     "vendas": 5743,
     "publishedAt": "2026-12-11T10:35:16.830Z",
-    "checkedAt": "2026-12-14T02:05:23.738Z"
+    "checkedAt": "2026-12-14T05:40:01.001Z"
   },
   {
     "id": "SP1459307687-18199657078",
@@ -4941,7 +4965,7 @@
     "lowest30d": true,
     "vendas": 1547,
     "publishedAt": "2026-11-21T11:35:16.881Z",
-    "checkedAt": "2026-12-14T02:05:23.738Z"
+    "checkedAt": "2026-12-14T05:40:01.001Z"
   },
   {
     "id": "SP1566977006-58202231060",
@@ -5040,6 +5064,30 @@
     "checkedAt": "2026-12-14T03:05:18.214Z"
   },
   {
+    "id": "SP457864097-8083342653",
+    "productId": "SP457864097-8083342653",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:maquiagem",
+    "categoria": "Beleza",
+    "title": "MISSHA M Perfect Cover BB Cream SPF42 PA+++ 20ml / 50ml | Embalagem em Renovação",
+    "price": 38.61,
+    "originalPrice": 82.15,
+    "discount": 53,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/sg-11134207-821dl-mgn8wp71aadkdf",
+    "url": "https://s.shopee.com.br/4fyW53Sqee",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": false,
+    "vendas": 3635,
+    "publishedAt": "2026-12-01T03:05:25.518Z",
+    "checkedAt": "2026-12-14T05:40:01.001Z"
+  },
+  {
     "id": "SP1857953125-58262984923",
     "productId": "SP1857953125-58262984923",
     "marketplace": "shopee",
@@ -5085,7 +5133,7 @@
     "lowest30d": false,
     "vendas": 688,
     "publishedAt": "2026-11-27T05:05:25.413Z",
-    "checkedAt": "2026-12-14T02:05:23.738Z"
+    "checkedAt": "2026-12-14T05:40:01.001Z"
   },
   {
     "id": "SP898761179-55468658052",
@@ -5325,7 +5373,7 @@
     "lowest30d": false,
     "vendas": 2368,
     "publishedAt": "2026-11-29T11:35:15.529Z",
-    "checkedAt": "2026-12-14T02:05:23.738Z"
+    "checkedAt": "2026-12-14T05:40:01.001Z"
   },
   {
     "id": "SP1485077747-58252016104",
@@ -5373,30 +5421,6 @@
     "lowest30d": true,
     "vendas": 1429,
     "publishedAt": "2026-11-25T07:35:21.260Z",
-    "checkedAt": "2026-12-14T04:35:15.853Z"
-  },
-  {
-    "id": "SP1501872703-58209823545",
-    "productId": "SP1501872703-58209823545",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:relogio masculino",
-    "categoria": "Moda e Calçados",
-    "title": "Tenis Masculino + Relogio + Meia Esportivo Versatil Corrida Treino Academia Envio Imediato",
-    "price": 57.56,
-    "originalPrice": 119.92,
-    "discount": 52,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820m7-mnmuhfc5e1hg35",
-    "url": "https://s.shopee.com.br/50bMZhQ5pZ",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": true,
-    "vendas": 1721,
-    "publishedAt": "2026-11-23T06:35:19.735Z",
     "checkedAt": "2026-12-14T04:35:15.853Z"
   },
   {
@@ -5493,7 +5517,7 @@
     "lowest30d": true,
     "vendas": 502,
     "publishedAt": "2026-12-11T16:05:20.153Z",
-    "checkedAt": "2026-12-14T02:05:23.738Z"
+    "checkedAt": "2026-12-14T05:40:01.001Z"
   },
   {
     "id": "SP1284795277-23594826253",
@@ -5589,7 +5613,7 @@
     "lowest30d": false,
     "vendas": 1048,
     "publishedAt": "2026-12-11T01:35:18.162Z",
-    "checkedAt": "2026-12-14T02:05:23.738Z"
+    "checkedAt": "2026-12-14T05:40:01.001Z"
   },
   {
     "id": "SP766187556-23899779442",
@@ -5613,7 +5637,7 @@
     "lowest30d": true,
     "vendas": 1116,
     "publishedAt": "2026-12-12T15:05:17.619Z",
-    "checkedAt": "2026-12-14T02:05:23.738Z"
+    "checkedAt": "2026-12-14T05:40:01.001Z"
   },
   {
     "id": "SP556197048-10763005356",
@@ -5757,7 +5781,7 @@
     "lowest30d": false,
     "vendas": 6338,
     "publishedAt": "2026-12-12T03:35:19.087Z",
-    "checkedAt": "2026-12-14T02:05:23.738Z"
+    "checkedAt": "2026-12-14T05:40:01.001Z"
   },
   {
     "id": "SP1650332851-58209270410",
@@ -5877,7 +5901,7 @@
     "lowest30d": false,
     "vendas": 8667,
     "publishedAt": "2026-12-11T16:05:20.153Z",
-    "checkedAt": "2026-12-14T02:05:23.738Z"
+    "checkedAt": "2026-12-14T05:40:01.001Z"
   },
   {
     "id": "SP346235717-3175146832",
@@ -6054,8 +6078,8 @@
     "fonte": "shopee:q:carregador",
     "categoria": "Celulares",
     "title": "Kit Cabo Carregador Carregamento Rápido ZHIKE Adaptador GaN 4 em 1 Tipo C iP 2.0M Silicone Dados",
-    "price": 32.9,
-    "originalPrice": 65.8,
+    "price": 32.79,
+    "originalPrice": 65.58,
     "discount": 50,
     "base": "vendedor",
     "averagePrice": null,
@@ -6069,7 +6093,7 @@
     "lowest30d": false,
     "vendas": 3623,
     "publishedAt": "2026-12-02T03:35:16.400Z",
-    "checkedAt": "2026-12-14T02:05:23.738Z"
+    "checkedAt": "2026-12-14T05:40:01.001Z"
   },
   {
     "id": "SP983753255-23691204900",
@@ -6213,7 +6237,7 @@
     "lowest30d": false,
     "vendas": 8185,
     "publishedAt": "2026-12-07T16:05:34.229Z",
-    "checkedAt": "2026-12-14T02:05:23.738Z"
+    "checkedAt": "2026-12-14T05:40:01.001Z"
   },
   {
     "id": "SP1719094091-58203878080",
@@ -6600,30 +6624,6 @@
     "checkedAt": "2026-12-14T02:35:16.891Z"
   },
   {
-    "id": "SP457864097-8083342653",
-    "productId": "SP457864097-8083342653",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:maquiagem",
-    "categoria": "Beleza",
-    "title": "MISSHA M Perfect Cover BB Cream SPF42 PA+++ 20ml / 50ml | Embalagem em Renovação",
-    "price": 42.97,
-    "originalPrice": 81.08,
-    "discount": 47,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/sg-11134207-821dl-mgn8wp71aadkdf",
-    "url": "https://s.shopee.com.br/4fyW53Sqee",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": false,
-    "vendas": 3635,
-    "publishedAt": "2026-12-01T03:05:25.518Z",
-    "checkedAt": "2026-12-14T02:05:23.738Z"
-  },
-  {
     "id": "SP547426318-22398720647",
     "productId": "SP547426318-22398720647",
     "marketplace": "shopee",
@@ -7005,7 +7005,7 @@
     "lowest30d": false,
     "vendas": 305,
     "publishedAt": "2026-12-13T06:35:15.779Z",
-    "checkedAt": "2026-12-14T02:05:23.738Z"
+    "checkedAt": "2026-12-14T05:40:01.001Z"
   },
   {
     "id": "SP1368787663-58201279644",
@@ -7029,7 +7029,7 @@
     "lowest30d": false,
     "vendas": 2605,
     "publishedAt": "2026-12-12T03:05:19.233Z",
-    "checkedAt": "2026-12-14T02:05:23.738Z"
+    "checkedAt": "2026-12-14T05:40:01.001Z"
   },
   {
     "id": "SP1055269003-22998482488",
@@ -7125,7 +7125,7 @@
     "lowest30d": false,
     "vendas": 2394,
     "publishedAt": "2026-12-05T01:35:16.496Z",
-    "checkedAt": "2026-12-14T02:05:23.738Z"
+    "checkedAt": "2026-12-14T05:40:01.001Z"
   },
   {
     "id": "SP845996343-17288420955",
@@ -7461,7 +7461,7 @@
     "lowest30d": true,
     "vendas": 982,
     "publishedAt": "2026-12-01T17:35:28.524Z",
-    "checkedAt": "2026-12-14T02:05:23.738Z"
+    "checkedAt": "2026-12-14T05:40:01.001Z"
   },
   {
     "id": "SP862332348-21198283179",
@@ -7509,7 +7509,7 @@
     "lowest30d": false,
     "vendas": 874,
     "publishedAt": "2026-11-30T22:05:14.999Z",
-    "checkedAt": "2026-12-14T02:05:23.738Z"
+    "checkedAt": "2026-12-14T05:40:01.001Z"
   },
   {
     "id": "SP1295467768-55050251437",
@@ -7893,7 +7893,7 @@
     "lowest30d": false,
     "vendas": 2296,
     "publishedAt": "2026-12-03T16:35:19.297Z",
-    "checkedAt": "2026-12-14T02:05:23.738Z"
+    "checkedAt": "2026-12-14T05:40:01.001Z"
   },
   {
     "id": "SP684093273-22996168840",
@@ -8061,7 +8061,7 @@
     "lowest30d": false,
     "vendas": 3245,
     "publishedAt": "2026-11-25T02:05:18.079Z",
-    "checkedAt": "2026-12-14T02:05:23.738Z"
+    "checkedAt": "2026-12-14T05:40:01.001Z"
   },
   {
     "id": "SP1296642221-23797969162",
@@ -8133,7 +8133,7 @@
     "lowest30d": false,
     "vendas": 2334,
     "publishedAt": "2026-12-02T21:05:15.869Z",
-    "checkedAt": "2026-12-14T02:05:23.738Z"
+    "checkedAt": "2026-12-14T05:40:01.001Z"
   },
   {
     "id": "SP372729226-23393283391",
@@ -8469,7 +8469,7 @@
     "lowest30d": false,
     "vendas": 2465,
     "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-12-14T02:05:23.738Z"
+    "checkedAt": "2026-12-14T05:40:01.001Z"
   },
   {
     "id": "SP1351679961-21798030664",
@@ -8934,8 +8934,8 @@
     "fonte": "shopee:q:legging",
     "categoria": "Moda e Calçados",
     "title": "Calça Legging Plus Size Bailarina Flare Flanelada Boca De Sino",
-    "price": 36.9,
-    "originalPrice": 119.03,
+    "price": 36.99,
+    "originalPrice": 119.32,
     "discount": 69,
     "base": "vendedor",
     "averagePrice": null,
@@ -8946,10 +8946,10 @@
     "oficial": false,
     "lojaOficial": false,
     "loja": null,
-    "lowest30d": true,
+    "lowest30d": false,
     "vendas": 428,
     "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-12-14T02:05:23.738Z"
+    "checkedAt": "2026-12-14T05:40:01.001Z"
   },
   {
     "id": "SP1627872094-58200782275",
@@ -9069,7 +9069,7 @@
     "lowest30d": false,
     "vendas": 1093,
     "publishedAt": "2026-10-25T00:18:59.810Z",
-    "checkedAt": "2026-12-14T02:05:23.738Z"
+    "checkedAt": "2026-12-14T05:40:01.001Z"
   },
   {
     "id": "SP1593878986-58251903986",
@@ -9189,7 +9189,7 @@
     "lowest30d": true,
     "vendas": 2507,
     "publishedAt": "2026-11-10T17:35:17.311Z",
-    "checkedAt": "2026-12-14T02:05:23.738Z"
+    "checkedAt": "2026-12-14T05:40:01.001Z"
   },
   {
     "id": "SP790605924-22897149838",
@@ -9237,7 +9237,7 @@
     "lowest30d": false,
     "vendas": 673,
     "publishedAt": "2026-10-22T22:35:18.344Z",
-    "checkedAt": "2026-12-14T02:05:23.738Z"
+    "checkedAt": "2026-12-14T05:40:01.001Z"
   },
   {
     "id": "SP1870601214-22399680511",
@@ -9285,7 +9285,7 @@
     "lowest30d": true,
     "vendas": 322,
     "publishedAt": "2026-10-24T13:05:16.509Z",
-    "checkedAt": "2026-12-14T02:05:23.738Z"
+    "checkedAt": "2026-12-14T05:40:01.001Z"
   },
   {
     "id": "SP668573344-23094663798",
@@ -9333,7 +9333,7 @@
     "lowest30d": true,
     "vendas": 7409,
     "publishedAt": "2026-09-25T10:35:15.579Z",
-    "checkedAt": "2026-12-14T02:05:23.738Z"
+    "checkedAt": "2026-12-14T05:40:01.001Z"
   },
   {
     "id": "SP1557539807-58206309096",
@@ -9837,7 +9837,7 @@
     "lowest30d": true,
     "vendas": 127,
     "publishedAt": "2026-10-29T00:24:09.917Z",
-    "checkedAt": "2026-12-14T02:05:23.738Z"
+    "checkedAt": "2026-12-14T05:40:01.001Z"
   },
   {
     "id": "SP1520177807-58251938132",
@@ -9862,30 +9862,6 @@
     "vendas": 565,
     "publishedAt": "2026-10-29T00:24:09.917Z",
     "checkedAt": "2026-12-14T03:35:16.815Z"
-  },
-  {
-    "id": "SP1022889520-29058857695",
-    "productId": "SP1022889520-29058857695",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:fone de ouvido",
-    "categoria": "Eletrônicos",
-    "title": "Lenovo GM2 PRO Fone de ouvido para jogos de baixa latência Cancelamento inteligente de ruído",
-    "price": 58.99,
-    "originalPrice": 168.54,
-    "discount": 65,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/cn-11134207-7ras8-m5vbeyo02t9y3b",
-    "url": "https://s.shopee.com.br/9KkLlnZx3C",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": false,
-    "vendas": 2425,
-    "publishedAt": "2026-10-17T23:25:22.284Z",
-    "checkedAt": "2026-12-14T02:05:23.738Z"
   },
   {
     "id": "SP720952207-23092879057",
@@ -9933,7 +9909,7 @@
     "lowest30d": false,
     "vendas": 315,
     "publishedAt": "2026-09-30T22:05:15.385Z",
-    "checkedAt": "2026-12-14T02:05:23.738Z"
+    "checkedAt": "2026-12-14T05:40:01.001Z"
   },
   {
     "id": "SP574679875-58215606510",
@@ -10101,7 +10077,7 @@
     "lowest30d": false,
     "vendas": 539,
     "publishedAt": "2026-10-05T06:59:31.081Z",
-    "checkedAt": "2026-12-14T02:05:23.738Z"
+    "checkedAt": "2026-12-14T05:40:01.001Z"
   },
   {
     "id": "MLB6162191874",
@@ -10197,7 +10173,7 @@
     "lowest30d": true,
     "vendas": 1104,
     "publishedAt": "2026-10-02T12:05:14.623Z",
-    "checkedAt": "2026-12-14T02:05:23.738Z"
+    "checkedAt": "2026-12-14T05:40:01.001Z"
   },
   {
     "id": "SP1634545368-23194887722",
@@ -10221,7 +10197,7 @@
     "lowest30d": false,
     "vendas": 304,
     "publishedAt": "2026-10-05T06:59:31.081Z",
-    "checkedAt": "2026-12-14T02:05:23.738Z"
+    "checkedAt": "2026-12-14T05:40:01.001Z"
   },
   {
     "id": "SP1585429562-58201056244",
@@ -10462,6 +10438,30 @@
     "vendas": 3213,
     "publishedAt": "2026-10-22T22:35:18.344Z",
     "checkedAt": "2026-12-14T02:35:16.891Z"
+  },
+  {
+    "id": "SP1022889520-29058857695",
+    "productId": "SP1022889520-29058857695",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:fone de ouvido",
+    "categoria": "Eletrônicos",
+    "title": "Lenovo GM2 PRO Fone de ouvido para jogos de baixa latência Cancelamento inteligente de ruído",
+    "price": 56.99,
+    "originalPrice": 158.31,
+    "discount": 64,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/cn-11134207-7ras8-m5vbeyo02t9y3b",
+    "url": "https://s.shopee.com.br/9KkLlnZx3C",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": false,
+    "vendas": 2425,
+    "publishedAt": "2026-10-17T23:25:22.284Z",
+    "checkedAt": "2026-12-14T05:40:01.001Z"
   },
   {
     "id": "SP1488641545-23099195917",
@@ -10749,7 +10749,7 @@
     "lowest30d": false,
     "vendas": 426,
     "publishedAt": "2026-09-27T13:05:16.528Z",
-    "checkedAt": "2026-12-14T01:35:14.214Z"
+    "checkedAt": "2026-12-14T05:40:01.001Z"
   },
   {
     "id": "SP1209650911-22394645339",
@@ -10893,7 +10893,7 @@
     "lowest30d": true,
     "vendas": 1079,
     "publishedAt": "2026-11-17T01:05:14.682Z",
-    "checkedAt": "2026-12-14T02:05:23.738Z"
+    "checkedAt": "2026-12-14T05:40:01.001Z"
   },
   {
     "id": "SP837245818-45301021293",
@@ -10989,7 +10989,7 @@
     "lowest30d": false,
     "vendas": 686,
     "publishedAt": "2026-10-25T06:35:13.427Z",
-    "checkedAt": "2026-12-14T01:35:14.214Z"
+    "checkedAt": "2026-12-14T05:40:01.001Z"
   },
   {
     "id": "SP1286676196-58263880417",
@@ -11013,7 +11013,7 @@
     "lowest30d": true,
     "vendas": 1136,
     "publishedAt": "2026-10-04T19:05:13.218Z",
-    "checkedAt": "2026-12-14T01:35:14.214Z"
+    "checkedAt": "2026-12-14T05:40:01.001Z"
   },
   {
     "id": "SP1263962250-20897785759",
@@ -11037,7 +11037,7 @@
     "lowest30d": false,
     "vendas": 368,
     "publishedAt": "2026-09-28T02:35:16.754Z",
-    "checkedAt": "2026-12-14T02:05:23.738Z"
+    "checkedAt": "2026-12-14T05:40:01.001Z"
   },
   {
     "id": "SP1735687593-58257435049",
@@ -11085,7 +11085,7 @@
     "lowest30d": true,
     "vendas": 838,
     "publishedAt": "2026-10-31T00:07:30.427Z",
-    "checkedAt": "2026-12-14T01:35:14.214Z"
+    "checkedAt": "2026-12-14T05:40:01.001Z"
   },
   {
     "id": "SP415175805-20103606180",
@@ -11181,7 +11181,7 @@
     "lowest30d": false,
     "vendas": 3934,
     "publishedAt": "2026-11-22T21:35:13.923Z",
-    "checkedAt": "2026-12-14T01:35:14.214Z"
+    "checkedAt": "2026-12-14T05:40:01.001Z"
   },
   {
     "id": "SP1531826276-23494419761",
@@ -11229,7 +11229,7 @@
     "lowest30d": true,
     "vendas": 1026,
     "publishedAt": "2026-11-17T15:05:13.842Z",
-    "checkedAt": "2026-12-14T01:35:14.214Z"
+    "checkedAt": "2026-12-14T05:40:01.001Z"
   },
   {
     "id": "SP1618104873-22594653765",
@@ -11493,7 +11493,7 @@
     "lowest30d": false,
     "vendas": 922,
     "publishedAt": "2026-10-22T00:35:14.193Z",
-    "checkedAt": "2026-12-14T01:35:14.214Z"
+    "checkedAt": "2026-12-14T05:40:01.001Z"
   },
   {
     "id": "SP1489642206-24194076610",
@@ -11662,30 +11662,6 @@
     "vendas": 253,
     "publishedAt": "2026-09-28T18:05:15.508Z",
     "checkedAt": "2026-12-14T02:35:16.891Z"
-  },
-  {
-    "id": "SP1552414821-58265110232",
-    "productId": "SP1552414821-58265110232",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:brinquedo",
-    "categoria": "Brinquedos",
-    "title": "Mini Geladeira Mini brands Brinquedo Infantil Minis",
-    "price": 77.9,
-    "originalPrice": 199.74,
-    "discount": 61,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/sg-11134201-82589-mr6nxtpjmfphe3",
-    "url": "https://s.shopee.com.br/7AfrBjawHo",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": false,
-    "vendas": 2485,
-    "publishedAt": "2026-12-14T05:35:13.930Z",
-    "checkedAt": "2026-12-14T05:35:13.930Z"
   },
   {
     "id": "SP1791620681-58261016170",
@@ -11998,5 +11974,29 @@
     "vendas": 1743,
     "publishedAt": "2026-09-30T15:32:03.838Z",
     "checkedAt": "2026-12-14T03:05:18.214Z"
+  },
+  {
+    "id": "SP1501872703-58209823545",
+    "productId": "SP1501872703-58209823545",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:relogio masculino",
+    "categoria": "Moda e Calçados",
+    "title": "Tenis Masculino + Relogio + Meia Esportivo Versatil Corrida Treino Academia Envio Imediato",
+    "price": 57.56,
+    "originalPrice": 119.92,
+    "discount": 52,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820m7-mnmuhfc5e1hg35",
+    "url": "https://s.shopee.com.br/50bMZhQ5pZ",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": true,
+    "vendas": 1721,
+    "publishedAt": "2026-11-23T06:35:19.735Z",
+    "checkedAt": "2026-12-14T04:35:15.853Z"
   }
 ]
