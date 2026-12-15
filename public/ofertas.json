@@ -261,7 +261,7 @@
     "lowest30d": true,
     "vendas": 576,
     "publishedAt": "2026-09-29T13:35:15.759Z",
-    "checkedAt": "2026-12-15T00:35:18.203Z"
+    "checkedAt": "2026-12-15T04:35:16.571Z"
   },
   {
     "id": "SP1725971117-58207922771",
@@ -405,7 +405,7 @@
     "lowest30d": false,
     "vendas": 1316,
     "publishedAt": "2026-10-02T13:49:41.861Z",
-    "checkedAt": "2026-12-15T00:35:18.203Z"
+    "checkedAt": "2026-12-15T04:35:16.571Z"
   },
   {
     "id": "SP1635325604-46709325611",
@@ -528,6 +528,30 @@
     "checkedAt": "2026-12-15T02:05:15.907Z"
   },
   {
+    "id": "SP1258878023-22393165052",
+    "productId": "SP1258878023-22393165052",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:luminaria",
+    "categoria": "Casa e Decoração",
+    "title": "Luminária para maquina de costura com imã - BNVT",
+    "price": 29.9,
+    "originalPrice": 90.61,
+    "discount": 67,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m2cl5o1fqyx25d",
+    "url": "https://s.shopee.com.br/1W1V2PaBh0",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": false,
+    "vendas": 2122,
+    "publishedAt": "2026-12-12T03:35:19.087Z",
+    "checkedAt": "2026-12-15T04:35:16.571Z"
+  },
+  {
     "id": "SP1860098702-58266070880",
     "productId": "SP1860098702-58266070880",
     "marketplace": "shopee",
@@ -597,7 +621,7 @@
     "lowest30d": true,
     "vendas": 6796,
     "publishedAt": "2026-12-11T03:35:15.031Z",
-    "checkedAt": "2026-12-15T00:35:18.203Z"
+    "checkedAt": "2026-12-15T04:35:16.571Z"
   },
   {
     "id": "SP1921300560-58267133232",
@@ -744,30 +768,6 @@
     "checkedAt": "2026-12-15T02:35:23.359Z"
   },
   {
-    "id": "SP771750144-20797868953",
-    "productId": "SP771750144-20797868953",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:organizador",
-    "categoria": "Casa e Decoração",
-    "title": "Guarda Roupa Portátil Desmontável Organizador Prático Solteiro e Casal",
-    "price": 53.99,
-    "originalPrice": 163.61,
-    "discount": 67,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m0epmdejhyn47a",
-    "url": "https://s.shopee.com.br/6fjaxaERjL",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": false,
-    "vendas": 4087,
-    "publishedAt": "2026-10-31T02:05:12.485Z",
-    "checkedAt": "2026-12-15T00:35:18.203Z"
-  },
-  {
     "id": "SP1339065761-19199870733",
     "productId": "SP1339065761-19199870733",
     "marketplace": "shopee",
@@ -885,7 +885,7 @@
     "lowest30d": false,
     "vendas": 1635,
     "publishedAt": "2026-11-24T12:05:18.912Z",
-    "checkedAt": "2026-12-15T00:35:18.203Z"
+    "checkedAt": "2026-12-15T04:35:16.571Z"
   },
   {
     "id": "SP1927337589-58217716573",
@@ -933,7 +933,7 @@
     "lowest30d": false,
     "vendas": 1685,
     "publishedAt": "2026-11-24T00:35:19.662Z",
-    "checkedAt": "2026-12-15T00:35:18.203Z"
+    "checkedAt": "2026-12-15T04:35:16.571Z"
   },
   {
     "id": "SP1180920205-22194655193",
@@ -942,8 +942,8 @@
     "fonte": "shopee:q:smartwatch",
     "categoria": "Smartwatches",
     "title": "【Sete pulseiras】 Smartwatch S20 PRO MINI Watch Pro Série 10 Bluetooth Relógio inteligente Cardíaca Monitoramento NFC GPS",
-    "price": 39.88,
-    "originalPrice": 117.29,
+    "price": 39.99,
+    "originalPrice": 117.62,
     "discount": 66,
     "base": "vendedor",
     "averagePrice": null,
@@ -954,10 +954,10 @@
     "oficial": false,
     "lojaOficial": false,
     "loja": null,
-    "lowest30d": true,
+    "lowest30d": false,
     "vendas": 737,
     "publishedAt": "2026-09-23T03:30:08.026Z",
-    "checkedAt": "2026-12-15T00:35:18.203Z"
+    "checkedAt": "2026-12-15T04:35:16.571Z"
   },
   {
     "id": "SP1761364246-23699410662",
@@ -1029,7 +1029,7 @@
     "lowest30d": false,
     "vendas": 704,
     "publishedAt": "2026-12-03T11:35:18.426Z",
-    "checkedAt": "2026-12-15T00:35:18.203Z"
+    "checkedAt": "2026-12-15T04:35:16.571Z"
   },
   {
     "id": "SP987393610-23098440348",
@@ -1341,7 +1341,31 @@
     "lowest30d": true,
     "vendas": 2013,
     "publishedAt": "2026-11-04T16:35:18.906Z",
-    "checkedAt": "2026-12-15T00:35:18.203Z"
+    "checkedAt": "2026-12-15T04:35:16.571Z"
+  },
+  {
+    "id": "SP771750144-20797868953",
+    "productId": "SP771750144-20797868953",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:organizador",
+    "categoria": "Casa e Decoração",
+    "title": "Guarda Roupa Portátil Desmontável Organizador Prático Solteiro e Casal",
+    "price": 59.99,
+    "originalPrice": 171.4,
+    "discount": 65,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m0epmdejhyn47a",
+    "url": "https://s.shopee.com.br/6fjaxaERjL",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": false,
+    "vendas": 4087,
+    "publishedAt": "2026-10-31T02:05:12.485Z",
+    "checkedAt": "2026-12-15T04:35:16.571Z"
   },
   {
     "id": "SP1180920205-23793172388",
@@ -1389,7 +1413,7 @@
     "lowest30d": false,
     "vendas": 1740,
     "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-12-15T00:35:18.203Z"
+    "checkedAt": "2026-12-15T04:35:16.571Z"
   },
   {
     "id": "SP466360966-56316175763",
@@ -1872,6 +1896,30 @@
     "checkedAt": "2026-12-15T03:05:16.357Z"
   },
   {
+    "id": "SP959010869-22294648786",
+    "productId": "SP959010869-22294648786",
+    "marketplace": "shopee",
+    "fonte": "shopee:lista:2",
+    "categoria": "Mais vendidos",
+    "title": "Balões Ano Novo Balão 2027 + 10 Bexigas + 2 Cortinas Metalizadas - Decoração Reveillon",
+    "price": 29,
+    "originalPrice": 78.38,
+    "discount": 63,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820lq-mu4wg7dhzvnn9e",
+    "url": "https://s.shopee.com.br/8po54ZB0is",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": false,
+    "vendas": 3888,
+    "publishedAt": "2026-12-08T14:05:19.367Z",
+    "checkedAt": "2026-12-15T04:35:16.571Z"
+  },
+  {
     "id": "SP464824627-47855423393",
     "productId": "SP464824627-47855423393",
     "marketplace": "shopee",
@@ -1917,7 +1965,7 @@
     "lowest30d": false,
     "vendas": 755,
     "publishedAt": "2026-11-13T05:05:14.770Z",
-    "checkedAt": "2026-12-15T00:35:18.203Z"
+    "checkedAt": "2026-12-15T04:35:16.571Z"
   },
   {
     "id": "SP1620616375-58252248202",
@@ -1965,7 +2013,7 @@
     "lowest30d": false,
     "vendas": 1885,
     "publishedAt": "2026-10-22T00:35:14.193Z",
-    "checkedAt": "2026-12-15T00:35:18.203Z"
+    "checkedAt": "2026-12-15T04:35:16.571Z"
   },
   {
     "id": "SP1345043704-22497773735",
@@ -2349,7 +2397,7 @@
     "lowest30d": true,
     "vendas": 2373,
     "publishedAt": "2026-12-14T05:35:13.930Z",
-    "checkedAt": "2026-12-15T00:35:18.203Z"
+    "checkedAt": "2026-12-15T04:35:16.571Z"
   },
   {
     "id": "SP1673514861-58252475087",
@@ -2373,7 +2421,7 @@
     "lowest30d": false,
     "vendas": 1232,
     "publishedAt": "2026-11-01T22:05:18.952Z",
-    "checkedAt": "2026-12-15T00:35:18.203Z"
+    "checkedAt": "2026-12-15T04:35:16.571Z"
   },
   {
     "id": "SP1625647300-58270203180",
@@ -2421,7 +2469,7 @@
     "lowest30d": true,
     "vendas": 206,
     "publishedAt": "2026-12-10T22:05:21.357Z",
-    "checkedAt": "2026-12-15T00:35:18.203Z"
+    "checkedAt": "2026-12-15T04:35:16.571Z"
   },
   {
     "id": "SP1451743836-20998028416",
@@ -2565,7 +2613,7 @@
     "lowest30d": true,
     "vendas": 1781,
     "publishedAt": "2026-11-28T19:56:18.523Z",
-    "checkedAt": "2026-12-15T00:35:18.203Z"
+    "checkedAt": "2026-12-15T04:35:16.571Z"
   },
   {
     "id": "SP493201475-21799026815",
@@ -2733,7 +2781,7 @@
     "lowest30d": true,
     "vendas": 1116,
     "publishedAt": "2026-12-12T18:35:25.423Z",
-    "checkedAt": "2026-12-15T00:35:18.203Z"
+    "checkedAt": "2026-12-15T04:35:16.571Z"
   },
   {
     "id": "SP1520177807-23093899800",
@@ -3261,7 +3309,7 @@
     "lowest30d": true,
     "vendas": 2156,
     "publishedAt": "2026-11-26T14:35:17.300Z",
-    "checkedAt": "2026-12-15T00:35:18.203Z"
+    "checkedAt": "2026-12-15T04:35:16.571Z"
   },
   {
     "id": "SP676651970-23293814378",
@@ -3285,7 +3333,7 @@
     "lowest30d": false,
     "vendas": 1058,
     "publishedAt": "2026-11-24T04:05:29.022Z",
-    "checkedAt": "2026-12-15T00:35:18.203Z"
+    "checkedAt": "2026-12-15T04:35:16.571Z"
   },
   {
     "id": "SP1284769631-23097971890",
@@ -3310,30 +3358,6 @@
     "vendas": 1283,
     "publishedAt": "2026-10-22T11:45:05.435Z",
     "checkedAt": "2026-12-15T03:05:16.357Z"
-  },
-  {
-    "id": "SP959010869-22294648786",
-    "productId": "SP959010869-22294648786",
-    "marketplace": "shopee",
-    "fonte": "shopee:lista:2",
-    "categoria": "Mais vendidos",
-    "title": "Balões Ano Novo Balão 2027 + 10 Bexigas + 2 Cortinas Metalizadas - Decoração Reveillon",
-    "price": 32,
-    "originalPrice": 78.05,
-    "discount": 59,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820lq-mu4wg7dhzvnn9e",
-    "url": "https://s.shopee.com.br/8po54ZB0is",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": false,
-    "vendas": 3888,
-    "publishedAt": "2026-12-08T14:05:19.367Z",
-    "checkedAt": "2026-12-15T00:35:18.203Z"
   },
   {
     "id": "SP1590001727-23893695703",
@@ -3597,7 +3621,7 @@
     "lowest30d": false,
     "vendas": 888,
     "publishedAt": "2026-12-06T03:35:19.545Z",
-    "checkedAt": "2026-12-15T00:35:18.203Z"
+    "checkedAt": "2026-12-15T04:35:16.571Z"
   },
   {
     "id": "SP1863032510-58218259415",
@@ -3621,7 +3645,7 @@
     "lowest30d": false,
     "vendas": 1851,
     "publishedAt": "2026-11-28T03:35:15.579Z",
-    "checkedAt": "2026-12-15T00:35:18.203Z"
+    "checkedAt": "2026-12-15T04:35:16.571Z"
   },
   {
     "id": "SP465639879-18299266586",
@@ -3837,7 +3861,7 @@
     "lowest30d": false,
     "vendas": 4169,
     "publishedAt": "2026-12-11T21:35:15.954Z",
-    "checkedAt": "2026-12-15T00:35:18.203Z"
+    "checkedAt": "2026-12-15T04:35:16.571Z"
   },
   {
     "id": "SP1630928956-18598350302",
@@ -3888,30 +3912,6 @@
     "checkedAt": "2026-12-15T02:35:23.359Z"
   },
   {
-    "id": "SP1258878023-22393165052",
-    "productId": "SP1258878023-22393165052",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:luminaria",
-    "categoria": "Casa e Decoração",
-    "title": "Luminária para maquina de costura com imã - BNVT",
-    "price": 52.9,
-    "originalPrice": 123.02,
-    "discount": 57,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m2cl5o1fqyx25d",
-    "url": "https://s.shopee.com.br/1W1V2PaBh0",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": false,
-    "vendas": 2122,
-    "publishedAt": "2026-12-12T03:35:19.087Z",
-    "checkedAt": "2026-12-15T00:35:18.203Z"
-  },
-  {
     "id": "SP1371984973-23893867117",
     "productId": "SP1371984973-23893867117",
     "marketplace": "shopee",
@@ -3933,7 +3933,7 @@
     "lowest30d": false,
     "vendas": 1886,
     "publishedAt": "2026-12-11T01:05:14.391Z",
-    "checkedAt": "2026-12-15T00:35:18.203Z"
+    "checkedAt": "2026-12-15T04:35:16.571Z"
   },
   {
     "id": "SP1259086167-22793522469",
@@ -4006,6 +4006,30 @@
     "vendas": 2442,
     "publishedAt": "2026-11-28T16:35:19.351Z",
     "checkedAt": "2026-12-15T02:35:23.359Z"
+  },
+  {
+    "id": "SP1468415010-22899036423",
+    "productId": "SP1468415010-22899036423",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:bolsa feminina",
+    "categoria": "Moda e Calçados",
+    "title": "TOMI MITO Bolsa de Ombro Acolchoada com Alça de Corrente Estilo Casual Elegante para Trabalho e Passeio T310 ",
+    "price": 69.29,
+    "originalPrice": 161.14,
+    "discount": 57,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820lp-mstpal90d8g683",
+    "url": "https://s.shopee.com.br/60TuKaFzpX",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": false,
+    "vendas": 798,
+    "publishedAt": "2026-11-27T04:35:17.722Z",
+    "checkedAt": "2026-12-15T04:35:16.571Z"
   },
   {
     "id": "SP1459307687-23698466561",
@@ -4272,30 +4296,6 @@
     "checkedAt": "2026-12-15T02:35:23.359Z"
   },
   {
-    "id": "SP1468415010-22899036423",
-    "productId": "SP1468415010-22899036423",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:bolsa feminina",
-    "categoria": "Moda e Calçados",
-    "title": "TOMI MITO Bolsa de Ombro Acolchoada com Alça de Corrente Estilo Casual Elegante para Trabalho e Passeio T310 ",
-    "price": 69.64,
-    "originalPrice": 158.27,
-    "discount": 56,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820lp-mstpal90d8g683",
-    "url": "https://s.shopee.com.br/60TuKaFzpX",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": false,
-    "vendas": 798,
-    "publishedAt": "2026-11-27T04:35:17.722Z",
-    "checkedAt": "2026-12-15T00:35:18.203Z"
-  },
-  {
     "id": "SP1686900498-58217856182",
     "productId": "SP1686900498-58217856182",
     "marketplace": "shopee",
@@ -4341,7 +4341,7 @@
     "lowest30d": false,
     "vendas": 3182,
     "publishedAt": "2026-10-25T12:05:12.250Z",
-    "checkedAt": "2026-12-15T00:35:18.203Z"
+    "checkedAt": "2026-12-15T04:35:16.571Z"
   },
   {
     "id": "SP451291172-22195190910",
@@ -4989,7 +4989,7 @@
     "lowest30d": true,
     "vendas": 196,
     "publishedAt": "2026-11-27T20:35:17.098Z",
-    "checkedAt": "2026-12-15T00:35:18.203Z"
+    "checkedAt": "2026-12-15T04:35:16.571Z"
   },
   {
     "id": "SP1114645438-23097741874",
@@ -5037,7 +5037,7 @@
     "lowest30d": false,
     "vendas": 1627,
     "publishedAt": "2026-11-14T05:35:13.911Z",
-    "checkedAt": "2026-12-15T00:35:18.203Z"
+    "checkedAt": "2026-12-15T04:35:16.571Z"
   },
   {
     "id": "SP898761179-55468658052",
@@ -5157,7 +5157,7 @@
     "lowest30d": false,
     "vendas": 2671,
     "publishedAt": "2026-12-12T03:35:19.087Z",
-    "checkedAt": "2026-12-15T00:35:18.203Z"
+    "checkedAt": "2026-12-15T04:35:16.571Z"
   },
   {
     "id": "SP946161700-50670971229",
@@ -5349,7 +5349,7 @@
     "lowest30d": false,
     "vendas": 645,
     "publishedAt": "2026-12-13T14:05:17.168Z",
-    "checkedAt": "2026-12-15T00:35:18.203Z"
+    "checkedAt": "2026-12-15T04:35:16.571Z"
   },
   {
     "id": "SP328666563-58203053079",
@@ -5397,7 +5397,7 @@
     "lowest30d": false,
     "vendas": 13038,
     "publishedAt": "2026-12-12T03:05:19.233Z",
-    "checkedAt": "2026-12-15T00:35:18.203Z"
+    "checkedAt": "2026-12-15T04:35:16.571Z"
   },
   {
     "id": "SP1368787663-23595158306",
@@ -5853,7 +5853,7 @@
     "lowest30d": false,
     "vendas": 2418,
     "publishedAt": "2026-12-11T07:35:16.321Z",
-    "checkedAt": "2026-12-15T00:35:18.203Z"
+    "checkedAt": "2026-12-15T04:35:16.571Z"
   },
   {
     "id": "SP434195734-14756783306",
@@ -6477,7 +6477,7 @@
     "lowest30d": false,
     "vendas": 917,
     "publishedAt": "2026-12-12T03:05:19.233Z",
-    "checkedAt": "2026-12-15T00:35:18.203Z"
+    "checkedAt": "2026-12-15T04:35:16.571Z"
   },
   {
     "id": "SP380575792-22598864969",
@@ -6636,7 +6636,7 @@
     "base": "vendedor",
     "averagePrice": null,
     "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/sg-11134201-82600-mlbw7dkwakudc3",
+    "image": "https://cf.shopee.com.br/file/sg-11134201-81zte-mimqypxh1jwm67",
     "url": "https://s.shopee.com.br/6VQAIRkAcc",
     "freeShipping": false,
     "oficial": false,
@@ -6645,7 +6645,7 @@
     "lowest30d": true,
     "vendas": 6528,
     "publishedAt": "2026-12-07T03:35:17.189Z",
-    "checkedAt": "2026-12-15T00:35:18.203Z"
+    "checkedAt": "2026-12-15T04:35:16.571Z"
   },
   {
     "id": "SP1826820149-58216131698",
@@ -6717,7 +6717,7 @@
     "lowest30d": false,
     "vendas": 2792,
     "publishedAt": "2026-11-27T05:35:16.193Z",
-    "checkedAt": "2026-12-15T00:35:18.203Z"
+    "checkedAt": "2026-12-15T04:35:16.571Z"
   },
   {
     "id": "SP1719299238-58220655673",
@@ -6861,7 +6861,7 @@
     "lowest30d": false,
     "vendas": 606,
     "publishedAt": "2026-12-03T12:35:18.011Z",
-    "checkedAt": "2026-12-15T00:35:18.203Z"
+    "checkedAt": "2026-12-15T04:35:16.571Z"
   },
   {
     "id": "SP1917773764-58268711948",
@@ -6885,7 +6885,7 @@
     "lowest30d": true,
     "vendas": 934,
     "publishedAt": "2026-11-30T21:35:15.630Z",
-    "checkedAt": "2026-12-15T00:35:18.203Z"
+    "checkedAt": "2026-12-15T04:35:16.571Z"
   },
   {
     "id": "SP916652740-23598844056",
@@ -7173,7 +7173,7 @@
     "lowest30d": true,
     "vendas": 3144,
     "publishedAt": "2026-12-05T02:35:15.501Z",
-    "checkedAt": "2026-12-15T00:35:18.203Z"
+    "checkedAt": "2026-12-15T04:35:16.571Z"
   },
   {
     "id": "SP811879342-20298661094",
@@ -7557,7 +7557,7 @@
     "lowest30d": false,
     "vendas": 2279,
     "publishedAt": "2026-12-09T22:05:18.105Z",
-    "checkedAt": "2026-12-15T00:35:18.203Z"
+    "checkedAt": "2026-12-15T04:35:16.571Z"
   },
   {
     "id": "SP962993085-23594417268",
@@ -7581,7 +7581,7 @@
     "lowest30d": true,
     "vendas": 1404,
     "publishedAt": "2026-12-07T00:05:16.717Z",
-    "checkedAt": "2026-12-15T00:35:18.203Z"
+    "checkedAt": "2026-12-15T04:35:16.571Z"
   },
   {
     "id": "SP1742443094-58207777641",
@@ -7965,7 +7965,7 @@
     "lowest30d": false,
     "vendas": 5642,
     "publishedAt": "2026-12-12T07:05:20.146Z",
-    "checkedAt": "2026-12-15T00:35:18.203Z"
+    "checkedAt": "2026-12-15T04:35:16.571Z"
   },
   {
     "id": "SP418336777-11794350232",
@@ -8013,7 +8013,7 @@
     "lowest30d": true,
     "vendas": 619,
     "publishedAt": "2026-12-06T01:35:20.924Z",
-    "checkedAt": "2026-12-15T00:35:18.203Z"
+    "checkedAt": "2026-12-15T04:35:16.571Z"
   },
   {
     "id": "SP740111576-18897980849",
@@ -8109,7 +8109,7 @@
     "lowest30d": true,
     "vendas": 2006,
     "publishedAt": "2026-12-15T00:35:18.203Z",
-    "checkedAt": "2026-12-15T00:35:18.203Z"
+    "checkedAt": "2026-12-15T04:35:16.571Z"
   },
   {
     "id": "SP1551412164-58210681509",
@@ -8478,8 +8478,8 @@
     "fonte": "shopee:q:mouse",
     "categoria": "Informática",
     "title": "Teclado Gamer/ Escritório Com Fio RGB LED Iluminado  Com 68 Teclados Mecânicos",
-    "price": 88.88,
-    "originalPrice": 296.27,
+    "price": 89.88,
+    "originalPrice": 299.6,
     "discount": 70,
     "base": "vendedor",
     "averagePrice": null,
@@ -8490,10 +8490,10 @@
     "oficial": false,
     "lojaOficial": false,
     "loja": null,
-    "lowest30d": true,
+    "lowest30d": false,
     "vendas": 258,
     "publishedAt": "2026-11-01T13:05:14.704Z",
-    "checkedAt": "2026-12-15T00:35:18.203Z"
+    "checkedAt": "2026-12-15T04:35:16.571Z"
   },
   {
     "id": "SP1573558445-44307948736",
@@ -8517,7 +8517,7 @@
     "lowest30d": true,
     "vendas": 717,
     "publishedAt": "2026-10-29T17:35:14.753Z",
-    "checkedAt": "2026-12-15T00:35:18.203Z"
+    "checkedAt": "2026-12-15T04:35:16.571Z"
   },
   {
     "id": "SP1494273370-58215733484",
@@ -8526,8 +8526,8 @@
     "fonte": "shopee:q:smartwatch",
     "categoria": "Smartwatches",
     "title": "Smartwatch Microwear S11 Mini(40mm)2 Pulseiras capa Série 11 IP68 GPS Chat Gpt Original inteligente",
-    "price": 99.99,
-    "originalPrice": 333.3,
+    "price": 99.89,
+    "originalPrice": 332.97,
     "discount": 70,
     "base": "vendedor",
     "averagePrice": null,
@@ -8541,7 +8541,7 @@
     "lowest30d": false,
     "vendas": 126,
     "publishedAt": "2026-09-28T23:35:18.557Z",
-    "checkedAt": "2026-12-15T00:35:18.203Z"
+    "checkedAt": "2026-12-15T04:35:16.571Z"
   },
   {
     "id": "SP1187975388-18297808572",
@@ -8710,6 +8710,30 @@
     "vendas": 681,
     "publishedAt": "2026-09-23T14:29:46.639Z",
     "checkedAt": "2026-12-15T03:05:16.357Z"
+  },
+  {
+    "id": "SP1600125401-58200309888",
+    "productId": "SP1600125401-58200309888",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:smartwatch",
+    "categoria": "Smartwatches",
+    "title": "Smartwatch série original T800 Ultra 2.4 Hd 45mm grande tela Inteligente Digital Masculino Feminino",
+    "price": 44.8,
+    "originalPrice": 149.33,
+    "discount": 70,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mgr5eshig8asf9",
+    "url": "https://s.shopee.com.br/6q30iyfAmo",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": false,
+    "vendas": 901,
+    "publishedAt": "2026-12-15T04:35:16.571Z",
+    "checkedAt": "2026-12-15T04:35:16.571Z"
   },
   {
     "id": "SP1735575008-58255873721",
@@ -9189,7 +9213,7 @@
     "lowest30d": true,
     "vendas": 1561,
     "publishedAt": "2026-10-07T13:55:18.295Z",
-    "checkedAt": "2026-12-15T00:35:18.203Z"
+    "checkedAt": "2026-12-15T04:35:16.571Z"
   },
   {
     "id": "SP1345043704-23694913872",
@@ -9237,7 +9261,7 @@
     "lowest30d": true,
     "vendas": 438,
     "publishedAt": "2026-10-24T13:17:49.617Z",
-    "checkedAt": "2026-12-15T00:35:18.203Z"
+    "checkedAt": "2026-12-15T04:35:16.571Z"
   },
   {
     "id": "SP1545195730-58253714822",
@@ -9693,7 +9717,7 @@
     "lowest30d": false,
     "vendas": 829,
     "publishedAt": "2026-10-29T22:35:14.597Z",
-    "checkedAt": "2026-12-15T00:35:18.203Z"
+    "checkedAt": "2026-12-15T04:35:16.571Z"
   },
   {
     "id": "SP1552402777-53602161553",
@@ -9702,8 +9726,8 @@
     "fonte": "shopee:q:perfume",
     "categoria": "Beleza",
     "title": "Sabão Cápsula Hode 353g Lava Roupas 4 em 1 Em Cápsula Amaciante Perfume Delicado Suave Detergente",
-    "price": 43.9,
-    "originalPrice": 129.12,
+    "price": 43.88,
+    "originalPrice": 129.06,
     "discount": 66,
     "base": "vendedor",
     "averagePrice": null,
@@ -9717,7 +9741,7 @@
     "lowest30d": false,
     "vendas": 576,
     "publishedAt": "2026-09-23T22:15:45.856Z",
-    "checkedAt": "2026-12-15T00:35:18.203Z"
+    "checkedAt": "2026-12-15T04:35:16.571Z"
   },
   {
     "id": "SP1847771333-58214309634",
@@ -9765,7 +9789,7 @@
     "lowest30d": true,
     "vendas": 219,
     "publishedAt": "2026-10-10T02:19:45.697Z",
-    "checkedAt": "2026-12-15T00:35:18.203Z"
+    "checkedAt": "2026-12-15T04:35:16.571Z"
   },
   {
     "id": "SP1392831928-22594160172",
@@ -9789,7 +9813,7 @@
     "lowest30d": false,
     "vendas": 262,
     "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-12-15T00:35:18.203Z"
+    "checkedAt": "2026-12-15T04:35:16.571Z"
   },
   {
     "id": "SP1620496963-23598879635",
@@ -10606,30 +10630,6 @@
     "vendas": 407,
     "publishedAt": "2026-10-24T00:00:08.189Z",
     "checkedAt": "2026-12-15T03:35:27.425Z"
-  },
-  {
-    "id": "SP407952755-58202184309",
-    "productId": "SP407952755-58202184309",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:umidificador",
-    "categoria": "Eletrodomésticos",
-    "title": "Umidificador de Ar 500/300ml com Difusor de Aromas e Iluminação LED 7 Cores HELLO",
-    "price": 42.99,
-    "originalPrice": 119.42,
-    "discount": 64,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820lo-mlpfgx1xvoqu81",
-    "url": "https://s.shopee.com.br/20xlAkFKF6",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": true,
-    "vendas": 135,
-    "publishedAt": "2026-09-25T19:05:15.802Z",
-    "checkedAt": "2026-12-15T00:35:18.203Z"
   },
   {
     "id": "SP1541590567-23399163578",
@@ -11589,7 +11589,7 @@
     "lowest30d": false,
     "vendas": 261,
     "publishedAt": "2026-10-01T16:35:14.298Z",
-    "checkedAt": "2026-12-15T00:05:15.724Z"
+    "checkedAt": "2026-12-15T04:35:16.571Z"
   },
   {
     "id": "SP717396632-16326176621",
@@ -11613,7 +11613,7 @@
     "lowest30d": false,
     "vendas": 243,
     "publishedAt": "2026-09-28T18:05:15.508Z",
-    "checkedAt": "2026-12-15T00:05:15.724Z"
+    "checkedAt": "2026-12-15T04:35:16.571Z"
   },
   {
     "id": "SP1791620681-58261016170",
@@ -11757,7 +11757,7 @@
     "lowest30d": false,
     "vendas": 992,
     "publishedAt": "2026-11-10T15:05:16.159Z",
-    "checkedAt": "2026-12-15T00:05:15.724Z"
+    "checkedAt": "2026-12-15T04:35:16.571Z"
   },
   {
     "id": "SP944725778-22199288225",
@@ -11830,6 +11830,30 @@
     "vendas": 462,
     "publishedAt": "2026-12-11T01:05:14.391Z",
     "checkedAt": "2026-12-15T01:05:19.849Z"
+  },
+  {
+    "id": "SP407952755-58202184309",
+    "productId": "SP407952755-58202184309",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:umidificador",
+    "categoria": "Eletrodomésticos",
+    "title": "Umidificador de Ar 500/300ml com Difusor de Aromas e Iluminação LED 7 Cores HELLO",
+    "price": 42.99,
+    "originalPrice": 104.85,
+    "discount": 59,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820lo-mlpfgx1xvoqu81",
+    "url": "https://s.shopee.com.br/20xlAkFKF6",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": true,
+    "vendas": 135,
+    "publishedAt": "2026-09-25T19:05:15.802Z",
+    "checkedAt": "2026-12-15T04:35:16.571Z"
   },
   {
     "id": "SP1615249354-41022402072",
@@ -11925,7 +11949,7 @@
     "lowest30d": false,
     "vendas": 2532,
     "publishedAt": "2026-09-24T10:05:16.579Z",
-    "checkedAt": "2026-12-15T00:05:15.724Z"
+    "checkedAt": "2026-12-15T04:35:16.571Z"
   },
   {
     "id": "SP1311372885-41809564883",
@@ -11973,30 +11997,6 @@
     "lowest30d": false,
     "vendas": 1757,
     "publishedAt": "2026-11-23T12:05:19.483Z",
-    "checkedAt": "2026-12-15T00:05:15.724Z"
-  },
-  {
-    "id": "SP1420392453-58250419969",
-    "productId": "SP1420392453-58250419969",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:bolsa feminina",
-    "categoria": "Moda e Calçados",
-    "title": "Bolsa Coreana Com Estilo Utilidade E Grande Capacidade Perfeita Para Ambiente Universitário",
-    "price": 38.75,
-    "originalPrice": 90.12,
-    "discount": 57,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mgrg1ke1gqo4a0",
-    "url": "https://s.shopee.com.br/907VdeXxpR",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": false,
-    "vendas": 469,
-    "publishedAt": "2026-10-29T19:05:13.395Z",
-    "checkedAt": "2026-12-15T00:05:15.724Z"
+    "checkedAt": "2026-12-15T04:35:16.571Z"
   }
 ]
