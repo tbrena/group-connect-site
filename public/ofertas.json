@@ -133,7 +133,7 @@
     "averagePrice": null,
     "sellers": 1,
     "image": "https://cf.shopee.com.br/file/br-11134207-820l8-mvt1dix42scg6d",
-    "url": "https://s.shopee.com.br/2LadSbpyIF",
+    "url": "https://s.shopee.com.br/8fUjf2NKm6",
     "freeShipping": false,
     "oficial": false,
     "lojaOficial": false,
@@ -141,7 +141,7 @@
     "lowest30d": true,
     "vendas": 642,
     "publishedAt": "2026-11-23T14:35:16.113Z",
-    "checkedAt": "2026-12-15T23:35:15.674Z"
+    "checkedAt": "2026-12-16T03:35:14.774Z"
   },
   {
     "id": "SP1557323370-22494087921",
@@ -157,7 +157,7 @@
     "averagePrice": null,
     "sellers": 1,
     "image": "https://cf.shopee.com.br/file/br-11134207-820lv-mmazn3ti1nnkdd",
-    "url": "https://s.shopee.com.br/5LECuCMEoy",
+    "url": "https://s.shopee.com.br/8fUjf92q4K",
     "freeShipping": false,
     "oficial": false,
     "lojaOficial": false,
@@ -165,7 +165,7 @@
     "lowest30d": true,
     "vendas": 831,
     "publishedAt": "2026-11-13T18:05:15.349Z",
-    "checkedAt": "2026-12-15T23:35:15.674Z"
+    "checkedAt": "2026-12-16T03:35:14.774Z"
   },
   {
     "id": "SP410705973-23494236356",
@@ -262,6 +262,30 @@
     "vendas": 376,
     "publishedAt": "2026-12-09T19:35:19.717Z",
     "checkedAt": "2026-12-16T02:05:17.480Z"
+  },
+  {
+    "id": "SP935729147-22298450798",
+    "productId": "SP935729147-22298450798",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:garrafa termica",
+    "categoria": "Casa e Decoração",
+    "title": "Jarra Garrafa ❄️Térmica🔥 Unitermi Pávia 2,5L  Chá Café☕ Suco🥤 Água 💧Tererê Bebidas Frias ou Quentes",
+    "price": 39.99,
+    "originalPrice": 129,
+    "discount": 69,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820lo-mrlnp5y1l3wmf6",
+    "url": "https://s.shopee.com.br/1W1UPOIvmM",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": true,
+    "vendas": 1422,
+    "publishedAt": "2026-10-01T13:05:18.343Z",
+    "checkedAt": "2026-12-16T03:35:14.774Z"
   },
   {
     "id": "SP883941882-23899159653",
@@ -430,30 +454,6 @@
     "vendas": 1306,
     "publishedAt": "2026-10-02T13:49:41.861Z",
     "checkedAt": "2026-12-16T00:05:26.154Z"
-  },
-  {
-    "id": "SP935729147-22298450798",
-    "productId": "SP935729147-22298450798",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:garrafa termica",
-    "categoria": "Casa e Decoração",
-    "title": "Jarra Garrafa ❄️Térmica🔥 Unitermi Pávia 2,5L  Chá Café☕ Suco🥤 Água 💧Tererê Bebidas Frias ou Quentes",
-    "price": 40.99,
-    "originalPrice": 128.09,
-    "discount": 68,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820lo-mrlnp5y1l3wmf6",
-    "url": "https://s.shopee.com.br/1W1UPOIvmM",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": false,
-    "vendas": 1422,
-    "publishedAt": "2026-10-01T13:05:18.343Z",
-    "checkedAt": "2026-12-15T23:35:15.674Z"
   },
   {
     "id": "SP1635325604-46709325611",
@@ -741,7 +741,7 @@
     "lowest30d": false,
     "vendas": 1769,
     "publishedAt": "2026-12-07T15:05:19.710Z",
-    "checkedAt": "2026-12-15T23:35:15.674Z"
+    "checkedAt": "2026-12-16T03:35:14.774Z"
   },
   {
     "id": "SP1557539807-58254601572",
@@ -909,7 +909,7 @@
     "lowest30d": false,
     "vendas": 775,
     "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-12-15T23:35:15.674Z"
+    "checkedAt": "2026-12-16T03:35:14.774Z"
   },
   {
     "id": "SP391739739-22194555567",
@@ -1317,7 +1317,7 @@
     "lowest30d": true,
     "vendas": 2833,
     "publishedAt": "2026-10-23T20:35:13.151Z",
-    "checkedAt": "2026-12-15T23:35:15.674Z"
+    "checkedAt": "2026-12-16T03:35:14.774Z"
   },
   {
     "id": "SP758867324-58268254332",
@@ -1542,14 +1542,14 @@
     "fonte": "shopee:q:umidificador",
     "categoria": "Eletrodomésticos",
     "title": "MINI Refrigerador De Ar Ventilador Umidificador Dupla Giratório+rgb Camada Ventilador Climatizador Ar C/ Reservatório",
-    "price": 68.98,
-    "originalPrice": 191.61,
+    "price": 68.68,
+    "originalPrice": 190.78,
     "discount": 64,
     "base": "vendedor",
     "averagePrice": null,
     "sellers": 1,
     "image": "https://cf.shopee.com.br/file/sg-11134201-81zue-mizz3df604cj39",
-    "url": "https://s.shopee.com.br/80Ey37DNND",
+    "url": "https://s.shopee.com.br/4fyatgcYsg",
     "freeShipping": false,
     "oficial": false,
     "lojaOficial": false,
@@ -1557,7 +1557,7 @@
     "lowest30d": false,
     "vendas": 4805,
     "publishedAt": "2026-11-28T23:35:16.122Z",
-    "checkedAt": "2026-12-15T23:35:15.674Z"
+    "checkedAt": "2026-12-16T03:35:14.774Z"
   },
   {
     "id": "SP740111576-23392973710",
@@ -1773,7 +1773,7 @@
     "lowest30d": false,
     "vendas": 4339,
     "publishedAt": "2026-10-28T23:05:14.831Z",
-    "checkedAt": "2026-12-15T23:35:15.674Z"
+    "checkedAt": "2026-12-16T03:35:14.774Z"
   },
   {
     "id": "SP992612253-41368657771",
@@ -2037,7 +2037,7 @@
     "lowest30d": false,
     "vendas": 955,
     "publishedAt": "2026-10-23T19:05:15.508Z",
-    "checkedAt": "2026-12-15T23:35:15.674Z"
+    "checkedAt": "2026-12-16T03:35:14.774Z"
   },
   {
     "id": "SP787370863-22692818490",
@@ -2085,7 +2085,7 @@
     "lowest30d": false,
     "vendas": 1663,
     "publishedAt": "2026-11-10T16:35:27.121Z",
-    "checkedAt": "2026-12-15T23:35:15.674Z"
+    "checkedAt": "2026-12-16T03:35:14.774Z"
   },
   {
     "id": "SP1794533612-58216648204",
@@ -2157,7 +2157,7 @@
     "lowest30d": false,
     "vendas": 1511,
     "publishedAt": "2026-09-28T02:35:16.754Z",
-    "checkedAt": "2026-12-15T23:35:15.674Z"
+    "checkedAt": "2026-12-16T03:35:14.774Z"
   },
   {
     "id": "SP1542724420-44918771443",
@@ -2181,7 +2181,7 @@
     "lowest30d": false,
     "vendas": 642,
     "publishedAt": "2026-10-24T19:05:19.081Z",
-    "checkedAt": "2026-12-15T23:35:15.674Z"
+    "checkedAt": "2026-12-16T03:35:14.774Z"
   },
   {
     "id": "SP1541348350-58264273644",
@@ -2253,7 +2253,7 @@
     "lowest30d": false,
     "vendas": 1697,
     "publishedAt": "2026-11-29T20:05:27.911Z",
-    "checkedAt": "2026-12-15T23:35:15.674Z"
+    "checkedAt": "2026-12-16T03:35:14.774Z"
   },
   {
     "id": "SP790605924-57707127537",
@@ -2349,7 +2349,7 @@
     "lowest30d": false,
     "vendas": 1216,
     "publishedAt": "2026-10-23T04:35:12.967Z",
-    "checkedAt": "2026-12-15T23:35:15.674Z"
+    "checkedAt": "2026-12-16T03:35:14.774Z"
   },
   {
     "id": "MLB5389969200",
@@ -2485,7 +2485,7 @@
     "averagePrice": null,
     "sellers": 1,
     "image": "https://cf.shopee.com.br/file/br-11134207-820lk-mldaj1h5wjk53d",
-    "url": "https://s.shopee.com.br/AUwJ1fj0hd",
+    "url": "https://s.shopee.com.br/A007DQlxsW",
     "freeShipping": false,
     "oficial": false,
     "lojaOficial": false,
@@ -2493,7 +2493,7 @@
     "lowest30d": false,
     "vendas": 6030,
     "publishedAt": "2026-11-10T17:05:15.744Z",
-    "checkedAt": "2026-12-15T23:35:15.674Z"
+    "checkedAt": "2026-12-16T03:35:14.774Z"
   },
   {
     "id": "SP983645094-55114813058",
@@ -2565,7 +2565,7 @@
     "lowest30d": false,
     "vendas": 4454,
     "publishedAt": "2026-11-29T14:35:16.333Z",
-    "checkedAt": "2026-12-15T23:35:15.674Z"
+    "checkedAt": "2026-12-16T03:35:14.774Z"
   },
   {
     "id": "SP447122151-22792005725",
@@ -2589,7 +2589,7 @@
     "lowest30d": true,
     "vendas": 1419,
     "publishedAt": "2026-11-29T14:35:16.333Z",
-    "checkedAt": "2026-12-15T23:35:15.674Z"
+    "checkedAt": "2026-12-16T03:35:14.774Z"
   },
   {
     "id": "SP1627969128-58205797063",
@@ -2637,7 +2637,7 @@
     "lowest30d": true,
     "vendas": 604,
     "publishedAt": "2026-11-27T20:05:15.446Z",
-    "checkedAt": "2026-12-15T23:35:15.674Z"
+    "checkedAt": "2026-12-16T03:35:14.774Z"
   },
   {
     "id": "SP983645094-57113764077",
@@ -2685,7 +2685,7 @@
     "lowest30d": false,
     "vendas": 883,
     "publishedAt": "2026-11-13T20:35:14.089Z",
-    "checkedAt": "2026-12-15T23:35:15.674Z"
+    "checkedAt": "2026-12-16T03:35:14.774Z"
   },
   {
     "id": "SP458929927-23198020257",
@@ -2941,7 +2941,7 @@
     "averagePrice": null,
     "sellers": 1,
     "image": "https://cf.shopee.com.br/file/br-11134207-820l7-mvxm7h21pp1f23",
-    "url": "https://s.shopee.com.br/8fUesGBVZV",
+    "url": "https://s.shopee.com.br/6L6osl5Pjy",
     "freeShipping": false,
     "oficial": false,
     "lojaOficial": false,
@@ -2949,7 +2949,7 @@
     "lowest30d": false,
     "vendas": 7623,
     "publishedAt": "2026-11-09T04:35:12.237Z",
-    "checkedAt": "2026-12-15T23:35:15.674Z"
+    "checkedAt": "2026-12-16T03:35:14.774Z"
   },
   {
     "id": "SP1641027419-22094490890",
@@ -3045,7 +3045,7 @@
     "lowest30d": true,
     "vendas": 1194,
     "publishedAt": "2026-12-10T14:35:24.070Z",
-    "checkedAt": "2026-12-15T23:35:15.674Z"
+    "checkedAt": "2026-12-16T03:35:14.774Z"
   },
   {
     "id": "SP1451743836-23498207303",
@@ -3685,7 +3685,7 @@
     "averagePrice": null,
     "sellers": 1,
     "image": "https://cf.shopee.com.br/file/br-11134201-820lf-mqxgg3qfkohye7",
-    "url": "https://s.shopee.com.br/2BHB6Nrzqq",
+    "url": "https://s.shopee.com.br/9pgh3I2Num",
     "freeShipping": false,
     "oficial": false,
     "lojaOficial": false,
@@ -3693,7 +3693,7 @@
     "lowest30d": false,
     "vendas": 1303,
     "publishedAt": "2026-11-27T17:35:16.174Z",
-    "checkedAt": "2026-12-15T23:35:15.674Z"
+    "checkedAt": "2026-12-16T03:35:14.774Z"
   },
   {
     "id": "SP1925695008-22199711018",
@@ -3709,7 +3709,7 @@
     "averagePrice": null,
     "sellers": 1,
     "image": "https://cf.shopee.com.br/file/br-11134207-820lr-mwl35s4tebr7bb",
-    "url": "https://s.shopee.com.br/BW6ihmPaD",
+    "url": "https://s.shopee.com.br/3VmdVeQuJE",
     "freeShipping": false,
     "oficial": false,
     "lojaOficial": false,
@@ -3717,7 +3717,7 @@
     "lowest30d": false,
     "vendas": 1042,
     "publishedAt": "2026-12-12T03:05:19.233Z",
-    "checkedAt": "2026-12-15T23:35:15.674Z"
+    "checkedAt": "2026-12-16T03:35:14.774Z"
   },
   {
     "id": "SP1725099888-58255989668",
@@ -3741,7 +3741,7 @@
     "lowest30d": false,
     "vendas": 3225,
     "publishedAt": "2026-11-11T19:05:15.437Z",
-    "checkedAt": "2026-12-15T23:35:15.674Z"
+    "checkedAt": "2026-12-16T03:35:14.774Z"
   },
   {
     "id": "SP1896459373-58214853983",
@@ -4189,7 +4189,7 @@
     "averagePrice": null,
     "sellers": 1,
     "image": "https://cf.shopee.com.br/file/br-11134207-820l9-mrjuw7udmqdj44",
-    "url": "https://s.shopee.com.br/8VBEe80f3H",
+    "url": "https://s.shopee.com.br/5AurUhC699",
     "freeShipping": false,
     "oficial": false,
     "lojaOficial": false,
@@ -4197,7 +4197,7 @@
     "lowest30d": false,
     "vendas": 2592,
     "publishedAt": "2026-10-28T20:35:17.024Z",
-    "checkedAt": "2026-12-15T23:35:15.674Z"
+    "checkedAt": "2026-12-16T03:35:14.774Z"
   },
   {
     "id": "SP866679071-23199528877",
@@ -4381,7 +4381,7 @@
     "averagePrice": null,
     "sellers": 1,
     "image": "https://cf.shopee.com.br/file/br-11134207-820ln-ms2xp2r80ft305",
-    "url": "https://s.shopee.com.br/3g5ytEoGLT",
+    "url": "https://s.shopee.com.br/4B2KIqlFDZ",
     "freeShipping": false,
     "oficial": false,
     "lojaOficial": false,
@@ -4389,7 +4389,7 @@
     "lowest30d": false,
     "vendas": 522,
     "publishedAt": "2026-11-24T12:05:18.912Z",
-    "checkedAt": "2026-12-15T23:35:15.674Z"
+    "checkedAt": "2026-12-16T03:35:14.774Z"
   },
   {
     "id": "SP612306550-23798735982",
@@ -4536,6 +4536,30 @@
     "checkedAt": "2026-12-16T02:35:20.873Z"
   },
   {
+    "id": "SP1166391508-22099559666",
+    "productId": "SP1166391508-22099559666",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:fone bluetooth",
+    "categoria": "Eletrônicos",
+    "title": "Kit 4 Fones De Ouvido Clipe De Orelha Bluetooth LED Display Inteligente On-Ear 5.4 uriculares TWS -B6",
+    "price": 71.99,
+    "originalPrice": 159.98,
+    "discount": 55,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820lc-mvmnijsdh5oid6",
+    "url": "https://s.shopee.com.br/2Vu1b5RYhh",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": false,
+    "vendas": 1571,
+    "publishedAt": "2026-11-27T04:35:17.722Z",
+    "checkedAt": "2026-12-16T03:35:14.774Z"
+  },
+  {
     "id": "SP454997427-22999554154",
     "productId": "SP454997427-22999554154",
     "marketplace": "shopee",
@@ -4677,7 +4701,7 @@
     "lowest30d": false,
     "vendas": 2302,
     "publishedAt": "2026-12-11T06:05:18.556Z",
-    "checkedAt": "2026-12-15T23:35:15.674Z"
+    "checkedAt": "2026-12-16T03:35:14.774Z"
   },
   {
     "id": "SP340100214-50052464135",
@@ -4701,7 +4725,7 @@
     "lowest30d": false,
     "vendas": 1120,
     "publishedAt": "2026-12-10T17:05:17.728Z",
-    "checkedAt": "2026-12-15T23:35:15.674Z"
+    "checkedAt": "2026-12-16T03:35:14.774Z"
   },
   {
     "id": "SP1511724455-40001847693",
@@ -4750,30 +4774,6 @@
     "vendas": 382,
     "publishedAt": "2026-12-02T12:35:29.607Z",
     "checkedAt": "2026-12-16T03:05:15.564Z"
-  },
-  {
-    "id": "SP1166391508-22099559666",
-    "productId": "SP1166391508-22099559666",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:fone bluetooth",
-    "categoria": "Eletrônicos",
-    "title": "Kit 4 Fones De Ouvido Clipe De Orelha Bluetooth LED Display Inteligente On-Ear 5.4 uriculares TWS -B6",
-    "price": 72.99,
-    "originalPrice": 158.67,
-    "discount": 54,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820lc-mvmnijsdh5oid6",
-    "url": "https://s.shopee.com.br/2Vu1b5RYhh",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": false,
-    "vendas": 1571,
-    "publishedAt": "2026-11-27T04:35:17.722Z",
-    "checkedAt": "2026-12-15T23:35:15.674Z"
   },
   {
     "id": "SP1431327147-18299659089",
@@ -4894,30 +4894,6 @@
     "vendas": 1984,
     "publishedAt": "2026-12-12T12:05:17.603Z",
     "checkedAt": "2026-12-16T01:35:28.401Z"
-  },
-  {
-    "id": "SP1495626487-18198318921",
-    "productId": "SP1495626487-18198318921",
-    "marketplace": "shopee",
-    "fonte": "shopee:lista:2",
-    "categoria": "Mais vendidos",
-    "title": "Arvore De Natal Pinheiro 1,5m 1,8m 2,1m 2,4m Tamanho até 1500 Galhos Tradicional Decoração LuvinCo",
-    "price": 119.99,
-    "originalPrice": 255.3,
-    "discount": 53,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820l6-muuprasup1xc3a",
-    "url": "https://s.shopee.com.br/8fUesGFuJv",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": false,
-    "vendas": 6699,
-    "publishedAt": "2026-11-25T12:35:17.222Z",
-    "checkedAt": "2026-12-15T23:35:15.674Z"
   },
   {
     "id": "SP1024858829-23297548294",
@@ -5253,7 +5229,7 @@
     "lowest30d": false,
     "vendas": 1056,
     "publishedAt": "2026-12-14T05:05:16.724Z",
-    "checkedAt": "2026-12-15T23:35:15.674Z"
+    "checkedAt": "2026-12-16T03:35:14.774Z"
   },
   {
     "id": "SP328666563-58203053079",
@@ -5437,7 +5413,7 @@
     "averagePrice": null,
     "sellers": 1,
     "image": "https://cf.shopee.com.br/file/br-11134207-7r98p-llchjf937ya3b1",
-    "url": "https://s.shopee.com.br/6fjaMX0m1q",
+    "url": "https://s.shopee.com.br/9V3qaY6Lrl",
     "freeShipping": false,
     "oficial": false,
     "lojaOficial": false,
@@ -5445,7 +5421,7 @@
     "lowest30d": false,
     "vendas": 958,
     "publishedAt": "2026-12-13T01:36:31.283Z",
-    "checkedAt": "2026-12-15T23:35:15.674Z"
+    "checkedAt": "2026-12-16T03:35:14.774Z"
   },
   {
     "id": "SP1404215442-43973266695",
@@ -6216,6 +6192,30 @@
     "checkedAt": "2026-12-16T02:35:20.873Z"
   },
   {
+    "id": "SP1495626487-18198318921",
+    "productId": "SP1495626487-18198318921",
+    "marketplace": "shopee",
+    "fonte": "shopee:lista:2",
+    "categoria": "Mais vendidos",
+    "title": "Arvore De Natal Pinheiro 1,5m 1,8m 2,1m 2,4m Tamanho até 1500 Galhos Tradicional Decoração LuvinCo",
+    "price": 98.91,
+    "originalPrice": 190.21,
+    "discount": 48,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820l6-muuprasup1xc3a",
+    "url": "https://s.shopee.com.br/1BOij9NVkw",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": true,
+    "vendas": 6699,
+    "publishedAt": "2026-11-25T12:35:17.222Z",
+    "checkedAt": "2026-12-16T03:35:14.774Z"
+  },
+  {
     "id": "SP1639558656-23394523052",
     "productId": "SP1639558656-23394523052",
     "marketplace": "shopee",
@@ -6696,6 +6696,30 @@
     "checkedAt": "2026-12-16T01:35:28.401Z"
   },
   {
+    "id": "SP339930623-23398947453",
+    "productId": "SP339930623-23398947453",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:jogo de cama",
+    "categoria": "Casa e Decoração",
+    "title": "Kit Jogo de Lençol 04 Peças 600 Fios Egípcios Cama Casal Queen King Micropercal Macio Com e Sem Elástico",
+    "price": 75,
+    "originalPrice": 138.89,
+    "discount": 46,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfbjwvud6kud0d",
+    "url": "https://s.shopee.com.br/8VBEkFN8l7",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": false,
+    "vendas": 1822,
+    "publishedAt": "2026-11-23T13:35:18.069Z",
+    "checkedAt": "2026-12-16T02:35:20.873Z"
+  },
+  {
     "id": "SP1582006329-58217830825",
     "productId": "SP1582006329-58217830825",
     "marketplace": "shopee",
@@ -6829,7 +6853,7 @@
     "averagePrice": null,
     "sellers": 1,
     "image": "https://cf.shopee.com.br/file/sg-11134201-8260c-mllzozbb16v430",
-    "url": "https://s.shopee.com.br/6L6mI38w6s",
+    "url": "https://s.shopee.com.br/8KrtGNuTVT",
     "freeShipping": false,
     "oficial": false,
     "lojaOficial": false,
@@ -6837,7 +6861,7 @@
     "lowest30d": false,
     "vendas": 1247,
     "publishedAt": "2026-12-14T12:35:17.877Z",
-    "checkedAt": "2026-12-15T23:35:15.674Z"
+    "checkedAt": "2026-12-16T03:35:14.774Z"
   },
   {
     "id": "SP1242044379-23094334327",
@@ -6877,7 +6901,7 @@
     "averagePrice": null,
     "sellers": 1,
     "image": "https://cf.shopee.com.br/file/sg-11134201-7qven-lfr1uqjsbdl8fe",
-    "url": "https://s.shopee.com.br/70MQrN6N66",
+    "url": "https://s.shopee.com.br/6L6osq7emU",
     "freeShipping": false,
     "oficial": false,
     "lojaOficial": false,
@@ -6885,7 +6909,7 @@
     "lowest30d": false,
     "vendas": 1922,
     "publishedAt": "2026-12-12T06:35:17.570Z",
-    "checkedAt": "2026-12-15T23:35:15.674Z"
+    "checkedAt": "2026-12-16T03:35:14.774Z"
   },
   {
     "id": "SP601021305-44503561166",
@@ -7104,30 +7128,6 @@
     "checkedAt": "2026-12-16T02:35:20.873Z"
   },
   {
-    "id": "SP811879342-20298661094",
-    "productId": "SP811879342-20298661094",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:aspirador",
-    "categoria": "Eletrodomésticos",
-    "title": "Aspirador de Pó Vertical Britânia Filtro Ciclone 1500W BAS1500V",
-    "price": 159.9,
-    "originalPrice": 280.53,
-    "discount": 43,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/sg-11134201-8258u-mudick5n1ipze5",
-    "url": "https://s.shopee.com.br/9V3ltzf36B",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": false,
-    "vendas": 1220,
-    "publishedAt": "2026-11-30T21:35:15.630Z",
-    "checkedAt": "2026-12-15T23:35:15.674Z"
-  },
-  {
     "id": "SP1371998281-23294401445",
     "productId": "SP1371998281-23294401445",
     "marketplace": "shopee",
@@ -7293,7 +7293,7 @@
     "lowest30d": false,
     "vendas": 538,
     "publishedAt": "2026-12-01T03:35:20.382Z",
-    "checkedAt": "2026-12-15T23:35:15.674Z"
+    "checkedAt": "2026-12-16T03:35:14.774Z"
   },
   {
     "id": "SP1848616823-58268716873",
@@ -7309,7 +7309,7 @@
     "averagePrice": null,
     "sellers": 1,
     "image": "https://cf.shopee.com.br/file/br-11134207-820lx-mtevqbu8j1tu72",
-    "url": "https://s.shopee.com.br/2gDTYZGAP5",
+    "url": "https://s.shopee.com.br/5qAYHj1HGh",
     "freeShipping": false,
     "oficial": false,
     "lojaOficial": false,
@@ -7317,7 +7317,7 @@
     "lowest30d": false,
     "vendas": 563,
     "publishedAt": "2026-12-14T07:35:22.153Z",
-    "checkedAt": "2026-12-15T23:35:15.674Z"
+    "checkedAt": "2026-12-16T03:35:14.774Z"
   },
   {
     "id": "SP347988064-23697731904",
@@ -7597,7 +7597,7 @@
     "averagePrice": null,
     "sellers": 1,
     "image": "https://cf.shopee.com.br/file/66bac55c5a7704315e85899ae7e5283e",
-    "url": "https://s.shopee.com.br/9pgcGaBYkh",
+    "url": "https://s.shopee.com.br/2qWwiQTRfA",
     "freeShipping": false,
     "oficial": false,
     "lojaOficial": false,
@@ -7605,7 +7605,7 @@
     "lowest30d": true,
     "vendas": 975,
     "publishedAt": "2026-12-03T15:35:21.519Z",
-    "checkedAt": "2026-12-15T23:35:15.674Z"
+    "checkedAt": "2026-12-16T03:35:14.774Z"
   },
   {
     "id": "SP811879342-20199322470",
@@ -7813,7 +7813,7 @@
     "averagePrice": null,
     "sellers": 1,
     "image": "https://cf.shopee.com.br/file/br-11134207-820l4-murqr7kyornme5",
-    "url": "https://s.shopee.com.br/6fjaUemIyK",
+    "url": "https://s.shopee.com.br/9fNGqqOfLi",
     "freeShipping": false,
     "oficial": false,
     "lojaOficial": false,
@@ -7821,7 +7821,7 @@
     "lowest30d": true,
     "vendas": 1734,
     "publishedAt": "2026-12-06T04:35:19.392Z",
-    "checkedAt": "2026-12-15T23:35:15.674Z"
+    "checkedAt": "2026-12-16T03:35:14.774Z"
   },
   {
     "id": "SP1680391460-58253985380",
@@ -7845,7 +7845,7 @@
     "lowest30d": false,
     "vendas": 2261,
     "publishedAt": "2026-12-01T12:35:30.796Z",
-    "checkedAt": "2026-12-15T23:35:15.674Z"
+    "checkedAt": "2026-12-16T03:35:14.774Z"
   },
   {
     "id": "SP290073877-22298591472",
@@ -8197,7 +8197,7 @@
     "averagePrice": null,
     "sellers": 1,
     "image": "https://cf.shopee.com.br/file/br-11134207-81ztc-mj9vukr0feo684",
-    "url": "https://s.shopee.com.br/A002QsD1Pl",
+    "url": "https://s.shopee.com.br/6fjfHROSYI",
     "freeShipping": false,
     "oficial": false,
     "lojaOficial": false,
@@ -8205,7 +8205,7 @@
     "lowest30d": false,
     "vendas": 2595,
     "publishedAt": "2026-12-12T06:35:17.570Z",
-    "checkedAt": "2026-12-15T23:35:15.674Z"
+    "checkedAt": "2026-12-16T03:35:14.774Z"
   },
   {
     "id": "SP342086228-40830814218",
@@ -8245,7 +8245,7 @@
     "averagePrice": null,
     "sellers": 1,
     "image": "https://cf.shopee.com.br/file/br-11134207-820m5-msgd4t6cum869e",
-    "url": "https://s.shopee.com.br/7fc9ycQkjm",
+    "url": "https://s.shopee.com.br/5LEHgo3BHY",
     "freeShipping": false,
     "oficial": false,
     "lojaOficial": false,
@@ -8253,7 +8253,7 @@
     "lowest30d": true,
     "vendas": 844,
     "publishedAt": "2026-11-18T17:35:13.857Z",
-    "checkedAt": "2026-12-15T23:35:15.674Z"
+    "checkedAt": "2026-12-16T03:35:14.774Z"
   },
   {
     "id": "SP1874519098-58264712668",
@@ -8652,7 +8652,7 @@
     "base": "vendedor",
     "averagePrice": null,
     "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/cn-11134207-820l4-mfxlmxd46gb0ed",
+    "image": "https://cf.shopee.com.br/file/cn-11134207-820l4-mwryfc3c4ava1a",
     "url": "https://s.shopee.com.br/7KzHQIFIFj",
     "freeShipping": false,
     "oficial": false,
@@ -8661,7 +8661,7 @@
     "lowest30d": false,
     "vendas": 1880,
     "publishedAt": "2026-09-29T01:35:16.139Z",
-    "checkedAt": "2026-12-15T23:35:15.674Z"
+    "checkedAt": "2026-12-16T03:35:14.774Z"
   },
   {
     "id": "SP1412676921-58214074058",
@@ -8685,7 +8685,7 @@
     "lowest30d": true,
     "vendas": 603,
     "publishedAt": "2026-10-02T04:35:16.058Z",
-    "checkedAt": "2026-12-15T23:35:15.674Z"
+    "checkedAt": "2026-12-16T03:35:14.774Z"
   },
   {
     "id": "SP952371980-23093044729",
@@ -8725,7 +8725,7 @@
     "averagePrice": null,
     "sellers": 1,
     "image": "https://cf.shopee.com.br/file/br-11134207-820lb-mw2xrzwxrugxba",
-    "url": "https://s.shopee.com.br/2BHB6TtyOW",
+    "url": "https://s.shopee.com.br/907a3jSqPq",
     "freeShipping": false,
     "oficial": false,
     "lojaOficial": false,
@@ -8733,7 +8733,7 @@
     "lowest30d": true,
     "vendas": 509,
     "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-12-15T23:35:15.674Z"
+    "checkedAt": "2026-12-16T03:35:14.774Z"
   },
   {
     "id": "MLB5556167483",
@@ -8965,7 +8965,7 @@
     "averagePrice": null,
     "sellers": 1,
     "image": "https://cf.shopee.com.br/file/br-11134207-820mf-mu3sumfeuio007",
-    "url": "https://s.shopee.com.br/2BHB8S1t8e",
+    "url": "https://s.shopee.com.br/8po9rN49gL",
     "freeShipping": false,
     "oficial": false,
     "lojaOficial": false,
@@ -8973,7 +8973,7 @@
     "lowest30d": false,
     "vendas": 2966,
     "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-12-15T23:35:15.674Z"
+    "checkedAt": "2026-12-16T03:35:14.774Z"
   },
   {
     "id": "SP283185672-23998573447",
@@ -9061,7 +9061,7 @@
     "averagePrice": null,
     "sellers": 1,
     "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m9xmicgozq6150",
-    "url": "https://s.shopee.com.br/2qWrvi6vfD",
+    "url": "https://s.shopee.com.br/1qePWabEtW",
     "freeShipping": false,
     "oficial": false,
     "lojaOficial": false,
@@ -9069,7 +9069,7 @@
     "lowest30d": true,
     "vendas": 2253,
     "publishedAt": "2026-11-12T04:35:13.128Z",
-    "checkedAt": "2026-12-15T23:35:15.674Z"
+    "checkedAt": "2026-12-16T03:35:14.774Z"
   },
   {
     "id": "SP1257628820-29200230546",
@@ -9141,7 +9141,7 @@
     "lowest30d": false,
     "vendas": 1158,
     "publishedAt": "2026-11-18T10:43:36.839Z",
-    "checkedAt": "2026-12-15T23:35:15.674Z"
+    "checkedAt": "2026-12-16T03:35:14.774Z"
   },
   {
     "id": "SP1541994310-22098699572",
@@ -9309,7 +9309,7 @@
     "lowest30d": false,
     "vendas": 879,
     "publishedAt": "2026-09-26T12:27:20.892Z",
-    "checkedAt": "2026-12-15T23:35:15.674Z"
+    "checkedAt": "2026-12-16T03:35:14.774Z"
   },
   {
     "id": "SP1662953250-58202630911",
@@ -9693,7 +9693,7 @@
     "lowest30d": false,
     "vendas": 907,
     "publishedAt": "2026-10-30T12:35:12.892Z",
-    "checkedAt": "2026-12-15T23:35:15.674Z"
+    "checkedAt": "2026-12-16T03:35:14.774Z"
   },
   {
     "id": "SP376022922-21027986476",
@@ -9909,7 +9909,7 @@
     "lowest30d": false,
     "vendas": 1408,
     "publishedAt": "2026-11-16T12:35:13.210Z",
-    "checkedAt": "2026-12-15T23:35:15.674Z"
+    "checkedAt": "2026-12-16T03:35:14.774Z"
   },
   {
     "id": "SP1627872094-58200782275",
@@ -9981,7 +9981,7 @@
     "lowest30d": false,
     "vendas": 266,
     "publishedAt": "2026-10-07T12:35:14.917Z",
-    "checkedAt": "2026-12-15T23:35:15.674Z"
+    "checkedAt": "2026-12-16T03:35:14.774Z"
   },
   {
     "id": "SP1459307687-40624794433",
@@ -10533,7 +10533,7 @@
     "lowest30d": false,
     "vendas": 687,
     "publishedAt": "2026-10-19T17:28:35.453Z",
-    "checkedAt": "2026-12-15T23:05:16.242Z"
+    "checkedAt": "2026-12-16T03:35:14.774Z"
   },
   {
     "id": "SP1658947107-22999054525",
@@ -10557,7 +10557,7 @@
     "lowest30d": false,
     "vendas": 1236,
     "publishedAt": "2026-09-23T15:05:15.192Z",
-    "checkedAt": "2026-12-15T23:35:15.674Z"
+    "checkedAt": "2026-12-16T03:35:14.774Z"
   },
   {
     "id": "SP379519619-23298173737",
@@ -10653,7 +10653,7 @@
     "lowest30d": true,
     "vendas": 1203,
     "publishedAt": "2026-10-20T01:05:13.150Z",
-    "checkedAt": "2026-12-15T23:05:16.242Z"
+    "checkedAt": "2026-12-16T03:35:14.774Z"
   },
   {
     "id": "SP1024791137-23697984562",
@@ -10677,7 +10677,7 @@
     "lowest30d": true,
     "vendas": 544,
     "publishedAt": "2026-10-25T22:49:15.180Z",
-    "checkedAt": "2026-12-15T23:05:16.242Z"
+    "checkedAt": "2026-12-16T03:35:14.774Z"
   },
   {
     "id": "SP832468369-18299761674",
@@ -10701,7 +10701,31 @@
     "lowest30d": false,
     "vendas": 414,
     "publishedAt": "2026-09-27T13:05:16.528Z",
-    "checkedAt": "2026-12-15T23:35:15.674Z"
+    "checkedAt": "2026-12-16T03:35:14.774Z"
+  },
+  {
+    "id": "SP1229047031-23394735827",
+    "productId": "SP1229047031-23394735827",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:caixa de som",
+    "categoria": "Eletrônicos",
+    "title": "Caixa de Som K12 Bluetooth Portátil com 1 ou 2 Microfones Mini Alto-Falante Karaokê",
+    "price": 31.99,
+    "originalPrice": 88.86,
+    "discount": 64,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/sg-11134201-81zu0-mikpskoj21og40",
+    "url": "https://s.shopee.com.br/1gKzI7Hgmk",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": false,
+    "vendas": 1848,
+    "publishedAt": "2026-12-16T03:35:14.774Z",
+    "checkedAt": "2026-12-16T03:35:14.774Z"
   },
   {
     "id": "SP1432047820-44110609035",
@@ -11373,7 +11397,7 @@
     "lowest30d": false,
     "vendas": 1490,
     "publishedAt": "2026-11-20T08:35:14.509Z",
-    "checkedAt": "2026-12-15T23:05:16.242Z"
+    "checkedAt": "2026-12-16T03:35:14.774Z"
   },
   {
     "id": "SP1209650911-22394645339",
@@ -11685,7 +11709,7 @@
     "lowest30d": false,
     "vendas": 391,
     "publishedAt": "2026-10-12T04:05:18.200Z",
-    "checkedAt": "2026-12-15T23:05:16.242Z"
+    "checkedAt": "2026-12-16T03:35:14.774Z"
   },
   {
     "id": "SP1594568364-58264681920",
@@ -11781,7 +11805,7 @@
     "lowest30d": true,
     "vendas": 468,
     "publishedAt": "2026-12-11T01:05:14.391Z",
-    "checkedAt": "2026-12-15T23:05:16.242Z"
+    "checkedAt": "2026-12-16T03:35:14.774Z"
   },
   {
     "id": "SP407952755-58202184309",
@@ -11952,27 +11976,27 @@
     "checkedAt": "2026-12-16T02:35:20.873Z"
   },
   {
-    "id": "SP339930623-23398947453",
-    "productId": "SP339930623-23398947453",
+    "id": "SP397374716-22738322587",
+    "productId": "SP397374716-22738322587",
     "marketplace": "shopee",
-    "fonte": "shopee:q:jogo de cama",
-    "categoria": "Casa e Decoração",
-    "title": "Kit Jogo de Lençol 04 Peças 600 Fios Egípcios Cama Casal Queen King Micropercal Macio Com e Sem Elástico",
-    "price": 75,
-    "originalPrice": 138.89,
-    "discount": 46,
+    "fonte": "shopee:q:caixa de som",
+    "categoria": "Eletrônicos",
+    "title": "Caixa de som bluetooth grande com microfone RGB Portátil",
+    "price": 159.96,
+    "originalPrice": 301.81,
+    "discount": 47,
     "base": "vendedor",
     "averagePrice": null,
     "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfbjwvud6kud0d",
-    "url": "https://s.shopee.com.br/8VBEkFN8l7",
+    "image": "https://cf.shopee.com.br/file/br-11134207-7qukw-lfiq7wzzqfxa9e",
+    "url": "https://s.shopee.com.br/2BHFv4ZHdz",
     "freeShipping": false,
     "oficial": false,
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 1822,
-    "publishedAt": "2026-11-23T13:35:18.069Z",
-    "checkedAt": "2026-12-16T02:35:20.873Z"
+    "vendas": 512,
+    "publishedAt": "2026-12-16T03:35:14.774Z",
+    "checkedAt": "2026-12-16T03:35:14.774Z"
   }
 ]
