@@ -2,6 +2,58 @@
   {
     "loja": "ml",
     "codigos": [
+      "SELECAONOML30",
+      "CUPOMDEHOJE30",
+      "OFERTASML30"
+    ],
+    "desconto": null,
+    "limite": null,
+    "minimo": null,
+    "escopo": null,
+    "origem": "avidaefeitadedesconto/18504",
+    "quando": "2026-12-16T13:20:30+00:00",
+    "id": "ml:SELECAONOML30+CUPOMDEHOJE30+OFERTASML30",
+    "link": "https://www.mercadolivre.com.br/cupons?matt_word=promoninja&matt_tool=19839069"
+  },
+  {
+    "loja": "ml",
+    "codigos": [
+      "OFERTACOMDESCONTO30",
+      "DESCONTEI30",
+      "MELITEMCUPOM",
+      "ESQUENTA",
+      "PECHINCHA",
+      "SHOWDEPROMO"
+    ],
+    "desconto": null,
+    "limite": null,
+    "minimo": null,
+    "escopo": null,
+    "origem": "avidaefeitadedesconto/18503",
+    "quando": "2026-12-16T13:11:22+00:00",
+    "id": "ml:OFERTACOMDESCONTO30+DESCONTEI30+MELITEMCUPOM+ESQUENTA+PECHINCHA+SHOWDEPROMO",
+    "link": "https://www.mercadolivre.com.br/cupons?matt_word=promoninja&matt_tool=19839069"
+  },
+  {
+    "loja": "ml",
+    "codigos": [
+      "DESCONTOEXTRA",
+      "APROVEITANOML25",
+      "MIMOTOP",
+      "OFERTAESPECIAL"
+    ],
+    "desconto": null,
+    "limite": null,
+    "minimo": null,
+    "escopo": null,
+    "origem": "avidaefeitadedesconto/18502",
+    "quando": "2026-12-16T13:07:26+00:00",
+    "id": "ml:DESCONTOEXTRA+APROVEITANOML25+MIMOTOP+OFERTAESPECIAL",
+    "link": "https://www.mercadolivre.com.br/cupons?matt_word=promoninja&matt_tool=19839069"
+  },
+  {
+    "loja": "ml",
+    "codigos": [
       "MELIGARANTE35",
       "MAISOFERTAS35",
       "MELIVIP35"
@@ -125,20 +177,6 @@
     "origem": "avidaefeitadedesconto/18492",
     "quando": "2026-12-15T15:08:35+00:00",
     "id": "ml:3WMELI",
-    "link": "https://www.mercadolivre.com.br/cupons?matt_word=promoninja&matt_tool=19839069"
-  },
-  {
-    "loja": "ml",
-    "codigos": [
-      "CUPOMESPECIAL"
-    ],
-    "desconto": "R$ 500 OFF",
-    "limite": null,
-    "minimo": null,
-    "escopo": null,
-    "origem": "avidaefeitadedesconto/18490",
-    "quando": "2026-12-15T13:31:43+00:00",
-    "id": "ml:CUPOMESPECIAL",
     "link": "https://www.mercadolivre.com.br/cupons?matt_word=promoninja&matt_tool=19839069"
   }
 ]
