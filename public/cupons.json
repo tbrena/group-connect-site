@@ -2,6 +2,67 @@
   {
     "loja": "ml",
     "codigos": [
+      "ECONOMIANACOMPRA25",
+      "VOLTAAQUI25"
+    ],
+    "desconto": null,
+    "limite": null,
+    "minimo": null,
+    "escopo": null,
+    "origem": "avidaefeitadedesconto/18527",
+    "quando": "2026-12-17T13:23:58+00:00",
+    "id": "ml:ECONOMIANACOMPRA25+VOLTAAQUI25",
+    "link": "https://www.mercadolivre.com.br/cupons?matt_word=promoninja&matt_tool=19839069"
+  },
+  {
+    "loja": "ml",
+    "codigos": [
+      "OFERTASELECIONADA",
+      "SUPERPROMOS",
+      "OFFNOMELI",
+      "DESCONTOSML"
+    ],
+    "desconto": null,
+    "limite": null,
+    "minimo": null,
+    "escopo": null,
+    "origem": "avidaefeitadedesconto/18526",
+    "quando": "2026-12-17T13:22:35+00:00",
+    "id": "ml:OFERTASELECIONADA+SUPERPROMOS+OFFNOMELI+DESCONTOSML",
+    "link": "https://www.mercadolivre.com.br/cupons?matt_word=promoninja&matt_tool=19839069"
+  },
+  {
+    "loja": "ml",
+    "codigos": [
+      "POUPAAGORA35",
+      "MELIOFF35"
+    ],
+    "desconto": null,
+    "limite": null,
+    "minimo": null,
+    "escopo": null,
+    "origem": "avidaefeitadedesconto/18525",
+    "quando": "2026-12-17T13:20:47+00:00",
+    "id": "ml:POUPAAGORA35+MELIOFF35",
+    "link": "https://www.mercadolivre.com.br/cupons?matt_word=promoninja&matt_tool=19839069"
+  },
+  {
+    "loja": "ml",
+    "codigos": [
+      "LEVEAGORA35"
+    ],
+    "desconto": "35% OFF",
+    "limite": null,
+    "minimo": null,
+    "escopo": null,
+    "origem": "avidaefeitadedesconto/18524",
+    "quando": "2026-12-17T13:20:25+00:00",
+    "id": "ml:LEVEAGORA35",
+    "link": "https://www.mercadolivre.com.br/cupons?matt_word=promoninja&matt_tool=19839069"
+  },
+  {
+    "loja": "ml",
+    "codigos": [
       "MELI12"
     ],
     "desconto": "10% OFF",
@@ -179,58 +240,6 @@
     "origem": "avidaefeitadedesconto/18505",
     "quando": "2026-12-16T13:38:42+00:00",
     "id": "ml:OFERTANAMAO30",
-    "link": "https://www.mercadolivre.com.br/cupons?matt_word=promoninja&matt_tool=19839069"
-  },
-  {
-    "loja": "ml",
-    "codigos": [
-      "SELECAONOML30",
-      "CUPOMDEHOJE30",
-      "OFERTASML30"
-    ],
-    "desconto": null,
-    "limite": null,
-    "minimo": null,
-    "escopo": null,
-    "origem": "avidaefeitadedesconto/18504",
-    "quando": "2026-12-16T13:20:30+00:00",
-    "id": "ml:SELECAONOML30+CUPOMDEHOJE30+OFERTASML30",
-    "link": "https://www.mercadolivre.com.br/cupons?matt_word=promoninja&matt_tool=19839069"
-  },
-  {
-    "loja": "ml",
-    "codigos": [
-      "OFERTACOMDESCONTO30",
-      "DESCONTEI30",
-      "MELITEMCUPOM",
-      "ESQUENTA",
-      "PECHINCHA",
-      "SHOWDEPROMO"
-    ],
-    "desconto": null,
-    "limite": null,
-    "minimo": null,
-    "escopo": null,
-    "origem": "avidaefeitadedesconto/18503",
-    "quando": "2026-12-16T13:11:22+00:00",
-    "id": "ml:OFERTACOMDESCONTO30+DESCONTEI30+MELITEMCUPOM+ESQUENTA+PECHINCHA+SHOWDEPROMO",
-    "link": "https://www.mercadolivre.com.br/cupons?matt_word=promoninja&matt_tool=19839069"
-  },
-  {
-    "loja": "ml",
-    "codigos": [
-      "DESCONTOEXTRA",
-      "APROVEITANOML25",
-      "MIMOTOP",
-      "OFERTAESPECIAL"
-    ],
-    "desconto": null,
-    "limite": null,
-    "minimo": null,
-    "escopo": null,
-    "origem": "avidaefeitadedesconto/18502",
-    "quando": "2026-12-16T13:07:26+00:00",
-    "id": "ml:DESCONTOEXTRA+APROVEITANOML25+MIMOTOP+OFERTAESPECIAL",
     "link": "https://www.mercadolivre.com.br/cupons?matt_word=promoninja&matt_tool=19839069"
   }
 ]
