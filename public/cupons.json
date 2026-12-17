@@ -2,6 +2,34 @@
   {
     "loja": "ml",
     "codigos": [
+      "GSBMELI"
+    ],
+    "desconto": "10% OFF",
+    "limite": "R$ 40",
+    "minimo": null,
+    "escopo": "Lojas Oficiais",
+    "origem": "avidaefeitadedesconto/18534",
+    "quando": "2026-12-17T18:18:24+00:00",
+    "id": "ml:GSBMELI",
+    "link": "https://www.mercadolivre.com.br/cupons?matt_word=promoninja&matt_tool=19839069"
+  },
+  {
+    "loja": "ml",
+    "codigos": [
+      "BKMELI"
+    ],
+    "desconto": "25% OFF",
+    "limite": null,
+    "minimo": null,
+    "escopo": "Queima de Estoque",
+    "origem": "avidaefeitadedesconto/18533",
+    "quando": "2026-12-17T18:18:22+00:00",
+    "id": "ml:BKMELI",
+    "link": "https://www.mercadolivre.com.br/cupons?matt_word=promoninja&matt_tool=19839069"
+  },
+  {
+    "loja": "ml",
+    "codigos": [
       "MELIBY"
     ],
     "desconto": "15% OFF",
@@ -184,48 +212,6 @@
     "origem": "avidaefeitadedesconto/18514",
     "quando": "2026-12-16T19:16:43+00:00",
     "id": "ml:HITNOMELI",
-    "link": "https://www.mercadolivre.com.br/cupons?matt_word=promoninja&matt_tool=19839069"
-  },
-  {
-    "loja": "ml",
-    "codigos": [
-      "MELIVO"
-    ],
-    "desconto": "10% OFF",
-    "limite": "R$ 40",
-    "minimo": null,
-    "escopo": "Lojas Oficiais",
-    "origem": "avidaefeitadedesconto/18513",
-    "quando": "2026-12-16T18:17:11+00:00",
-    "id": "ml:MELIVO",
-    "link": "https://www.mercadolivre.com.br/cupons?matt_word=promoninja&matt_tool=19839069"
-  },
-  {
-    "loja": "ml",
-    "codigos": [
-      "BDMEL18"
-    ],
-    "desconto": "15% OFF",
-    "limite": null,
-    "minimo": null,
-    "escopo": "Livros e Jogos",
-    "origem": "avidaefeitadedesconto/18512",
-    "quando": "2026-12-16T18:17:07+00:00",
-    "id": "ml:BDMEL18",
-    "link": "https://www.mercadolivre.com.br/cupons?matt_word=promoninja&matt_tool=19839069"
-  },
-  {
-    "loja": "ml",
-    "codigos": [
-      "JMLH18"
-    ],
-    "desconto": "15% OFF",
-    "limite": null,
-    "minimo": null,
-    "escopo": "Móveis",
-    "origem": "avidaefeitadedesconto/18511",
-    "quando": "2026-12-16T18:17:02+00:00",
-    "id": "ml:JMLH18",
     "link": "https://www.mercadolivre.com.br/cupons?matt_word=promoninja&matt_tool=19839069"
   }
 ]
