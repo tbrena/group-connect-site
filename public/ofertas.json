@@ -259,9 +259,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 4810,
+    "vendas": 4636,
     "publishedAt": "2026-11-10T23:19:36.874Z",
-    "checkedAt": "2026-12-17T16:05:22.581Z"
+    "checkedAt": "2026-12-17T19:35:15.073Z"
   },
   {
     "id": "SP1594531567-23194374313",
@@ -309,7 +309,7 @@
     "lowest30d": false,
     "vendas": 1823,
     "publishedAt": "2026-10-08T23:35:13.181Z",
-    "checkedAt": "2026-12-17T16:05:22.581Z"
+    "checkedAt": "2026-12-17T19:35:15.073Z"
   },
   {
     "id": "SP1023687587-20397607732",
@@ -331,9 +331,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 342,
+    "vendas": 302,
     "publishedAt": "2026-12-09T19:35:19.717Z",
-    "checkedAt": "2026-12-17T16:05:22.581Z"
+    "checkedAt": "2026-12-17T19:35:15.073Z"
   },
   {
     "id": "SP883941882-23899159653",
@@ -451,9 +451,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 1019,
+    "vendas": 922,
     "publishedAt": "2026-11-24T21:35:18.782Z",
-    "checkedAt": "2026-12-17T16:05:22.581Z"
+    "checkedAt": "2026-12-17T19:35:15.073Z"
   },
   {
     "id": "SP728389176-58217601055",
@@ -643,9 +643,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 3296,
+    "vendas": 3341,
     "publishedAt": "2026-11-11T04:35:12.631Z",
-    "checkedAt": "2026-12-17T16:05:22.581Z"
+    "checkedAt": "2026-12-17T19:35:15.073Z"
   },
   {
     "id": "SP457864097-42363772189",
@@ -789,7 +789,7 @@
     "lowest30d": false,
     "vendas": 692,
     "publishedAt": "2026-12-10T16:05:18.608Z",
-    "checkedAt": "2026-12-17T16:05:22.581Z"
+    "checkedAt": "2026-12-17T19:35:15.073Z"
   },
   {
     "id": "SP964196467-58206595769",
@@ -883,9 +883,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 2886,
+    "vendas": 2831,
     "publishedAt": "2026-12-05T02:35:15.501Z",
-    "checkedAt": "2026-12-17T16:05:22.581Z"
+    "checkedAt": "2026-12-17T19:35:15.073Z"
   },
   {
     "id": "SP790605924-19499073421",
@@ -909,7 +909,7 @@
     "lowest30d": true,
     "vendas": 3067,
     "publishedAt": "2026-12-03T20:35:15.708Z",
-    "checkedAt": "2026-12-17T16:05:22.581Z"
+    "checkedAt": "2026-12-17T19:35:15.073Z"
   },
   {
     "id": "SP1345043704-22693513091",
@@ -1267,9 +1267,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 2723,
+    "vendas": 2701,
     "publishedAt": "2026-10-24T06:05:13.805Z",
-    "checkedAt": "2026-12-17T16:05:22.581Z"
+    "checkedAt": "2026-12-17T19:35:15.073Z"
   },
   {
     "id": "SP883941882-23898535097",
@@ -1776,30 +1776,6 @@
     "checkedAt": "2026-12-17T18:35:15.210Z"
   },
   {
-    "id": "SP992612253-41368657771",
-    "productId": "SP992612253-41368657771",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:caixa de som",
-    "categoria": "Eletrônicos",
-    "title": "Astgn X Basike Caixa de Som Bluetooth Estéreo  80W Potente IPX6 TWS RGB",
-    "price": 358.6,
-    "originalPrice": 996.11,
-    "discount": 64,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mejq3arh54ow9f",
-    "url": "https://s.shopee.com.br/gSTjGi9OR",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": false,
-    "vendas": 720,
-    "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-12-17T16:05:22.581Z"
-  },
-  {
     "id": "SP1493421921-22694294672",
     "productId": "SP1493421921-22694294672",
     "marketplace": "shopee",
@@ -1819,9 +1795,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 3896,
+    "vendas": 3916,
     "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-12-17T16:05:22.581Z"
+    "checkedAt": "2026-12-17T19:35:15.073Z"
   },
   {
     "id": "SP1858087626-58215946864",
@@ -2158,6 +2134,30 @@
     "vendas": 1513,
     "publishedAt": "2026-09-28T02:35:16.754Z",
     "checkedAt": "2026-12-17T17:35:17.742Z"
+  },
+  {
+    "id": "SP992612253-41368657771",
+    "productId": "SP992612253-41368657771",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:caixa de som",
+    "categoria": "Eletrônicos",
+    "title": "Astgn X Basike Caixa de Som Bluetooth Estéreo  80W Potente IPX6 TWS RGB",
+    "price": 372.99,
+    "originalPrice": 1008.08,
+    "discount": 63,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mejq3arh54ow9f",
+    "url": "https://s.shopee.com.br/gSTjGi9OR",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": false,
+    "vendas": 718,
+    "publishedAt": "2026-09-23T14:29:46.639Z",
+    "checkedAt": "2026-12-17T19:35:15.073Z"
   },
   {
     "id": "SP1847771333-58216516799",
@@ -2851,9 +2851,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 3647,
+    "vendas": 3604,
     "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-12-17T16:05:22.581Z"
+    "checkedAt": "2026-12-17T19:35:15.073Z"
   },
   {
     "id": "SP997025684-22893941716",
@@ -2947,9 +2947,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 2984,
+    "vendas": 2977,
     "publishedAt": "2026-11-12T01:05:15.445Z",
-    "checkedAt": "2026-12-17T16:05:22.581Z"
+    "checkedAt": "2026-12-17T19:35:15.073Z"
   },
   {
     "id": "SP1451743836-20998028416",
@@ -3069,7 +3069,7 @@
     "lowest30d": false,
     "vendas": 730,
     "publishedAt": "2026-12-09T13:05:15.764Z",
-    "checkedAt": "2026-12-17T16:05:22.581Z"
+    "checkedAt": "2026-12-17T19:35:15.073Z"
   },
   {
     "id": "SP1619145136-23694425028",
@@ -3139,9 +3139,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 2424,
+    "vendas": 2360,
     "publishedAt": "2026-12-07T08:35:18.965Z",
-    "checkedAt": "2026-12-17T16:05:22.581Z"
+    "checkedAt": "2026-12-17T19:35:15.073Z"
   },
   {
     "id": "SP1259086167-54508095749",
@@ -3165,7 +3165,7 @@
     "lowest30d": true,
     "vendas": 5360,
     "publishedAt": "2026-12-07T03:05:17.731Z",
-    "checkedAt": "2026-12-17T16:05:22.581Z"
+    "checkedAt": "2026-12-17T19:35:15.073Z"
   },
   {
     "id": "SP1599453710-58268287031",
@@ -3355,9 +3355,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 978,
+    "vendas": 931,
     "publishedAt": "2026-12-10T18:05:16.380Z",
-    "checkedAt": "2026-12-17T16:05:22.581Z"
+    "checkedAt": "2026-12-17T19:35:15.073Z"
   },
   {
     "id": "SP1509845472-43029805037",
@@ -3379,9 +3379,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 835,
+    "vendas": 842,
     "publishedAt": "2026-12-02T02:05:16.043Z",
-    "checkedAt": "2026-12-17T16:05:22.581Z"
+    "checkedAt": "2026-12-17T19:35:15.073Z"
   },
   {
     "id": "SP857741670-22694714481",
@@ -3715,9 +3715,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 1760,
+    "vendas": 1945,
     "publishedAt": "2026-12-01T14:05:20.045Z",
-    "checkedAt": "2026-12-17T16:05:22.581Z"
+    "checkedAt": "2026-12-17T19:35:15.073Z"
   },
   {
     "id": "SP432069203-58206129432",
@@ -3739,9 +3739,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 4554,
+    "vendas": 4446,
     "publishedAt": "2026-12-01T13:35:16.174Z",
-    "checkedAt": "2026-12-17T16:05:22.581Z"
+    "checkedAt": "2026-12-17T19:35:15.073Z"
   },
   {
     "id": "SP1707934142-58222440201",
@@ -3765,7 +3765,7 @@
     "lowest30d": true,
     "vendas": 639,
     "publishedAt": "2026-11-22T01:05:16.412Z",
-    "checkedAt": "2026-12-17T16:05:22.581Z"
+    "checkedAt": "2026-12-17T19:35:15.073Z"
   },
   {
     "id": "SP1493421921-21998324835",
@@ -3787,9 +3787,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 2346,
+    "vendas": 2351,
     "publishedAt": "2026-11-23T00:05:22.086Z",
-    "checkedAt": "2026-12-17T16:05:22.581Z"
+    "checkedAt": "2026-12-17T19:35:15.073Z"
   },
   {
     "id": "SP1579505335-23594648168",
@@ -3885,7 +3885,7 @@
     "lowest30d": false,
     "vendas": 2275,
     "publishedAt": "2026-12-12T05:05:18.158Z",
-    "checkedAt": "2026-12-17T16:05:22.581Z"
+    "checkedAt": "2026-12-17T19:35:15.073Z"
   },
   {
     "id": "SP397374716-22094981741",
@@ -3955,9 +3955,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 1742,
+    "vendas": 1647,
     "publishedAt": "2026-12-06T03:05:15.534Z",
-    "checkedAt": "2026-12-17T16:05:22.581Z"
+    "checkedAt": "2026-12-17T19:35:15.073Z"
   },
   {
     "id": "SP461633669-23091834352",
@@ -3981,7 +3981,7 @@
     "lowest30d": false,
     "vendas": 225,
     "publishedAt": "2026-11-30T05:35:24.686Z",
-    "checkedAt": "2026-12-17T16:05:22.581Z"
+    "checkedAt": "2026-12-17T19:35:15.073Z"
   },
   {
     "id": "SP1229262903-22094514639",
@@ -4005,7 +4005,7 @@
     "lowest30d": false,
     "vendas": 1288,
     "publishedAt": "2026-11-28T20:35:21.799Z",
-    "checkedAt": "2026-12-17T16:05:22.581Z"
+    "checkedAt": "2026-12-17T19:35:15.073Z"
   },
   {
     "id": "SP717542645-23394431789",
@@ -4029,7 +4029,7 @@
     "lowest30d": false,
     "vendas": 2414,
     "publishedAt": "2026-11-28T16:35:19.351Z",
-    "checkedAt": "2026-12-17T16:05:22.581Z"
+    "checkedAt": "2026-12-17T19:35:15.073Z"
   },
   {
     "id": "SP1459307687-23698466561",
@@ -4147,9 +4147,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 3010,
+    "vendas": 2986,
     "publishedAt": "2026-12-11T21:35:15.954Z",
-    "checkedAt": "2026-12-17T16:05:22.581Z"
+    "checkedAt": "2026-12-17T19:35:15.073Z"
   },
   {
     "id": "SP1511430763-58217376195",
@@ -4197,7 +4197,7 @@
     "lowest30d": true,
     "vendas": 552,
     "publishedAt": "2026-12-07T14:35:15.828Z",
-    "checkedAt": "2026-12-17T16:05:22.581Z"
+    "checkedAt": "2026-12-17T19:35:15.073Z"
   },
   {
     "id": "SP1060793149-21999248147",
@@ -4867,9 +4867,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 442,
+    "vendas": 433,
     "publishedAt": "2026-11-27T04:05:17.697Z",
-    "checkedAt": "2026-12-17T16:05:22.581Z"
+    "checkedAt": "2026-12-17T19:35:15.073Z"
   },
   {
     "id": "SP627750190-58200362396",
@@ -5973,7 +5973,7 @@
     "lowest30d": true,
     "vendas": 1371,
     "publishedAt": "2026-11-26T14:35:17.300Z",
-    "checkedAt": "2026-12-17T16:05:22.581Z"
+    "checkedAt": "2026-12-17T19:35:15.073Z"
   },
   {
     "id": "SP747621203-23698300058",
@@ -6043,9 +6043,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 3872,
+    "vendas": 3896,
     "publishedAt": "2026-12-11T05:35:20.496Z",
-    "checkedAt": "2026-12-17T16:05:22.581Z"
+    "checkedAt": "2026-12-17T19:35:15.073Z"
   },
   {
     "id": "SP1368887676-23694394818",
@@ -6139,9 +6139,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 2178,
+    "vendas": 2110,
     "publishedAt": "2026-12-16T17:35:16.594Z",
-    "checkedAt": "2026-12-17T16:05:22.581Z"
+    "checkedAt": "2026-12-17T19:35:15.073Z"
   },
   {
     "id": "SP1508522691-58203229098",
@@ -6283,9 +6283,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 1340,
+    "vendas": 1328,
     "publishedAt": "2026-12-08T23:35:17.103Z",
-    "checkedAt": "2026-12-17T16:05:22.581Z"
+    "checkedAt": "2026-12-17T19:35:15.073Z"
   },
   {
     "id": "SP397374716-20597474892",
@@ -6307,9 +6307,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 917,
+    "vendas": 935,
     "publishedAt": "2026-12-02T22:35:29.296Z",
-    "checkedAt": "2026-12-17T16:05:22.581Z"
+    "checkedAt": "2026-12-17T19:35:15.073Z"
   },
   {
     "id": "SP1259086167-42226908068",
@@ -6499,9 +6499,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 631,
+    "vendas": 639,
     "publishedAt": "2026-11-17T02:26:36.085Z",
-    "checkedAt": "2026-12-17T16:05:22.581Z"
+    "checkedAt": "2026-12-17T19:35:15.073Z"
   },
   {
     "id": "SP384005598-58208973330",
@@ -7125,7 +7125,7 @@
     "lowest30d": false,
     "vendas": 1449,
     "publishedAt": "2026-12-15T02:35:23.359Z",
-    "checkedAt": "2026-12-17T16:05:22.581Z"
+    "checkedAt": "2026-12-17T19:35:15.073Z"
   },
   {
     "id": "SP1006215031-40152205310",
@@ -7195,9 +7195,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 14915,
+    "vendas": 13174,
     "publishedAt": "2026-12-12T01:05:18.436Z",
-    "checkedAt": "2026-12-17T16:05:22.581Z"
+    "checkedAt": "2026-12-17T19:35:15.073Z"
   },
   {
     "id": "SP434195734-14756783306",
@@ -7843,9 +7843,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 1583,
+    "vendas": 1542,
     "publishedAt": "2026-11-30T19:35:16.983Z",
-    "checkedAt": "2026-12-17T16:05:22.581Z"
+    "checkedAt": "2026-12-17T19:35:15.073Z"
   },
   {
     "id": "SP1573559062-47702868379",
@@ -7867,9 +7867,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 1607,
+    "vendas": 1564,
     "publishedAt": "2026-12-06T14:35:17.574Z",
-    "checkedAt": "2026-12-17T16:05:22.581Z"
+    "checkedAt": "2026-12-17T19:35:15.073Z"
   },
   {
     "id": "SP293152127-22393210542",
@@ -8035,9 +8035,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 5875,
+    "vendas": 5960,
     "publishedAt": "2026-11-30T15:35:17.860Z",
-    "checkedAt": "2026-12-17T16:05:22.581Z"
+    "checkedAt": "2026-12-17T19:35:15.073Z"
   },
   {
     "id": "SP1321488407-23593551607",
@@ -8275,9 +8275,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 760,
+    "vendas": 747,
     "publishedAt": "2026-11-30T19:35:16.983Z",
-    "checkedAt": "2026-12-17T16:05:22.581Z"
+    "checkedAt": "2026-12-17T19:35:15.073Z"
   },
   {
     "id": "SP1525644073-58259537206",
@@ -8299,9 +8299,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 2151,
+    "vendas": 2164,
     "publishedAt": "2026-11-26T00:05:29.064Z",
-    "checkedAt": "2026-12-17T16:05:22.581Z"
+    "checkedAt": "2026-12-17T19:35:15.073Z"
   },
   {
     "id": "SP935991633-43261605860",
@@ -8371,9 +8371,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 2046,
+    "vendas": 2005,
     "publishedAt": "2026-12-01T11:05:19.670Z",
-    "checkedAt": "2026-12-17T16:05:22.581Z"
+    "checkedAt": "2026-12-17T19:35:15.073Z"
   },
   {
     "id": "MLB5341600425",
@@ -8755,9 +8755,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 232,
+    "vendas": 233,
     "publishedAt": "2026-10-30T14:05:12.702Z",
-    "checkedAt": "2026-12-17T16:05:22.581Z"
+    "checkedAt": "2026-12-17T19:35:15.073Z"
   },
   {
     "id": "SP1654822470-22799185652",
@@ -8779,9 +8779,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 226,
+    "vendas": 231,
     "publishedAt": "2026-10-30T14:05:12.702Z",
-    "checkedAt": "2026-12-17T16:05:22.581Z"
+    "checkedAt": "2026-12-17T19:35:15.073Z"
   },
   {
     "id": "SP1833219313-22095210353",
@@ -8805,7 +8805,7 @@
     "lowest30d": false,
     "vendas": 265,
     "publishedAt": "2026-10-30T14:05:12.702Z",
-    "checkedAt": "2026-12-17T16:05:22.581Z"
+    "checkedAt": "2026-12-17T19:35:15.073Z"
   },
   {
     "id": "SP777798362-43461643565",
@@ -9115,9 +9115,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 837,
+    "vendas": 869,
     "publishedAt": "2026-09-24T10:05:16.579Z",
-    "checkedAt": "2026-12-17T16:05:22.581Z"
+    "checkedAt": "2026-12-17T19:35:15.073Z"
   },
   {
     "id": "SP1339412998-27035836352",
@@ -9840,30 +9840,6 @@
     "checkedAt": "2026-12-17T19:05:25.089Z"
   },
   {
-    "id": "SP1618104873-22594653765",
-    "productId": "SP1618104873-22594653765",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:tapete",
-    "categoria": "Casa e Decoração",
-    "title": "78 X 62cm Tapete higiênico para gato super espesso e super resistente,EVA, em vários tamanhos - Tapete coletor de areia",
-    "price": 32.99,
-    "originalPrice": 97.03,
-    "discount": 66,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mh7xepst3wg06f",
-    "url": "https://s.shopee.com.br/5qAZst3iXs",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": true,
-    "vendas": 1011,
-    "publishedAt": "2026-10-15T18:35:13.645Z",
-    "checkedAt": "2026-12-17T16:05:22.581Z"
-  },
-  {
     "id": "SP466360966-56316175763",
     "productId": "SP466360966-56316175763",
     "marketplace": "shopee",
@@ -10027,9 +10003,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 1127,
+    "vendas": 1116,
     "publishedAt": "2026-09-25T13:35:20.026Z",
-    "checkedAt": "2026-12-17T16:05:22.581Z"
+    "checkedAt": "2026-12-17T19:35:15.073Z"
   },
   {
     "id": "SP1209650911-22194732923",
@@ -10219,9 +10195,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 1141,
+    "vendas": 1146,
     "publishedAt": "2026-10-02T12:05:14.623Z",
-    "checkedAt": "2026-12-17T15:35:22.437Z"
+    "checkedAt": "2026-12-17T19:35:15.073Z"
   },
   {
     "id": "SP1634545368-23194887722",
@@ -10245,7 +10221,7 @@
     "lowest30d": false,
     "vendas": 337,
     "publishedAt": "2026-10-05T06:59:31.081Z",
-    "checkedAt": "2026-12-17T16:05:22.581Z"
+    "checkedAt": "2026-12-17T19:35:15.073Z"
   },
   {
     "id": "SP1585429562-58201056244",
@@ -10267,9 +10243,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 1643,
+    "vendas": 1647,
     "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-12-17T16:05:22.581Z"
+    "checkedAt": "2026-12-17T19:35:15.073Z"
   },
   {
     "id": "SP1408518151-22394524187",
@@ -10533,7 +10509,7 @@
     "lowest30d": false,
     "vendas": 4755,
     "publishedAt": "2026-11-04T01:05:12.618Z",
-    "checkedAt": "2026-12-17T15:35:22.437Z"
+    "checkedAt": "2026-12-17T19:35:15.073Z"
   },
   {
     "id": "SP1518769899-58202303858",
@@ -10629,7 +10605,7 @@
     "lowest30d": true,
     "vendas": 1596,
     "publishedAt": "2026-10-29T17:35:14.753Z",
-    "checkedAt": "2026-12-17T15:35:22.437Z"
+    "checkedAt": "2026-12-17T19:35:15.073Z"
   },
   {
     "id": "SP1209650911-58259484943",
@@ -11035,9 +11011,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 815,
+    "vendas": 816,
     "publishedAt": "2026-10-31T00:07:30.427Z",
-    "checkedAt": "2026-12-17T15:35:22.437Z"
+    "checkedAt": "2026-12-17T19:35:15.073Z"
   },
   {
     "id": "SP1468415010-18999841858",
@@ -11107,9 +11083,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 1374,
+    "vendas": 1426,
     "publishedAt": "2026-10-23T19:35:14.191Z",
-    "checkedAt": "2026-12-17T15:35:22.437Z"
+    "checkedAt": "2026-12-17T19:35:15.073Z"
   },
   {
     "id": "SP1531826276-23494419761",
@@ -11131,9 +11107,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 8509,
+    "vendas": 8468,
     "publishedAt": "2026-10-23T19:35:14.191Z",
-    "checkedAt": "2026-12-17T15:35:22.437Z"
+    "checkedAt": "2026-12-17T19:35:15.073Z"
   },
   {
     "id": "SP238078335-20607193834",
@@ -11158,6 +11134,30 @@
     "vendas": 5472,
     "publishedAt": "2026-09-23T14:29:46.639Z",
     "checkedAt": "2026-12-17T19:18:43.608Z"
+  },
+  {
+    "id": "SP1618104873-22594653765",
+    "productId": "SP1618104873-22594653765",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:tapete",
+    "categoria": "Casa e Decoração",
+    "title": "78 X 62cm Tapete higiênico para gato super espesso e super resistente,EVA, em vários tamanhos - Tapete coletor de areia",
+    "price": 34.99,
+    "originalPrice": 92.08,
+    "discount": 62,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mh7xepst3wg06f",
+    "url": "https://s.shopee.com.br/5qAZst3iXs",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": false,
+    "vendas": 989,
+    "publishedAt": "2026-10-15T18:35:13.645Z",
+    "checkedAt": "2026-12-17T19:35:15.073Z"
   },
   {
     "id": "SP574679875-58269890210",
@@ -11227,9 +11227,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 225,
+    "vendas": 216,
     "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-12-17T15:35:22.437Z"
+    "checkedAt": "2026-12-17T19:35:15.073Z"
   },
   {
     "id": "SP1438243592-22894353600",
@@ -11421,7 +11421,7 @@
     "lowest30d": false,
     "vendas": 708,
     "publishedAt": "2026-11-22T21:05:16.867Z",
-    "checkedAt": "2026-12-17T15:35:22.437Z"
+    "checkedAt": "2026-12-17T19:35:15.073Z"
   },
   {
     "id": "SP410705973-23792788692",
