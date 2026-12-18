@@ -21,7 +21,7 @@
     "lowest30d": false,
     "vendas": 6911,
     "publishedAt": "2026-12-18T00:35:17.845Z",
-    "checkedAt": "2026-12-18T04:05:37.238Z"
+    "checkedAt": "2026-12-18T08:05:14.388Z"
   },
   {
     "id": "SP1590001727-23198820935",
@@ -189,7 +189,7 @@
     "lowest30d": true,
     "vendas": 617,
     "publishedAt": "2026-11-23T14:35:16.113Z",
-    "checkedAt": "2026-12-18T04:05:37.238Z"
+    "checkedAt": "2026-12-18T08:05:14.388Z"
   },
   {
     "id": "SP1114645438-26682882775",
@@ -261,7 +261,7 @@
     "lowest30d": true,
     "vendas": 813,
     "publishedAt": "2026-11-13T18:05:15.349Z",
-    "checkedAt": "2026-12-18T04:05:37.238Z"
+    "checkedAt": "2026-12-18T08:05:14.388Z"
   },
   {
     "id": "SP410705973-23494236356",
@@ -381,7 +381,7 @@
     "lowest30d": true,
     "vendas": 1419,
     "publishedAt": "2026-10-01T13:05:18.343Z",
-    "checkedAt": "2026-12-18T04:05:37.238Z"
+    "checkedAt": "2026-12-18T08:05:14.388Z"
   },
   {
     "id": "SP883941882-23899159653",
@@ -597,7 +597,7 @@
     "lowest30d": false,
     "vendas": 457,
     "publishedAt": "2026-12-17T17:35:17.742Z",
-    "checkedAt": "2026-12-18T04:05:37.238Z"
+    "checkedAt": "2026-12-18T08:05:14.388Z"
   },
   {
     "id": "SP376022922-22491394362",
@@ -621,7 +621,7 @@
     "lowest30d": true,
     "vendas": 1940,
     "publishedAt": "2026-10-01T14:35:16.076Z",
-    "checkedAt": "2026-12-18T04:05:37.238Z"
+    "checkedAt": "2026-12-18T08:05:14.388Z"
   },
   {
     "id": "SP1097148583-23598482764",
@@ -861,7 +861,7 @@
     "lowest30d": false,
     "vendas": 1660,
     "publishedAt": "2026-12-07T15:05:19.710Z",
-    "checkedAt": "2026-12-18T04:05:37.238Z"
+    "checkedAt": "2026-12-18T08:05:14.388Z"
   },
   {
     "id": "SP1557539807-58254601572",
@@ -957,7 +957,7 @@
     "lowest30d": false,
     "vendas": 775,
     "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-12-18T04:05:37.238Z"
+    "checkedAt": "2026-12-18T08:05:14.388Z"
   },
   {
     "id": "SP1927337589-58217716573",
@@ -1437,7 +1437,7 @@
     "lowest30d": false,
     "vendas": 1642,
     "publishedAt": "2026-12-16T03:35:14.774Z",
-    "checkedAt": "2026-12-18T04:05:37.238Z"
+    "checkedAt": "2026-12-18T08:05:14.388Z"
   },
   {
     "id": "SP421422443-23498040823",
@@ -1557,7 +1557,7 @@
     "lowest30d": false,
     "vendas": 4681,
     "publishedAt": "2026-11-28T23:35:16.122Z",
-    "checkedAt": "2026-12-18T04:05:37.238Z"
+    "checkedAt": "2026-12-18T08:05:14.388Z"
   },
   {
     "id": "SP305544748-23698781271",
@@ -1677,7 +1677,7 @@
     "lowest30d": false,
     "vendas": 4407,
     "publishedAt": "2026-10-28T23:05:14.831Z",
-    "checkedAt": "2026-12-18T04:05:37.238Z"
+    "checkedAt": "2026-12-18T08:05:14.388Z"
   },
   {
     "id": "SP1779568981-58212580166",
@@ -1989,7 +1989,7 @@
     "lowest30d": false,
     "vendas": 941,
     "publishedAt": "2026-10-23T19:05:15.508Z",
-    "checkedAt": "2026-12-18T04:05:37.238Z"
+    "checkedAt": "2026-12-18T08:05:14.388Z"
   },
   {
     "id": "SP787370863-22692818490",
@@ -2037,7 +2037,7 @@
     "lowest30d": false,
     "vendas": 1697,
     "publishedAt": "2026-11-10T16:35:27.121Z",
-    "checkedAt": "2026-12-18T04:05:37.238Z"
+    "checkedAt": "2026-12-18T08:05:14.388Z"
   },
   {
     "id": "SP1794533612-58216648204",
@@ -2133,7 +2133,7 @@
     "lowest30d": false,
     "vendas": 1490,
     "publishedAt": "2026-09-28T02:35:16.754Z",
-    "checkedAt": "2026-12-18T04:05:37.238Z"
+    "checkedAt": "2026-12-18T08:05:14.388Z"
   },
   {
     "id": "SP992612253-41368657771",
@@ -2166,8 +2166,8 @@
     "fonte": "shopee:q:luminaria",
     "categoria": "Casa e Decoração",
     "title": "Ventilador de Teto com Luminária LED 3 Pás Moderno",
-    "price": 99.99,
-    "originalPrice": 263.13,
+    "price": 79.99,
+    "originalPrice": 210.5,
     "discount": 62,
     "base": "vendedor",
     "averagePrice": null,
@@ -2178,10 +2178,10 @@
     "oficial": false,
     "lojaOficial": false,
     "loja": null,
-    "lowest30d": false,
+    "lowest30d": true,
     "vendas": 837,
     "publishedAt": "2026-11-17T15:05:13.842Z",
-    "checkedAt": "2026-12-18T04:05:37.238Z"
+    "checkedAt": "2026-12-18T08:05:14.388Z"
   },
   {
     "id": "SP1541348350-58264273644",
@@ -2253,7 +2253,7 @@
     "lowest30d": false,
     "vendas": 1639,
     "publishedAt": "2026-11-29T20:05:27.911Z",
-    "checkedAt": "2026-12-18T04:05:37.238Z"
+    "checkedAt": "2026-12-18T08:05:14.388Z"
   },
   {
     "id": "SP790605924-57707127537",
@@ -2301,7 +2301,7 @@
     "lowest30d": false,
     "vendas": 2825,
     "publishedAt": "2026-10-23T20:35:13.151Z",
-    "checkedAt": "2026-12-18T04:05:37.238Z"
+    "checkedAt": "2026-12-18T08:05:14.388Z"
   },
   {
     "id": "SP1710931672-58208790766",
@@ -2397,7 +2397,7 @@
     "lowest30d": false,
     "vendas": 1377,
     "publishedAt": "2026-10-23T04:35:12.967Z",
-    "checkedAt": "2026-12-18T04:05:37.238Z"
+    "checkedAt": "2026-12-18T08:05:14.388Z"
   },
   {
     "id": "SP1557539807-58208104098",
@@ -2421,7 +2421,7 @@
     "lowest30d": false,
     "vendas": 870,
     "publishedAt": "2026-11-13T20:35:14.089Z",
-    "checkedAt": "2026-12-18T04:05:37.238Z"
+    "checkedAt": "2026-12-18T08:05:14.388Z"
   },
   {
     "id": "SP1553752047-18499859533",
@@ -2544,6 +2544,30 @@
     "checkedAt": "2026-12-18T04:35:21.549Z"
   },
   {
+    "id": "SP1451743836-20998028416",
+    "productId": "SP1451743836-20998028416",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:caixa de som",
+    "categoria": "Eletrônicos",
+    "title": "Infantil Caixa De Som C/ Microfones Criança Karaokê Brincadeiras em Família Bluetooth 5.0 Karaokê Luzes led",
+    "price": 33.99,
+    "originalPrice": 87.15,
+    "discount": 61,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820lk-mldaj1h5wjk53d",
+    "url": "https://s.shopee.com.br/20xrJid4gZ",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": false,
+    "vendas": 6825,
+    "publishedAt": "2026-11-10T17:05:15.744Z",
+    "checkedAt": "2026-12-18T08:05:14.388Z"
+  },
+  {
     "id": "SP1459307687-43721455022",
     "productId": "SP1459307687-43721455022",
     "marketplace": "shopee",
@@ -2565,7 +2589,7 @@
     "lowest30d": true,
     "vendas": 1023,
     "publishedAt": "2026-12-10T14:35:24.070Z",
-    "checkedAt": "2026-12-18T04:05:37.238Z"
+    "checkedAt": "2026-12-18T08:05:14.388Z"
   },
   {
     "id": "SP1870747351-58215693918",
@@ -2613,7 +2637,7 @@
     "lowest30d": false,
     "vendas": 4890,
     "publishedAt": "2026-11-29T14:35:16.333Z",
-    "checkedAt": "2026-12-18T04:05:37.238Z"
+    "checkedAt": "2026-12-18T08:05:14.388Z"
   },
   {
     "id": "SP447122151-22792005725",
@@ -2637,7 +2661,7 @@
     "lowest30d": true,
     "vendas": 1433,
     "publishedAt": "2026-11-29T14:35:16.333Z",
-    "checkedAt": "2026-12-18T04:05:37.238Z"
+    "checkedAt": "2026-12-18T08:05:14.388Z"
   },
   {
     "id": "SP1627969128-58205797063",
@@ -2685,7 +2709,7 @@
     "lowest30d": true,
     "vendas": 582,
     "publishedAt": "2026-11-27T20:05:15.446Z",
-    "checkedAt": "2026-12-18T04:05:37.238Z"
+    "checkedAt": "2026-12-18T08:05:14.388Z"
   },
   {
     "id": "SP458929927-23198020257",
@@ -2901,7 +2925,7 @@
     "lowest30d": false,
     "vendas": 7503,
     "publishedAt": "2026-11-09T04:35:12.237Z",
-    "checkedAt": "2026-12-18T04:05:37.238Z"
+    "checkedAt": "2026-12-18T08:05:14.388Z"
   },
   {
     "id": "SP1771091495-58212573737",
@@ -2925,7 +2949,7 @@
     "lowest30d": false,
     "vendas": 2584,
     "publishedAt": "2026-10-28T20:35:17.024Z",
-    "checkedAt": "2026-12-18T04:05:37.238Z"
+    "checkedAt": "2026-12-18T08:05:14.388Z"
   },
   {
     "id": "SP1641027419-22094490890",
@@ -2950,30 +2974,6 @@
     "vendas": 2977,
     "publishedAt": "2026-11-12T01:05:15.445Z",
     "checkedAt": "2026-12-18T06:35:36.469Z"
-  },
-  {
-    "id": "SP1451743836-20998028416",
-    "productId": "SP1451743836-20998028416",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:caixa de som",
-    "categoria": "Eletrônicos",
-    "title": "Infantil Caixa De Som C/ Microfones Criança Karaokê Brincadeiras em Família Bluetooth 5.0 Karaokê Luzes led",
-    "price": 34.99,
-    "originalPrice": 87.48,
-    "discount": 60,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820lk-mldaj1h5wjk53d",
-    "url": "https://s.shopee.com.br/20xrJid4gZ",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": false,
-    "vendas": 6825,
-    "publishedAt": "2026-11-10T17:05:15.744Z",
-    "checkedAt": "2026-12-18T04:05:37.238Z"
   },
   {
     "id": "SP1259086167-23697633057",
@@ -3573,7 +3573,7 @@
     "lowest30d": false,
     "vendas": 1299,
     "publishedAt": "2026-11-27T17:35:16.174Z",
-    "checkedAt": "2026-12-18T04:05:37.238Z"
+    "checkedAt": "2026-12-18T08:05:14.388Z"
   },
   {
     "id": "SP1925695008-22199711018",
@@ -3597,7 +3597,7 @@
     "lowest30d": false,
     "vendas": 962,
     "publishedAt": "2026-12-12T03:05:19.233Z",
-    "checkedAt": "2026-12-18T04:05:37.238Z"
+    "checkedAt": "2026-12-18T08:05:14.388Z"
   },
   {
     "id": "SP1432047820-29926409235",
@@ -3645,7 +3645,7 @@
     "lowest30d": false,
     "vendas": 3434,
     "publishedAt": "2026-11-11T19:05:15.437Z",
-    "checkedAt": "2026-12-18T04:05:37.238Z"
+    "checkedAt": "2026-12-18T08:05:14.388Z"
   },
   {
     "id": "SP1896459373-58214853983",
@@ -4533,7 +4533,7 @@
     "lowest30d": false,
     "vendas": 1477,
     "publishedAt": "2026-11-27T04:35:17.722Z",
-    "checkedAt": "2026-12-18T04:05:37.238Z"
+    "checkedAt": "2026-12-18T08:05:14.388Z"
   },
   {
     "id": "SP454997427-22999554154",
@@ -4653,7 +4653,7 @@
     "lowest30d": false,
     "vendas": 2363,
     "publishedAt": "2026-12-11T06:05:18.556Z",
-    "checkedAt": "2026-12-18T04:05:37.238Z"
+    "checkedAt": "2026-12-18T08:05:14.388Z"
   },
   {
     "id": "SP340100214-50052464135",
@@ -4677,7 +4677,7 @@
     "lowest30d": true,
     "vendas": 1064,
     "publishedAt": "2026-12-10T17:05:17.728Z",
-    "checkedAt": "2026-12-18T04:05:37.238Z"
+    "checkedAt": "2026-12-18T08:05:14.388Z"
   },
   {
     "id": "SP1511724455-40001847693",
@@ -5277,7 +5277,7 @@
     "lowest30d": false,
     "vendas": 1005,
     "publishedAt": "2026-12-14T05:05:16.724Z",
-    "checkedAt": "2026-12-18T04:05:37.238Z"
+    "checkedAt": "2026-12-18T08:05:14.388Z"
   },
   {
     "id": "SP328666563-58203053079",
@@ -5469,7 +5469,7 @@
     "lowest30d": true,
     "vendas": 1068,
     "publishedAt": "2026-12-13T01:36:31.283Z",
-    "checkedAt": "2026-12-18T04:05:37.238Z"
+    "checkedAt": "2026-12-18T08:05:14.388Z"
   },
   {
     "id": "SP1527388113-58258022876",
@@ -6885,7 +6885,7 @@
     "lowest30d": false,
     "vendas": 1231,
     "publishedAt": "2026-12-14T12:35:17.877Z",
-    "checkedAt": "2026-12-18T04:05:37.238Z"
+    "checkedAt": "2026-12-18T08:05:14.388Z"
   },
   {
     "id": "SP1242044379-23094334327",
@@ -6933,7 +6933,7 @@
     "lowest30d": false,
     "vendas": 1818,
     "publishedAt": "2026-12-12T06:35:17.570Z",
-    "checkedAt": "2026-12-18T04:05:37.238Z"
+    "checkedAt": "2026-12-18T08:05:14.388Z"
   },
   {
     "id": "SP1551412164-58210681509",
@@ -7029,7 +7029,7 @@
     "lowest30d": false,
     "vendas": 1846,
     "publishedAt": "2026-12-18T00:35:17.845Z",
-    "checkedAt": "2026-12-18T04:05:37.238Z"
+    "checkedAt": "2026-12-18T08:05:14.388Z"
   },
   {
     "id": "SP1063329222-58200266623",
@@ -7053,7 +7053,7 @@
     "lowest30d": false,
     "vendas": 6428,
     "publishedAt": "2026-12-17T02:35:19.396Z",
-    "checkedAt": "2026-12-18T04:05:37.238Z"
+    "checkedAt": "2026-12-18T08:05:14.388Z"
   },
   {
     "id": "SP1368787663-58201279644",
@@ -7221,7 +7221,7 @@
     "lowest30d": false,
     "vendas": 539,
     "publishedAt": "2026-12-01T03:35:20.382Z",
-    "checkedAt": "2026-12-18T04:05:37.238Z"
+    "checkedAt": "2026-12-18T08:05:14.388Z"
   },
   {
     "id": "SP397374716-22738322587",
@@ -7245,7 +7245,7 @@
     "lowest30d": false,
     "vendas": 525,
     "publishedAt": "2026-12-16T03:35:14.774Z",
-    "checkedAt": "2026-12-18T04:05:37.238Z"
+    "checkedAt": "2026-12-18T08:05:14.388Z"
   },
   {
     "id": "SP1235941179-22094407872",
@@ -7293,7 +7293,7 @@
     "lowest30d": false,
     "vendas": 486,
     "publishedAt": "2026-12-14T07:35:22.153Z",
-    "checkedAt": "2026-12-18T04:05:37.238Z"
+    "checkedAt": "2026-12-18T08:05:14.388Z"
   },
   {
     "id": "SP347988064-23697731904",
@@ -7581,7 +7581,7 @@
     "lowest30d": false,
     "vendas": 1596,
     "publishedAt": "2026-12-17T14:05:15.279Z",
-    "checkedAt": "2026-12-18T04:05:37.238Z"
+    "checkedAt": "2026-12-18T08:05:14.388Z"
   },
   {
     "id": "SP446247790-23199363095",
@@ -7749,7 +7749,7 @@
     "lowest30d": false,
     "vendas": 6510,
     "publishedAt": "2026-11-25T12:35:17.222Z",
-    "checkedAt": "2026-12-18T04:05:37.238Z"
+    "checkedAt": "2026-12-18T08:05:14.388Z"
   },
   {
     "id": "SP811879342-20199322470",
@@ -7845,7 +7845,7 @@
     "lowest30d": false,
     "vendas": 1857,
     "publishedAt": "2026-12-06T04:35:19.392Z",
-    "checkedAt": "2026-12-18T04:05:37.238Z"
+    "checkedAt": "2026-12-18T08:05:14.388Z"
   },
   {
     "id": "SP293152127-22393210542",
@@ -8085,7 +8085,7 @@
     "lowest30d": false,
     "vendas": 873,
     "publishedAt": "2026-12-03T15:35:21.519Z",
-    "checkedAt": "2026-12-18T04:05:37.238Z"
+    "checkedAt": "2026-12-18T08:05:14.388Z"
   },
   {
     "id": "SP1112267847-22197710101",
@@ -8133,7 +8133,7 @@
     "lowest30d": false,
     "vendas": 2666,
     "publishedAt": "2026-12-18T00:35:17.845Z",
-    "checkedAt": "2026-12-18T04:05:37.238Z"
+    "checkedAt": "2026-12-18T08:05:14.388Z"
   },
   {
     "id": "SP1389561582-18699557899",
@@ -8205,7 +8205,7 @@
     "lowest30d": false,
     "vendas": 2424,
     "publishedAt": "2026-12-12T06:35:17.570Z",
-    "checkedAt": "2026-12-18T04:05:37.238Z"
+    "checkedAt": "2026-12-18T08:05:14.388Z"
   },
   {
     "id": "SP342086228-40830814218",
@@ -8253,7 +8253,7 @@
     "lowest30d": true,
     "vendas": 764,
     "publishedAt": "2026-11-18T17:35:13.857Z",
-    "checkedAt": "2026-12-18T04:05:37.238Z"
+    "checkedAt": "2026-12-18T08:05:14.388Z"
   },
   {
     "id": "SP1874519098-58264712668",
@@ -8613,7 +8613,7 @@
     "lowest30d": true,
     "vendas": 1910,
     "publishedAt": "2026-09-29T01:35:16.139Z",
-    "checkedAt": "2026-12-18T04:05:37.238Z"
+    "checkedAt": "2026-12-18T08:05:14.388Z"
   },
   {
     "id": "SP1412676921-58214074058",
@@ -8637,7 +8637,7 @@
     "lowest30d": true,
     "vendas": 660,
     "publishedAt": "2026-10-02T04:35:16.058Z",
-    "checkedAt": "2026-12-18T04:05:37.238Z"
+    "checkedAt": "2026-12-18T08:05:14.388Z"
   },
   {
     "id": "MLB5556167483",
@@ -8853,7 +8853,7 @@
     "lowest30d": true,
     "vendas": 394,
     "publishedAt": "2026-10-30T14:05:12.702Z",
-    "checkedAt": "2026-12-18T04:05:37.238Z"
+    "checkedAt": "2026-12-18T08:05:14.388Z"
   },
   {
     "id": "SP1635325604-46709325611",
@@ -8901,7 +8901,7 @@
     "lowest30d": false,
     "vendas": 2785,
     "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-12-18T04:05:37.238Z"
+    "checkedAt": "2026-12-18T08:05:14.388Z"
   },
   {
     "id": "SP283185672-23998573447",
@@ -8997,7 +8997,7 @@
     "lowest30d": true,
     "vendas": 2283,
     "publishedAt": "2026-11-12T04:35:13.128Z",
-    "checkedAt": "2026-12-18T04:05:37.238Z"
+    "checkedAt": "2026-12-18T08:05:14.388Z"
   },
   {
     "id": "SP1593878986-58251903986",
@@ -9840,6 +9840,30 @@
     "checkedAt": "2026-12-18T05:35:12.016Z"
   },
   {
+    "id": "SP1618104873-22594653765",
+    "productId": "SP1618104873-22594653765",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:tapete",
+    "categoria": "Casa e Decoração",
+    "title": "78 X 62cm Tapete higiênico para gato super espesso e super resistente,EVA, em vários tamanhos - Tapete coletor de areia",
+    "price": 32.99,
+    "originalPrice": 97.03,
+    "discount": 66,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mh7xepst3wg06f",
+    "url": "https://s.shopee.com.br/5qAZst3iXs",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": true,
+    "vendas": 989,
+    "publishedAt": "2026-10-15T18:35:13.645Z",
+    "checkedAt": "2026-12-18T08:05:14.388Z"
+  },
+  {
     "id": "SP466360966-56316175763",
     "productId": "SP466360966-56316175763",
     "marketplace": "shopee",
@@ -10365,7 +10389,7 @@
     "lowest30d": false,
     "vendas": 300,
     "publishedAt": "2026-12-11T04:05:20.197Z",
-    "checkedAt": "2026-12-18T03:35:16.142Z"
+    "checkedAt": "2026-12-18T08:05:14.388Z"
   },
   {
     "id": "SP1253552940-23994836650",
@@ -10485,7 +10509,7 @@
     "lowest30d": false,
     "vendas": 695,
     "publishedAt": "2026-10-19T17:28:35.453Z",
-    "checkedAt": "2026-12-18T03:35:16.142Z"
+    "checkedAt": "2026-12-18T08:05:14.388Z"
   },
   {
     "id": "SP1658947107-22999054525",
@@ -10581,7 +10605,7 @@
     "lowest30d": false,
     "vendas": 565,
     "publishedAt": "2026-10-10T20:05:13.601Z",
-    "checkedAt": "2026-12-18T03:35:16.142Z"
+    "checkedAt": "2026-12-18T08:05:14.388Z"
   },
   {
     "id": "SP1598184222-23798833830",
@@ -11109,7 +11133,7 @@
     "lowest30d": false,
     "vendas": 8468,
     "publishedAt": "2026-10-23T19:35:14.191Z",
-    "checkedAt": "2026-12-18T03:35:16.142Z"
+    "checkedAt": "2026-12-18T08:05:14.388Z"
   },
   {
     "id": "SP238078335-20607193834",
@@ -11134,30 +11158,6 @@
     "vendas": 5472,
     "publishedAt": "2026-09-23T14:29:46.639Z",
     "checkedAt": "2026-12-18T07:35:18.372Z"
-  },
-  {
-    "id": "SP1618104873-22594653765",
-    "productId": "SP1618104873-22594653765",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:tapete",
-    "categoria": "Casa e Decoração",
-    "title": "78 X 62cm Tapete higiênico para gato super espesso e super resistente,EVA, em vários tamanhos - Tapete coletor de areia",
-    "price": 34.99,
-    "originalPrice": 92.08,
-    "discount": 62,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mh7xepst3wg06f",
-    "url": "https://s.shopee.com.br/5qAZst3iXs",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": false,
-    "vendas": 989,
-    "publishedAt": "2026-10-15T18:35:13.645Z",
-    "checkedAt": "2026-12-18T03:35:16.142Z"
   },
   {
     "id": "SP415175805-20103606180",
@@ -11205,7 +11205,7 @@
     "lowest30d": false,
     "vendas": 216,
     "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-12-18T03:35:16.142Z"
+    "checkedAt": "2026-12-18T08:05:14.388Z"
   },
   {
     "id": "SP1438243592-22894353600",
@@ -11373,7 +11373,7 @@
     "lowest30d": false,
     "vendas": 719,
     "publishedAt": "2026-11-22T21:05:16.867Z",
-    "checkedAt": "2026-12-18T03:35:16.142Z"
+    "checkedAt": "2026-12-18T08:05:14.388Z"
   },
   {
     "id": "SP410705973-23792788692",
