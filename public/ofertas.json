@@ -69,7 +69,7 @@
     "lowest30d": false,
     "vendas": 932,
     "publishedAt": "2026-12-15T04:35:16.571Z",
-    "checkedAt": "2026-12-18T04:35:21.549Z"
+    "checkedAt": "2026-12-18T08:12:23.556Z"
   },
   {
     "id": "SP1157433897-48107537821",
@@ -237,7 +237,7 @@
     "lowest30d": false,
     "vendas": 1943,
     "publishedAt": "2026-11-18T17:05:20.281Z",
-    "checkedAt": "2026-12-18T04:35:21.549Z"
+    "checkedAt": "2026-12-18T08:12:23.556Z"
   },
   {
     "id": "SP1557323370-22494087921",
@@ -405,7 +405,7 @@
     "lowest30d": true,
     "vendas": 587,
     "publishedAt": "2026-09-29T13:35:15.759Z",
-    "checkedAt": "2026-12-18T04:35:21.549Z"
+    "checkedAt": "2026-12-18T08:12:23.556Z"
   },
   {
     "id": "SP1725971117-58207922771",
@@ -573,7 +573,7 @@
     "lowest30d": false,
     "vendas": 1253,
     "publishedAt": "2026-10-02T13:49:41.861Z",
-    "checkedAt": "2026-12-18T04:35:21.549Z"
+    "checkedAt": "2026-12-18T08:12:23.556Z"
   },
   {
     "id": "SP1431327147-22193738420",
@@ -693,7 +693,7 @@
     "lowest30d": true,
     "vendas": 2025,
     "publishedAt": "2026-12-12T03:35:19.087Z",
-    "checkedAt": "2026-12-18T04:35:21.549Z"
+    "checkedAt": "2026-12-18T08:12:23.556Z"
   },
   {
     "id": "SP1860098702-58266070880",
@@ -765,7 +765,7 @@
     "lowest30d": true,
     "vendas": 6240,
     "publishedAt": "2026-12-11T03:35:15.031Z",
-    "checkedAt": "2026-12-18T04:35:21.549Z"
+    "checkedAt": "2026-12-18T08:12:23.556Z"
   },
   {
     "id": "SP1921300560-58267133232",
@@ -912,6 +912,30 @@
     "checkedAt": "2026-12-18T06:35:36.469Z"
   },
   {
+    "id": "SP771750144-20797868953",
+    "productId": "SP771750144-20797868953",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:organizador",
+    "categoria": "Casa e Decoração",
+    "title": "Guarda Roupa Portátil Desmontável Organizador Prático Solteiro e Casal",
+    "price": 53.99,
+    "originalPrice": 163.61,
+    "discount": 67,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m0epmdejhyn47a",
+    "url": "https://s.shopee.com.br/8VBL1mhZuo",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": false,
+    "vendas": 4137,
+    "publishedAt": "2026-10-31T02:05:12.485Z",
+    "checkedAt": "2026-12-18T08:12:23.556Z"
+  },
+  {
     "id": "SP1345043704-22693513091",
     "productId": "SP1345043704-22693513091",
     "marketplace": "shopee",
@@ -1005,7 +1029,7 @@
     "lowest30d": false,
     "vendas": 1677,
     "publishedAt": "2026-11-24T00:35:19.662Z",
-    "checkedAt": "2026-12-18T04:35:21.549Z"
+    "checkedAt": "2026-12-18T08:12:23.556Z"
   },
   {
     "id": "SP1180920205-22194655193",
@@ -1029,7 +1053,7 @@
     "lowest30d": false,
     "vendas": 817,
     "publishedAt": "2026-09-23T03:30:08.026Z",
-    "checkedAt": "2026-12-18T04:35:21.549Z"
+    "checkedAt": "2026-12-18T08:12:23.556Z"
   },
   {
     "id": "SP1761364246-23699410662",
@@ -1077,7 +1101,7 @@
     "lowest30d": false,
     "vendas": 730,
     "publishedAt": "2026-12-03T11:35:18.426Z",
-    "checkedAt": "2026-12-18T04:35:21.549Z"
+    "checkedAt": "2026-12-18T08:12:23.556Z"
   },
   {
     "id": "SP987393610-23098440348",
@@ -1320,30 +1344,6 @@
     "checkedAt": "2026-12-18T05:35:12.016Z"
   },
   {
-    "id": "SP771750144-20797868953",
-    "productId": "SP771750144-20797868953",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:organizador",
-    "categoria": "Casa e Decoração",
-    "title": "Guarda Roupa Portátil Desmontável Organizador Prático Solteiro e Casal",
-    "price": 59.99,
-    "originalPrice": 171.4,
-    "discount": 65,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m0epmdejhyn47a",
-    "url": "https://s.shopee.com.br/8VBL1mhZuo",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": false,
-    "vendas": 4137,
-    "publishedAt": "2026-10-31T02:05:12.485Z",
-    "checkedAt": "2026-12-18T04:35:21.549Z"
-  },
-  {
     "id": "SP1180920205-23793172388",
     "productId": "SP1180920205-23793172388",
     "marketplace": "shopee",
@@ -1389,7 +1389,7 @@
     "lowest30d": false,
     "vendas": 1898,
     "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-12-18T04:35:21.549Z"
+    "checkedAt": "2026-12-18T08:12:23.556Z"
   },
   {
     "id": "SP733181094-40552787490",
@@ -1797,7 +1797,7 @@
     "lowest30d": false,
     "vendas": 4166,
     "publishedAt": "2026-12-08T14:05:19.367Z",
-    "checkedAt": "2026-12-18T04:35:21.549Z"
+    "checkedAt": "2026-12-18T08:12:23.556Z"
   },
   {
     "id": "SP464824627-47855423393",
@@ -1845,7 +1845,7 @@
     "lowest30d": false,
     "vendas": 639,
     "publishedAt": "2026-11-13T05:05:14.770Z",
-    "checkedAt": "2026-12-18T04:35:21.549Z"
+    "checkedAt": "2026-12-18T08:12:23.556Z"
   },
   {
     "id": "SP1620616375-58252248202",
@@ -1893,7 +1893,7 @@
     "lowest30d": false,
     "vendas": 1879,
     "publishedAt": "2026-10-22T00:35:14.193Z",
-    "checkedAt": "2026-12-18T04:35:21.549Z"
+    "checkedAt": "2026-12-18T08:12:23.556Z"
   },
   {
     "id": "SP1345043704-22497773735",
@@ -2445,7 +2445,7 @@
     "lowest30d": false,
     "vendas": 695,
     "publishedAt": "2026-12-17T07:05:21.324Z",
-    "checkedAt": "2026-12-18T04:35:21.549Z"
+    "checkedAt": "2026-12-18T08:12:23.556Z"
   },
   {
     "id": "SP313660590-22398125067",
@@ -2493,7 +2493,7 @@
     "lowest30d": false,
     "vendas": 1156,
     "publishedAt": "2026-11-01T22:05:18.952Z",
-    "checkedAt": "2026-12-18T04:35:21.549Z"
+    "checkedAt": "2026-12-18T08:12:23.556Z"
   },
   {
     "id": "SP1625647300-58270203180",
@@ -2541,7 +2541,7 @@
     "lowest30d": true,
     "vendas": 190,
     "publishedAt": "2026-12-10T22:05:21.357Z",
-    "checkedAt": "2026-12-18T04:35:21.549Z"
+    "checkedAt": "2026-12-18T08:12:23.556Z"
   },
   {
     "id": "SP1451743836-20998028416",
@@ -2685,7 +2685,7 @@
     "lowest30d": true,
     "vendas": 1823,
     "publishedAt": "2026-11-28T19:56:18.523Z",
-    "checkedAt": "2026-12-18T04:35:21.549Z"
+    "checkedAt": "2026-12-18T08:12:23.556Z"
   },
   {
     "id": "SP493201475-21799026815",
@@ -3189,7 +3189,7 @@
     "lowest30d": false,
     "vendas": 892,
     "publishedAt": "2026-11-27T04:35:17.722Z",
-    "checkedAt": "2026-12-18T04:35:21.549Z"
+    "checkedAt": "2026-12-18T08:12:23.556Z"
   },
   {
     "id": "SP337287596-28090542009",
@@ -3213,7 +3213,7 @@
     "lowest30d": true,
     "vendas": 2014,
     "publishedAt": "2026-11-26T14:35:17.300Z",
-    "checkedAt": "2026-12-18T04:35:21.549Z"
+    "checkedAt": "2026-12-18T08:12:23.556Z"
   },
   {
     "id": "SP684093273-22996168840",
@@ -3501,7 +3501,7 @@
     "lowest30d": true,
     "vendas": 607,
     "publishedAt": "2026-12-13T14:05:17.168Z",
-    "checkedAt": "2026-12-18T04:35:21.549Z"
+    "checkedAt": "2026-12-18T08:12:23.556Z"
   },
   {
     "id": "SP1553811678-20799892548",
@@ -3525,7 +3525,7 @@
     "lowest30d": false,
     "vendas": 858,
     "publishedAt": "2026-12-06T03:35:19.545Z",
-    "checkedAt": "2026-12-18T04:35:21.549Z"
+    "checkedAt": "2026-12-18T08:12:23.556Z"
   },
   {
     "id": "SP1863032510-58218259415",
@@ -3549,7 +3549,7 @@
     "lowest30d": false,
     "vendas": 1822,
     "publishedAt": "2026-11-28T03:35:15.579Z",
-    "checkedAt": "2026-12-18T04:35:21.549Z"
+    "checkedAt": "2026-12-18T08:12:23.556Z"
   },
   {
     "id": "SP465639879-18299266586",
@@ -3813,7 +3813,7 @@
     "lowest30d": false,
     "vendas": 4321,
     "publishedAt": "2026-12-11T21:35:15.954Z",
-    "checkedAt": "2026-12-18T04:35:21.549Z"
+    "checkedAt": "2026-12-18T08:12:23.556Z"
   },
   {
     "id": "SP1630928956-18598350302",
@@ -3885,7 +3885,7 @@
     "lowest30d": false,
     "vendas": 1830,
     "publishedAt": "2026-12-11T01:05:14.391Z",
-    "checkedAt": "2026-12-18T04:35:21.549Z"
+    "checkedAt": "2026-12-18T08:12:23.556Z"
   },
   {
     "id": "SP1259086167-22793522469",
@@ -4413,7 +4413,7 @@
     "lowest30d": false,
     "vendas": 2610,
     "publishedAt": "2026-12-12T03:35:19.087Z",
-    "checkedAt": "2026-12-18T04:35:21.549Z"
+    "checkedAt": "2026-12-18T08:12:23.556Z"
   },
   {
     "id": "SP1055269003-22998482488",
@@ -4965,7 +4965,7 @@
     "lowest30d": true,
     "vendas": 195,
     "publishedAt": "2026-11-27T20:35:17.098Z",
-    "checkedAt": "2026-12-18T04:35:21.549Z"
+    "checkedAt": "2026-12-18T08:12:23.556Z"
   },
   {
     "id": "SP1114645438-23097741874",
@@ -5037,7 +5037,7 @@
     "lowest30d": false,
     "vendas": 1638,
     "publishedAt": "2026-11-14T05:35:13.911Z",
-    "checkedAt": "2026-12-18T04:35:21.549Z"
+    "checkedAt": "2026-12-18T08:12:23.556Z"
   },
   {
     "id": "SP898761179-55468658052",
@@ -5325,7 +5325,7 @@
     "lowest30d": false,
     "vendas": 12404,
     "publishedAt": "2026-12-12T03:05:19.233Z",
-    "checkedAt": "2026-12-18T04:35:21.549Z"
+    "checkedAt": "2026-12-18T08:12:23.556Z"
   },
   {
     "id": "SP1368787663-23595158306",
@@ -5829,7 +5829,7 @@
     "lowest30d": true,
     "vendas": 2318,
     "publishedAt": "2026-12-11T07:35:16.321Z",
-    "checkedAt": "2026-12-18T04:35:21.549Z"
+    "checkedAt": "2026-12-18T08:12:23.556Z"
   },
   {
     "id": "SP732034807-58259852687",
@@ -6213,7 +6213,7 @@
     "lowest30d": false,
     "vendas": 5888,
     "publishedAt": "2026-12-12T07:05:20.146Z",
-    "checkedAt": "2026-12-18T04:35:21.549Z"
+    "checkedAt": "2026-12-18T08:12:23.556Z"
   },
   {
     "id": "SP1508522691-58203229098",
@@ -6453,7 +6453,7 @@
     "lowest30d": false,
     "vendas": 1050,
     "publishedAt": "2026-12-12T03:05:19.233Z",
-    "checkedAt": "2026-12-18T04:35:21.549Z"
+    "checkedAt": "2026-12-18T08:12:23.556Z"
   },
   {
     "id": "SP380575792-22598864969",
@@ -6597,7 +6597,7 @@
     "lowest30d": false,
     "vendas": 390,
     "publishedAt": "2026-12-16T00:05:26.154Z",
-    "checkedAt": "2026-12-18T04:35:21.549Z"
+    "checkedAt": "2026-12-18T08:12:23.556Z"
   },
   {
     "id": "SP1826820149-58216131698",
@@ -6645,7 +6645,7 @@
     "lowest30d": false,
     "vendas": 2525,
     "publishedAt": "2026-11-27T05:35:16.193Z",
-    "checkedAt": "2026-12-18T04:35:21.549Z"
+    "checkedAt": "2026-12-18T08:12:23.556Z"
   },
   {
     "id": "SP1064487211-23699354208",
@@ -6765,7 +6765,7 @@
     "lowest30d": false,
     "vendas": 502,
     "publishedAt": "2026-12-03T12:35:18.011Z",
-    "checkedAt": "2026-12-18T04:35:21.549Z"
+    "checkedAt": "2026-12-18T08:12:23.556Z"
   },
   {
     "id": "SP1917773764-58268711948",
@@ -6789,7 +6789,7 @@
     "lowest30d": true,
     "vendas": 802,
     "publishedAt": "2026-11-30T21:35:15.630Z",
-    "checkedAt": "2026-12-18T04:35:21.549Z"
+    "checkedAt": "2026-12-18T08:12:23.556Z"
   },
   {
     "id": "SP916652740-23598844056",
@@ -7125,7 +7125,7 @@
     "lowest30d": false,
     "vendas": 3186,
     "publishedAt": "2026-12-05T02:35:15.501Z",
-    "checkedAt": "2026-12-18T04:35:21.549Z"
+    "checkedAt": "2026-12-18T08:12:23.556Z"
   },
   {
     "id": "SP1761882254-54608477384",
@@ -7509,7 +7509,7 @@
     "lowest30d": false,
     "vendas": 2167,
     "publishedAt": "2026-12-09T22:05:18.105Z",
-    "checkedAt": "2026-12-18T04:35:21.549Z"
+    "checkedAt": "2026-12-18T08:12:23.556Z"
   },
   {
     "id": "SP962993085-23594417268",
@@ -7533,7 +7533,7 @@
     "lowest30d": true,
     "vendas": 1450,
     "publishedAt": "2026-12-07T00:05:16.717Z",
-    "checkedAt": "2026-12-18T04:35:21.549Z"
+    "checkedAt": "2026-12-18T08:12:23.556Z"
   },
   {
     "id": "SP1742443094-58207777641",
@@ -7917,7 +7917,7 @@
     "lowest30d": false,
     "vendas": 2248,
     "publishedAt": "2026-12-15T20:05:15.382Z",
-    "checkedAt": "2026-12-18T04:35:21.549Z"
+    "checkedAt": "2026-12-18T08:12:23.556Z"
   },
   {
     "id": "SP418336777-11794350232",
@@ -7965,7 +7965,7 @@
     "lowest30d": true,
     "vendas": 674,
     "publishedAt": "2026-12-06T01:35:20.924Z",
-    "checkedAt": "2026-12-18T04:35:21.549Z"
+    "checkedAt": "2026-12-18T08:12:23.556Z"
   },
   {
     "id": "SP740111576-18897980849",
@@ -8157,7 +8157,7 @@
     "lowest30d": true,
     "vendas": 2055,
     "publishedAt": "2026-12-15T00:35:18.203Z",
-    "checkedAt": "2026-12-18T04:35:21.549Z"
+    "checkedAt": "2026-12-18T08:12:23.556Z"
   },
   {
     "id": "SP1658811417-22895162663",
@@ -8469,7 +8469,7 @@
     "lowest30d": true,
     "vendas": 266,
     "publishedAt": "2026-11-01T13:05:14.704Z",
-    "checkedAt": "2026-12-18T04:35:21.549Z"
+    "checkedAt": "2026-12-18T08:12:23.556Z"
   },
   {
     "id": "SP1573558445-44307948736",
@@ -8493,7 +8493,7 @@
     "lowest30d": true,
     "vendas": 683,
     "publishedAt": "2026-10-29T17:35:14.753Z",
-    "checkedAt": "2026-12-18T04:35:21.549Z"
+    "checkedAt": "2026-12-18T08:12:23.556Z"
   },
   {
     "id": "SP1187975388-18297808572",
@@ -9093,7 +9093,7 @@
     "lowest30d": false,
     "vendas": 1577,
     "publishedAt": "2026-11-24T12:05:18.912Z",
-    "checkedAt": "2026-12-18T04:35:21.549Z"
+    "checkedAt": "2026-12-18T08:12:23.556Z"
   },
   {
     "id": "SP1863032510-58219280541",
@@ -9117,7 +9117,7 @@
     "lowest30d": false,
     "vendas": 1191,
     "publishedAt": "2026-11-18T10:43:36.839Z",
-    "checkedAt": "2026-12-18T04:05:37.238Z"
+    "checkedAt": "2026-12-18T08:12:23.556Z"
   },
   {
     "id": "SP1541994310-22098699572",
@@ -9189,7 +9189,7 @@
     "lowest30d": true,
     "vendas": 1702,
     "publishedAt": "2026-10-07T13:55:18.295Z",
-    "checkedAt": "2026-12-18T04:35:21.549Z"
+    "checkedAt": "2026-12-18T08:12:23.556Z"
   },
   {
     "id": "SP1345043704-23694913872",
@@ -9237,7 +9237,7 @@
     "lowest30d": true,
     "vendas": 425,
     "publishedAt": "2026-10-24T13:17:49.617Z",
-    "checkedAt": "2026-12-18T04:35:21.549Z"
+    "checkedAt": "2026-12-18T08:12:23.556Z"
   },
   {
     "id": "SP1545195730-58253714822",
@@ -9285,7 +9285,7 @@
     "lowest30d": false,
     "vendas": 851,
     "publishedAt": "2026-09-26T12:27:20.892Z",
-    "checkedAt": "2026-12-18T04:35:21.549Z"
+    "checkedAt": "2026-12-18T08:12:23.556Z"
   },
   {
     "id": "SP1557539807-58206309096",
@@ -9477,7 +9477,7 @@
     "lowest30d": true,
     "vendas": 842,
     "publishedAt": "2026-10-29T22:35:14.597Z",
-    "checkedAt": "2026-12-18T04:35:21.549Z"
+    "checkedAt": "2026-12-18T08:12:23.556Z"
   },
   {
     "id": "SP1543643896-23594449816",
@@ -9669,7 +9669,7 @@
     "lowest30d": true,
     "vendas": 842,
     "publishedAt": "2026-10-30T12:35:12.892Z",
-    "checkedAt": "2026-12-18T04:35:21.549Z"
+    "checkedAt": "2026-12-18T08:12:23.556Z"
   },
   {
     "id": "SP1552402777-53602161553",
@@ -9933,7 +9933,7 @@
     "lowest30d": false,
     "vendas": 215,
     "publishedAt": "2026-11-04T20:35:14.814Z",
-    "checkedAt": "2026-12-18T04:35:21.549Z"
+    "checkedAt": "2026-12-18T08:12:23.556Z"
   },
   {
     "id": "SP720952207-23092879057",
@@ -10533,7 +10533,7 @@
     "lowest30d": true,
     "vendas": 1265,
     "publishedAt": "2026-09-23T15:05:15.192Z",
-    "checkedAt": "2026-12-18T04:05:37.238Z"
+    "checkedAt": "2026-12-18T08:12:23.556Z"
   },
   {
     "id": "SP379519619-23298173737",
@@ -10557,7 +10557,7 @@
     "lowest30d": false,
     "vendas": 388,
     "publishedAt": "2026-10-24T00:00:08.189Z",
-    "checkedAt": "2026-12-18T04:35:21.549Z"
+    "checkedAt": "2026-12-18T08:12:23.556Z"
   },
   {
     "id": "SP1541590567-23399163578",
@@ -10629,7 +10629,7 @@
     "lowest30d": true,
     "vendas": 1198,
     "publishedAt": "2026-10-20T01:05:13.150Z",
-    "checkedAt": "2026-12-18T04:35:21.549Z"
+    "checkedAt": "2026-12-18T08:12:23.556Z"
   },
   {
     "id": "SP1024791137-23697984562",
@@ -11253,7 +11253,7 @@
     "lowest30d": true,
     "vendas": 2201,
     "publishedAt": "2026-11-08T04:05:12.544Z",
-    "checkedAt": "2026-12-18T04:05:37.238Z"
+    "checkedAt": "2026-12-18T08:12:23.556Z"
   },
   {
     "id": "SP627750190-23097771262",
@@ -11445,7 +11445,7 @@
     "lowest30d": false,
     "vendas": 790,
     "publishedAt": "2026-10-22T00:35:14.193Z",
-    "checkedAt": "2026-12-18T04:05:37.238Z"
+    "checkedAt": "2026-12-18T08:12:23.556Z"
   },
   {
     "id": "MLB4473399041",
@@ -11637,7 +11637,7 @@
     "lowest30d": false,
     "vendas": 1014,
     "publishedAt": "2026-11-22T22:35:14.998Z",
-    "checkedAt": "2026-12-18T04:05:37.238Z"
+    "checkedAt": "2026-12-18T08:12:23.556Z"
   },
   {
     "id": "SP1319830745-58268225112",
@@ -11901,7 +11901,7 @@
     "lowest30d": true,
     "vendas": 251,
     "publishedAt": "2026-11-24T04:05:29.022Z",
-    "checkedAt": "2026-12-18T04:05:37.238Z"
+    "checkedAt": "2026-12-18T08:12:23.556Z"
   },
   {
     "id": "SP1420392453-23198072057",
@@ -11949,7 +11949,7 @@
     "lowest30d": false,
     "vendas": 468,
     "publishedAt": "2026-11-24T12:05:18.912Z",
-    "checkedAt": "2026-12-18T04:05:37.238Z"
+    "checkedAt": "2026-12-18T08:12:23.556Z"
   },
   {
     "id": "SP747621203-23698300058",
