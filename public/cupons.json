@@ -2,6 +2,20 @@
   {
     "loja": "ml",
     "codigos": [
+      "OFERTANATAL"
+    ],
+    "desconto": "20% OFF",
+    "limite": null,
+    "minimo": null,
+    "escopo": "Ofertas de Natal",
+    "origem": "avidaefeitadedesconto/18550",
+    "quando": "2026-12-18T18:12:20+00:00",
+    "id": "ml:OFERTANATAL",
+    "link": "https://www.mercadolivre.com.br/cupons?matt_word=promoninja&matt_tool=19839069"
+  },
+  {
+    "loja": "ml",
+    "codigos": [
       "VSUIKEN"
     ],
     "desconto": "15% OFF",
@@ -137,34 +151,6 @@
     "origem": "avidaefeitadedesconto/18538",
     "quando": "2026-12-18T12:00:38+00:00",
     "id": "ml:MELIMAISTEMTECH",
-    "link": "https://www.mercadolivre.com.br/cupons?matt_word=promoninja&matt_tool=19839069"
-  },
-  {
-    "loja": "ml",
-    "codigos": [
-      "GSBMELI"
-    ],
-    "desconto": "10% OFF",
-    "limite": "R$ 40",
-    "minimo": null,
-    "escopo": "Lojas Oficiais",
-    "origem": "avidaefeitadedesconto/18534",
-    "quando": "2026-12-17T18:18:24+00:00",
-    "id": "ml:GSBMELI",
-    "link": "https://www.mercadolivre.com.br/cupons?matt_word=promoninja&matt_tool=19839069"
-  },
-  {
-    "loja": "ml",
-    "codigos": [
-      "BKMELI"
-    ],
-    "desconto": "25% OFF",
-    "limite": null,
-    "minimo": null,
-    "escopo": "Queima de Estoque",
-    "origem": "avidaefeitadedesconto/18533",
-    "quando": "2026-12-17T18:18:22+00:00",
-    "id": "ml:BKMELI",
     "link": "https://www.mercadolivre.com.br/cupons?matt_word=promoninja&matt_tool=19839069"
   }
 ]
