@@ -213,7 +213,7 @@
     "lowest30d": false,
     "vendas": 7426,
     "publishedAt": "2026-12-18T12:35:26.880Z",
-    "checkedAt": "2026-12-19T06:35:17.918Z"
+    "checkedAt": "2026-12-19T10:05:22.747Z"
   },
   {
     "id": "SP1789740063-58270094374",
@@ -237,7 +237,7 @@
     "lowest30d": false,
     "vendas": 3038,
     "publishedAt": "2026-12-18T12:35:26.880Z",
-    "checkedAt": "2026-12-19T06:35:17.918Z"
+    "checkedAt": "2026-12-19T10:05:22.747Z"
   },
   {
     "id": "SP1114645438-26682882775",
@@ -381,7 +381,7 @@
     "lowest30d": true,
     "vendas": 4967,
     "publishedAt": "2026-09-25T02:35:16.133Z",
-    "checkedAt": "2026-12-19T06:35:17.918Z"
+    "checkedAt": "2026-12-19T10:05:22.747Z"
   },
   {
     "id": "SP1023687587-20397607732",
@@ -573,7 +573,7 @@
     "lowest30d": false,
     "vendas": 1234,
     "publishedAt": "2026-10-02T13:49:41.861Z",
-    "checkedAt": "2026-12-19T06:35:17.918Z"
+    "checkedAt": "2026-12-19T10:05:22.747Z"
   },
   {
     "id": "SP935729147-22298450798",
@@ -717,7 +717,7 @@
     "lowest30d": true,
     "vendas": 1974,
     "publishedAt": "2026-12-12T03:35:19.087Z",
-    "checkedAt": "2026-12-19T06:35:17.918Z"
+    "checkedAt": "2026-12-19T10:05:22.747Z"
   },
   {
     "id": "SP1860098702-58266070880",
@@ -789,7 +789,7 @@
     "lowest30d": true,
     "vendas": 5985,
     "publishedAt": "2026-12-11T03:35:15.031Z",
-    "checkedAt": "2026-12-19T06:35:17.918Z"
+    "checkedAt": "2026-12-19T10:05:22.747Z"
   },
   {
     "id": "SP1921300560-58267133232",
@@ -1029,7 +1029,7 @@
     "lowest30d": false,
     "vendas": 1695,
     "publishedAt": "2026-11-24T00:35:19.662Z",
-    "checkedAt": "2026-12-19T06:35:17.918Z"
+    "checkedAt": "2026-12-19T10:05:22.747Z"
   },
   {
     "id": "SP1180920205-22194655193",
@@ -1053,7 +1053,7 @@
     "lowest30d": false,
     "vendas": 848,
     "publishedAt": "2026-09-23T03:30:08.026Z",
-    "checkedAt": "2026-12-19T06:35:17.918Z"
+    "checkedAt": "2026-12-19T10:05:22.747Z"
   },
   {
     "id": "SP1761364246-23699410662",
@@ -1101,7 +1101,7 @@
     "lowest30d": false,
     "vendas": 745,
     "publishedAt": "2026-12-03T11:35:18.426Z",
-    "checkedAt": "2026-12-19T06:35:17.918Z"
+    "checkedAt": "2026-12-19T10:05:22.747Z"
   },
   {
     "id": "SP987393610-23098440348",
@@ -1246,6 +1246,30 @@
     "vendas": 9107,
     "publishedAt": "2026-09-23T14:29:46.639Z",
     "checkedAt": "2026-12-19T07:49:26.804Z"
+  },
+  {
+    "id": "SP1397772996-58211339678",
+    "productId": "SP1397772996-58211339678",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:whey",
+    "categoria": "Esportes",
+    "title": "Kit Whey Ultra Protein Concentrado Pote 900g + Creatina Monohidratada Pura 300g - FTW",
+    "price": 104.9,
+    "originalPrice": 299.71,
+    "discount": 65,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820l9-moo9erticjk312",
+    "url": "https://s.shopee.com.br/8poBUTFJpp",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": false,
+    "vendas": 355,
+    "publishedAt": "2026-12-19T09:35:20.770Z",
+    "checkedAt": "2026-12-19T09:35:20.770Z"
   },
   {
     "id": "SP1459307687-40624794433",
@@ -1416,30 +1440,6 @@
     "checkedAt": "2026-12-19T07:35:17.100Z"
   },
   {
-    "id": "SP771750144-20797868953",
-    "productId": "SP771750144-20797868953",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:organizador",
-    "categoria": "Casa e Decoração",
-    "title": "Guarda Roupa Portátil Desmontável Organizador Prático Solteiro e Casal",
-    "price": 59.99,
-    "originalPrice": 171.4,
-    "discount": 65,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m0epmdejhyn47a",
-    "url": "https://s.shopee.com.br/8VBL1mhZuo",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": false,
-    "vendas": 4134,
-    "publishedAt": "2026-10-31T02:05:12.485Z",
-    "checkedAt": "2026-12-19T06:35:17.918Z"
-  },
-  {
     "id": "SP1180920205-23793172388",
     "productId": "SP1180920205-23793172388",
     "marketplace": "shopee",
@@ -1485,7 +1485,7 @@
     "lowest30d": false,
     "vendas": 1968,
     "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-12-19T06:35:17.918Z"
+    "checkedAt": "2026-12-19T10:05:22.747Z"
   },
   {
     "id": "SP430667508-58257682875",
@@ -1893,7 +1893,7 @@
     "lowest30d": false,
     "vendas": 627,
     "publishedAt": "2026-11-13T05:05:14.770Z",
-    "checkedAt": "2026-12-19T06:35:17.918Z"
+    "checkedAt": "2026-12-19T10:05:22.747Z"
   },
   {
     "id": "SP421422443-20999319242",
@@ -1917,7 +1917,7 @@
     "lowest30d": false,
     "vendas": 1880,
     "publishedAt": "2026-10-22T00:35:14.193Z",
-    "checkedAt": "2026-12-19T06:35:17.918Z"
+    "checkedAt": "2026-12-19T10:05:22.747Z"
   },
   {
     "id": "SP1345043704-22497773735",
@@ -2445,7 +2445,7 @@
     "lowest30d": false,
     "vendas": 682,
     "publishedAt": "2026-12-17T07:05:21.324Z",
-    "checkedAt": "2026-12-19T06:35:17.918Z"
+    "checkedAt": "2026-12-19T10:05:22.747Z"
   },
   {
     "id": "SP313660590-22398125067",
@@ -2517,7 +2517,7 @@
     "lowest30d": false,
     "vendas": 1125,
     "publishedAt": "2026-11-01T22:05:18.952Z",
-    "checkedAt": "2026-12-19T06:35:17.918Z"
+    "checkedAt": "2026-12-19T10:05:22.747Z"
   },
   {
     "id": "SP1625647300-58270203180",
@@ -2565,7 +2565,7 @@
     "lowest30d": true,
     "vendas": 189,
     "publishedAt": "2026-12-10T22:05:21.357Z",
-    "checkedAt": "2026-12-19T06:35:17.918Z"
+    "checkedAt": "2026-12-19T10:05:22.747Z"
   },
   {
     "id": "SP1451743836-20998028416",
@@ -2709,7 +2709,7 @@
     "lowest30d": true,
     "vendas": 1844,
     "publishedAt": "2026-11-28T19:56:18.523Z",
-    "checkedAt": "2026-12-19T06:35:17.918Z"
+    "checkedAt": "2026-12-19T10:05:22.747Z"
   },
   {
     "id": "SP493201475-21799026815",
@@ -3261,7 +3261,7 @@
     "lowest30d": false,
     "vendas": 951,
     "publishedAt": "2026-11-27T04:35:17.722Z",
-    "checkedAt": "2026-12-19T06:35:17.918Z"
+    "checkedAt": "2026-12-19T10:05:22.747Z"
   },
   {
     "id": "SP684093273-22996168840",
@@ -3573,7 +3573,7 @@
     "lowest30d": true,
     "vendas": 596,
     "publishedAt": "2026-12-13T14:05:17.168Z",
-    "checkedAt": "2026-12-19T06:35:17.918Z"
+    "checkedAt": "2026-12-19T10:05:22.747Z"
   },
   {
     "id": "SP1459307687-18199657078",
@@ -3621,7 +3621,7 @@
     "lowest30d": false,
     "vendas": 859,
     "publishedAt": "2026-12-06T03:35:19.545Z",
-    "checkedAt": "2026-12-19T06:35:17.918Z"
+    "checkedAt": "2026-12-19T10:05:22.747Z"
   },
   {
     "id": "SP1863032510-58218259415",
@@ -3645,7 +3645,7 @@
     "lowest30d": false,
     "vendas": 1826,
     "publishedAt": "2026-11-28T03:35:15.579Z",
-    "checkedAt": "2026-12-19T06:35:17.918Z"
+    "checkedAt": "2026-12-19T10:05:22.747Z"
   },
   {
     "id": "SP740111576-23392973710",
@@ -3909,7 +3909,7 @@
     "lowest30d": false,
     "vendas": 4365,
     "publishedAt": "2026-12-11T21:35:15.954Z",
-    "checkedAt": "2026-12-19T06:35:17.918Z"
+    "checkedAt": "2026-12-19T10:05:22.747Z"
   },
   {
     "id": "SP1630928956-18598350302",
@@ -3981,7 +3981,7 @@
     "lowest30d": false,
     "vendas": 1793,
     "publishedAt": "2026-12-11T01:05:14.391Z",
-    "checkedAt": "2026-12-19T06:35:17.918Z"
+    "checkedAt": "2026-12-19T10:05:22.747Z"
   },
   {
     "id": "SP1259086167-22793522469",
@@ -4078,30 +4078,6 @@
     "vendas": 3187,
     "publishedAt": "2026-11-27T03:05:14.749Z",
     "checkedAt": "2026-12-19T07:49:26.804Z"
-  },
-  {
-    "id": "SP1448484843-22294173900",
-    "productId": "SP1448484843-22294173900",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:bolsa feminina",
-    "categoria": "Moda e Calçados",
-    "title": "Bolsa Multifuncional em Nylon - Impermeável, Resistente e Estilosa para Viagens e Dia a Dia",
-    "price": 42.83,
-    "originalPrice": 99.6,
-    "discount": 57,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-mdv8rcc6tkowb1",
-    "url": "https://s.shopee.com.br/gSTjLObCP",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": false,
-    "vendas": 834,
-    "publishedAt": "2026-09-27T19:05:14.084Z",
-    "checkedAt": "2026-12-19T09:05:16.767Z"
   },
   {
     "id": "SP1252857157-58204813363",
@@ -4605,7 +4581,7 @@
     "lowest30d": false,
     "vendas": 2590,
     "publishedAt": "2026-12-12T03:35:19.087Z",
-    "checkedAt": "2026-12-19T06:35:17.918Z"
+    "checkedAt": "2026-12-19T10:05:22.747Z"
   },
   {
     "id": "SP734843497-58206411128",
@@ -5109,7 +5085,7 @@
     "lowest30d": true,
     "vendas": 197,
     "publishedAt": "2026-11-27T20:35:17.098Z",
-    "checkedAt": "2026-12-19T06:35:17.918Z"
+    "checkedAt": "2026-12-19T10:05:22.747Z"
   },
   {
     "id": "SP1114645438-23097741874",
@@ -5421,7 +5397,7 @@
     "lowest30d": false,
     "vendas": 12302,
     "publishedAt": "2026-12-12T03:05:19.233Z",
-    "checkedAt": "2026-12-19T06:35:17.918Z"
+    "checkedAt": "2026-12-19T10:05:22.747Z"
   },
   {
     "id": "SP1368787663-23595158306",
@@ -6432,30 +6408,6 @@
     "checkedAt": "2026-12-19T09:05:16.767Z"
   },
   {
-    "id": "SP1432237183-23198670920",
-    "productId": "SP1432237183-23198670920",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:relogio masculino",
-    "categoria": "Moda e Calçados",
-    "title": "OPK Relógio Masculino Original Prata Branco À Prova D'água Impermeável de quartzo aço Inoxidável Luminos 6010",
-    "price": 79.99,
-    "originalPrice": 150.92,
-    "discount": 47,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-mclo5g8pw7i99a",
-    "url": "https://s.shopee.com.br/8VBNHhfVfP",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": false,
-    "vendas": 1113,
-    "publishedAt": "2026-12-12T03:05:19.233Z",
-    "checkedAt": "2026-12-19T06:35:17.918Z"
-  },
-  {
     "id": "SP380575792-22598864969",
     "productId": "SP380575792-22598864969",
     "marketplace": "shopee",
@@ -6573,7 +6525,7 @@
     "lowest30d": false,
     "vendas": 1637,
     "publishedAt": "2026-11-14T05:35:13.911Z",
-    "checkedAt": "2026-12-19T06:35:17.918Z"
+    "checkedAt": "2026-12-19T10:05:22.747Z"
   },
   {
     "id": "SP1607558009-22299070536",
@@ -6597,7 +6549,7 @@
     "lowest30d": false,
     "vendas": 417,
     "publishedAt": "2026-12-16T00:05:26.154Z",
-    "checkedAt": "2026-12-19T06:35:17.918Z"
+    "checkedAt": "2026-12-19T10:05:22.747Z"
   },
   {
     "id": "SP1658183207-58262231858",
@@ -6765,7 +6717,7 @@
     "lowest30d": false,
     "vendas": 464,
     "publishedAt": "2026-12-03T12:35:18.011Z",
-    "checkedAt": "2026-12-19T06:35:17.918Z"
+    "checkedAt": "2026-12-19T10:05:22.747Z"
   },
   {
     "id": "SP916652740-23598844056",
@@ -6984,6 +6936,30 @@
     "checkedAt": "2026-12-19T07:35:17.100Z"
   },
   {
+    "id": "SP771750144-20797868953",
+    "productId": "SP771750144-20797868953",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:organizador",
+    "categoria": "Casa e Decoração",
+    "title": "Guarda Roupa Portátil Desmontável Organizador Prático Solteiro e Casal",
+    "price": 99.99,
+    "originalPrice": 178.55,
+    "discount": 44,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m0epmdejhyn47a",
+    "url": "https://s.shopee.com.br/8VBL1mhZuo",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": false,
+    "vendas": 4134,
+    "publishedAt": "2026-10-31T02:05:12.485Z",
+    "checkedAt": "2026-12-19T10:05:22.747Z"
+  },
+  {
     "id": "SP1650306220-58260745147",
     "productId": "SP1650306220-58260745147",
     "marketplace": "shopee",
@@ -7077,7 +7053,7 @@
     "lowest30d": false,
     "vendas": 3206,
     "publishedAt": "2026-12-05T02:35:15.501Z",
-    "checkedAt": "2026-12-19T06:35:17.918Z"
+    "checkedAt": "2026-12-19T10:05:22.747Z"
   },
   {
     "id": "SP1761882254-54608477384",
@@ -7149,7 +7125,7 @@
     "lowest30d": false,
     "vendas": 2284,
     "publishedAt": "2026-12-11T07:35:16.321Z",
-    "checkedAt": "2026-12-19T06:35:17.918Z"
+    "checkedAt": "2026-12-19T10:05:22.747Z"
   },
   {
     "id": "SP1059412251-20397809626",
@@ -7437,7 +7413,7 @@
     "lowest30d": false,
     "vendas": 2143,
     "publishedAt": "2026-12-09T22:05:18.105Z",
-    "checkedAt": "2026-12-19T06:35:17.918Z"
+    "checkedAt": "2026-12-19T10:05:22.747Z"
   },
   {
     "id": "SP962993085-23594417268",
@@ -7461,7 +7437,7 @@
     "lowest30d": true,
     "vendas": 1457,
     "publishedAt": "2026-12-07T00:05:16.717Z",
-    "checkedAt": "2026-12-19T06:35:17.918Z"
+    "checkedAt": "2026-12-19T10:05:22.747Z"
   },
   {
     "id": "SP1742443094-58207777641",
@@ -7893,7 +7869,7 @@
     "lowest30d": false,
     "vendas": 2140,
     "publishedAt": "2026-12-15T20:05:15.382Z",
-    "checkedAt": "2026-12-19T06:35:17.918Z"
+    "checkedAt": "2026-12-19T10:05:22.747Z"
   },
   {
     "id": "SP919254450-22598910625",
@@ -7917,7 +7893,7 @@
     "lowest30d": true,
     "vendas": 668,
     "publishedAt": "2026-12-06T01:35:20.924Z",
-    "checkedAt": "2026-12-19T06:35:17.918Z"
+    "checkedAt": "2026-12-19T10:05:22.747Z"
   },
   {
     "id": "SP1917773764-58268711948",
@@ -7941,7 +7917,7 @@
     "lowest30d": false,
     "vendas": 771,
     "publishedAt": "2026-11-30T21:35:15.630Z",
-    "checkedAt": "2026-12-19T06:35:17.918Z"
+    "checkedAt": "2026-12-19T10:05:22.747Z"
   },
   {
     "id": "SP740111576-18897980849",
@@ -8109,7 +8085,7 @@
     "lowest30d": false,
     "vendas": 5891,
     "publishedAt": "2026-12-12T07:05:20.146Z",
-    "checkedAt": "2026-12-19T06:35:17.918Z"
+    "checkedAt": "2026-12-19T10:05:22.747Z"
   },
   {
     "id": "SP293152127-22393210542",
@@ -8205,7 +8181,31 @@
     "lowest30d": true,
     "vendas": 2081,
     "publishedAt": "2026-12-15T00:35:18.203Z",
-    "checkedAt": "2026-12-19T06:35:17.918Z"
+    "checkedAt": "2026-12-19T10:05:22.747Z"
+  },
+  {
+    "id": "SP1432237183-23198670920",
+    "productId": "SP1432237183-23198670920",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:relogio masculino",
+    "categoria": "Moda e Calçados",
+    "title": "OPK Relógio Masculino Original Prata Branco À Prova D'água Impermeável de quartzo aço Inoxidável Luminos 6010",
+    "price": 99.99,
+    "originalPrice": 149.24,
+    "discount": 33,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-mclo5g8pw7i99a",
+    "url": "https://s.shopee.com.br/8VBNHhfVfP",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": false,
+    "vendas": 1113,
+    "publishedAt": "2026-12-12T03:05:19.233Z",
+    "checkedAt": "2026-12-19T10:05:22.747Z"
   },
   {
     "id": "SP1397772996-23198212585",
@@ -8493,7 +8493,7 @@
     "lowest30d": true,
     "vendas": 271,
     "publishedAt": "2026-11-01T13:05:14.704Z",
-    "checkedAt": "2026-12-19T06:35:17.918Z"
+    "checkedAt": "2026-12-19T10:05:22.747Z"
   },
   {
     "id": "SP1573558445-44307948736",
@@ -8517,7 +8517,7 @@
     "lowest30d": true,
     "vendas": 660,
     "publishedAt": "2026-10-29T17:35:14.753Z",
-    "checkedAt": "2026-12-19T06:35:17.918Z"
+    "checkedAt": "2026-12-19T10:05:22.747Z"
   },
   {
     "id": "SP1187975388-18297808572",
@@ -8973,7 +8973,7 @@
     "lowest30d": false,
     "vendas": 2702,
     "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-12-19T06:35:17.918Z"
+    "checkedAt": "2026-12-19T10:05:22.747Z"
   },
   {
     "id": "SP283185672-23998573447",
@@ -9069,7 +9069,7 @@
     "lowest30d": true,
     "vendas": 2314,
     "publishedAt": "2026-11-12T04:35:13.128Z",
-    "checkedAt": "2026-12-19T06:35:17.918Z"
+    "checkedAt": "2026-12-19T10:05:22.747Z"
   },
   {
     "id": "SP1593878986-58251903986",
@@ -9165,7 +9165,7 @@
     "lowest30d": false,
     "vendas": 1540,
     "publishedAt": "2026-11-24T12:05:18.912Z",
-    "checkedAt": "2026-12-19T06:35:17.918Z"
+    "checkedAt": "2026-12-19T10:05:22.747Z"
   },
   {
     "id": "SP1863032510-58219280541",
@@ -9189,7 +9189,7 @@
     "lowest30d": false,
     "vendas": 1196,
     "publishedAt": "2026-11-18T10:43:36.839Z",
-    "checkedAt": "2026-12-19T06:35:17.918Z"
+    "checkedAt": "2026-12-19T10:05:22.747Z"
   },
   {
     "id": "SP1325610951-58219140416",
@@ -9237,7 +9237,7 @@
     "lowest30d": false,
     "vendas": 1744,
     "publishedAt": "2026-10-07T13:55:18.295Z",
-    "checkedAt": "2026-12-19T06:35:17.918Z"
+    "checkedAt": "2026-12-19T10:05:22.747Z"
   },
   {
     "id": "SP1345043704-23694913872",
@@ -9285,7 +9285,7 @@
     "lowest30d": true,
     "vendas": 419,
     "publishedAt": "2026-10-24T13:17:49.617Z",
-    "checkedAt": "2026-12-19T06:35:17.918Z"
+    "checkedAt": "2026-12-19T10:05:22.747Z"
   },
   {
     "id": "SP1545195730-58253714822",
@@ -9333,7 +9333,7 @@
     "lowest30d": false,
     "vendas": 828,
     "publishedAt": "2026-09-26T12:27:20.892Z",
-    "checkedAt": "2026-12-19T06:35:17.918Z"
+    "checkedAt": "2026-12-19T10:05:22.747Z"
   },
   {
     "id": "SP1557539807-58206309096",
@@ -9525,7 +9525,7 @@
     "lowest30d": true,
     "vendas": 864,
     "publishedAt": "2026-10-29T22:35:14.597Z",
-    "checkedAt": "2026-12-19T06:35:17.918Z"
+    "checkedAt": "2026-12-19T10:05:22.747Z"
   },
   {
     "id": "SP1543643896-23594449816",
@@ -9693,7 +9693,7 @@
     "lowest30d": true,
     "vendas": 830,
     "publishedAt": "2026-10-30T12:35:12.892Z",
-    "checkedAt": "2026-12-19T06:35:17.918Z"
+    "checkedAt": "2026-12-19T10:05:22.747Z"
   },
   {
     "id": "SP1552402777-53602161553",
@@ -9909,7 +9909,7 @@
     "lowest30d": false,
     "vendas": 226,
     "publishedAt": "2026-11-04T20:35:14.814Z",
-    "checkedAt": "2026-12-19T06:35:17.918Z"
+    "checkedAt": "2026-12-19T10:05:22.747Z"
   },
   {
     "id": "SP720952207-23092879057",
@@ -10317,7 +10317,7 @@
     "lowest30d": true,
     "vendas": 3433,
     "publishedAt": "2026-10-16T12:35:17.271Z",
-    "checkedAt": "2026-12-19T06:35:17.918Z"
+    "checkedAt": "2026-12-19T10:05:22.747Z"
   },
   {
     "id": "SP1512093724-22898395610",
@@ -10341,7 +10341,7 @@
     "lowest30d": false,
     "vendas": 269,
     "publishedAt": "2026-12-11T04:05:20.197Z",
-    "checkedAt": "2026-12-19T06:35:17.918Z"
+    "checkedAt": "2026-12-19T10:05:22.747Z"
   },
   {
     "id": "SP1253552940-23994836650",
@@ -10366,30 +10366,6 @@
     "vendas": 2923,
     "publishedAt": "2026-10-28T15:35:28.135Z",
     "checkedAt": "2026-12-19T08:05:24.563Z"
-  },
-  {
-    "id": "SP1397772996-58211339678",
-    "productId": "SP1397772996-58211339678",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:whey",
-    "categoria": "Esportes",
-    "title": "Kit Whey Ultra Protein Concentrado Pote 900g + Creatina Monohidratada Pura 300g - FTW",
-    "price": 104.9,
-    "originalPrice": 299.71,
-    "discount": 65,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820l9-moo9erticjk312",
-    "url": "https://s.shopee.com.br/8poBUTFJpp",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": false,
-    "vendas": 355,
-    "publishedAt": "2026-12-19T09:35:20.770Z",
-    "checkedAt": "2026-12-19T09:35:20.770Z"
   },
   {
     "id": "SP1086436777-58200880530",
@@ -10893,7 +10869,7 @@
     "lowest30d": false,
     "vendas": 130,
     "publishedAt": "2026-09-24T10:05:16.579Z",
-    "checkedAt": "2026-12-19T06:05:15.607Z"
+    "checkedAt": "2026-12-19T10:05:22.747Z"
   },
   {
     "id": "SP1632292406-22494419367",
@@ -10917,7 +10893,7 @@
     "lowest30d": false,
     "vendas": 815,
     "publishedAt": "2026-10-25T06:35:13.427Z",
-    "checkedAt": "2026-12-19T06:05:15.607Z"
+    "checkedAt": "2026-12-19T10:05:22.747Z"
   },
   {
     "id": "SP1286676196-58263880417",
@@ -11277,7 +11253,7 @@
     "lowest30d": false,
     "vendas": 150,
     "publishedAt": "2026-09-24T15:35:16.598Z",
-    "checkedAt": "2026-12-19T06:05:15.607Z"
+    "checkedAt": "2026-12-19T10:05:22.747Z"
   },
   {
     "id": "SP1193388723-55806745399",
@@ -11565,7 +11541,7 @@
     "lowest30d": false,
     "vendas": 243,
     "publishedAt": "2026-09-28T18:05:15.508Z",
-    "checkedAt": "2026-12-19T06:05:15.607Z"
+    "checkedAt": "2026-12-19T10:05:22.747Z"
   },
   {
     "id": "SP337287596-28090542009",
@@ -11613,7 +11589,7 @@
     "lowest30d": false,
     "vendas": 1028,
     "publishedAt": "2026-11-24T04:05:29.022Z",
-    "checkedAt": "2026-12-19T06:05:15.607Z"
+    "checkedAt": "2026-12-19T10:05:22.747Z"
   },
   {
     "id": "SP1284769631-23097971890",
@@ -11757,7 +11733,7 @@
     "lowest30d": false,
     "vendas": 924,
     "publishedAt": "2026-11-10T15:05:16.159Z",
-    "checkedAt": "2026-12-19T06:05:15.607Z"
+    "checkedAt": "2026-12-19T10:05:22.747Z"
   },
   {
     "id": "SP944725778-22199288225",
@@ -11853,7 +11829,7 @@
     "lowest30d": true,
     "vendas": 890,
     "publishedAt": "2026-11-24T01:05:15.414Z",
-    "checkedAt": "2026-12-19T06:05:15.607Z"
+    "checkedAt": "2026-12-19T10:05:22.747Z"
   },
   {
     "id": "SP1615249354-41022402072",
@@ -11878,6 +11854,30 @@
     "vendas": 418,
     "publishedAt": "2026-09-23T14:29:46.639Z",
     "checkedAt": "2026-12-19T08:35:20.635Z"
+  },
+  {
+    "id": "SP1448484843-22294173900",
+    "productId": "SP1448484843-22294173900",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:bolsa feminina",
+    "categoria": "Moda e Calçados",
+    "title": "Bolsa Multifuncional em Nylon - Impermeável, Resistente e Estilosa para Viagens e Dia a Dia",
+    "price": 42.83,
+    "originalPrice": 99.6,
+    "discount": 57,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-mdv8rcc6tkowb1",
+    "url": "https://s.shopee.com.br/gSTjLObCP",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": false,
+    "vendas": 834,
+    "publishedAt": "2026-09-27T19:05:14.084Z",
+    "checkedAt": "2026-12-19T09:05:16.767Z"
   },
   {
     "id": "SP454997427-22999554154",
