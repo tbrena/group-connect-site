@@ -141,7 +141,7 @@
     "lowest30d": true,
     "vendas": 1517,
     "publishedAt": "2026-12-11T07:35:16.321Z",
-    "checkedAt": "2026-12-19T14:35:19.286Z"
+    "checkedAt": "2026-12-19T18:20:59.255Z"
   },
   {
     "id": "SP1386802886-58206192037",
@@ -285,7 +285,7 @@
     "lowest30d": false,
     "vendas": 589,
     "publishedAt": "2026-12-17T15:05:24.949Z",
-    "checkedAt": "2026-12-19T14:35:19.286Z"
+    "checkedAt": "2026-12-19T18:20:59.255Z"
   },
   {
     "id": "SP1488641545-23099195917",
@@ -501,7 +501,7 @@
     "lowest30d": true,
     "vendas": 248,
     "publishedAt": "2026-12-10T22:05:21.357Z",
-    "checkedAt": "2026-12-19T14:35:19.286Z"
+    "checkedAt": "2026-12-19T18:20:59.255Z"
   },
   {
     "id": "SP296745639-23092459335",
@@ -837,7 +837,7 @@
     "lowest30d": false,
     "vendas": 956,
     "publishedAt": "2026-09-29T16:35:51.008Z",
-    "checkedAt": "2026-12-19T14:35:19.286Z"
+    "checkedAt": "2026-12-19T18:20:59.255Z"
   },
   {
     "id": "SP1926490670-58267468674",
@@ -1149,7 +1149,7 @@
     "lowest30d": false,
     "vendas": 2018,
     "publishedAt": "2026-12-07T16:35:18.674Z",
-    "checkedAt": "2026-12-19T14:35:19.286Z"
+    "checkedAt": "2026-12-19T18:20:59.255Z"
   },
   {
     "id": "SP390307022-23098440434",
@@ -1245,7 +1245,7 @@
     "lowest30d": true,
     "vendas": 2545,
     "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-12-19T14:35:19.286Z"
+    "checkedAt": "2026-12-19T18:20:59.255Z"
   },
   {
     "id": "SP1408367819-23498780349",
@@ -1293,7 +1293,7 @@
     "lowest30d": false,
     "vendas": 28250,
     "publishedAt": "2026-10-31T15:35:12.865Z",
-    "checkedAt": "2026-12-19T14:35:19.286Z"
+    "checkedAt": "2026-12-19T18:20:59.255Z"
   },
   {
     "id": "SP1398191070-29028867072",
@@ -1461,7 +1461,7 @@
     "lowest30d": false,
     "vendas": 1414,
     "publishedAt": "2026-12-11T04:05:20.197Z",
-    "checkedAt": "2026-12-19T14:35:19.286Z"
+    "checkedAt": "2026-12-19T18:20:59.255Z"
   },
   {
     "id": "SP916652740-58208164736",
@@ -1509,7 +1509,7 @@
     "lowest30d": true,
     "vendas": 3249,
     "publishedAt": "2026-10-27T13:35:14.823Z",
-    "checkedAt": "2026-12-19T14:35:19.286Z"
+    "checkedAt": "2026-12-19T18:20:59.255Z"
   },
   {
     "id": "SP1180920205-23793172388",
@@ -1533,7 +1533,7 @@
     "lowest30d": false,
     "vendas": 1033,
     "publishedAt": "2026-09-24T12:35:15.740Z",
-    "checkedAt": "2026-12-19T14:35:19.286Z"
+    "checkedAt": "2026-12-19T18:20:59.255Z"
   },
   {
     "id": "SP1573953914-23998775294",
@@ -1653,7 +1653,7 @@
     "lowest30d": true,
     "vendas": 1368,
     "publishedAt": "2026-10-14T19:35:15.161Z",
-    "checkedAt": "2026-12-19T14:35:19.286Z"
+    "checkedAt": "2026-12-19T18:20:59.255Z"
   },
   {
     "id": "SP1127030290-22993817264",
@@ -1893,7 +1893,7 @@
     "lowest30d": true,
     "vendas": 1005,
     "publishedAt": "2026-11-28T01:35:15.188Z",
-    "checkedAt": "2026-12-19T14:35:19.286Z"
+    "checkedAt": "2026-12-19T18:20:59.255Z"
   },
   {
     "id": "SP379215599-53255229317",
@@ -1965,7 +1965,7 @@
     "lowest30d": false,
     "vendas": 458,
     "publishedAt": "2026-10-01T20:05:19.306Z",
-    "checkedAt": "2026-12-19T14:35:19.286Z"
+    "checkedAt": "2026-12-19T18:20:59.255Z"
   },
   {
     "id": "SP397374716-23092475370",
@@ -2208,30 +2208,6 @@
     "checkedAt": "2026-12-19T15:05:20.327Z"
   },
   {
-    "id": "SP1017646777-22898838787",
-    "productId": "SP1017646777-22898838787",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:camiseta",
-    "categoria": "Moda e Calçados",
-    "title": "Kit 5 Camisetas Regata Bebê Menino Menina",
-    "price": 29.99,
-    "originalPrice": 81.05,
-    "discount": 63,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820m2-mnk8vy4obx1gb6",
-    "url": "https://s.shopee.com.br/8fUlG423ic",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": true,
-    "vendas": 2620,
-    "publishedAt": "2026-12-01T21:35:16.441Z",
-    "checkedAt": "2026-12-19T14:35:19.286Z"
-  },
-  {
     "id": "SP1187975388-20899215101",
     "productId": "SP1187975388-20899215101",
     "marketplace": "shopee",
@@ -2349,7 +2325,7 @@
     "lowest30d": false,
     "vendas": 355,
     "publishedAt": "2026-12-15T05:35:15.107Z",
-    "checkedAt": "2026-12-19T14:35:19.286Z"
+    "checkedAt": "2026-12-19T18:20:59.255Z"
   },
   {
     "id": "SP328666563-23794371672",
@@ -3117,7 +3093,7 @@
     "lowest30d": false,
     "vendas": 4239,
     "publishedAt": "2026-12-10T18:35:20.573Z",
-    "checkedAt": "2026-12-19T14:35:19.286Z"
+    "checkedAt": "2026-12-19T18:20:59.255Z"
   },
   {
     "id": "SP1459307687-43721455022",
@@ -3549,7 +3525,7 @@
     "lowest30d": false,
     "vendas": 4842,
     "publishedAt": "2026-12-18T13:05:30.128Z",
-    "checkedAt": "2026-12-19T14:35:19.286Z"
+    "checkedAt": "2026-12-19T18:20:59.255Z"
   },
   {
     "id": "SP1863032510-58268769932",
@@ -3573,7 +3549,7 @@
     "lowest30d": false,
     "vendas": 1065,
     "publishedAt": "2026-12-17T04:05:18.364Z",
-    "checkedAt": "2026-12-19T14:35:19.286Z"
+    "checkedAt": "2026-12-19T18:20:59.255Z"
   },
   {
     "id": "SP1195036331-28115949214",
@@ -3597,7 +3573,7 @@
     "lowest30d": false,
     "vendas": 2488,
     "publishedAt": "2026-11-12T03:35:22.093Z",
-    "checkedAt": "2026-12-19T14:35:19.286Z"
+    "checkedAt": "2026-12-19T18:20:59.255Z"
   },
   {
     "id": "SP1167696832-23292812999",
@@ -3645,7 +3621,7 @@
     "lowest30d": false,
     "vendas": 8728,
     "publishedAt": "2026-11-27T03:05:14.749Z",
-    "checkedAt": "2026-12-19T14:35:19.286Z"
+    "checkedAt": "2026-12-19T18:20:59.255Z"
   },
   {
     "id": "SP1553811678-20799892548",
@@ -4149,7 +4125,7 @@
     "lowest30d": false,
     "vendas": 8678,
     "publishedAt": "2026-12-18T13:05:30.128Z",
-    "checkedAt": "2026-12-19T14:35:19.286Z"
+    "checkedAt": "2026-12-19T18:20:59.255Z"
   },
   {
     "id": "SP1590001727-23893695703",
@@ -4197,7 +4173,7 @@
     "lowest30d": false,
     "vendas": 1801,
     "publishedAt": "2026-11-28T04:35:23.936Z",
-    "checkedAt": "2026-12-19T14:35:19.286Z"
+    "checkedAt": "2026-12-19T18:20:59.255Z"
   },
   {
     "id": "SP866679071-23199528877",
@@ -4320,6 +4296,30 @@
     "checkedAt": "2026-12-19T16:35:40.252Z"
   },
   {
+    "id": "SP1017646777-22898838787",
+    "productId": "SP1017646777-22898838787",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:camiseta",
+    "categoria": "Moda e Calçados",
+    "title": "Kit 5 Camisetas Regata Bebê Menino Menina",
+    "price": 34.99,
+    "originalPrice": 79.52,
+    "discount": 56,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820m2-mnk8vy4obx1gb6",
+    "url": "https://s.shopee.com.br/8fUlG423ic",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": false,
+    "vendas": 2620,
+    "publishedAt": "2026-12-01T21:35:16.441Z",
+    "checkedAt": "2026-12-19T18:20:59.255Z"
+  },
+  {
     "id": "SP1718373647-58221098438",
     "productId": "SP1718373647-58221098438",
     "marketplace": "shopee",
@@ -4413,7 +4413,7 @@
     "lowest30d": true,
     "vendas": 5108,
     "publishedAt": "2026-12-18T13:05:30.128Z",
-    "checkedAt": "2026-12-19T14:35:19.286Z"
+    "checkedAt": "2026-12-19T18:20:59.255Z"
   },
   {
     "id": "SP1664573333-23594686413",
@@ -4581,7 +4581,7 @@
     "lowest30d": false,
     "vendas": 674,
     "publishedAt": "2026-12-12T04:05:17.408Z",
-    "checkedAt": "2026-12-19T14:35:19.286Z"
+    "checkedAt": "2026-12-19T18:20:59.255Z"
   },
   {
     "id": "SP338537405-52352168399",
@@ -4677,7 +4677,7 @@
     "lowest30d": true,
     "vendas": 2411,
     "publishedAt": "2026-11-27T05:35:16.193Z",
-    "checkedAt": "2026-12-19T14:35:19.286Z"
+    "checkedAt": "2026-12-19T18:20:59.255Z"
   },
   {
     "id": "SP816188038-58215279978",
@@ -5157,7 +5157,7 @@
     "lowest30d": false,
     "vendas": 3236,
     "publishedAt": "2026-12-18T13:05:30.128Z",
-    "checkedAt": "2026-12-19T14:35:19.286Z"
+    "checkedAt": "2026-12-19T18:20:59.255Z"
   },
   {
     "id": "SP1459307687-21799836330",
@@ -5469,7 +5469,7 @@
     "lowest30d": true,
     "vendas": 875,
     "publishedAt": "2026-12-19T00:05:17.524Z",
-    "checkedAt": "2026-12-19T14:35:19.286Z"
+    "checkedAt": "2026-12-19T18:20:59.255Z"
   },
   {
     "id": "SP448759140-56867593189",
@@ -5493,7 +5493,7 @@
     "lowest30d": true,
     "vendas": 1450,
     "publishedAt": "2026-12-18T16:35:41.000Z",
-    "checkedAt": "2026-12-19T14:35:19.286Z"
+    "checkedAt": "2026-12-19T18:20:59.255Z"
   },
   {
     "id": "SP1441157744-41557489268",
@@ -5709,7 +5709,7 @@
     "lowest30d": false,
     "vendas": 1978,
     "publishedAt": "2026-12-12T03:35:19.087Z",
-    "checkedAt": "2026-12-19T14:35:19.286Z"
+    "checkedAt": "2026-12-19T18:20:59.255Z"
   },
   {
     "id": "SP1468415010-49270125266",
@@ -5733,7 +5733,7 @@
     "lowest30d": false,
     "vendas": 1593,
     "publishedAt": "2026-11-26T04:05:27.475Z",
-    "checkedAt": "2026-12-19T14:35:19.286Z"
+    "checkedAt": "2026-12-19T18:20:59.255Z"
   },
   {
     "id": "SP332059670-42983658852",
@@ -5757,7 +5757,7 @@
     "lowest30d": false,
     "vendas": 532,
     "publishedAt": "2026-12-12T04:05:17.408Z",
-    "checkedAt": "2026-12-19T14:35:19.286Z"
+    "checkedAt": "2026-12-19T18:20:59.255Z"
   },
   {
     "id": "SP528261467-49108107903",
@@ -5877,7 +5877,7 @@
     "lowest30d": false,
     "vendas": 1629,
     "publishedAt": "2026-12-11T16:05:20.153Z",
-    "checkedAt": "2026-12-19T14:35:19.286Z"
+    "checkedAt": "2026-12-19T18:20:59.255Z"
   },
   {
     "id": "SP1333507062-58217052865",
@@ -5901,7 +5901,7 @@
     "lowest30d": false,
     "vendas": 480,
     "publishedAt": "2026-12-11T16:35:17.716Z",
-    "checkedAt": "2026-12-19T14:35:19.286Z"
+    "checkedAt": "2026-12-19T18:20:59.255Z"
   },
   {
     "id": "SP1350045638-45963749827",
@@ -6453,7 +6453,7 @@
     "lowest30d": false,
     "vendas": 6324,
     "publishedAt": "2026-12-07T01:05:15.442Z",
-    "checkedAt": "2026-12-19T14:35:19.286Z"
+    "checkedAt": "2026-12-19T18:20:59.255Z"
   },
   {
     "id": "SP547426318-22398720647",
@@ -6837,7 +6837,7 @@
     "lowest30d": false,
     "vendas": 2440,
     "publishedAt": "2026-12-12T04:05:17.408Z",
-    "checkedAt": "2026-12-19T14:35:19.286Z"
+    "checkedAt": "2026-12-19T18:20:59.255Z"
   },
   {
     "id": "SP1055269003-22998482488",
@@ -6909,7 +6909,7 @@
     "lowest30d": false,
     "vendas": 131,
     "publishedAt": "2026-12-01T22:05:17.363Z",
-    "checkedAt": "2026-12-19T14:35:19.286Z"
+    "checkedAt": "2026-12-19T18:20:59.255Z"
   },
   {
     "id": "SP771750144-20797868953",
@@ -7077,7 +7077,7 @@
     "lowest30d": false,
     "vendas": 1348,
     "publishedAt": "2026-12-15T02:35:23.359Z",
-    "checkedAt": "2026-12-19T14:35:19.286Z"
+    "checkedAt": "2026-12-19T18:20:59.255Z"
   },
   {
     "id": "SP1615213396-43276211812",
@@ -7269,7 +7269,7 @@
     "lowest30d": true,
     "vendas": 7090,
     "publishedAt": "2026-12-13T22:35:16.496Z",
-    "checkedAt": "2026-12-19T14:35:19.286Z"
+    "checkedAt": "2026-12-19T18:20:59.255Z"
   },
   {
     "id": "SP717396632-23999245522",
@@ -7461,7 +7461,7 @@
     "lowest30d": false,
     "vendas": 900,
     "publishedAt": "2026-12-04T03:35:15.268Z",
-    "checkedAt": "2026-12-19T14:35:19.286Z"
+    "checkedAt": "2026-12-19T18:20:59.255Z"
   },
   {
     "id": "SP496965331-21705688558",
@@ -7581,7 +7581,7 @@
     "lowest30d": false,
     "vendas": 2982,
     "publishedAt": "2026-12-08T19:05:16.129Z",
-    "checkedAt": "2026-12-19T14:35:19.286Z"
+    "checkedAt": "2026-12-19T18:20:59.255Z"
   },
   {
     "id": "SP1542924779-19099837636",
@@ -7605,7 +7605,7 @@
     "lowest30d": false,
     "vendas": 2823,
     "publishedAt": "2026-12-06T19:35:13.696Z",
-    "checkedAt": "2026-12-19T14:35:19.286Z"
+    "checkedAt": "2026-12-19T18:20:59.255Z"
   },
   {
     "id": "SP408653169-48852424107",
@@ -7645,7 +7645,7 @@
     "averagePrice": null,
     "sellers": 1,
     "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m1elyn9kjaxuea",
-    "url": "https://s.shopee.com.br/5LEK3Jcl0h",
+    "url": "https://s.shopee.com.br/4fygVr7vB9",
     "freeShipping": false,
     "oficial": false,
     "lojaOficial": false,
@@ -7653,7 +7653,7 @@
     "lowest30d": false,
     "vendas": 1611,
     "publishedAt": "2026-11-09T10:35:18.603Z",
-    "checkedAt": "2026-12-19T14:35:19.286Z"
+    "checkedAt": "2026-12-19T18:20:59.255Z"
   },
   {
     "id": "SP1808876284-58267458358",
@@ -7749,7 +7749,7 @@
     "lowest30d": false,
     "vendas": 1004,
     "publishedAt": "2026-12-18T05:35:12.016Z",
-    "checkedAt": "2026-12-19T14:35:19.286Z"
+    "checkedAt": "2026-12-19T18:20:59.255Z"
   },
   {
     "id": "SP1573559062-47702868379",
@@ -8133,7 +8133,7 @@
     "lowest30d": false,
     "vendas": 723,
     "publishedAt": "2026-11-24T01:35:18.515Z",
-    "checkedAt": "2026-12-19T14:35:19.286Z"
+    "checkedAt": "2026-12-19T18:20:59.255Z"
   },
   {
     "id": "SP1826820149-58220410175",
@@ -8253,7 +8253,7 @@
     "lowest30d": false,
     "vendas": 1903,
     "publishedAt": "2026-12-10T05:05:16.892Z",
-    "checkedAt": "2026-12-19T14:35:19.286Z"
+    "checkedAt": "2026-12-19T18:20:59.255Z"
   },
   {
     "id": "SP629742320-22699684273",
@@ -8349,7 +8349,7 @@
     "lowest30d": false,
     "vendas": 644,
     "publishedAt": "2026-12-18T20:35:24.964Z",
-    "checkedAt": "2026-12-19T14:35:19.286Z"
+    "checkedAt": "2026-12-19T18:20:59.255Z"
   },
   {
     "id": "SP442845653-23099679126",
@@ -8541,7 +8541,7 @@
     "lowest30d": false,
     "vendas": 387,
     "publishedAt": "2026-10-28T21:05:36.798Z",
-    "checkedAt": "2026-12-19T14:35:19.286Z"
+    "checkedAt": "2026-12-19T18:20:59.255Z"
   },
   {
     "id": "SP1241585188-22994310607",
@@ -8565,7 +8565,7 @@
     "lowest30d": true,
     "vendas": 943,
     "publishedAt": "2026-10-16T11:35:14.250Z",
-    "checkedAt": "2026-12-19T14:35:19.286Z"
+    "checkedAt": "2026-12-19T18:20:59.255Z"
   },
   {
     "id": "SP1140256586-22894027215",
@@ -8805,7 +8805,7 @@
     "lowest30d": false,
     "vendas": 1580,
     "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-12-19T14:35:19.286Z"
+    "checkedAt": "2026-12-19T18:20:59.255Z"
   },
   {
     "id": "SP1275005853-58262654503",
@@ -8949,7 +8949,7 @@
     "lowest30d": true,
     "vendas": 205,
     "publishedAt": "2026-11-24T02:05:16.087Z",
-    "checkedAt": "2026-12-19T14:35:19.286Z"
+    "checkedAt": "2026-12-19T18:20:59.255Z"
   },
   {
     "id": "SP902298974-19597455368",
@@ -8997,7 +8997,7 @@
     "lowest30d": true,
     "vendas": 695,
     "publishedAt": "2026-10-30T14:05:12.702Z",
-    "checkedAt": "2026-12-19T14:35:19.286Z"
+    "checkedAt": "2026-12-19T18:20:59.255Z"
   },
   {
     "id": "SP305206138-47762711109",
@@ -9261,7 +9261,7 @@
     "lowest30d": false,
     "vendas": 702,
     "publishedAt": "2026-10-22T22:35:18.344Z",
-    "checkedAt": "2026-12-19T14:07:57.090Z"
+    "checkedAt": "2026-12-19T18:20:59.255Z"
   },
   {
     "id": "SP1870601214-22399680511",
@@ -9309,7 +9309,7 @@
     "lowest30d": true,
     "vendas": 327,
     "publishedAt": "2026-10-24T13:05:16.509Z",
-    "checkedAt": "2026-12-19T14:35:19.286Z"
+    "checkedAt": "2026-12-19T18:20:59.255Z"
   },
   {
     "id": "SP668573344-23094663798",
@@ -10869,7 +10869,7 @@
     "lowest30d": false,
     "vendas": 130,
     "publishedAt": "2026-09-24T10:05:16.579Z",
-    "checkedAt": "2026-12-19T14:07:57.090Z"
+    "checkedAt": "2026-12-19T18:20:59.255Z"
   },
   {
     "id": "SP1632292406-22494419367",
@@ -10893,7 +10893,7 @@
     "lowest30d": false,
     "vendas": 815,
     "publishedAt": "2026-10-25T06:35:13.427Z",
-    "checkedAt": "2026-12-19T14:07:57.090Z"
+    "checkedAt": "2026-12-19T18:20:59.255Z"
   },
   {
     "id": "SP1286676196-58263880417",
@@ -11277,7 +11277,7 @@
     "lowest30d": false,
     "vendas": 150,
     "publishedAt": "2026-09-24T15:35:16.598Z",
-    "checkedAt": "2026-12-19T14:07:57.090Z"
+    "checkedAt": "2026-12-19T18:20:59.255Z"
   },
   {
     "id": "SP1193388723-55806745399",
@@ -11589,7 +11589,7 @@
     "lowest30d": false,
     "vendas": 243,
     "publishedAt": "2026-09-28T18:05:15.508Z",
-    "checkedAt": "2026-12-19T14:07:57.090Z"
+    "checkedAt": "2026-12-19T18:20:59.255Z"
   },
   {
     "id": "SP337287596-28090542009",
@@ -11637,7 +11637,7 @@
     "lowest30d": false,
     "vendas": 1028,
     "publishedAt": "2026-11-24T04:05:29.022Z",
-    "checkedAt": "2026-12-19T14:07:57.090Z"
+    "checkedAt": "2026-12-19T18:20:59.255Z"
   },
   {
     "id": "SP1284769631-23097971890",
@@ -11781,7 +11781,7 @@
     "lowest30d": false,
     "vendas": 924,
     "publishedAt": "2026-11-10T15:05:16.159Z",
-    "checkedAt": "2026-12-19T14:07:57.090Z"
+    "checkedAt": "2026-12-19T18:20:59.255Z"
   },
   {
     "id": "SP944725778-22199288225",
@@ -11877,7 +11877,7 @@
     "lowest30d": true,
     "vendas": 890,
     "publishedAt": "2026-11-24T01:05:15.414Z",
-    "checkedAt": "2026-12-19T14:07:57.090Z"
+    "checkedAt": "2026-12-19T18:20:59.255Z"
   },
   {
     "id": "SP1615249354-41022402072",
