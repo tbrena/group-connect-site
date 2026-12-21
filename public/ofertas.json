@@ -117,7 +117,7 @@
     "lowest30d": true,
     "vendas": 1538,
     "publishedAt": "2026-12-11T07:35:16.321Z",
-    "checkedAt": "2026-12-21T13:35:20.157Z"
+    "checkedAt": "2026-12-21T17:35:19.342Z"
   },
   {
     "id": "SP1386802886-58206192037",
@@ -237,7 +237,7 @@
     "lowest30d": false,
     "vendas": 643,
     "publishedAt": "2026-12-17T15:05:24.949Z",
-    "checkedAt": "2026-12-21T13:35:20.157Z"
+    "checkedAt": "2026-12-21T17:35:19.342Z"
   },
   {
     "id": "SP1488641545-23099195917",
@@ -501,7 +501,7 @@
     "lowest30d": true,
     "vendas": 251,
     "publishedAt": "2026-12-10T22:05:21.357Z",
-    "checkedAt": "2026-12-21T13:35:20.157Z"
+    "checkedAt": "2026-12-21T17:35:19.342Z"
   },
   {
     "id": "SP296745639-23092459335",
@@ -813,7 +813,7 @@
     "lowest30d": false,
     "vendas": 955,
     "publishedAt": "2026-09-29T16:35:51.008Z",
-    "checkedAt": "2026-12-21T13:35:20.157Z"
+    "checkedAt": "2026-12-21T17:35:19.342Z"
   },
   {
     "id": "SP1926490670-58267468674",
@@ -1125,7 +1125,7 @@
     "lowest30d": false,
     "vendas": 1975,
     "publishedAt": "2026-12-07T16:35:18.674Z",
-    "checkedAt": "2026-12-21T13:35:20.157Z"
+    "checkedAt": "2026-12-21T17:35:19.342Z"
   },
   {
     "id": "SP390307022-23098440434",
@@ -1221,7 +1221,7 @@
     "lowest30d": true,
     "vendas": 2527,
     "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-12-21T13:35:20.157Z"
+    "checkedAt": "2026-12-21T17:35:19.342Z"
   },
   {
     "id": "SP1408367819-23498780349",
@@ -1269,7 +1269,7 @@
     "lowest30d": false,
     "vendas": 28711,
     "publishedAt": "2026-10-31T15:35:12.865Z",
-    "checkedAt": "2026-12-21T13:35:20.157Z"
+    "checkedAt": "2026-12-21T17:35:19.342Z"
   },
   {
     "id": "SP1398191070-29028867072",
@@ -1485,7 +1485,7 @@
     "lowest30d": false,
     "vendas": 1225,
     "publishedAt": "2026-12-11T04:05:20.197Z",
-    "checkedAt": "2026-12-21T13:35:20.157Z"
+    "checkedAt": "2026-12-21T17:35:19.342Z"
   },
   {
     "id": "SP916652740-58208164736",
@@ -1533,7 +1533,7 @@
     "lowest30d": true,
     "vendas": 3389,
     "publishedAt": "2026-10-27T13:35:14.823Z",
-    "checkedAt": "2026-12-21T13:35:20.157Z"
+    "checkedAt": "2026-12-21T17:35:19.342Z"
   },
   {
     "id": "SP1763539024-58257809093",
@@ -1653,7 +1653,7 @@
     "lowest30d": true,
     "vendas": 1373,
     "publishedAt": "2026-10-14T19:35:15.161Z",
-    "checkedAt": "2026-12-21T13:35:20.157Z"
+    "checkedAt": "2026-12-21T17:35:19.342Z"
   },
   {
     "id": "SP1127030290-22993817264",
@@ -1869,7 +1869,7 @@
     "lowest30d": true,
     "vendas": 1041,
     "publishedAt": "2026-11-28T01:35:15.188Z",
-    "checkedAt": "2026-12-21T13:35:20.157Z"
+    "checkedAt": "2026-12-21T17:35:19.342Z"
   },
   {
     "id": "SP379215599-53255229317",
@@ -1941,7 +1941,7 @@
     "lowest30d": false,
     "vendas": 390,
     "publishedAt": "2026-10-01T20:05:19.306Z",
-    "checkedAt": "2026-12-21T13:35:20.157Z"
+    "checkedAt": "2026-12-21T17:35:19.342Z"
   },
   {
     "id": "SP397374716-23092475370",
@@ -2229,7 +2229,7 @@
     "lowest30d": true,
     "vendas": 2526,
     "publishedAt": "2026-12-01T21:35:16.441Z",
-    "checkedAt": "2026-12-21T13:35:20.157Z"
+    "checkedAt": "2026-12-21T17:35:19.342Z"
   },
   {
     "id": "SP574679875-58269890210",
@@ -2278,6 +2278,30 @@
     "vendas": 6800,
     "publishedAt": "2026-12-18T12:35:26.880Z",
     "checkedAt": "2026-12-21T17:05:17.302Z"
+  },
+  {
+    "id": "SP1541348350-58264273644",
+    "productId": "SP1541348350-58264273644",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:aspirador",
+    "categoria": "Eletrodomésticos",
+    "title": "Gaabor Aspirador de Pó 2 em 1 18000Pa Forte Sucção CW-18M02A",
+    "price": 189,
+    "originalPrice": 497.37,
+    "discount": 62,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820m0-mwzisehx94ht49",
+    "url": "https://s.shopee.com.br/115OuXDOra",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": false,
+    "vendas": 347,
+    "publishedAt": "2026-12-15T05:35:15.107Z",
+    "checkedAt": "2026-12-21T17:35:19.342Z"
   },
   {
     "id": "SP328666563-23794371672",
@@ -2565,7 +2589,7 @@
     "lowest30d": false,
     "vendas": 2424,
     "publishedAt": "2026-11-12T03:35:22.093Z",
-    "checkedAt": "2026-12-21T13:35:20.157Z"
+    "checkedAt": "2026-12-21T17:35:19.342Z"
   },
   {
     "id": "SP717396632-20997608223",
@@ -3045,7 +3069,7 @@
     "lowest30d": false,
     "vendas": 4025,
     "publishedAt": "2026-12-10T18:35:20.573Z",
-    "checkedAt": "2026-12-21T13:35:20.157Z"
+    "checkedAt": "2026-12-21T17:35:19.342Z"
   },
   {
     "id": "SP1459307687-43721455022",
@@ -3261,7 +3285,7 @@
     "lowest30d": false,
     "vendas": 3570,
     "publishedAt": "2026-12-20T19:35:19.935Z",
-    "checkedAt": "2026-12-21T13:35:20.157Z"
+    "checkedAt": "2026-12-21T17:35:19.342Z"
   },
   {
     "id": "SP684093273-22996168840",
@@ -3477,7 +3501,7 @@
     "lowest30d": false,
     "vendas": 5303,
     "publishedAt": "2026-12-18T13:05:30.128Z",
-    "checkedAt": "2026-12-21T13:35:20.157Z"
+    "checkedAt": "2026-12-21T17:35:19.342Z"
   },
   {
     "id": "SP1863032510-58268769932",
@@ -3501,7 +3525,7 @@
     "lowest30d": false,
     "vendas": 1057,
     "publishedAt": "2026-12-17T04:05:18.364Z",
-    "checkedAt": "2026-12-21T13:35:20.157Z"
+    "checkedAt": "2026-12-21T17:35:19.342Z"
   },
   {
     "id": "SP1167696832-23292812999",
@@ -3573,7 +3597,7 @@
     "lowest30d": false,
     "vendas": 7989,
     "publishedAt": "2026-11-27T03:05:14.749Z",
-    "checkedAt": "2026-12-21T13:35:20.157Z"
+    "checkedAt": "2026-12-21T17:35:19.342Z"
   },
   {
     "id": "SP1553811678-20799892548",
@@ -4125,7 +4149,7 @@
     "lowest30d": false,
     "vendas": 9149,
     "publishedAt": "2026-12-18T13:05:30.128Z",
-    "checkedAt": "2026-12-21T13:35:20.157Z"
+    "checkedAt": "2026-12-21T17:35:19.342Z"
   },
   {
     "id": "SP1863032510-58218169635",
@@ -4149,7 +4173,7 @@
     "lowest30d": false,
     "vendas": 1758,
     "publishedAt": "2026-11-28T04:35:23.936Z",
-    "checkedAt": "2026-12-21T13:35:20.157Z"
+    "checkedAt": "2026-12-21T17:35:19.342Z"
   },
   {
     "id": "SP717396632-58208662452",
@@ -4173,7 +4197,7 @@
     "lowest30d": false,
     "vendas": 666,
     "publishedAt": "2026-12-12T04:05:17.408Z",
-    "checkedAt": "2026-12-21T13:35:20.157Z"
+    "checkedAt": "2026-12-21T17:35:19.342Z"
   },
   {
     "id": "SP866679071-23199528877",
@@ -4389,7 +4413,7 @@
     "lowest30d": true,
     "vendas": 5398,
     "publishedAt": "2026-12-18T13:05:30.128Z",
-    "checkedAt": "2026-12-21T13:35:20.157Z"
+    "checkedAt": "2026-12-21T17:35:19.342Z"
   },
   {
     "id": "SP612306550-23798735982",
@@ -4677,7 +4701,7 @@
     "lowest30d": true,
     "vendas": 2157,
     "publishedAt": "2026-11-27T05:35:16.193Z",
-    "checkedAt": "2026-12-21T13:35:20.157Z"
+    "checkedAt": "2026-12-21T17:35:19.342Z"
   },
   {
     "id": "SP816188038-58215279978",
@@ -4750,30 +4774,6 @@
     "vendas": 477,
     "publishedAt": "2026-12-17T18:35:15.210Z",
     "checkedAt": "2026-12-21T17:05:17.302Z"
-  },
-  {
-    "id": "SP1541348350-58264273644",
-    "productId": "SP1541348350-58264273644",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:aspirador",
-    "categoria": "Eletrodomésticos",
-    "title": "Gaabor Aspirador de Pó 2 em 1 18000Pa Forte Sucção CW-18M02A",
-    "price": 229,
-    "originalPrice": 497.83,
-    "discount": 54,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820m0-mwzisehx94ht49",
-    "url": "https://s.shopee.com.br/115OuXDOra",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": false,
-    "vendas": 347,
-    "publishedAt": "2026-12-15T05:35:15.107Z",
-    "checkedAt": "2026-12-21T13:35:20.157Z"
   },
   {
     "id": "SP1114645438-44213872297",
@@ -5157,7 +5157,7 @@
     "lowest30d": false,
     "vendas": 3506,
     "publishedAt": "2026-12-18T13:05:30.128Z",
-    "checkedAt": "2026-12-21T13:35:20.157Z"
+    "checkedAt": "2026-12-21T17:35:19.342Z"
   },
   {
     "id": "SP1459307687-21799836330",
@@ -5493,7 +5493,7 @@
     "lowest30d": true,
     "vendas": 835,
     "publishedAt": "2026-12-19T00:05:17.524Z",
-    "checkedAt": "2026-12-21T13:35:20.157Z"
+    "checkedAt": "2026-12-21T17:35:19.342Z"
   },
   {
     "id": "SP448759140-56867593189",
@@ -5517,7 +5517,7 @@
     "lowest30d": true,
     "vendas": 1414,
     "publishedAt": "2026-12-18T16:35:41.000Z",
-    "checkedAt": "2026-12-21T13:35:20.157Z"
+    "checkedAt": "2026-12-21T17:35:19.342Z"
   },
   {
     "id": "SP1441157744-41557489268",
@@ -5757,7 +5757,7 @@
     "lowest30d": false,
     "vendas": 2059,
     "publishedAt": "2026-12-12T03:35:19.087Z",
-    "checkedAt": "2026-12-21T13:35:20.157Z"
+    "checkedAt": "2026-12-21T17:35:19.342Z"
   },
   {
     "id": "SP1468415010-49270125266",
@@ -5781,7 +5781,7 @@
     "lowest30d": false,
     "vendas": 1599,
     "publishedAt": "2026-11-26T04:05:27.475Z",
-    "checkedAt": "2026-12-21T13:35:20.157Z"
+    "checkedAt": "2026-12-21T17:35:19.342Z"
   },
   {
     "id": "SP332059670-42983658852",
@@ -5805,7 +5805,7 @@
     "lowest30d": false,
     "vendas": 596,
     "publishedAt": "2026-12-12T04:05:17.408Z",
-    "checkedAt": "2026-12-21T13:35:20.157Z"
+    "checkedAt": "2026-12-21T17:35:19.342Z"
   },
   {
     "id": "SP528261467-49108107903",
@@ -5901,7 +5901,7 @@
     "lowest30d": false,
     "vendas": 452,
     "publishedAt": "2026-12-11T16:35:17.716Z",
-    "checkedAt": "2026-12-21T13:35:20.157Z"
+    "checkedAt": "2026-12-21T17:35:19.342Z"
   },
   {
     "id": "SP346235717-3175146832",
@@ -6525,7 +6525,7 @@
     "lowest30d": false,
     "vendas": 6710,
     "publishedAt": "2026-12-07T01:05:15.442Z",
-    "checkedAt": "2026-12-21T13:35:20.157Z"
+    "checkedAt": "2026-12-21T17:35:19.342Z"
   },
   {
     "id": "SP547426318-22398720647",
@@ -6909,7 +6909,7 @@
     "lowest30d": false,
     "vendas": 2370,
     "publishedAt": "2026-12-12T04:05:17.408Z",
-    "checkedAt": "2026-12-21T13:35:20.157Z"
+    "checkedAt": "2026-12-21T17:35:19.342Z"
   },
   {
     "id": "SP1368787663-58201279644",
@@ -7077,7 +7077,7 @@
     "lowest30d": false,
     "vendas": 1214,
     "publishedAt": "2026-12-15T02:35:23.359Z",
-    "checkedAt": "2026-12-21T13:35:20.157Z"
+    "checkedAt": "2026-12-21T17:35:19.342Z"
   },
   {
     "id": "SP1615213396-43276211812",
@@ -7269,7 +7269,7 @@
     "lowest30d": true,
     "vendas": 6838,
     "publishedAt": "2026-12-13T22:35:16.496Z",
-    "checkedAt": "2026-12-21T13:35:20.157Z"
+    "checkedAt": "2026-12-21T17:35:19.342Z"
   },
   {
     "id": "SP465639879-22597426395",
@@ -7317,7 +7317,7 @@
     "lowest30d": false,
     "vendas": 1693,
     "publishedAt": "2026-12-11T16:05:20.153Z",
-    "checkedAt": "2026-12-21T13:35:20.157Z"
+    "checkedAt": "2026-12-21T17:35:19.342Z"
   },
   {
     "id": "SP1350045638-45963749827",
@@ -7485,7 +7485,7 @@
     "lowest30d": false,
     "vendas": 896,
     "publishedAt": "2026-12-04T03:35:15.268Z",
-    "checkedAt": "2026-12-21T13:35:20.157Z"
+    "checkedAt": "2026-12-21T17:35:19.342Z"
   },
   {
     "id": "SP496965331-21705688558",
@@ -7581,7 +7581,7 @@
     "lowest30d": false,
     "vendas": 2664,
     "publishedAt": "2026-12-08T19:05:16.129Z",
-    "checkedAt": "2026-12-21T13:35:20.157Z"
+    "checkedAt": "2026-12-21T17:35:19.342Z"
   },
   {
     "id": "SP1542924779-19099837636",
@@ -7605,7 +7605,7 @@
     "lowest30d": false,
     "vendas": 2875,
     "publishedAt": "2026-12-06T19:35:13.696Z",
-    "checkedAt": "2026-12-21T13:35:20.157Z"
+    "checkedAt": "2026-12-21T17:35:19.342Z"
   },
   {
     "id": "SP408653169-48852424107",
@@ -7645,7 +7645,7 @@
     "averagePrice": null,
     "sellers": 1,
     "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m1elyn9kjaxuea",
-    "url": "https://s.shopee.com.br/7fcJfOaHbI",
+    "url": "https://s.shopee.com.br/80FBZelwZr",
     "freeShipping": false,
     "oficial": false,
     "lojaOficial": false,
@@ -7653,7 +7653,7 @@
     "lowest30d": false,
     "vendas": 1618,
     "publishedAt": "2026-11-09T10:35:18.603Z",
-    "checkedAt": "2026-12-21T13:35:20.157Z"
+    "checkedAt": "2026-12-21T17:35:19.342Z"
   },
   {
     "id": "SP472723442-23599356431",
@@ -7773,7 +7773,7 @@
     "lowest30d": false,
     "vendas": 1002,
     "publishedAt": "2026-12-18T05:35:12.016Z",
-    "checkedAt": "2026-12-21T13:35:20.157Z"
+    "checkedAt": "2026-12-21T17:35:19.342Z"
   },
   {
     "id": "SP1573559062-47702868379",
@@ -8181,7 +8181,7 @@
     "lowest30d": false,
     "vendas": 744,
     "publishedAt": "2026-11-24T01:35:18.515Z",
-    "checkedAt": "2026-12-21T13:35:20.157Z"
+    "checkedAt": "2026-12-21T17:35:19.342Z"
   },
   {
     "id": "SP1389561582-18699557899",
@@ -8277,7 +8277,7 @@
     "lowest30d": false,
     "vendas": 1974,
     "publishedAt": "2026-12-10T05:05:16.892Z",
-    "checkedAt": "2026-12-21T13:35:20.157Z"
+    "checkedAt": "2026-12-21T17:35:19.342Z"
   },
   {
     "id": "SP629742320-22699684273",
@@ -8349,7 +8349,7 @@
     "lowest30d": false,
     "vendas": 961,
     "publishedAt": "2026-12-18T20:35:24.964Z",
-    "checkedAt": "2026-12-21T13:35:20.157Z"
+    "checkedAt": "2026-12-21T17:35:19.342Z"
   },
   {
     "id": "SP442845653-23099679126",
@@ -8541,7 +8541,7 @@
     "lowest30d": true,
     "vendas": 985,
     "publishedAt": "2026-10-16T11:35:14.250Z",
-    "checkedAt": "2026-12-21T13:35:20.157Z"
+    "checkedAt": "2026-12-21T17:35:19.342Z"
   },
   {
     "id": "SP1140256586-22894027215",
@@ -8685,7 +8685,7 @@
     "lowest30d": false,
     "vendas": 372,
     "publishedAt": "2026-10-28T21:05:36.798Z",
-    "checkedAt": "2026-12-21T13:35:20.157Z"
+    "checkedAt": "2026-12-21T17:35:19.342Z"
   },
   {
     "id": "MLB5556167483",
@@ -8805,7 +8805,7 @@
     "lowest30d": false,
     "vendas": 1547,
     "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-12-21T13:35:20.157Z"
+    "checkedAt": "2026-12-21T17:35:19.342Z"
   },
   {
     "id": "SP1275005853-58262654503",
@@ -8925,7 +8925,7 @@
     "lowest30d": true,
     "vendas": 179,
     "publishedAt": "2026-11-24T02:05:16.087Z",
-    "checkedAt": "2026-12-21T13:35:20.157Z"
+    "checkedAt": "2026-12-21T17:35:19.342Z"
   },
   {
     "id": "SP902298974-19597455368",
@@ -8973,7 +8973,7 @@
     "lowest30d": true,
     "vendas": 719,
     "publishedAt": "2026-10-30T14:05:12.702Z",
-    "checkedAt": "2026-12-21T13:35:20.157Z"
+    "checkedAt": "2026-12-21T17:35:19.342Z"
   },
   {
     "id": "SP305206138-47762711109",
@@ -9165,7 +9165,7 @@
     "lowest30d": true,
     "vendas": 2367,
     "publishedAt": "2026-11-10T17:35:17.311Z",
-    "checkedAt": "2026-12-21T13:35:20.157Z"
+    "checkedAt": "2026-12-21T17:35:19.342Z"
   },
   {
     "id": "SP790605924-22897149838",
@@ -9213,7 +9213,7 @@
     "lowest30d": false,
     "vendas": 715,
     "publishedAt": "2026-10-22T22:35:18.344Z",
-    "checkedAt": "2026-12-21T13:35:20.157Z"
+    "checkedAt": "2026-12-21T17:35:19.342Z"
   },
   {
     "id": "SP1870601214-22399680511",
@@ -10389,7 +10389,7 @@
     "lowest30d": false,
     "vendas": 743,
     "publishedAt": "2026-10-23T04:05:19.715Z",
-    "checkedAt": "2026-12-21T13:35:20.157Z"
+    "checkedAt": "2026-12-21T17:35:19.342Z"
   },
   {
     "id": "SP1858087626-58215946864",
@@ -10725,7 +10725,7 @@
     "lowest30d": false,
     "vendas": 721,
     "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-12-21T13:05:18.655Z"
+    "checkedAt": "2026-12-21T17:35:19.342Z"
   },
   {
     "id": "SP1847771333-58216516799",
@@ -10749,7 +10749,7 @@
     "lowest30d": false,
     "vendas": 2513,
     "publishedAt": "2026-10-25T12:05:12.250Z",
-    "checkedAt": "2026-12-21T13:05:18.655Z"
+    "checkedAt": "2026-12-21T17:35:19.342Z"
   },
   {
     "id": "SP1542724420-44918771443",
@@ -10758,8 +10758,8 @@
     "fonte": "shopee:q:mini processador",
     "categoria": "Eletrodomésticos",
     "title": "Mini Multi Processador De Alimentos 350ml Triturador Cozinha",
-    "price": 74.98,
-    "originalPrice": 202.65,
+    "price": 74.99,
+    "originalPrice": 202.68,
     "discount": 63,
     "base": "vendedor",
     "averagePrice": null,
@@ -10773,7 +10773,7 @@
     "lowest30d": false,
     "vendas": 563,
     "publishedAt": "2026-10-24T19:05:19.081Z",
-    "checkedAt": "2026-12-21T13:05:18.655Z"
+    "checkedAt": "2026-12-21T17:35:19.342Z"
   },
   {
     "id": "SP1432047820-44110609035",
@@ -11181,7 +11181,7 @@
     "lowest30d": false,
     "vendas": 8177,
     "publishedAt": "2026-10-23T19:35:14.191Z",
-    "checkedAt": "2026-12-21T13:05:18.655Z"
+    "checkedAt": "2026-12-21T17:35:19.342Z"
   },
   {
     "id": "SP238078335-20607193834",
@@ -11277,7 +11277,7 @@
     "lowest30d": false,
     "vendas": 203,
     "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-12-21T13:05:18.655Z"
+    "checkedAt": "2026-12-21T17:35:19.342Z"
   },
   {
     "id": "SP1438243592-22894353600",
@@ -11517,7 +11517,7 @@
     "lowest30d": false,
     "vendas": 750,
     "publishedAt": "2026-11-22T21:05:16.867Z",
-    "checkedAt": "2026-12-21T13:05:18.655Z"
+    "checkedAt": "2026-12-21T17:35:19.342Z"
   },
   {
     "id": "SP1209650911-22394645339",
@@ -11661,7 +11661,7 @@
     "lowest30d": true,
     "vendas": 1981,
     "publishedAt": "2026-11-26T14:35:17.300Z",
-    "checkedAt": "2026-12-21T13:05:18.655Z"
+    "checkedAt": "2026-12-21T17:35:19.342Z"
   },
   {
     "id": "SP676651970-23293814378",
@@ -11974,5 +11974,29 @@
     "vendas": 406,
     "publishedAt": "2026-09-23T14:29:46.639Z",
     "checkedAt": "2026-12-21T13:35:20.157Z"
+  },
+  {
+    "id": "SP769360044-19897499204",
+    "productId": "SP769360044-19897499204",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:protetor solar",
+    "categoria": "Beleza",
+    "title": "Protetor Solar Facial com Cor Toque Seco FPS 50 Alta Proteção Efeito Natural Sunless Envio Imediato",
+    "price": 31.98,
+    "originalPrice": 60.34,
+    "discount": 47,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820le-mw1ld5yb82yo65",
+    "url": "https://s.shopee.com.br/2BHMKpq1fP",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": false,
+    "vendas": 1276,
+    "publishedAt": "2026-12-21T17:35:19.342Z",
+    "checkedAt": "2026-12-21T17:35:19.342Z"
   }
 ]
