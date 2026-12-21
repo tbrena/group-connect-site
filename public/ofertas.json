@@ -45,7 +45,7 @@
     "lowest30d": false,
     "vendas": 3464,
     "publishedAt": "2026-12-18T23:05:10.763Z",
-    "checkedAt": "2026-12-21T08:35:18.817Z"
+    "checkedAt": "2026-12-21T12:05:21.303Z"
   },
   {
     "id": "SP869193731-18297296418",
@@ -93,7 +93,7 @@
     "lowest30d": false,
     "vendas": 973,
     "publishedAt": "2026-12-15T04:35:16.571Z",
-    "checkedAt": "2026-12-21T08:35:18.817Z"
+    "checkedAt": "2026-12-21T12:05:21.303Z"
   },
   {
     "id": "SP284747389-22498839366",
@@ -189,7 +189,7 @@
     "lowest30d": true,
     "vendas": 3918,
     "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-12-21T08:35:18.817Z"
+    "checkedAt": "2026-12-21T12:05:21.303Z"
   },
   {
     "id": "SP1512108548-23698384152",
@@ -261,7 +261,7 @@
     "lowest30d": true,
     "vendas": 1453,
     "publishedAt": "2026-11-18T17:05:20.281Z",
-    "checkedAt": "2026-12-21T08:35:18.817Z"
+    "checkedAt": "2026-12-21T12:05:21.303Z"
   },
   {
     "id": "SP1590001727-23198820935",
@@ -453,7 +453,7 @@
     "lowest30d": true,
     "vendas": 600,
     "publishedAt": "2026-09-29T13:35:15.759Z",
-    "checkedAt": "2026-12-21T08:35:18.817Z"
+    "checkedAt": "2026-12-21T12:05:21.303Z"
   },
   {
     "id": "SP998773037-58260622031",
@@ -597,7 +597,7 @@
     "lowest30d": false,
     "vendas": 462,
     "publishedAt": "2026-12-17T17:35:17.742Z",
-    "checkedAt": "2026-12-21T08:35:18.817Z"
+    "checkedAt": "2026-12-21T12:05:21.303Z"
   },
   {
     "id": "SP720952207-58250361148",
@@ -669,7 +669,7 @@
     "lowest30d": true,
     "vendas": 1961,
     "publishedAt": "2026-10-01T14:35:16.076Z",
-    "checkedAt": "2026-12-21T08:35:18.817Z"
+    "checkedAt": "2026-12-21T12:05:21.303Z"
   },
   {
     "id": "SP1097148583-23598482764",
@@ -909,7 +909,7 @@
     "lowest30d": false,
     "vendas": 1427,
     "publishedAt": "2026-12-07T15:05:19.710Z",
-    "checkedAt": "2026-12-21T08:35:18.817Z"
+    "checkedAt": "2026-12-21T12:05:21.303Z"
   },
   {
     "id": "SP1557539807-58254601572",
@@ -1317,7 +1317,7 @@
     "lowest30d": false,
     "vendas": 323,
     "publishedAt": "2026-12-19T09:35:20.770Z",
-    "checkedAt": "2026-12-21T08:35:18.817Z"
+    "checkedAt": "2026-12-21T12:05:21.303Z"
   },
   {
     "id": "SP1459307687-40624794433",
@@ -1605,7 +1605,7 @@
     "lowest30d": false,
     "vendas": 1304,
     "publishedAt": "2026-12-16T03:35:14.774Z",
-    "checkedAt": "2026-12-21T08:35:18.817Z"
+    "checkedAt": "2026-12-21T12:05:21.303Z"
   },
   {
     "id": "SP421422443-23498040823",
@@ -1677,7 +1677,7 @@
     "lowest30d": false,
     "vendas": 4560,
     "publishedAt": "2026-11-28T23:35:16.122Z",
-    "checkedAt": "2026-12-21T08:35:18.817Z"
+    "checkedAt": "2026-12-21T12:05:21.303Z"
   },
   {
     "id": "SP305544748-23698781271",
@@ -1773,7 +1773,31 @@
     "lowest30d": false,
     "vendas": 4546,
     "publishedAt": "2026-10-28T23:05:14.831Z",
-    "checkedAt": "2026-12-21T08:35:18.817Z"
+    "checkedAt": "2026-12-21T12:05:21.303Z"
+  },
+  {
+    "id": "SP1779568981-58212580166",
+    "productId": "SP1779568981-58212580166",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:smartwatch",
+    "categoria": "Smartwatches",
+    "title": "2026 Smartwatch 6 Em 1 Tela AMOLED 2.02\" HD GPS NFC Monitor Saúde 120 Modos Esportivos 45mm/49mm Para Android IOS",
+    "price": 59.98,
+    "originalPrice": 166.61,
+    "discount": 64,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820lp-mq4lwphung8w0b",
+    "url": "https://s.shopee.com.br/2gDcvZRksS",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": false,
+    "vendas": 743,
+    "publishedAt": "2026-10-23T04:05:19.715Z",
+    "checkedAt": "2026-12-21T09:39:16.249Z"
   },
   {
     "id": "SP1593878986-23198865297",
@@ -1821,7 +1845,7 @@
     "lowest30d": false,
     "vendas": 2340,
     "publishedAt": "2026-11-12T04:35:13.128Z",
-    "checkedAt": "2026-12-21T08:35:18.817Z"
+    "checkedAt": "2026-12-21T12:05:21.303Z"
   },
   {
     "id": "SP1233552581-23798898351",
@@ -2061,7 +2085,7 @@
     "lowest30d": false,
     "vendas": 915,
     "publishedAt": "2026-10-23T19:05:15.508Z",
-    "checkedAt": "2026-12-21T08:35:18.817Z"
+    "checkedAt": "2026-12-21T12:05:21.303Z"
   },
   {
     "id": "SP1451743836-20998028416",
@@ -2085,7 +2109,7 @@
     "lowest30d": false,
     "vendas": 8137,
     "publishedAt": "2026-11-10T17:05:15.744Z",
-    "checkedAt": "2026-12-21T08:35:18.817Z"
+    "checkedAt": "2026-12-21T12:05:21.303Z"
   },
   {
     "id": "SP787370863-22692818490",
@@ -2157,7 +2181,7 @@
     "lowest30d": false,
     "vendas": 1756,
     "publishedAt": "2026-11-10T16:35:27.121Z",
-    "checkedAt": "2026-12-21T08:35:18.817Z"
+    "checkedAt": "2026-12-21T12:05:21.303Z"
   },
   {
     "id": "SP1794533612-58216648204",
@@ -2325,7 +2349,7 @@
     "lowest30d": false,
     "vendas": 1522,
     "publishedAt": "2026-11-29T20:05:27.911Z",
-    "checkedAt": "2026-12-21T08:35:18.817Z"
+    "checkedAt": "2026-12-21T12:05:21.303Z"
   },
   {
     "id": "SP1534000949-58252076983",
@@ -2349,7 +2373,7 @@
     "lowest30d": false,
     "vendas": 2789,
     "publishedAt": "2026-10-23T20:35:13.151Z",
-    "checkedAt": "2026-12-21T08:35:18.817Z"
+    "checkedAt": "2026-12-21T12:05:21.303Z"
   },
   {
     "id": "SP1710931672-58208790766",
@@ -2421,7 +2445,7 @@
     "lowest30d": false,
     "vendas": 1452,
     "publishedAt": "2026-09-28T02:35:16.754Z",
-    "checkedAt": "2026-12-21T08:35:18.817Z"
+    "checkedAt": "2026-12-21T12:05:21.303Z"
   },
   {
     "id": "SP397535661-58254282712",
@@ -2664,30 +2688,6 @@
     "checkedAt": "2026-12-21T09:05:25.065Z"
   },
   {
-    "id": "SP1459307687-43721455022",
-    "productId": "SP1459307687-43721455022",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:ferramenta",
-    "categoria": "Ferramentas",
-    "title": "Lava Jato de Alta Pressão Pistola Portátil 48V Com 2 Bateria Lavadora Profissional Sem Fio Recarregável a Bateria",
-    "price": 78.99,
-    "originalPrice": 202.54,
-    "discount": 61,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/sg-11134201-824j6-mf32axnqabrg12",
-    "url": "https://s.shopee.com.br/4VfH9FTLnv",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": true,
-    "vendas": 859,
-    "publishedAt": "2026-12-10T14:35:24.070Z",
-    "checkedAt": "2026-12-21T08:35:18.817Z"
-  },
-  {
     "id": "SP1870747351-58215693918",
     "productId": "SP1870747351-58215693918",
     "marketplace": "shopee",
@@ -2725,7 +2725,7 @@
     "averagePrice": null,
     "sellers": 1,
     "image": "https://cf.shopee.com.br/file/br-11134207-820mg-mutijwsh9bls98",
-    "url": "https://s.shopee.com.br/7pvj7GSHyY",
+    "url": "https://s.shopee.com.br/qm0sG9P1N",
     "freeShipping": false,
     "oficial": false,
     "lojaOficial": false,
@@ -2733,7 +2733,7 @@
     "lowest30d": false,
     "vendas": 5661,
     "publishedAt": "2026-11-29T14:35:16.333Z",
-    "checkedAt": "2026-12-21T08:35:18.817Z"
+    "checkedAt": "2026-12-21T12:05:21.303Z"
   },
   {
     "id": "SP447122151-22792005725",
@@ -2757,7 +2757,7 @@
     "lowest30d": true,
     "vendas": 1377,
     "publishedAt": "2026-11-29T14:35:16.333Z",
-    "checkedAt": "2026-12-21T08:35:18.817Z"
+    "checkedAt": "2026-12-21T12:05:21.303Z"
   },
   {
     "id": "SP1627969128-58205797063",
@@ -2805,7 +2805,7 @@
     "lowest30d": true,
     "vendas": 561,
     "publishedAt": "2026-11-27T20:05:15.446Z",
-    "checkedAt": "2026-12-21T08:35:18.817Z"
+    "checkedAt": "2026-12-21T12:05:21.303Z"
   },
   {
     "id": "SP1643598397-23799494458",
@@ -2853,7 +2853,7 @@
     "lowest30d": true,
     "vendas": 1026,
     "publishedAt": "2026-11-19T01:35:14.226Z",
-    "checkedAt": "2026-12-21T08:35:18.817Z"
+    "checkedAt": "2026-12-21T12:05:21.303Z"
   },
   {
     "id": "SP1771091495-58212573737",
@@ -2997,7 +2997,7 @@
     "lowest30d": false,
     "vendas": 7035,
     "publishedAt": "2026-11-09T04:35:12.237Z",
-    "checkedAt": "2026-12-21T08:35:18.817Z"
+    "checkedAt": "2026-12-21T12:05:21.303Z"
   },
   {
     "id": "SP1641027419-22094490890",
@@ -3094,6 +3094,30 @@
     "vendas": 4025,
     "publishedAt": "2026-12-10T18:35:20.573Z",
     "checkedAt": "2026-12-21T09:39:16.249Z"
+  },
+  {
+    "id": "SP1459307687-43721455022",
+    "productId": "SP1459307687-43721455022",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:ferramenta",
+    "categoria": "Ferramentas",
+    "title": "Lava Jato de Alta Pressão Pistola Portátil 48V Com 2 Bateria Lavadora Profissional Sem Fio Recarregável a Bateria",
+    "price": 79.99,
+    "originalPrice": 199.97,
+    "discount": 60,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/sg-11134201-824j6-mf32axnqabrg12",
+    "url": "https://s.shopee.com.br/4VfH9FTLnv",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": false,
+    "vendas": 859,
+    "publishedAt": "2026-12-10T14:35:24.070Z",
+    "checkedAt": "2026-12-21T12:05:21.303Z"
   },
   {
     "id": "SP1451743836-23498207303",
@@ -3693,7 +3717,7 @@
     "lowest30d": false,
     "vendas": 1268,
     "publishedAt": "2026-11-27T17:35:16.174Z",
-    "checkedAt": "2026-12-21T08:35:18.817Z"
+    "checkedAt": "2026-12-21T12:05:21.303Z"
   },
   {
     "id": "SP1432047820-29926409235",
@@ -3741,7 +3765,7 @@
     "lowest30d": false,
     "vendas": 3602,
     "publishedAt": "2026-11-11T19:05:15.437Z",
-    "checkedAt": "2026-12-21T08:35:18.817Z"
+    "checkedAt": "2026-12-21T12:05:21.303Z"
   },
   {
     "id": "SP1896459373-58214853983",
@@ -4101,7 +4125,7 @@
     "lowest30d": true,
     "vendas": 1627,
     "publishedAt": "2026-12-20T03:35:36.850Z",
-    "checkedAt": "2026-12-21T08:35:18.817Z"
+    "checkedAt": "2026-12-21T12:05:21.303Z"
   },
   {
     "id": "SP1252857157-58204813363",
@@ -4749,7 +4773,7 @@
     "lowest30d": false,
     "vendas": 2423,
     "publishedAt": "2026-12-11T06:05:18.556Z",
-    "checkedAt": "2026-12-21T08:35:18.817Z"
+    "checkedAt": "2026-12-21T12:05:21.303Z"
   },
   {
     "id": "SP1511719344-41651822287",
@@ -4869,7 +4893,7 @@
     "lowest30d": false,
     "vendas": 1311,
     "publishedAt": "2026-11-27T04:35:17.722Z",
-    "checkedAt": "2026-12-21T08:35:18.817Z"
+    "checkedAt": "2026-12-21T12:05:21.303Z"
   },
   {
     "id": "SP1431327147-18299659089",
@@ -4965,7 +4989,7 @@
     "lowest30d": false,
     "vendas": 859,
     "publishedAt": "2026-12-12T03:05:19.233Z",
-    "checkedAt": "2026-12-21T08:35:18.817Z"
+    "checkedAt": "2026-12-21T12:05:21.303Z"
   },
   {
     "id": "SP457864097-8083342653",
@@ -5205,7 +5229,7 @@
     "lowest30d": false,
     "vendas": 1058,
     "publishedAt": "2026-12-10T17:05:17.728Z",
-    "checkedAt": "2026-12-21T08:35:18.817Z"
+    "checkedAt": "2026-12-21T12:05:21.303Z"
   },
   {
     "id": "SP1408367819-23394279595",
@@ -5301,7 +5325,7 @@
     "lowest30d": true,
     "vendas": 950,
     "publishedAt": "2026-12-14T05:05:16.724Z",
-    "checkedAt": "2026-12-21T08:35:18.817Z"
+    "checkedAt": "2026-12-21T12:05:21.303Z"
   },
   {
     "id": "SP328666563-58203053079",
@@ -5565,7 +5589,7 @@
     "lowest30d": true,
     "vendas": 1259,
     "publishedAt": "2026-12-13T01:36:31.283Z",
-    "checkedAt": "2026-12-21T08:35:18.817Z"
+    "checkedAt": "2026-12-21T12:05:21.303Z"
   },
   {
     "id": "SP1527388113-58258022876",
@@ -6789,7 +6813,7 @@
     "lowest30d": true,
     "vendas": 1173,
     "publishedAt": "2026-12-14T12:35:17.877Z",
-    "checkedAt": "2026-12-21T08:35:18.817Z"
+    "checkedAt": "2026-12-21T12:05:21.303Z"
   },
   {
     "id": "SP1242044379-23094334327",
@@ -6837,7 +6861,7 @@
     "lowest30d": false,
     "vendas": 1648,
     "publishedAt": "2026-12-12T06:35:17.570Z",
-    "checkedAt": "2026-12-21T08:35:18.817Z"
+    "checkedAt": "2026-12-21T12:05:21.303Z"
   },
   {
     "id": "SP601021305-44503561166",
@@ -6981,7 +7005,7 @@
     "lowest30d": false,
     "vendas": 1749,
     "publishedAt": "2026-12-18T00:35:17.845Z",
-    "checkedAt": "2026-12-21T08:35:18.817Z"
+    "checkedAt": "2026-12-21T12:05:21.303Z"
   },
   {
     "id": "SP1063329222-58200266623",
@@ -7005,7 +7029,7 @@
     "lowest30d": false,
     "vendas": 6611,
     "publishedAt": "2026-12-17T02:35:19.396Z",
-    "checkedAt": "2026-12-21T08:35:18.817Z"
+    "checkedAt": "2026-12-21T12:05:21.303Z"
   },
   {
     "id": "SP845996343-17288420955",
@@ -7101,7 +7125,7 @@
     "lowest30d": false,
     "vendas": 540,
     "publishedAt": "2026-12-01T03:35:20.382Z",
-    "checkedAt": "2026-12-21T08:35:18.817Z"
+    "checkedAt": "2026-12-21T12:05:21.303Z"
   },
   {
     "id": "SP1363037345-58255887007",
@@ -7149,7 +7173,7 @@
     "lowest30d": false,
     "vendas": 527,
     "publishedAt": "2026-12-16T03:35:14.774Z",
-    "checkedAt": "2026-12-21T08:35:18.817Z"
+    "checkedAt": "2026-12-21T12:05:21.303Z"
   },
   {
     "id": "SP1848616823-58268716873",
@@ -7173,7 +7197,7 @@
     "lowest30d": true,
     "vendas": 364,
     "publishedAt": "2026-12-14T07:35:22.153Z",
-    "checkedAt": "2026-12-21T08:35:18.817Z"
+    "checkedAt": "2026-12-21T12:05:21.303Z"
   },
   {
     "id": "SP717396632-23999245522",
@@ -7485,7 +7509,7 @@
     "lowest30d": true,
     "vendas": 678,
     "publishedAt": "2026-12-03T15:35:21.519Z",
-    "checkedAt": "2026-12-21T08:35:18.817Z"
+    "checkedAt": "2026-12-21T12:05:21.303Z"
   },
   {
     "id": "SP1374017661-23198538324",
@@ -7533,7 +7557,7 @@
     "lowest30d": false,
     "vendas": 1409,
     "publishedAt": "2026-12-17T14:05:15.279Z",
-    "checkedAt": "2026-12-21T08:35:18.817Z"
+    "checkedAt": "2026-12-21T12:05:21.303Z"
   },
   {
     "id": "SP446247790-23199363095",
@@ -7701,7 +7725,7 @@
     "lowest30d": false,
     "vendas": 5932,
     "publishedAt": "2026-11-25T12:35:17.222Z",
-    "checkedAt": "2026-12-21T08:35:18.817Z"
+    "checkedAt": "2026-12-21T12:05:21.303Z"
   },
   {
     "id": "SP811879342-20199322470",
@@ -7893,7 +7917,7 @@
     "lowest30d": false,
     "vendas": 2032,
     "publishedAt": "2026-12-06T04:35:19.392Z",
-    "checkedAt": "2026-12-21T08:35:18.817Z"
+    "checkedAt": "2026-12-21T12:05:21.303Z"
   },
   {
     "id": "SP919254450-22598910625",
@@ -8160,30 +8184,6 @@
     "checkedAt": "2026-12-21T09:39:16.249Z"
   },
   {
-    "id": "SP1826820149-58220410175",
-    "productId": "SP1826820149-58220410175",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:protetor solar",
-    "categoria": "Beleza",
-    "title": "Protetor Solar Facial PS-01 FPS 60",
-    "price": 39.99,
-    "originalPrice": 59.69,
-    "discount": 33,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/sg-11134201-825a3-muabv127241u4e",
-    "url": "https://s.shopee.com.br/30qTKMqqBs",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": false,
-    "vendas": 2608,
-    "publishedAt": "2026-12-18T00:35:17.845Z",
-    "checkedAt": "2026-12-21T08:35:18.817Z"
-  },
-  {
     "id": "SP1389561582-18699557899",
     "productId": "SP1389561582-18699557899",
     "marketplace": "shopee",
@@ -8253,7 +8253,7 @@
     "lowest30d": false,
     "vendas": 2064,
     "publishedAt": "2026-12-12T06:35:17.570Z",
-    "checkedAt": "2026-12-21T08:35:18.817Z"
+    "checkedAt": "2026-12-21T12:05:21.303Z"
   },
   {
     "id": "SP342086228-40830814218",
@@ -8301,7 +8301,7 @@
     "lowest30d": true,
     "vendas": 625,
     "publishedAt": "2026-11-18T17:35:13.857Z",
-    "checkedAt": "2026-12-21T08:35:18.817Z"
+    "checkedAt": "2026-12-21T12:05:21.303Z"
   },
   {
     "id": "SP1874519098-58264712668",
@@ -8469,7 +8469,7 @@
     "lowest30d": true,
     "vendas": 591,
     "publishedAt": "2026-11-23T14:35:16.113Z",
-    "checkedAt": "2026-12-21T08:35:18.817Z"
+    "checkedAt": "2026-12-21T12:05:21.303Z"
   },
   {
     "id": "SP1351679961-21798030664",
@@ -9109,7 +9109,7 @@
     "averagePrice": null,
     "sellers": 1,
     "image": "https://cf.shopee.com.br/file/br-11134207-820lg-mmrv51iope6fb3",
-    "url": "https://s.shopee.com.br/6VQLWoXMgA",
+    "url": "https://s.shopee.com.br/4qI9dbuAu1",
     "freeShipping": false,
     "oficial": false,
     "lojaOficial": false,
@@ -9117,7 +9117,7 @@
     "lowest30d": false,
     "vendas": 792,
     "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-12-21T08:35:18.817Z"
+    "checkedAt": "2026-12-21T12:05:21.303Z"
   },
   {
     "id": "SP391739739-22194555567",
@@ -10269,7 +10269,7 @@
     "lowest30d": true,
     "vendas": 3708,
     "publishedAt": "2026-10-16T12:35:17.271Z",
-    "checkedAt": "2026-12-21T08:35:18.817Z"
+    "checkedAt": "2026-12-21T12:05:21.303Z"
   },
   {
     "id": "SP1512093724-22898395610",
@@ -10293,7 +10293,7 @@
     "lowest30d": false,
     "vendas": 212,
     "publishedAt": "2026-12-11T04:05:20.197Z",
-    "checkedAt": "2026-12-21T08:35:18.817Z"
+    "checkedAt": "2026-12-21T12:05:21.303Z"
   },
   {
     "id": "SP1253552940-23994836650",
@@ -10317,31 +10317,7 @@
     "lowest30d": false,
     "vendas": 3064,
     "publishedAt": "2026-10-28T15:35:28.135Z",
-    "checkedAt": "2026-12-21T08:35:18.817Z"
-  },
-  {
-    "id": "SP1779568981-58212580166",
-    "productId": "SP1779568981-58212580166",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:smartwatch",
-    "categoria": "Smartwatches",
-    "title": "2026 Smartwatch 6 Em 1 Tela AMOLED 2.02\" HD GPS NFC Monitor Saúde 120 Modos Esportivos 45mm/49mm Para Android IOS",
-    "price": 59.98,
-    "originalPrice": 166.61,
-    "discount": 64,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820lp-mq4lwphung8w0b",
-    "url": "https://s.shopee.com.br/2gDcvZRksS",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": false,
-    "vendas": 743,
-    "publishedAt": "2026-10-23T04:05:19.715Z",
-    "checkedAt": "2026-12-21T09:39:16.249Z"
+    "checkedAt": "2026-12-21T12:05:21.303Z"
   },
   {
     "id": "SP1858087626-58215946864",
@@ -10389,7 +10365,7 @@
     "lowest30d": true,
     "vendas": 1617,
     "publishedAt": "2026-09-25T13:35:20.026Z",
-    "checkedAt": "2026-12-21T08:05:15.330Z"
+    "checkedAt": "2026-12-21T12:05:21.303Z"
   },
   {
     "id": "SP303419140-57563387424",
@@ -10437,7 +10413,7 @@
     "lowest30d": false,
     "vendas": 411,
     "publishedAt": "2026-09-23T03:30:08.026Z",
-    "checkedAt": "2026-12-21T08:05:15.330Z"
+    "checkedAt": "2026-12-21T12:05:21.303Z"
   },
   {
     "id": "SP1485077747-58200879255",
@@ -10509,7 +10485,7 @@
     "lowest30d": true,
     "vendas": 1292,
     "publishedAt": "2026-09-23T15:05:15.192Z",
-    "checkedAt": "2026-12-21T08:05:15.330Z"
+    "checkedAt": "2026-12-21T12:05:21.303Z"
   },
   {
     "id": "SP379519619-23298173737",
@@ -10797,7 +10773,7 @@
     "lowest30d": false,
     "vendas": 673,
     "publishedAt": "2026-10-26T22:05:15.254Z",
-    "checkedAt": "2026-12-21T08:05:15.330Z"
+    "checkedAt": "2026-12-21T12:05:21.303Z"
   },
   {
     "id": "SP1511724455-43203256115",
@@ -11181,7 +11157,7 @@
     "lowest30d": false,
     "vendas": 5086,
     "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-12-21T08:05:15.330Z"
+    "checkedAt": "2026-12-21T12:05:21.303Z"
   },
   {
     "id": "SP1557539807-58204570395",
@@ -11397,7 +11373,7 @@
     "lowest30d": false,
     "vendas": 423,
     "publishedAt": "2026-11-09T04:05:14.475Z",
-    "checkedAt": "2026-12-21T08:05:15.330Z"
+    "checkedAt": "2026-12-21T12:05:21.303Z"
   },
   {
     "id": "SP872424585-22491618254",
@@ -11805,7 +11781,7 @@
     "lowest30d": true,
     "vendas": 424,
     "publishedAt": "2026-11-07T22:35:13.551Z",
-    "checkedAt": "2026-12-21T08:05:15.330Z"
+    "checkedAt": "2026-12-21T12:05:21.303Z"
   },
   {
     "id": "SP1587881970-18199888481",
