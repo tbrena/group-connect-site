@@ -2,6 +2,34 @@
   {
     "loja": "ml",
     "codigos": [
+      "MELI5L"
+    ],
+    "desconto": "R$ 40 OFF",
+    "limite": null,
+    "minimo": "R$ 399",
+    "escopo": null,
+    "origem": "avidaefeitadedesconto/18600",
+    "quando": "2026-12-22T12:01:18+00:00",
+    "id": "ml:MELI5L",
+    "link": "https://www.mercadolivre.com.br/cupons?matt_word=promoninja&matt_tool=19839069"
+  },
+  {
+    "loja": "ml",
+    "codigos": [
+      "BEAUTY20"
+    ],
+    "desconto": "20% OFF",
+    "limite": null,
+    "minimo": null,
+    "escopo": "Beleza e Skincare",
+    "origem": "avidaefeitadedesconto/18599",
+    "quando": "2026-12-22T11:52:31+00:00",
+    "id": "ml:BEAUTY20",
+    "link": "https://www.mercadolivre.com.br/cupons?matt_word=promoninja&matt_tool=19839069"
+  },
+  {
+    "loja": "ml",
+    "codigos": [
       "MELITD"
     ],
     "desconto": "15% OFF",
@@ -109,62 +137,6 @@
     "origem": "avidaefeitadedesconto/18585",
     "quando": "2026-12-21T12:06:51+00:00",
     "id": "ml:PROTETORSOLAR",
-    "link": "https://www.mercadolivre.com.br/cupons?matt_word=promoninja&matt_tool=19839069"
-  },
-  {
-    "loja": "ml",
-    "codigos": [
-      "MELI3E"
-    ],
-    "desconto": "R$ 40 OFF",
-    "limite": null,
-    "minimo": "R$ 399",
-    "escopo": null,
-    "origem": "avidaefeitadedesconto/18584",
-    "quando": "2026-12-21T12:04:38+00:00",
-    "id": "ml:MELI3E",
-    "link": "https://www.mercadolivre.com.br/cupons?matt_word=promoninja&matt_tool=19839069"
-  },
-  {
-    "loja": "ml",
-    "codigos": [
-      "JCMELI"
-    ],
-    "desconto": "15% OFF",
-    "limite": "R$ 40",
-    "minimo": "R$ 89",
-    "escopo": "Auto e Ferramentas",
-    "origem": "avidaefeitadedesconto/18583",
-    "quando": "2026-12-21T12:04:33+00:00",
-    "id": "ml:JCMELI",
-    "link": "https://www.mercadolivre.com.br/cupons?matt_word=promoninja&matt_tool=19839069"
-  },
-  {
-    "loja": "ml",
-    "codigos": [
-      "ESPORTE1212"
-    ],
-    "desconto": "8% OFF",
-    "limite": null,
-    "minimo": "R$ 149",
-    "escopo": "Equipamentos Esportivos",
-    "origem": "avidaefeitadedesconto/18582",
-    "quando": "2026-12-21T12:04:26+00:00",
-    "id": "ml:ESPORTE1212",
-    "link": "https://www.mercadolivre.com.br/cupons?matt_word=promoninja&matt_tool=19839069"
-  },
-  {
-    "loja": "ml",
-    "codigos": [
-      "BLOCOSML"
-    ],
-    "desconto": "15% OFF",
-    "limite": "R$ 30",
-    "minimo": "R$ 79",
-    "escopo": "Brinquedos Lego",
-    "origem": "avidaefeitadedesconto/18581",
-    "quando": "2026-12-21T12:04:23+00:00",
-    "id": "ml:BLOCOSML",
     "link": "https://www.mercadolivre.com.br/cupons?matt_word=promoninja&matt_tool=19839069"
   }
 ]
