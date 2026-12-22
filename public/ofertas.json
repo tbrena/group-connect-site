@@ -45,7 +45,7 @@
     "lowest30d": false,
     "vendas": 3186,
     "publishedAt": "2026-12-18T23:05:10.763Z",
-    "checkedAt": "2026-12-21T23:35:17.576Z"
+    "checkedAt": "2026-12-22T03:05:25.266Z"
   },
   {
     "id": "SP869193731-18297296418",
@@ -165,7 +165,7 @@
     "lowest30d": true,
     "vendas": 3856,
     "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-12-21T23:35:17.576Z"
+    "checkedAt": "2026-12-22T03:05:25.266Z"
   },
   {
     "id": "SP1512108548-23698384152",
@@ -237,7 +237,7 @@
     "lowest30d": true,
     "vendas": 1297,
     "publishedAt": "2026-11-18T17:05:20.281Z",
-    "checkedAt": "2026-12-21T23:35:17.576Z"
+    "checkedAt": "2026-12-22T03:05:25.266Z"
   },
   {
     "id": "SP1590001727-23198820935",
@@ -429,7 +429,31 @@
     "lowest30d": true,
     "vendas": 598,
     "publishedAt": "2026-09-29T13:35:15.759Z",
-    "checkedAt": "2026-12-21T23:35:17.576Z"
+    "checkedAt": "2026-12-22T03:05:25.266Z"
+  },
+  {
+    "id": "SP1169146045-20799757649",
+    "productId": "SP1169146045-20799757649",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:camiseta",
+    "categoria": "Moda e Calçados",
+    "title": "Jaqueta Blusa Jogger Masculina com Capuz Para Frio Com Refletivo",
+    "price": 28.96,
+    "originalPrice": 90.5,
+    "discount": 68,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m9xmicgozq6150",
+    "url": "https://s.shopee.com.br/5VXoL2rI9G",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": true,
+    "vendas": 2307,
+    "publishedAt": "2026-11-12T04:35:13.128Z",
+    "checkedAt": "2026-12-22T03:05:25.266Z"
   },
   {
     "id": "SP998773037-58260622031",
@@ -621,7 +645,7 @@
     "lowest30d": false,
     "vendas": 467,
     "publishedAt": "2026-12-17T17:35:17.742Z",
-    "checkedAt": "2026-12-21T23:35:17.576Z"
+    "checkedAt": "2026-12-22T03:05:25.266Z"
   },
   {
     "id": "SP720952207-58250361148",
@@ -693,7 +717,7 @@
     "lowest30d": true,
     "vendas": 1954,
     "publishedAt": "2026-10-01T14:35:16.076Z",
-    "checkedAt": "2026-12-21T23:35:17.576Z"
+    "checkedAt": "2026-12-22T03:05:25.266Z"
   },
   {
     "id": "SP313660590-22193625100",
@@ -957,7 +981,7 @@
     "lowest30d": false,
     "vendas": 1329,
     "publishedAt": "2026-12-07T15:05:19.710Z",
-    "checkedAt": "2026-12-21T23:35:17.576Z"
+    "checkedAt": "2026-12-22T03:05:25.266Z"
   },
   {
     "id": "SP1557539807-58254601572",
@@ -1317,7 +1341,7 @@
     "lowest30d": false,
     "vendas": 305,
     "publishedAt": "2026-12-19T09:35:20.770Z",
-    "checkedAt": "2026-12-21T23:35:17.576Z"
+    "checkedAt": "2026-12-22T03:05:25.266Z"
   },
   {
     "id": "SP1459307687-40624794433",
@@ -1488,6 +1512,30 @@
     "checkedAt": "2026-12-22T00:05:24.570Z"
   },
   {
+    "id": "SP1493421921-21998324835",
+    "productId": "SP1493421921-21998324835",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:fone de ouvido",
+    "categoria": "Eletrônicos",
+    "title": "INOVA Fone de Ouvido Esportivo Sem Fio Bluetooth Com Microfone IPX5 À Prova D'Água Gancho Alta Fidelidade Estéreo",
+    "price": 56.94,
+    "originalPrice": 158.17,
+    "discount": 64,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820lk-mm8e1uokutc69b",
+    "url": "https://s.shopee.com.br/50bXhy3Bpv",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": true,
+    "vendas": 2282,
+    "publishedAt": "2026-11-23T00:05:22.086Z",
+    "checkedAt": "2026-12-22T03:05:25.266Z"
+  },
+  {
     "id": "SP400311012-19999773566",
     "productId": "SP400311012-19999773566",
     "marketplace": "shopee",
@@ -1581,7 +1629,7 @@
     "lowest30d": false,
     "vendas": 1234,
     "publishedAt": "2026-12-16T03:35:14.774Z",
-    "checkedAt": "2026-12-21T23:35:17.576Z"
+    "checkedAt": "2026-12-22T03:05:25.266Z"
   },
   {
     "id": "SP421422443-23498040823",
@@ -1638,8 +1686,8 @@
     "fonte": "shopee:q:umidificador",
     "categoria": "Eletrodomésticos",
     "title": "MINI Refrigerador De Ar Ventilador Umidificador Dupla Giratório+rgb Camada Ventilador Climatizador Ar C/ Reservatório",
-    "price": 68.68,
-    "originalPrice": 190.78,
+    "price": 68.98,
+    "originalPrice": 191.61,
     "discount": 64,
     "base": "vendedor",
     "averagePrice": null,
@@ -1653,7 +1701,7 @@
     "lowest30d": false,
     "vendas": 4488,
     "publishedAt": "2026-11-28T23:35:16.122Z",
-    "checkedAt": "2026-12-21T23:35:17.576Z"
+    "checkedAt": "2026-12-22T03:05:25.266Z"
   },
   {
     "id": "SP305544748-23698781271",
@@ -1749,7 +1797,7 @@
     "lowest30d": false,
     "vendas": 4460,
     "publishedAt": "2026-10-28T23:05:14.831Z",
-    "checkedAt": "2026-12-21T23:35:17.576Z"
+    "checkedAt": "2026-12-22T03:05:25.266Z"
   },
   {
     "id": "SP1593878986-23198865297",
@@ -1774,30 +1822,6 @@
     "vendas": 511,
     "publishedAt": "2026-12-20T16:05:33.575Z",
     "checkedAt": "2026-12-22T01:35:20.124Z"
-  },
-  {
-    "id": "SP1169146045-20799757649",
-    "productId": "SP1169146045-20799757649",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:camiseta",
-    "categoria": "Moda e Calçados",
-    "title": "Jaqueta Blusa Jogger Masculina com Capuz Para Frio Com Refletivo",
-    "price": 32.97,
-    "originalPrice": 89.11,
-    "discount": 63,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m9xmicgozq6150",
-    "url": "https://s.shopee.com.br/5VXoL2rI9G",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": false,
-    "vendas": 2307,
-    "publishedAt": "2026-11-12T04:35:13.128Z",
-    "checkedAt": "2026-12-21T23:35:17.576Z"
   },
   {
     "id": "SP1233552581-23798898351",
@@ -2061,7 +2085,7 @@
     "lowest30d": false,
     "vendas": 887,
     "publishedAt": "2026-10-23T19:05:15.508Z",
-    "checkedAt": "2026-12-21T23:35:17.576Z"
+    "checkedAt": "2026-12-22T03:05:25.266Z"
   },
   {
     "id": "SP1451743836-20998028416",
@@ -2085,7 +2109,7 @@
     "lowest30d": false,
     "vendas": 8421,
     "publishedAt": "2026-11-10T17:05:15.744Z",
-    "checkedAt": "2026-12-21T23:35:17.576Z"
+    "checkedAt": "2026-12-22T03:05:25.266Z"
   },
   {
     "id": "SP787370863-22692818490",
@@ -2157,7 +2181,7 @@
     "lowest30d": false,
     "vendas": 1757,
     "publishedAt": "2026-11-10T16:35:27.121Z",
-    "checkedAt": "2026-12-21T23:35:17.576Z"
+    "checkedAt": "2026-12-22T03:05:25.266Z"
   },
   {
     "id": "SP1794533612-58216648204",
@@ -2328,30 +2352,6 @@
     "checkedAt": "2026-12-22T00:35:21.362Z"
   },
   {
-    "id": "SP391739739-18397808004",
-    "productId": "SP391739739-18397808004",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:bolsa feminina",
-    "categoria": "Moda e Calçados",
-    "title": "Bolsa feminina fitness Esportiva yoga Bolsa de viagem Impermeável unissex Academia",
-    "price": 37.99,
-    "originalPrice": 99.97,
-    "discount": 62,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/sg-11134201-7rfgg-m9507rnv3bm9d5",
-    "url": "https://s.shopee.com.br/2gDdUgSmqC",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": false,
-    "vendas": 1438,
-    "publishedAt": "2026-11-29T20:05:27.911Z",
-    "checkedAt": "2026-12-21T23:35:17.576Z"
-  },
-  {
     "id": "SP1534000949-58252076983",
     "productId": "SP1534000949-58252076983",
     "marketplace": "shopee",
@@ -2373,7 +2373,7 @@
     "lowest30d": false,
     "vendas": 2762,
     "publishedAt": "2026-10-23T20:35:13.151Z",
-    "checkedAt": "2026-12-21T23:35:17.576Z"
+    "checkedAt": "2026-12-22T03:05:25.266Z"
   },
   {
     "id": "SP1710931672-58208790766",
@@ -2685,7 +2685,7 @@
     "lowest30d": false,
     "vendas": 5791,
     "publishedAt": "2026-11-29T14:35:16.333Z",
-    "checkedAt": "2026-12-21T23:35:17.576Z"
+    "checkedAt": "2026-12-22T03:05:25.266Z"
   },
   {
     "id": "SP447122151-22792005725",
@@ -2709,7 +2709,7 @@
     "lowest30d": true,
     "vendas": 1341,
     "publishedAt": "2026-11-29T14:35:16.333Z",
-    "checkedAt": "2026-12-21T23:35:17.576Z"
+    "checkedAt": "2026-12-22T03:05:25.266Z"
   },
   {
     "id": "SP493201475-21799026815",
@@ -2733,7 +2733,7 @@
     "lowest30d": true,
     "vendas": 547,
     "publishedAt": "2026-11-27T20:05:15.446Z",
-    "checkedAt": "2026-12-21T23:35:17.576Z"
+    "checkedAt": "2026-12-22T03:05:25.266Z"
   },
   {
     "id": "SP1187975388-20899215101",
@@ -2757,7 +2757,7 @@
     "lowest30d": false,
     "vendas": 1416,
     "publishedAt": "2026-09-28T02:35:16.754Z",
-    "checkedAt": "2026-12-21T23:35:17.576Z"
+    "checkedAt": "2026-12-22T03:05:25.266Z"
   },
   {
     "id": "SP1643598397-23799494458",
@@ -2805,7 +2805,7 @@
     "lowest30d": true,
     "vendas": 1019,
     "publishedAt": "2026-11-19T01:35:14.226Z",
-    "checkedAt": "2026-12-21T23:35:17.576Z"
+    "checkedAt": "2026-12-22T03:05:25.266Z"
   },
   {
     "id": "SP1771091495-58212573737",
@@ -2949,7 +2949,7 @@
     "lowest30d": false,
     "vendas": 6822,
     "publishedAt": "2026-11-09T04:35:12.237Z",
-    "checkedAt": "2026-12-21T23:35:17.576Z"
+    "checkedAt": "2026-12-22T03:05:25.266Z"
   },
   {
     "id": "SP1641027419-22094490890",
@@ -3069,7 +3069,7 @@
     "lowest30d": false,
     "vendas": 806,
     "publishedAt": "2026-12-10T14:35:24.070Z",
-    "checkedAt": "2026-12-21T23:35:17.576Z"
+    "checkedAt": "2026-12-22T03:05:25.266Z"
   },
   {
     "id": "SP1451743836-23498207303",
@@ -3669,7 +3669,7 @@
     "lowest30d": false,
     "vendas": 1237,
     "publishedAt": "2026-11-27T17:35:16.174Z",
-    "checkedAt": "2026-12-21T23:35:17.576Z"
+    "checkedAt": "2026-12-22T03:05:25.266Z"
   },
   {
     "id": "SP1925695008-22199711018",
@@ -3693,7 +3693,7 @@
     "lowest30d": false,
     "vendas": 814,
     "publishedAt": "2026-12-12T03:05:19.233Z",
-    "checkedAt": "2026-12-21T23:35:17.576Z"
+    "checkedAt": "2026-12-22T03:05:25.266Z"
   },
   {
     "id": "SP1432047820-29926409235",
@@ -3741,7 +3741,7 @@
     "lowest30d": false,
     "vendas": 3570,
     "publishedAt": "2026-11-11T19:05:15.437Z",
-    "checkedAt": "2026-12-21T23:35:17.576Z"
+    "checkedAt": "2026-12-22T03:05:25.266Z"
   },
   {
     "id": "SP1896459373-58214853983",
@@ -4101,7 +4101,7 @@
     "lowest30d": true,
     "vendas": 1621,
     "publishedAt": "2026-12-20T03:35:36.850Z",
-    "checkedAt": "2026-12-21T23:35:17.576Z"
+    "checkedAt": "2026-12-22T03:05:25.266Z"
   },
   {
     "id": "SP1252857157-58204813363",
@@ -4749,7 +4749,7 @@
     "lowest30d": false,
     "vendas": 2420,
     "publishedAt": "2026-12-11T06:05:18.556Z",
-    "checkedAt": "2026-12-21T23:35:17.576Z"
+    "checkedAt": "2026-12-22T03:05:25.266Z"
   },
   {
     "id": "SP1627969128-58205797063",
@@ -4845,7 +4845,7 @@
     "lowest30d": false,
     "vendas": 1245,
     "publishedAt": "2026-11-27T04:35:17.722Z",
-    "checkedAt": "2026-12-21T23:35:17.576Z"
+    "checkedAt": "2026-12-22T03:05:25.266Z"
   },
   {
     "id": "SP1431327147-18299659089",
@@ -5064,30 +5064,6 @@
     "checkedAt": "2026-12-22T00:35:21.362Z"
   },
   {
-    "id": "SP1541348350-19098205730",
-    "productId": "SP1541348350-19098205730",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:aspirador",
-    "categoria": "Eletrodomésticos",
-    "title": "Gaabor Aspirador de pó portátil 2 em 1 com fio e haste de pressão sucção forte de 16000Pa dust off GVCW-M15A",
-    "price": 169,
-    "originalPrice": 359.57,
-    "discount": 53,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-mc1qxfiwwjvrbd",
-    "url": "https://s.shopee.com.br/1BOp6pz9a1",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": false,
-    "vendas": 1672,
-    "publishedAt": "2026-11-14T05:35:13.911Z",
-    "checkedAt": "2026-12-22T00:05:24.570Z"
-  },
-  {
     "id": "SP1005356303-58256596821",
     "productId": "SP1005356303-58256596821",
     "marketplace": "shopee",
@@ -5160,6 +5136,30 @@
     "checkedAt": "2026-12-22T02:35:18.311Z"
   },
   {
+    "id": "SP391739739-18397808004",
+    "productId": "SP391739739-18397808004",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:bolsa feminina",
+    "categoria": "Moda e Calçados",
+    "title": "Bolsa feminina fitness Esportiva yoga Bolsa de viagem Impermeável unissex Academia",
+    "price": 47.81,
+    "originalPrice": 99.6,
+    "discount": 52,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/sg-11134201-7rfgg-m9507rnv3bm9d5",
+    "url": "https://s.shopee.com.br/2gDdUgSmqC",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": false,
+    "vendas": 1438,
+    "publishedAt": "2026-11-29T20:05:27.911Z",
+    "checkedAt": "2026-12-22T03:05:25.266Z"
+  },
+  {
     "id": "SP1650332851-58209270410",
     "productId": "SP1650332851-58209270410",
     "marketplace": "shopee",
@@ -5205,7 +5205,7 @@
     "lowest30d": false,
     "vendas": 1048,
     "publishedAt": "2026-12-10T17:05:17.728Z",
-    "checkedAt": "2026-12-21T23:35:17.576Z"
+    "checkedAt": "2026-12-22T03:05:25.266Z"
   },
   {
     "id": "SP1408367819-23394279595",
@@ -5301,7 +5301,7 @@
     "lowest30d": true,
     "vendas": 917,
     "publishedAt": "2026-12-14T05:05:16.724Z",
-    "checkedAt": "2026-12-21T23:35:17.576Z"
+    "checkedAt": "2026-12-22T03:05:25.266Z"
   },
   {
     "id": "SP328666563-58203053079",
@@ -5613,7 +5613,7 @@
     "lowest30d": true,
     "vendas": 1297,
     "publishedAt": "2026-12-13T01:36:31.283Z",
-    "checkedAt": "2026-12-21T23:35:17.576Z"
+    "checkedAt": "2026-12-22T03:05:25.266Z"
   },
   {
     "id": "SP1527388113-58258022876",
@@ -6789,7 +6789,7 @@
     "lowest30d": true,
     "vendas": 1162,
     "publishedAt": "2026-12-14T12:35:17.877Z",
-    "checkedAt": "2026-12-21T23:35:17.576Z"
+    "checkedAt": "2026-12-22T03:05:25.266Z"
   },
   {
     "id": "SP1242044379-23094334327",
@@ -6837,7 +6837,7 @@
     "lowest30d": false,
     "vendas": 1619,
     "publishedAt": "2026-12-12T06:35:17.570Z",
-    "checkedAt": "2026-12-21T23:35:17.576Z"
+    "checkedAt": "2026-12-22T03:05:25.266Z"
   },
   {
     "id": "SP601021305-44503561166",
@@ -6966,8 +6966,8 @@
     "fonte": "shopee:q:tenis",
     "categoria": "Moda e Calçados",
     "title": "Tenis Chuteira Rainha Futsal Masculino Feminino Casual Vulcanizado Confortável Nao derrapa Preto / Branco / Preto-branco",
-    "price": 74.05,
-    "originalPrice": 129.91,
+    "price": 73.4,
+    "originalPrice": 128.77,
     "discount": 43,
     "base": "vendedor",
     "averagePrice": null,
@@ -6981,7 +6981,7 @@
     "lowest30d": false,
     "vendas": 1678,
     "publishedAt": "2026-12-18T00:35:17.845Z",
-    "checkedAt": "2026-12-21T23:35:17.576Z"
+    "checkedAt": "2026-12-22T03:05:25.266Z"
   },
   {
     "id": "SP1063329222-58200266623",
@@ -7005,7 +7005,7 @@
     "lowest30d": false,
     "vendas": 6595,
     "publishedAt": "2026-12-17T02:35:19.396Z",
-    "checkedAt": "2026-12-21T23:35:17.576Z"
+    "checkedAt": "2026-12-22T03:05:25.266Z"
   },
   {
     "id": "SP845996343-17288420955",
@@ -7125,7 +7125,7 @@
     "lowest30d": false,
     "vendas": 537,
     "publishedAt": "2026-12-01T03:35:20.382Z",
-    "checkedAt": "2026-12-21T23:35:17.576Z"
+    "checkedAt": "2026-12-22T03:05:25.266Z"
   },
   {
     "id": "SP1371998281-58206371089",
@@ -7197,7 +7197,7 @@
     "lowest30d": true,
     "vendas": 309,
     "publishedAt": "2026-12-14T07:35:22.153Z",
-    "checkedAt": "2026-12-21T23:35:17.576Z"
+    "checkedAt": "2026-12-22T03:05:25.266Z"
   },
   {
     "id": "SP717396632-23999245522",
@@ -7509,7 +7509,7 @@
     "lowest30d": true,
     "vendas": 622,
     "publishedAt": "2026-12-03T15:35:21.519Z",
-    "checkedAt": "2026-12-21T23:35:17.576Z"
+    "checkedAt": "2026-12-22T03:05:25.266Z"
   },
   {
     "id": "SP1374017661-23198538324",
@@ -7557,7 +7557,7 @@
     "lowest30d": false,
     "vendas": 1341,
     "publishedAt": "2026-12-17T14:05:15.279Z",
-    "checkedAt": "2026-12-21T23:35:17.576Z"
+    "checkedAt": "2026-12-22T03:05:25.266Z"
   },
   {
     "id": "SP446247790-23199363095",
@@ -7725,7 +7725,7 @@
     "lowest30d": false,
     "vendas": 5633,
     "publishedAt": "2026-11-25T12:35:17.222Z",
-    "checkedAt": "2026-12-21T23:35:17.576Z"
+    "checkedAt": "2026-12-22T03:05:25.266Z"
   },
   {
     "id": "SP811879342-20199322470",
@@ -7965,7 +7965,7 @@
     "lowest30d": false,
     "vendas": 2035,
     "publishedAt": "2026-12-06T04:35:19.392Z",
-    "checkedAt": "2026-12-21T23:35:17.576Z"
+    "checkedAt": "2026-12-22T03:05:25.266Z"
   },
   {
     "id": "SP919254450-22598910625",
@@ -8301,7 +8301,7 @@
     "lowest30d": false,
     "vendas": 1930,
     "publishedAt": "2026-12-12T06:35:17.570Z",
-    "checkedAt": "2026-12-21T23:35:17.576Z"
+    "checkedAt": "2026-12-22T03:05:25.266Z"
   },
   {
     "id": "SP342086228-40830814218",
@@ -8349,7 +8349,7 @@
     "lowest30d": true,
     "vendas": 577,
     "publishedAt": "2026-11-18T17:35:13.857Z",
-    "checkedAt": "2026-12-21T23:35:17.576Z"
+    "checkedAt": "2026-12-22T03:05:25.266Z"
   },
   {
     "id": "SP1874519098-58264712668",
@@ -8469,7 +8469,7 @@
     "lowest30d": true,
     "vendas": 587,
     "publishedAt": "2026-11-23T14:35:16.113Z",
-    "checkedAt": "2026-12-21T23:35:17.576Z"
+    "checkedAt": "2026-12-22T03:05:25.266Z"
   },
   {
     "id": "SP1351679961-21798030664",
@@ -8638,6 +8638,30 @@
     "vendas": 820,
     "publishedAt": "2026-10-02T04:35:16.058Z",
     "checkedAt": "2026-12-22T00:05:24.570Z"
+  },
+  {
+    "id": "SP1103946075-19899586753",
+    "productId": "SP1103946075-19899586753",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:fone de ouvido",
+    "categoria": "Eletrônicos",
+    "title": "Fone de Ouvido Sem Fio Com Cancelamento De Ruído Bluetooth Pop-Up",
+    "price": 59.99,
+    "originalPrice": 199.97,
+    "discount": 70,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/sg-11134201-7rffm-m4f5wo6pi7mjaa",
+    "url": "https://s.shopee.com.br/6VQLUikLgt",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": false,
+    "vendas": 7215,
+    "publishedAt": "2026-12-22T03:05:25.266Z",
+    "checkedAt": "2026-12-22T03:05:25.266Z"
   },
   {
     "id": "SP1725971117-58207922771",
@@ -9117,7 +9141,7 @@
     "lowest30d": false,
     "vendas": 782,
     "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-12-21T23:35:17.576Z"
+    "checkedAt": "2026-12-22T03:05:25.266Z"
   },
   {
     "id": "SP391739739-22194555567",
@@ -10173,7 +10197,7 @@
     "lowest30d": false,
     "vendas": 391,
     "publishedAt": "2026-10-05T06:59:31.081Z",
-    "checkedAt": "2026-12-21T23:35:17.576Z"
+    "checkedAt": "2026-12-22T03:05:25.266Z"
   },
   {
     "id": "SP1585429562-58201056244",
@@ -10197,7 +10221,7 @@
     "lowest30d": true,
     "vendas": 1715,
     "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-12-21T23:35:17.576Z"
+    "checkedAt": "2026-12-22T03:05:25.266Z"
   },
   {
     "id": "SP508140700-58254276340",
@@ -10245,7 +10269,7 @@
     "lowest30d": true,
     "vendas": 322,
     "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-12-21T23:35:17.576Z"
+    "checkedAt": "2026-12-22T03:05:25.266Z"
   },
   {
     "id": "SP441005685-54401956392",
@@ -10269,7 +10293,7 @@
     "lowest30d": true,
     "vendas": 3735,
     "publishedAt": "2026-10-16T12:35:17.271Z",
-    "checkedAt": "2026-12-21T23:35:17.576Z"
+    "checkedAt": "2026-12-22T03:05:25.266Z"
   },
   {
     "id": "SP1512093724-22898395610",
@@ -10293,7 +10317,7 @@
     "lowest30d": false,
     "vendas": 183,
     "publishedAt": "2026-12-11T04:05:20.197Z",
-    "checkedAt": "2026-12-21T23:35:17.576Z"
+    "checkedAt": "2026-12-22T03:05:25.266Z"
   },
   {
     "id": "SP1253552940-23994836650",
@@ -10317,7 +10341,7 @@
     "lowest30d": false,
     "vendas": 3112,
     "publishedAt": "2026-10-28T15:35:28.135Z",
-    "checkedAt": "2026-12-21T23:35:17.576Z"
+    "checkedAt": "2026-12-22T03:05:25.266Z"
   },
   {
     "id": "SP511410160-16386482120",
@@ -11349,7 +11373,7 @@
     "lowest30d": false,
     "vendas": 143,
     "publishedAt": "2026-09-24T15:35:16.598Z",
-    "checkedAt": "2026-12-21T23:35:17.576Z"
+    "checkedAt": "2026-12-22T03:05:25.266Z"
   },
   {
     "id": "SP1193388723-55806745399",
@@ -11373,7 +11397,31 @@
     "lowest30d": false,
     "vendas": 1813,
     "publishedAt": "2026-10-24T21:05:17.504Z",
-    "checkedAt": "2026-12-21T23:05:31.847Z"
+    "checkedAt": "2026-12-22T03:05:25.266Z"
+  },
+  {
+    "id": "SP717396632-16326176621",
+    "productId": "SP717396632-16326176621",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:caixa de som",
+    "categoria": "Eletrônicos",
+    "title": "Caixa de som Bluetooth Potente Multimídia com LED RGB Subwoofer TWS Estéreo sem fio XDG-96-XTRAD",
+    "price": 114.96,
+    "originalPrice": 302.53,
+    "discount": 62,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/br-11134207-7qukw-lg1fupf0d3zzca",
+    "url": "https://s.shopee.com.br/1W1ffrsWsj",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": false,
+    "vendas": 234,
+    "publishedAt": "2026-09-28T18:05:15.508Z",
+    "checkedAt": "2026-12-22T03:05:25.266Z"
   },
   {
     "id": "SP1557539807-58208104098",
@@ -11397,7 +11445,7 @@
     "lowest30d": false,
     "vendas": 801,
     "publishedAt": "2026-11-13T20:35:14.089Z",
-    "checkedAt": "2026-12-21T23:05:31.847Z"
+    "checkedAt": "2026-12-22T03:05:25.266Z"
   },
   {
     "id": "SP458929927-23198020257",
@@ -11494,30 +11542,6 @@
     "vendas": 759,
     "publishedAt": "2026-11-22T21:05:16.867Z",
     "checkedAt": "2026-12-22T01:51:51.634Z"
-  },
-  {
-    "id": "SP717396632-16326176621",
-    "productId": "SP717396632-16326176621",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:caixa de som",
-    "categoria": "Eletrônicos",
-    "title": "Caixa de som Bluetooth Potente Multimídia com LED RGB Subwoofer TWS Estéreo sem fio XDG-96-XTRAD",
-    "price": 115.96,
-    "originalPrice": 297.33,
-    "discount": 61,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/br-11134207-7qukw-lg1fupf0d3zzca",
-    "url": "https://s.shopee.com.br/1W1ffrsWsj",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": false,
-    "vendas": 234,
-    "publishedAt": "2026-09-28T18:05:15.508Z",
-    "checkedAt": "2026-12-21T23:35:17.576Z"
   },
   {
     "id": "SP1209650911-22394645339",
@@ -11637,7 +11661,7 @@
     "lowest30d": false,
     "vendas": 242,
     "publishedAt": "2026-10-01T16:35:14.298Z",
-    "checkedAt": "2026-12-21T23:05:31.847Z"
+    "checkedAt": "2026-12-22T03:05:25.266Z"
   },
   {
     "id": "SP337287596-28090542009",
@@ -11709,7 +11733,7 @@
     "lowest30d": false,
     "vendas": 1221,
     "publishedAt": "2026-10-22T11:45:05.435Z",
-    "checkedAt": "2026-12-21T23:05:31.847Z"
+    "checkedAt": "2026-12-22T03:05:25.266Z"
   },
   {
     "id": "SP1791620681-58261016170",
@@ -11757,7 +11781,7 @@
     "lowest30d": false,
     "vendas": 1944,
     "publishedAt": "2026-09-24T03:05:19.247Z",
-    "checkedAt": "2026-12-21T23:05:31.847Z"
+    "checkedAt": "2026-12-22T03:05:25.266Z"
   },
   {
     "id": "SP377194001-22521617642",
@@ -11880,30 +11904,6 @@
     "checkedAt": "2026-12-22T00:05:24.570Z"
   },
   {
-    "id": "SP1493421921-21998324835",
-    "productId": "SP1493421921-21998324835",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:fone bluetooth",
-    "categoria": "Eletrônicos",
-    "title": "INOVA Fone de Ouvido Esportivo Sem Fio Bluetooth Com Microfone IPX5 À Prova D'Água Gancho Alta Fidelidade Estéreo",
-    "price": 65.98,
-    "originalPrice": 160.93,
-    "discount": 59,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820lk-mm8e1uokutc69b",
-    "url": "https://s.shopee.com.br/50bXhy3Bpv",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": false,
-    "vendas": 2282,
-    "publishedAt": "2026-11-23T00:05:22.086Z",
-    "checkedAt": "2026-12-21T23:35:17.576Z"
-  },
-  {
     "id": "SP1543712029-57955156907",
     "productId": "SP1543712029-57955156907",
     "marketplace": "shopee",
@@ -11952,51 +11952,51 @@
     "checkedAt": "2026-12-22T00:35:21.362Z"
   },
   {
-    "id": "SP1710931672-22894940096",
-    "productId": "SP1710931672-22894940096",
+    "id": "SP1541348350-19098205730",
+    "productId": "SP1541348350-19098205730",
     "marketplace": "shopee",
-    "fonte": "shopee:q:luminaria",
-    "categoria": "Casa e Decoração",
-    "title": "Luminária de Mesa Abajur Cabeceira Escrivaninha LED 3em1 Recarregável Tipo C Preto Rose Gold Dourado",
-    "price": 41.9,
-    "originalPrice": 82.16,
-    "discount": 49,
+    "fonte": "shopee:q:aspirador",
+    "categoria": "Eletrodomésticos",
+    "title": "Gaabor Aspirador de pó portátil 2 em 1 com fio e haste de pressão sucção forte de 16000Pa dust off GVCW-M15A",
+    "price": 169,
+    "originalPrice": 359.57,
+    "discount": 53,
     "base": "vendedor",
     "averagePrice": null,
     "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820m4-muh4wd0j4jr72c",
-    "url": "https://s.shopee.com.br/8VBSAZk2Yu",
+    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-mc1qxfiwwjvrbd",
+    "url": "https://s.shopee.com.br/1BOp6pz9a1",
     "freeShipping": false,
     "oficial": false,
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 1151,
-    "publishedAt": "2026-11-13T20:35:14.089Z",
-    "checkedAt": "2026-12-22T02:05:19.650Z"
+    "vendas": 1672,
+    "publishedAt": "2026-11-14T05:35:13.911Z",
+    "checkedAt": "2026-12-22T00:05:24.570Z"
   },
   {
-    "id": "SP373261329-23399025451",
-    "productId": "SP373261329-23399025451",
+    "id": "SP1340173699-22193996337",
+    "productId": "SP1340173699-22193996337",
     "marketplace": "shopee",
-    "fonte": "shopee:q:protetor solar",
-    "categoria": "Beleza",
-    "title": "Principia Kit Todo Dia c/ Gel de Limpeza GL-01 + Protetor Solar Facial PS-01 FPS 60",
-    "price": 79.79,
-    "originalPrice": 113.99,
-    "discount": 30,
+    "fonte": "shopee:q:ferramenta",
+    "categoria": "Ferramentas",
+    "title": "Spray Borracha Líquida Impermeabilizante Vedatudo 100ml ou 400ml Impermeável DRYKO ou Bautech",
+    "price": 39.99,
+    "originalPrice": 79.98,
+    "discount": 50,
     "base": "vendedor",
     "averagePrice": null,
     "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820me-mm0qtoz4d3pc05",
-    "url": "https://s.shopee.com.br/9V3x4JS5zn",
+    "image": "https://cf.shopee.com.br/file/br-11134207-820lt-moyctegiboqu40",
+    "url": "https://s.shopee.com.br/4LLqwwTz8s",
     "freeShipping": false,
     "oficial": false,
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 1078,
-    "publishedAt": "2026-12-22T02:35:18.311Z",
-    "checkedAt": "2026-12-22T02:35:18.311Z"
+    "vendas": 1808,
+    "publishedAt": "2026-12-22T03:05:25.266Z",
+    "checkedAt": "2026-12-22T03:05:25.266Z"
   }
 ]
