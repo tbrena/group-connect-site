@@ -2,6 +2,34 @@
   {
     "loja": "ml",
     "codigos": [
+      "MELI11"
+    ],
+    "desconto": "15% OFF",
+    "limite": null,
+    "minimo": null,
+    "escopo": "Livros e Jogos",
+    "origem": "avidaefeitadedesconto/18606",
+    "quando": "2026-12-22T15:09:27+00:00",
+    "id": "ml:MELI11",
+    "link": "https://www.mercadolivre.com.br/cupons?matt_word=promoninja&matt_tool=19839069"
+  },
+  {
+    "loja": "ml",
+    "codigos": [
+      "41MELI"
+    ],
+    "desconto": "10% OFF",
+    "limite": null,
+    "minimo": null,
+    "escopo": null,
+    "origem": "avidaefeitadedesconto/18605",
+    "quando": "2026-12-22T15:09:21+00:00",
+    "id": "ml:41MELI",
+    "link": "https://www.mercadolivre.com.br/cupons?matt_word=promoninja&matt_tool=19839069"
+  },
+  {
+    "loja": "ml",
+    "codigos": [
       "MELI5L"
     ],
     "desconto": "R$ 40 OFF",
@@ -53,62 +81,6 @@
     "origem": "avidaefeitadedesconto/18596",
     "quando": "2026-12-21T18:07:19+00:00",
     "id": "ml:ICMELI",
-    "link": "https://www.mercadolivre.com.br/cupons?matt_word=promoninja&matt_tool=19839069"
-  },
-  {
-    "loja": "ml",
-    "codigos": [
-      "HSMELI"
-    ],
-    "desconto": "25% OFF",
-    "limite": null,
-    "minimo": null,
-    "escopo": "Queima de Estoque",
-    "origem": "avidaefeitadedesconto/18595",
-    "quando": "2026-12-21T15:23:00+00:00",
-    "id": "ml:HSMELI",
-    "link": "https://www.mercadolivre.com.br/cupons?matt_word=promoninja&matt_tool=19839069"
-  },
-  {
-    "loja": "ml",
-    "codigos": [
-      "MELIHC"
-    ],
-    "desconto": "15% OFF",
-    "limite": null,
-    "minimo": null,
-    "escopo": "Decoração e Eletros",
-    "origem": "avidaefeitadedesconto/18594",
-    "quando": "2026-12-21T15:21:22+00:00",
-    "id": "ml:MELIHC",
-    "link": "https://www.mercadolivre.com.br/cupons?matt_word=promoninja&matt_tool=19839069"
-  },
-  {
-    "loja": "ml",
-    "codigos": [
-      "NATALDIVERTIDO"
-    ],
-    "desconto": "35% OFF",
-    "limite": null,
-    "minimo": null,
-    "escopo": "Brinquedos no Natal",
-    "origem": "avidaefeitadedesconto/18593",
-    "quando": "2026-12-21T15:21:18+00:00",
-    "id": "ml:NATALDIVERTIDO",
-    "link": "https://www.mercadolivre.com.br/cupons?matt_word=promoninja&matt_tool=19839069"
-  },
-  {
-    "loja": "ml",
-    "codigos": [
-      "1WMELI"
-    ],
-    "desconto": "15% OFF",
-    "limite": null,
-    "minimo": null,
-    "escopo": "Perfumes Masculinos e Femininos",
-    "origem": "avidaefeitadedesconto/18591",
-    "quando": "2026-12-21T15:11:44+00:00",
-    "id": "ml:1WMELI",
     "link": "https://www.mercadolivre.com.br/cupons?matt_word=promoninja&matt_tool=19839069"
   }
 ]
