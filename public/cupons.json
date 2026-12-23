@@ -2,6 +2,20 @@
   {
     "loja": "ml",
     "codigos": [
+      "MELILI"
+    ],
+    "desconto": "10% OFF",
+    "limite": "R$ 40",
+    "minimo": null,
+    "escopo": "Lojas Oficiais",
+    "origem": "avidaefeitadedesconto/18612",
+    "quando": "2026-12-23T12:03:32+00:00",
+    "id": "ml:MELILI",
+    "link": "https://www.mercadolivre.com.br/cupons?matt_word=promoninja&matt_tool=19839069"
+  },
+  {
+    "loja": "ml",
+    "codigos": [
       "LVMELI"
     ],
     "desconto": "10% OFF",
@@ -53,34 +67,6 @@
     "origem": "avidaefeitadedesconto/18605",
     "quando": "2026-12-22T15:09:21+00:00",
     "id": "ml:41MELI",
-    "link": "https://www.mercadolivre.com.br/cupons?matt_word=promoninja&matt_tool=19839069"
-  },
-  {
-    "loja": "ml",
-    "codigos": [
-      "MELI5L"
-    ],
-    "desconto": "R$ 40 OFF",
-    "limite": null,
-    "minimo": "R$ 399",
-    "escopo": null,
-    "origem": "avidaefeitadedesconto/18600",
-    "quando": "2026-12-22T12:01:18+00:00",
-    "id": "ml:MELI5L",
-    "link": "https://www.mercadolivre.com.br/cupons?matt_word=promoninja&matt_tool=19839069"
-  },
-  {
-    "loja": "ml",
-    "codigos": [
-      "BEAUTY20"
-    ],
-    "desconto": "20% OFF",
-    "limite": null,
-    "minimo": null,
-    "escopo": "Beleza e Skincare",
-    "origem": "avidaefeitadedesconto/18599",
-    "quando": "2026-12-22T11:52:31+00:00",
-    "id": "ml:BEAUTY20",
     "link": "https://www.mercadolivre.com.br/cupons?matt_word=promoninja&matt_tool=19839069"
   }
 ]
