@@ -2,6 +2,20 @@
   {
     "loja": "ml",
     "codigos": [
+      "12PETSHOP12"
+    ],
+    "desconto": "12% OFF",
+    "limite": "R$ 40",
+    "minimo": null,
+    "escopo": "Petshops só",
+    "origem": "avidaefeitadedesconto/18617",
+    "quando": "2026-12-23T18:17:32+00:00",
+    "id": "ml:12PETSHOP12",
+    "link": "https://www.mercadolivre.com.br/cupons?matt_word=promoninja&matt_tool=19839069"
+  },
+  {
+    "loja": "ml",
+    "codigos": [
       "IDMELI356"
     ],
     "desconto": "10% OFF",
@@ -53,34 +67,6 @@
     "origem": "avidaefeitadedesconto/18612",
     "quando": "2026-12-23T12:03:32+00:00",
     "id": "ml:MELILI",
-    "link": "https://www.mercadolivre.com.br/cupons?matt_word=promoninja&matt_tool=19839069"
-  },
-  {
-    "loja": "ml",
-    "codigos": [
-      "LVMELI"
-    ],
-    "desconto": "10% OFF",
-    "limite": "R$ 40",
-    "minimo": null,
-    "escopo": "Lojas Oficiais",
-    "origem": "avidaefeitadedesconto/18608",
-    "quando": "2026-12-22T18:17:01+00:00",
-    "id": "ml:LVMELI",
-    "link": "https://www.mercadolivre.com.br/cupons?matt_word=promoninja&matt_tool=19839069"
-  },
-  {
-    "loja": "ml",
-    "codigos": [
-      "MELIJFT"
-    ],
-    "desconto": "20% OFF",
-    "limite": null,
-    "minimo": null,
-    "escopo": "Supermercado",
-    "origem": "avidaefeitadedesconto/18607",
-    "quando": "2026-12-22T18:16:57+00:00",
-    "id": "ml:MELIJFT",
     "link": "https://www.mercadolivre.com.br/cupons?matt_word=promoninja&matt_tool=19839069"
   }
 ]
