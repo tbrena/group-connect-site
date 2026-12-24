@@ -2,6 +2,20 @@
   {
     "loja": "ml",
     "codigos": [
+      "MELIWE"
+    ],
+    "desconto": "10% OFF",
+    "limite": "R$ 40",
+    "minimo": null,
+    "escopo": "Lojas Oficiais",
+    "origem": "avidaefeitadedesconto/18627",
+    "quando": "2026-12-24T18:02:39+00:00",
+    "id": "ml:MELIWE",
+    "link": "https://www.mercadolivre.com.br/cupons?matt_word=promoninja&matt_tool=19839069"
+  },
+  {
+    "loja": "ml",
+    "codigos": [
       "MELI8J"
     ],
     "desconto": "15% OFF",
@@ -81,34 +95,6 @@
     "origem": "avidaefeitadedesconto/18617",
     "quando": "2026-12-23T18:17:32+00:00",
     "id": "ml:12PETSHOP12",
-    "link": "https://www.mercadolivre.com.br/cupons?matt_word=promoninja&matt_tool=19839069"
-  },
-  {
-    "loja": "ml",
-    "codigos": [
-      "IDMELI356"
-    ],
-    "desconto": "10% OFF",
-    "limite": null,
-    "minimo": null,
-    "escopo": "Supermercado",
-    "origem": "avidaefeitadedesconto/18616",
-    "quando": "2026-12-23T18:04:15+00:00",
-    "id": "ml:IDMELI356",
-    "link": "https://www.mercadolivre.com.br/cupons?matt_word=promoninja&matt_tool=19839069"
-  },
-  {
-    "loja": "ml",
-    "codigos": [
-      "MELIJS"
-    ],
-    "desconto": "15% OFF",
-    "limite": "R$ 40",
-    "minimo": "R$ 89",
-    "escopo": "Auto e Ferramentas",
-    "origem": "avidaefeitadedesconto/18615",
-    "quando": "2026-12-23T18:04:07+00:00",
-    "id": "ml:MELIJS",
     "link": "https://www.mercadolivre.com.br/cupons?matt_word=promoninja&matt_tool=19839069"
   }
 ]
