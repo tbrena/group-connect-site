@@ -597,7 +597,7 @@
     "lowest30d": true,
     "vendas": 251,
     "publishedAt": "2026-12-10T22:05:21.357Z",
-    "checkedAt": "2026-12-27T17:05:26.528Z"
+    "checkedAt": "2026-12-27T20:35:16.410Z"
   },
   {
     "id": "SP1860098702-58266177953",
@@ -883,9 +883,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 3740,
+    "vendas": 3703,
     "publishedAt": "2026-12-17T04:35:21.428Z",
-    "checkedAt": "2026-12-27T17:05:26.528Z"
+    "checkedAt": "2026-12-27T20:35:16.410Z"
   },
   {
     "id": "SP1097148583-23598482764",
@@ -931,9 +931,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 4847,
+    "vendas": 4752,
     "publishedAt": "2026-11-27T03:35:15.222Z",
-    "checkedAt": "2026-12-27T17:05:26.528Z"
+    "checkedAt": "2026-12-27T20:35:16.410Z"
   },
   {
     "id": "SP1258878023-22393165052",
@@ -1003,9 +1003,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 982,
+    "vendas": 961,
     "publishedAt": "2026-09-29T16:35:51.008Z",
-    "checkedAt": "2026-12-27T17:05:26.528Z"
+    "checkedAt": "2026-12-27T20:35:16.410Z"
   },
   {
     "id": "SP1926490670-58267468674",
@@ -1219,9 +1219,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 519,
+    "vendas": 521,
     "publishedAt": "2026-11-05T16:35:15.720Z",
-    "checkedAt": "2026-12-27T17:05:26.528Z"
+    "checkedAt": "2026-12-27T20:35:16.410Z"
   },
   {
     "id": "SP1209650911-22194732923",
@@ -1267,9 +1267,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 2392,
+    "vendas": 2389,
     "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-12-27T17:05:26.528Z"
+    "checkedAt": "2026-12-27T20:35:16.410Z"
   },
   {
     "id": "SP1127030290-23098648575",
@@ -1411,9 +1411,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 218,
+    "vendas": 210,
     "publishedAt": "2026-12-13T03:35:15.320Z",
-    "checkedAt": "2026-12-27T17:05:26.528Z"
+    "checkedAt": "2026-12-27T20:35:16.410Z"
   },
   {
     "id": "SP1512108548-22898395702",
@@ -1435,9 +1435,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 846,
+    "vendas": 809,
     "publishedAt": "2026-12-11T04:05:20.197Z",
-    "checkedAt": "2026-12-27T17:05:26.528Z"
+    "checkedAt": "2026-12-27T20:35:16.410Z"
   },
   {
     "id": "SP1545189381-58263102378",
@@ -1531,9 +1531,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 672,
+    "vendas": 675,
     "publishedAt": "2026-12-26T12:35:22.161Z",
-    "checkedAt": "2026-12-27T17:05:26.528Z"
+    "checkedAt": "2026-12-27T20:35:16.410Z"
   },
   {
     "id": "SP303419140-57563387424",
@@ -2160,30 +2160,6 @@
     "checkedAt": "2026-12-27T19:05:16.289Z"
   },
   {
-    "id": "SP935991633-43261605860",
-    "productId": "SP935991633-43261605860",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:relogio masculino",
-    "categoria": "Moda e Calçados",
-    "title": "Relógio Masculino De Luxo Original : De Negócios Elegante Para O Cavalheiro Discidente",
-    "price": 16.74,
-    "originalPrice": 45.24,
-    "discount": 63,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/cn-11134207-820l4-mj9p7b3rf0n815",
-    "url": "https://s.shopee.com.br/9ARI0FOm2n",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": true,
-    "vendas": 595,
-    "publishedAt": "2026-12-08T11:35:18.502Z",
-    "checkedAt": "2026-12-27T17:35:22.424Z"
-  },
-  {
     "id": "SP540093765-22697559457",
     "productId": "SP540093765-22697559457",
     "marketplace": "shopee",
@@ -2443,9 +2419,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 333,
+    "vendas": 339,
     "publishedAt": "2026-12-15T05:35:15.107Z",
-    "checkedAt": "2026-12-27T17:05:26.528Z"
+    "checkedAt": "2026-12-27T20:35:16.410Z"
   },
   {
     "id": "SP328666563-23794371672",
@@ -2520,6 +2496,30 @@
     "checkedAt": "2026-12-27T20:05:23.876Z"
   },
   {
+    "id": "SP493201475-21799026815",
+    "productId": "SP493201475-21799026815",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:smartwatch",
+    "categoria": "Smartwatches",
+    "title": "T900 Ultra Smartwatch S9 Ultra Relógio Inteligente 49mm Estoque em São Paulo disponível para pronta entrega",
+    "price": 59,
+    "originalPrice": 151.28,
+    "discount": 61,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-lmx6i14ebce4dc",
+    "url": "https://s.shopee.com.br/9Kki22wacx",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": true,
+    "vendas": 482,
+    "publishedAt": "2026-11-27T20:05:15.446Z",
+    "checkedAt": "2026-12-27T20:35:16.410Z"
+  },
+  {
     "id": "SP1187975388-20899215101",
     "productId": "SP1187975388-20899215101",
     "marketplace": "shopee",
@@ -2563,9 +2563,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 596,
+    "vendas": 481,
     "publishedAt": "2026-12-24T04:35:24.453Z",
-    "checkedAt": "2026-12-27T17:05:26.528Z"
+    "checkedAt": "2026-12-27T20:35:16.410Z"
   },
   {
     "id": "SP408653169-21077382827",
@@ -2755,9 +2755,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 1742,
+    "vendas": 1769,
     "publishedAt": "2026-10-14T19:35:15.161Z",
-    "checkedAt": "2026-12-27T17:05:26.528Z"
+    "checkedAt": "2026-12-27T20:35:16.410Z"
   },
   {
     "id": "SP421422443-20999319242",
@@ -2995,9 +2995,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 933,
+    "vendas": 916,
     "publishedAt": "2026-12-24T01:05:20.865Z",
-    "checkedAt": "2026-12-27T17:05:26.528Z"
+    "checkedAt": "2026-12-27T20:35:16.410Z"
   },
   {
     "id": "SP373745451-19253571158",
@@ -3139,9 +3139,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 3314,
+    "vendas": 3217,
     "publishedAt": "2026-12-22T21:40:38.303Z",
-    "checkedAt": "2026-12-27T17:05:26.528Z"
+    "checkedAt": "2026-12-27T20:35:16.410Z"
   },
   {
     "id": "SP589696155-58211510076",
@@ -3451,9 +3451,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 3590,
+    "vendas": 3511,
     "publishedAt": "2026-12-10T18:35:20.573Z",
-    "checkedAt": "2026-12-27T17:05:26.528Z"
+    "checkedAt": "2026-12-27T20:35:16.410Z"
   },
   {
     "id": "SP1459307687-43721455022",
@@ -3547,9 +3547,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 6174,
+    "vendas": 6059,
     "publishedAt": "2026-12-27T17:05:26.528Z",
-    "checkedAt": "2026-12-27T17:05:26.528Z"
+    "checkedAt": "2026-12-27T20:35:16.410Z"
   },
   {
     "id": "SP1166391508-22099559666",
@@ -3763,9 +3763,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 3108,
+    "vendas": 3020,
     "publishedAt": "2026-12-20T19:35:19.935Z",
-    "checkedAt": "2026-12-27T17:05:26.528Z"
+    "checkedAt": "2026-12-27T20:35:16.410Z"
   },
   {
     "id": "SP1552474989-22694175155",
@@ -3955,9 +3955,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 807,
+    "vendas": 788,
     "publishedAt": "2026-12-23T02:35:24.170Z",
-    "checkedAt": "2026-12-27T17:05:26.528Z"
+    "checkedAt": "2026-12-27T20:35:16.410Z"
   },
   {
     "id": "SP1114645438-23092951296",
@@ -4075,9 +4075,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 6464,
+    "vendas": 6619,
     "publishedAt": "2026-12-18T13:05:30.128Z",
-    "checkedAt": "2026-12-27T17:05:26.528Z"
+    "checkedAt": "2026-12-27T20:35:16.410Z"
   },
   {
     "id": "SP1863032510-58268769932",
@@ -4099,9 +4099,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 1048,
+    "vendas": 1038,
     "publishedAt": "2026-12-17T04:05:18.364Z",
-    "checkedAt": "2026-12-27T17:05:26.528Z"
+    "checkedAt": "2026-12-27T20:35:16.410Z"
   },
   {
     "id": "SP1195036331-28115949214",
@@ -4123,9 +4123,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 2078,
+    "vendas": 1988,
     "publishedAt": "2026-11-12T03:35:22.093Z",
-    "checkedAt": "2026-12-27T17:05:26.528Z"
+    "checkedAt": "2026-12-27T20:35:16.410Z"
   },
   {
     "id": "SP1167696832-23292812999",
@@ -4195,9 +4195,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 5838,
+    "vendas": 5620,
     "publishedAt": "2026-11-27T03:05:14.749Z",
-    "checkedAt": "2026-12-27T17:05:26.528Z"
+    "checkedAt": "2026-12-27T20:35:16.410Z"
   },
   {
     "id": "SP1553811678-20799892548",
@@ -4459,9 +4459,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 681,
+    "vendas": 652,
     "publishedAt": "2026-12-27T02:05:20.496Z",
-    "checkedAt": "2026-12-27T17:05:26.528Z"
+    "checkedAt": "2026-12-27T20:35:16.410Z"
   },
   {
     "id": "SP627750190-23394342239",
@@ -4915,9 +4915,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 1164,
+    "vendas": 1169,
     "publishedAt": "2026-11-28T01:35:15.188Z",
-    "checkedAt": "2026-12-27T17:05:26.528Z"
+    "checkedAt": "2026-12-27T20:35:16.410Z"
   },
   {
     "id": "SP1252857157-58204813363",
@@ -4939,9 +4939,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 10036,
+    "vendas": 9988,
     "publishedAt": "2026-12-18T13:05:30.128Z",
-    "checkedAt": "2026-12-27T17:05:26.528Z"
+    "checkedAt": "2026-12-27T20:35:16.410Z"
   },
   {
     "id": "SP1863032510-58218169635",
@@ -4963,9 +4963,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 1545,
+    "vendas": 1482,
     "publishedAt": "2026-11-28T04:35:23.936Z",
-    "checkedAt": "2026-12-27T17:05:26.528Z"
+    "checkedAt": "2026-12-27T20:35:16.410Z"
   },
   {
     "id": "SP717396632-58208662452",
@@ -4987,9 +4987,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 695,
+    "vendas": 699,
     "publishedAt": "2026-12-12T04:05:17.408Z",
-    "checkedAt": "2026-12-27T17:05:26.528Z"
+    "checkedAt": "2026-12-27T20:35:16.410Z"
   },
   {
     "id": "SP866679071-23199528877",
@@ -5131,9 +5131,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 6286,
+    "vendas": 5928,
     "publishedAt": "2026-12-24T12:05:24.959Z",
-    "checkedAt": "2026-12-27T17:05:26.528Z"
+    "checkedAt": "2026-12-27T20:35:16.410Z"
   },
   {
     "id": "SP1366045948-22598236637",
@@ -5179,9 +5179,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 5782,
+    "vendas": 5795,
     "publishedAt": "2026-12-18T13:05:30.128Z",
-    "checkedAt": "2026-12-27T17:05:26.528Z"
+    "checkedAt": "2026-12-27T20:35:16.410Z"
   },
   {
     "id": "SP1350045638-55666184367",
@@ -5539,9 +5539,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 261,
+    "vendas": 240,
     "publishedAt": "2026-10-01T20:05:19.306Z",
-    "checkedAt": "2026-12-27T17:05:26.528Z"
+    "checkedAt": "2026-12-27T20:35:16.410Z"
   },
   {
     "id": "SP1114645438-44213872297",
@@ -5659,9 +5659,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 4668,
+    "vendas": 4560,
     "publishedAt": "2026-12-23T06:35:20.093Z",
-    "checkedAt": "2026-12-27T17:05:26.528Z"
+    "checkedAt": "2026-12-27T20:35:16.410Z"
   },
   {
     "id": "SP1325610951-23998713760",
@@ -5827,9 +5827,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 1187,
+    "vendas": 1160,
     "publishedAt": "2026-12-25T01:16:28.504Z",
-    "checkedAt": "2026-12-27T17:05:26.528Z"
+    "checkedAt": "2026-12-27T20:35:16.410Z"
   },
   {
     "id": "SP1600166051-23198932611",
@@ -6139,9 +6139,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 3945,
+    "vendas": 3861,
     "publishedAt": "2026-12-23T14:05:21.928Z",
-    "checkedAt": "2026-12-27T17:05:26.528Z"
+    "checkedAt": "2026-12-27T20:35:16.410Z"
   },
   {
     "id": "SP1441157744-40815571485",
@@ -6211,9 +6211,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 741,
+    "vendas": 714,
     "publishedAt": "2026-12-19T00:05:17.524Z",
-    "checkedAt": "2026-12-27T17:05:26.528Z"
+    "checkedAt": "2026-12-27T20:35:16.410Z"
   },
   {
     "id": "SP448759140-56867593189",
@@ -6235,9 +6235,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 1265,
+    "vendas": 1264,
     "publishedAt": "2026-12-18T16:35:41.000Z",
-    "checkedAt": "2026-12-27T17:05:26.528Z"
+    "checkedAt": "2026-12-27T20:35:16.410Z"
   },
   {
     "id": "SP1441157744-41557489268",
@@ -6427,9 +6427,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 2296,
+    "vendas": 2287,
     "publishedAt": "2026-12-12T03:35:19.087Z",
-    "checkedAt": "2026-12-27T17:05:26.528Z"
+    "checkedAt": "2026-12-27T20:35:16.410Z"
   },
   {
     "id": "SP1468415010-49270125266",
@@ -6451,9 +6451,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 1458,
+    "vendas": 1437,
     "publishedAt": "2026-11-26T04:05:27.475Z",
-    "checkedAt": "2026-12-27T17:05:26.528Z"
+    "checkedAt": "2026-12-27T20:35:16.410Z"
   },
   {
     "id": "SP332059670-42983658852",
@@ -6475,9 +6475,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 874,
+    "vendas": 897,
     "publishedAt": "2026-12-12T04:05:17.408Z",
-    "checkedAt": "2026-12-27T17:05:26.528Z"
+    "checkedAt": "2026-12-27T20:35:16.410Z"
   },
   {
     "id": "SP528261467-49108107903",
@@ -6571,9 +6571,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 381,
+    "vendas": 370,
     "publishedAt": "2026-12-11T16:35:17.716Z",
-    "checkedAt": "2026-12-27T17:05:26.528Z"
+    "checkedAt": "2026-12-27T20:35:16.410Z"
   },
   {
     "id": "SP1350045638-43133655210",
@@ -6595,9 +6595,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 1878,
+    "vendas": 1888,
     "publishedAt": "2026-12-11T16:05:20.153Z",
-    "checkedAt": "2026-12-27T17:05:26.528Z"
+    "checkedAt": "2026-12-27T20:35:16.410Z"
   },
   {
     "id": "SP1350045638-45963749827",
@@ -6955,9 +6955,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 957,
+    "vendas": 932,
     "publishedAt": "2026-12-21T17:35:19.342Z",
-    "checkedAt": "2026-12-27T17:05:26.528Z"
+    "checkedAt": "2026-12-27T20:35:16.410Z"
   },
   {
     "id": "SP319426772-21399385378",
@@ -7051,9 +7051,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 1827,
+    "vendas": 1790,
     "publishedAt": "2026-11-27T05:35:16.193Z",
-    "checkedAt": "2026-12-27T17:05:26.528Z"
+    "checkedAt": "2026-12-27T20:35:16.410Z"
   },
   {
     "id": "SP1650306220-58260745147",
@@ -7243,9 +7243,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 706,
+    "vendas": 691,
     "publishedAt": "2026-12-27T13:35:22.882Z",
-    "checkedAt": "2026-12-27T17:05:26.528Z"
+    "checkedAt": "2026-12-27T20:35:16.410Z"
   },
   {
     "id": "SP989001237-23398019424",
@@ -7483,9 +7483,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 1028,
+    "vendas": 1003,
     "publishedAt": "2026-12-15T02:35:23.359Z",
-    "checkedAt": "2026-12-27T17:05:26.528Z"
+    "checkedAt": "2026-12-27T20:35:16.410Z"
   },
   {
     "id": "SP1615213396-43276211812",
@@ -7675,9 +7675,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 5584,
+    "vendas": 5298,
     "publishedAt": "2026-12-13T22:35:16.496Z",
-    "checkedAt": "2026-12-27T17:05:26.528Z"
+    "checkedAt": "2026-12-27T20:35:16.410Z"
   },
   {
     "id": "SP465639879-22597426395",
@@ -7795,9 +7795,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 2078,
+    "vendas": 2047,
     "publishedAt": "2026-12-12T04:05:17.408Z",
-    "checkedAt": "2026-12-27T17:05:26.528Z"
+    "checkedAt": "2026-12-27T20:35:16.410Z"
   },
   {
     "id": "SP446247790-23199363095",
@@ -7819,9 +7819,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 2058,
+    "vendas": 1959,
     "publishedAt": "2026-12-08T19:05:16.129Z",
-    "checkedAt": "2026-12-27T17:05:26.528Z"
+    "checkedAt": "2026-12-27T20:35:16.410Z"
   },
   {
     "id": "SP472723442-23599356431",
@@ -7939,9 +7939,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 1111,
+    "vendas": 1100,
     "publishedAt": "2026-12-18T05:35:12.016Z",
-    "checkedAt": "2026-12-27T17:05:26.528Z"
+    "checkedAt": "2026-12-27T20:35:16.410Z"
   },
   {
     "id": "SP1235941179-22094407872",
@@ -8275,9 +8275,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 2125,
+    "vendas": 2129,
     "publishedAt": "2026-12-10T05:05:16.892Z",
-    "checkedAt": "2026-12-27T17:05:26.528Z"
+    "checkedAt": "2026-12-27T20:35:16.410Z"
   },
   {
     "id": "SP361715287-58200371462",
@@ -8467,9 +8467,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 878,
+    "vendas": 848,
     "publishedAt": "2026-12-08T03:05:15.562Z",
-    "checkedAt": "2026-12-27T17:05:26.528Z"
+    "checkedAt": "2026-12-27T20:35:16.410Z"
   },
   {
     "id": "SP853233263-22694165614",
@@ -8563,9 +8563,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 1030,
+    "vendas": 1023,
     "publishedAt": "2026-10-16T11:35:14.250Z",
-    "checkedAt": "2026-12-27T17:05:26.528Z"
+    "checkedAt": "2026-12-27T20:35:16.410Z"
   },
   {
     "id": "SP1140256586-22894027215",
@@ -8731,9 +8731,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 334,
+    "vendas": 316,
     "publishedAt": "2026-10-28T21:05:36.798Z",
-    "checkedAt": "2026-12-27T17:05:26.528Z"
+    "checkedAt": "2026-12-27T20:35:16.410Z"
   },
   {
     "id": "MLB5556167483",
@@ -9595,9 +9595,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 1771,
+    "vendas": 1739,
     "publishedAt": "2026-12-07T16:35:18.674Z",
-    "checkedAt": "2026-12-27T17:05:26.528Z"
+    "checkedAt": "2026-12-27T20:35:16.410Z"
   },
   {
     "id": "SP390307022-23098440434",
@@ -9619,9 +9619,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 821,
+    "vendas": 825,
     "publishedAt": "2026-12-03T11:35:18.426Z",
-    "checkedAt": "2026-12-27T16:35:17.077Z"
+    "checkedAt": "2026-12-27T20:35:16.410Z"
   },
   {
     "id": "SP987393610-23098440348",
@@ -10656,6 +10656,30 @@
     "checkedAt": "2026-12-27T19:59:43.341Z"
   },
   {
+    "id": "SP935991633-43261605860",
+    "productId": "SP935991633-43261605860",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:relogio masculino",
+    "categoria": "Moda e Calçados",
+    "title": "Relógio Masculino De Luxo Original : De Negócios Elegante Para O Cavalheiro Discidente",
+    "price": 16.74,
+    "originalPrice": 45.24,
+    "discount": 63,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/cn-11134207-820l4-mj9p7b3rf0n815",
+    "url": "https://s.shopee.com.br/9ARI0FOm2n",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": true,
+    "vendas": 595,
+    "publishedAt": "2026-12-08T11:35:18.502Z",
+    "checkedAt": "2026-12-27T17:35:22.424Z"
+  },
+  {
     "id": "SP1017646777-22898838787",
     "productId": "SP1017646777-22898838787",
     "marketplace": "shopee",
@@ -10675,9 +10699,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 2281,
+    "vendas": 2230,
     "publishedAt": "2026-12-01T21:35:16.441Z",
-    "checkedAt": "2026-12-27T16:35:17.077Z"
+    "checkedAt": "2026-12-27T20:35:16.410Z"
   },
   {
     "id": "SP1658947107-22999054525",
@@ -10723,9 +10747,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 268,
+    "vendas": 254,
     "publishedAt": "2026-10-24T00:00:08.189Z",
-    "checkedAt": "2026-12-27T16:35:17.077Z"
+    "checkedAt": "2026-12-27T20:35:16.410Z"
   },
   {
     "id": "SP1518769899-58202303858",
@@ -10963,9 +10987,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 1042,
+    "vendas": 1047,
     "publishedAt": "2026-10-25T06:35:13.427Z",
-    "checkedAt": "2026-12-27T16:35:17.077Z"
+    "checkedAt": "2026-12-27T20:35:16.410Z"
   },
   {
     "id": "SP1286676196-58263880417",
@@ -10987,9 +11011,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 1211,
+    "vendas": 1204,
     "publishedAt": "2026-10-04T19:05:13.218Z",
-    "checkedAt": "2026-12-27T16:35:17.077Z"
+    "checkedAt": "2026-12-27T20:35:16.410Z"
   },
   {
     "id": "SP1263962250-20897785759",
@@ -11011,9 +11035,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 181,
+    "vendas": 167,
     "publishedAt": "2026-09-28T02:35:16.754Z",
-    "checkedAt": "2026-12-27T16:35:17.077Z"
+    "checkedAt": "2026-12-27T20:35:16.410Z"
   },
   {
     "id": "SP1735687593-58257435049",
@@ -11035,9 +11059,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 361,
+    "vendas": 338,
     "publishedAt": "2026-09-28T02:35:16.754Z",
-    "checkedAt": "2026-12-27T16:35:17.077Z"
+    "checkedAt": "2026-12-27T20:35:16.410Z"
   },
   {
     "id": "SP1314013169-22898807249",
@@ -11373,30 +11397,6 @@
     "lowest30d": true,
     "vendas": 1713,
     "publishedAt": "2026-11-28T19:56:18.523Z",
-    "checkedAt": "2026-12-27T20:05:23.876Z"
-  },
-  {
-    "id": "SP493201475-21799026815",
-    "productId": "SP493201475-21799026815",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:smartwatch",
-    "categoria": "Smartwatches",
-    "title": "T900 Ultra Smartwatch S9 Ultra Relógio Inteligente 49mm Estoque em São Paulo disponível para pronta entrega",
-    "price": 59,
-    "originalPrice": 151.28,
-    "discount": 61,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-lmx6i14ebce4dc",
-    "url": "https://s.shopee.com.br/9Kki22wacx",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": true,
-    "vendas": 482,
-    "publishedAt": "2026-11-27T20:05:15.446Z",
     "checkedAt": "2026-12-27T20:05:23.876Z"
   },
   {
