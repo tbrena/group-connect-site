@@ -213,7 +213,7 @@
     "lowest30d": true,
     "vendas": 673,
     "publishedAt": "2026-09-29T13:35:15.759Z",
-    "checkedAt": "2026-12-29T15:05:19.238Z"
+    "checkedAt": "2026-12-29T19:05:25.723Z"
   },
   {
     "id": "SP1241571554-58215047259",
@@ -285,7 +285,7 @@
     "lowest30d": false,
     "vendas": 4577,
     "publishedAt": "2026-12-23T19:35:18.178Z",
-    "checkedAt": "2026-12-29T15:05:19.238Z"
+    "checkedAt": "2026-12-29T19:05:25.723Z"
   },
   {
     "id": "SP883941882-22194037939",
@@ -309,7 +309,7 @@
     "lowest30d": false,
     "vendas": 890,
     "publishedAt": "2026-12-22T14:05:19.114Z",
-    "checkedAt": "2026-12-29T15:05:19.238Z"
+    "checkedAt": "2026-12-29T19:05:25.723Z"
   },
   {
     "id": "SP1512108548-23698384152",
@@ -451,9 +451,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 837,
+    "vendas": 862,
     "publishedAt": "2026-11-13T18:05:15.349Z",
-    "checkedAt": "2026-12-29T15:05:19.238Z"
+    "checkedAt": "2026-12-29T19:05:25.723Z"
   },
   {
     "id": "SP544374309-58270107598",
@@ -1773,7 +1773,7 @@
     "lowest30d": false,
     "vendas": 726,
     "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-12-29T15:05:19.238Z"
+    "checkedAt": "2026-12-29T19:05:25.723Z"
   },
   {
     "id": "SP1542724420-44918771443",
@@ -1797,7 +1797,7 @@
     "lowest30d": false,
     "vendas": 452,
     "publishedAt": "2026-10-24T19:05:19.081Z",
-    "checkedAt": "2026-12-29T15:05:19.238Z"
+    "checkedAt": "2026-12-29T19:05:25.723Z"
   },
   {
     "id": "SP1362613236-27893329314",
@@ -1806,8 +1806,8 @@
     "fonte": "shopee:q:smartwatch",
     "categoria": "Smartwatches",
     "title": "Lançamento De Smartwatch Relógio Inteligente Com Tela Infinita E Duas Alças , Estilo Tecnologia Para Homens Mulheres",
-    "price": 48.88,
-    "originalPrice": 132.11,
+    "price": 58.99,
+    "originalPrice": 159.43,
     "discount": 63,
     "base": "vendedor",
     "averagePrice": null,
@@ -1819,9 +1819,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": false,
-    "vendas": 1301,
+    "vendas": 1304,
     "publishedAt": "2026-09-23T03:30:08.026Z",
-    "checkedAt": "2026-12-29T15:05:19.238Z"
+    "checkedAt": "2026-12-29T19:05:25.723Z"
   },
   {
     "id": "SP1593878986-23198865297",
@@ -1893,7 +1893,7 @@
     "lowest30d": true,
     "vendas": 5659,
     "publishedAt": "2026-12-19T12:35:36.409Z",
-    "checkedAt": "2026-12-29T15:05:19.238Z"
+    "checkedAt": "2026-12-29T19:05:25.723Z"
   },
   {
     "id": "SP1771091495-58212573737",
@@ -2013,7 +2013,7 @@
     "lowest30d": true,
     "vendas": 578,
     "publishedAt": "2026-11-13T00:35:15.642Z",
-    "checkedAt": "2026-12-29T15:05:19.238Z"
+    "checkedAt": "2026-12-29T19:05:25.723Z"
   },
   {
     "id": "SP1345043704-22497773735",
@@ -2037,7 +2037,7 @@
     "lowest30d": false,
     "vendas": 5952,
     "publishedAt": "2026-10-29T03:35:12.623Z",
-    "checkedAt": "2026-12-29T15:05:19.238Z"
+    "checkedAt": "2026-12-29T19:05:25.723Z"
   },
   {
     "id": "SP409164022-23998115427",
@@ -2349,7 +2349,7 @@
     "lowest30d": true,
     "vendas": 136,
     "publishedAt": "2026-11-17T15:05:13.842Z",
-    "checkedAt": "2026-12-29T15:05:19.238Z"
+    "checkedAt": "2026-12-29T19:05:25.723Z"
   },
   {
     "id": "SP1107644568-58273242592",
@@ -2518,6 +2518,30 @@
     "vendas": 930,
     "publishedAt": "2026-12-29T03:37:11.912Z",
     "checkedAt": "2026-12-29T18:35:25.175Z"
+  },
+  {
+    "id": "SP676651970-22593275540",
+    "productId": "SP676651970-22593275540",
+    "marketplace": "shopee",
+    "fonte": "shopee:lista:2",
+    "categoria": "Mais vendidos",
+    "title": "Refrigerador De Ar Ventilador Umidificador Portátil Com Led Reservatório De Água Envio Imediato",
+    "price": 38.99,
+    "originalPrice": 99.97,
+    "discount": 61,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m034fzx9twmf58",
+    "url": "https://s.shopee.com.br/4VfUQVS8po",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": false,
+    "vendas": 334,
+    "publishedAt": "2026-12-28T12:26:19.076Z",
+    "checkedAt": "2026-12-29T19:05:25.723Z"
   },
   {
     "id": "SP493201475-21799026815",
@@ -2709,7 +2733,7 @@
     "lowest30d": true,
     "vendas": 678,
     "publishedAt": "2026-12-22T06:05:19.358Z",
-    "checkedAt": "2026-12-29T15:05:19.238Z"
+    "checkedAt": "2026-12-29T19:05:25.723Z"
   },
   {
     "id": "SP397535661-58254282712",
@@ -2832,30 +2856,6 @@
     "checkedAt": "2026-12-29T16:35:37.561Z"
   },
   {
-    "id": "SP720952207-22797771827",
-    "productId": "SP720952207-22797771827",
-    "marketplace": "shopee",
-    "fonte": "shopee:lista:2",
-    "categoria": "Mais vendidos",
-    "title": "Mini Ar Condicionado Portátil Arctic Air Cooler Umidificador Climatizador Luz Led USB / Ar puro",
-    "price": 39.99,
-    "originalPrice": 99.98,
-    "discount": 60,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m034q42xa5z1db",
-    "url": "https://s.shopee.com.br/AKdHNE60EW",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": false,
-    "vendas": 416,
-    "publishedAt": "2026-12-28T12:26:19.076Z",
-    "checkedAt": "2026-12-29T15:05:19.238Z"
-  },
-  {
     "id": "SP378488048-23197291293",
     "productId": "SP378488048-23197291293",
     "marketplace": "shopee",
@@ -2973,7 +2973,7 @@
     "lowest30d": false,
     "vendas": 778,
     "publishedAt": "2026-11-24T04:05:29.022Z",
-    "checkedAt": "2026-12-29T15:05:19.238Z"
+    "checkedAt": "2026-12-29T19:05:25.723Z"
   },
   {
     "id": "SP406078491-23191900536",
@@ -3021,7 +3021,7 @@
     "lowest30d": true,
     "vendas": 611,
     "publishedAt": "2026-12-23T22:35:22.934Z",
-    "checkedAt": "2026-12-29T15:05:19.238Z"
+    "checkedAt": "2026-12-29T19:05:25.723Z"
   },
   {
     "id": "SP1284769631-23097971890",
@@ -3117,7 +3117,7 @@
     "lowest30d": false,
     "vendas": 1690,
     "publishedAt": "2026-10-23T19:35:14.191Z",
-    "checkedAt": "2026-12-29T15:05:19.238Z"
+    "checkedAt": "2026-12-29T19:05:25.723Z"
   },
   {
     "id": "SP368328709-40727316477",
@@ -3211,9 +3211,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 7288,
+    "vendas": 7392,
     "publishedAt": "2026-12-19T12:35:36.409Z",
-    "checkedAt": "2026-12-29T15:05:19.238Z"
+    "checkedAt": "2026-12-29T19:05:25.723Z"
   },
   {
     "id": "SP1319830745-58268225112",
@@ -3333,7 +3333,7 @@
     "lowest30d": false,
     "vendas": 907,
     "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-12-29T15:05:19.238Z"
+    "checkedAt": "2026-12-29T19:05:25.723Z"
   },
   {
     "id": "SP717396632-20997608223",
@@ -3885,7 +3885,7 @@
     "lowest30d": false,
     "vendas": 1958,
     "publishedAt": "2026-11-11T05:05:15.505Z",
-    "checkedAt": "2026-12-29T15:05:19.238Z"
+    "checkedAt": "2026-12-29T19:05:25.723Z"
   },
   {
     "id": "SP1784000566-58217472320",
@@ -3981,7 +3981,7 @@
     "lowest30d": false,
     "vendas": 729,
     "publishedAt": "2026-12-27T03:35:26.826Z",
-    "checkedAt": "2026-12-29T15:05:19.238Z"
+    "checkedAt": "2026-12-29T19:05:25.723Z"
   },
   {
     "id": "SP499950777-23292945743",
@@ -4005,7 +4005,7 @@
     "lowest30d": false,
     "vendas": 3803,
     "publishedAt": "2026-12-23T04:05:36.472Z",
-    "checkedAt": "2026-12-29T15:05:19.238Z"
+    "checkedAt": "2026-12-29T19:05:25.723Z"
   },
   {
     "id": "SP1619784139-58255874292",
@@ -4365,7 +4365,7 @@
     "lowest30d": false,
     "vendas": 430,
     "publishedAt": "2026-11-11T12:35:16.447Z",
-    "checkedAt": "2026-12-29T15:05:19.238Z"
+    "checkedAt": "2026-12-29T19:05:25.723Z"
   },
   {
     "id": "SP1725099888-58255989668",
@@ -4437,31 +4437,7 @@
     "lowest30d": false,
     "vendas": 1929,
     "publishedAt": "2026-12-28T20:35:20.540Z",
-    "checkedAt": "2026-12-29T15:05:19.238Z"
-  },
-  {
-    "id": "SP676651970-22593275540",
-    "productId": "SP676651970-22593275540",
-    "marketplace": "shopee",
-    "fonte": "shopee:lista:2",
-    "categoria": "Mais vendidos",
-    "title": "Refrigerador De Ar Ventilador Umidificador Portátil Com Led Reservatório De Água Envio Imediato",
-    "price": 42.99,
-    "originalPrice": 99.98,
-    "discount": 57,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m034fzx9twmf58",
-    "url": "https://s.shopee.com.br/4VfUQVS8po",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": false,
-    "vendas": 334,
-    "publishedAt": "2026-12-28T12:26:19.076Z",
-    "checkedAt": "2026-12-29T15:05:19.238Z"
+    "checkedAt": "2026-12-29T19:05:25.723Z"
   },
   {
     "id": "SP1468415010-22899036423",
@@ -4581,7 +4557,7 @@
     "lowest30d": false,
     "vendas": 1516,
     "publishedAt": "2026-12-23T20:54:07.070Z",
-    "checkedAt": "2026-12-29T15:05:19.238Z"
+    "checkedAt": "2026-12-29T19:05:25.723Z"
   },
   {
     "id": "SP1827663031-23199497076",
@@ -4629,7 +4605,7 @@
     "lowest30d": false,
     "vendas": 560,
     "publishedAt": "2026-12-22T06:05:19.358Z",
-    "checkedAt": "2026-12-29T15:05:19.238Z"
+    "checkedAt": "2026-12-29T19:05:25.723Z"
   },
   {
     "id": "SP1620522107-23994373643",
@@ -4653,7 +4629,7 @@
     "lowest30d": false,
     "vendas": 341,
     "publishedAt": "2026-12-19T12:35:36.409Z",
-    "checkedAt": "2026-12-29T15:05:19.238Z"
+    "checkedAt": "2026-12-29T19:05:25.723Z"
   },
   {
     "id": "SP1579505335-23594648168",
@@ -4701,7 +4677,7 @@
     "lowest30d": true,
     "vendas": 1697,
     "publishedAt": "2026-12-11T00:05:15.416Z",
-    "checkedAt": "2026-12-29T15:05:19.238Z"
+    "checkedAt": "2026-12-29T19:05:25.723Z"
   },
   {
     "id": "SP1630928956-18598350302",
@@ -4725,7 +4701,7 @@
     "lowest30d": false,
     "vendas": 11964,
     "publishedAt": "2026-12-12T05:35:14.691Z",
-    "checkedAt": "2026-12-29T15:05:19.238Z"
+    "checkedAt": "2026-12-29T19:05:25.723Z"
   },
   {
     "id": "SP397374716-22094981741",
@@ -4797,7 +4773,7 @@
     "lowest30d": false,
     "vendas": 557,
     "publishedAt": "2026-12-27T03:35:26.826Z",
-    "checkedAt": "2026-12-29T15:05:19.238Z"
+    "checkedAt": "2026-12-29T19:05:25.723Z"
   },
   {
     "id": "SP443112291-46269275226",
@@ -4893,7 +4869,7 @@
     "lowest30d": false,
     "vendas": 928,
     "publishedAt": "2026-09-23T03:30:08.026Z",
-    "checkedAt": "2026-12-29T15:05:19.238Z"
+    "checkedAt": "2026-12-29T19:05:25.723Z"
   },
   {
     "id": "SP417187209-19398188790",
@@ -5064,6 +5040,30 @@
     "checkedAt": "2026-12-29T18:35:25.175Z"
   },
   {
+    "id": "SP720952207-22797771827",
+    "productId": "SP720952207-22797771827",
+    "marketplace": "shopee",
+    "fonte": "shopee:lista:2",
+    "categoria": "Mais vendidos",
+    "title": "Mini Ar Condicionado Portátil Arctic Air Cooler Umidificador Climatizador Luz Led USB / Ar puro",
+    "price": 44.99,
+    "originalPrice": 99.98,
+    "discount": 55,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m034q42xa5z1db",
+    "url": "https://s.shopee.com.br/AKdHNE60EW",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": false,
+    "vendas": 416,
+    "publishedAt": "2026-12-28T12:26:19.076Z",
+    "checkedAt": "2026-12-29T19:05:25.723Z"
+  },
+  {
     "id": "SP983645094-52714807667",
     "productId": "SP983645094-52714807667",
     "marketplace": "shopee",
@@ -5133,7 +5133,7 @@
     "lowest30d": true,
     "vendas": 3323,
     "publishedAt": "2026-12-26T17:05:16.119Z",
-    "checkedAt": "2026-12-29T15:05:19.238Z"
+    "checkedAt": "2026-12-29T19:05:25.723Z"
   },
   {
     "id": "SP1483626750-23293978804",
@@ -5253,7 +5253,7 @@
     "lowest30d": false,
     "vendas": 1298,
     "publishedAt": "2026-12-14T04:05:16.910Z",
-    "checkedAt": "2026-12-29T15:05:19.238Z"
+    "checkedAt": "2026-12-29T19:05:25.723Z"
   },
   {
     "id": "SP464824627-47855423393",
@@ -5325,7 +5325,7 @@
     "lowest30d": false,
     "vendas": 3963,
     "publishedAt": "2026-11-11T05:05:15.505Z",
-    "checkedAt": "2026-12-29T15:05:19.238Z"
+    "checkedAt": "2026-12-29T19:05:25.723Z"
   },
   {
     "id": "SP1240652277-58266394932",
@@ -5565,7 +5565,7 @@
     "lowest30d": true,
     "vendas": 1638,
     "publishedAt": "2026-12-22T21:05:16.739Z",
-    "checkedAt": "2026-12-29T15:05:19.238Z"
+    "checkedAt": "2026-12-29T19:05:25.723Z"
   },
   {
     "id": "SP816188038-58215279978",
@@ -5781,7 +5781,7 @@
     "lowest30d": true,
     "vendas": 1641,
     "publishedAt": "2026-12-18T07:05:31.348Z",
-    "checkedAt": "2026-12-29T15:05:19.238Z"
+    "checkedAt": "2026-12-29T19:05:25.723Z"
   },
   {
     "id": "SP1371998281-23294401445",
@@ -5829,7 +5829,7 @@
     "lowest30d": false,
     "vendas": 1831,
     "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-12-29T15:05:19.238Z"
+    "checkedAt": "2026-12-29T19:05:25.723Z"
   },
   {
     "id": "SP1925695008-22199711018",
@@ -5925,7 +5925,7 @@
     "lowest30d": true,
     "vendas": 133,
     "publishedAt": "2026-12-25T00:35:39.037Z",
-    "checkedAt": "2026-12-29T15:05:19.238Z"
+    "checkedAt": "2026-12-29T19:05:25.723Z"
   },
   {
     "id": "SP1005356303-58256596821",
@@ -6165,7 +6165,7 @@
     "lowest30d": false,
     "vendas": 4552,
     "publishedAt": "2026-12-28T12:26:19.076Z",
-    "checkedAt": "2026-12-29T15:05:19.238Z"
+    "checkedAt": "2026-12-29T19:05:25.723Z"
   },
   {
     "id": "SP1325610951-21297968280",
@@ -6501,7 +6501,7 @@
     "lowest30d": false,
     "vendas": 1123,
     "publishedAt": "2026-12-12T13:05:16.802Z",
-    "checkedAt": "2026-12-29T15:05:19.238Z"
+    "checkedAt": "2026-12-29T19:05:25.723Z"
   },
   {
     "id": "SP1240652277-58251614409",
@@ -6741,7 +6741,7 @@
     "lowest30d": false,
     "vendas": 302,
     "publishedAt": "2026-12-11T02:35:17.105Z",
-    "checkedAt": "2026-12-29T15:05:19.238Z"
+    "checkedAt": "2026-12-29T19:05:25.723Z"
   },
   {
     "id": "SP1446901374-58200115600",
@@ -6765,7 +6765,7 @@
     "lowest30d": true,
     "vendas": 212,
     "publishedAt": "2026-12-11T02:05:30.085Z",
-    "checkedAt": "2026-12-29T15:05:19.238Z"
+    "checkedAt": "2026-12-29T19:05:25.723Z"
   },
   {
     "id": "SP1815920431-58270015623",
@@ -6933,7 +6933,7 @@
     "lowest30d": false,
     "vendas": 1103,
     "publishedAt": "2026-12-11T06:05:18.556Z",
-    "checkedAt": "2026-12-29T15:05:19.238Z"
+    "checkedAt": "2026-12-29T19:05:25.723Z"
   },
   {
     "id": "SP1521699574-23898692172",
@@ -7269,7 +7269,7 @@
     "lowest30d": true,
     "vendas": 1678,
     "publishedAt": "2026-12-14T07:35:22.153Z",
-    "checkedAt": "2026-12-29T15:05:19.238Z"
+    "checkedAt": "2026-12-29T19:05:25.723Z"
   },
   {
     "id": "SP446247790-40478770769",
@@ -7437,7 +7437,7 @@
     "lowest30d": false,
     "vendas": 2665,
     "publishedAt": "2026-12-11T18:05:43.886Z",
-    "checkedAt": "2026-12-29T15:05:19.238Z"
+    "checkedAt": "2026-12-29T19:05:25.723Z"
   },
   {
     "id": "SP342086228-55612003632",
@@ -7629,7 +7629,7 @@
     "lowest30d": true,
     "vendas": 794,
     "publishedAt": "2026-12-21T15:05:23.088Z",
-    "checkedAt": "2026-12-29T15:05:19.238Z"
+    "checkedAt": "2026-12-29T19:05:25.723Z"
   },
   {
     "id": "SP1597425469-58206571039",
@@ -7725,7 +7725,7 @@
     "lowest30d": false,
     "vendas": 4938,
     "publishedAt": "2026-12-01T18:05:16.064Z",
-    "checkedAt": "2026-12-29T15:05:19.238Z"
+    "checkedAt": "2026-12-29T19:05:25.723Z"
   },
   {
     "id": "SP1374017661-23198538324",
@@ -7749,7 +7749,7 @@
     "lowest30d": true,
     "vendas": 1666,
     "publishedAt": "2026-12-17T23:05:30.314Z",
-    "checkedAt": "2026-12-29T15:05:19.238Z"
+    "checkedAt": "2026-12-29T19:05:25.723Z"
   },
   {
     "id": "SP1272678692-22693113925",
@@ -7797,7 +7797,7 @@
     "lowest30d": false,
     "vendas": 887,
     "publishedAt": "2026-12-19T01:35:20.463Z",
-    "checkedAt": "2026-12-29T15:05:19.238Z"
+    "checkedAt": "2026-12-29T19:05:25.723Z"
   },
   {
     "id": "SP1006215031-40152205310",
@@ -7821,7 +7821,7 @@
     "lowest30d": false,
     "vendas": 258,
     "publishedAt": "2026-12-12T05:35:14.691Z",
-    "checkedAt": "2026-12-29T15:05:19.238Z"
+    "checkedAt": "2026-12-29T19:05:25.723Z"
   },
   {
     "id": "SP1808876284-58267458358",
@@ -8061,7 +8061,7 @@
     "lowest30d": false,
     "vendas": 136,
     "publishedAt": "2026-12-18T10:35:23.379Z",
-    "checkedAt": "2026-12-29T15:05:19.238Z"
+    "checkedAt": "2026-12-29T19:05:25.723Z"
   },
   {
     "id": "SP1488516573-22494807898",
@@ -10437,7 +10437,7 @@
     "lowest30d": false,
     "vendas": 3633,
     "publishedAt": "2026-12-03T20:35:15.708Z",
-    "checkedAt": "2026-12-29T14:35:19.992Z"
+    "checkedAt": "2026-12-29T19:05:25.723Z"
   },
   {
     "id": "SP1408367819-22398154478",
@@ -10485,7 +10485,7 @@
     "lowest30d": false,
     "vendas": 1839,
     "publishedAt": "2026-10-29T17:35:14.753Z",
-    "checkedAt": "2026-12-29T14:35:19.992Z"
+    "checkedAt": "2026-12-29T19:05:25.723Z"
   },
   {
     "id": "SP1223506816-58251518035",
@@ -10509,7 +10509,7 @@
     "lowest30d": false,
     "vendas": 220,
     "publishedAt": "2026-09-23T03:30:08.026Z",
-    "checkedAt": "2026-12-29T14:35:19.992Z"
+    "checkedAt": "2026-12-29T19:05:25.723Z"
   },
   {
     "id": "SP790605924-22897149838",
@@ -10533,7 +10533,7 @@
     "lowest30d": false,
     "vendas": 2050,
     "publishedAt": "2026-10-07T13:55:18.295Z",
-    "checkedAt": "2026-12-29T15:05:19.238Z"
+    "checkedAt": "2026-12-29T19:05:25.723Z"
   },
   {
     "id": "SP574679875-58215606510",
@@ -10557,7 +10557,7 @@
     "lowest30d": false,
     "vendas": 906,
     "publishedAt": "2026-10-07T12:35:14.917Z",
-    "checkedAt": "2026-12-29T15:05:19.238Z"
+    "checkedAt": "2026-12-29T19:05:25.723Z"
   },
   {
     "id": "SP1485077747-58200879255",
@@ -11011,9 +11011,9 @@
     "lojaOficial": false,
     "loja": null,
     "lowest30d": true,
-    "vendas": 1069,
+    "vendas": 1114,
     "publishedAt": "2026-10-25T06:35:13.427Z",
-    "checkedAt": "2026-12-29T14:35:19.992Z"
+    "checkedAt": "2026-12-29T19:05:25.723Z"
   },
   {
     "id": "SP1286676196-58263880417",
@@ -11037,7 +11037,7 @@
     "lowest30d": true,
     "vendas": 1189,
     "publishedAt": "2026-10-04T19:05:13.218Z",
-    "checkedAt": "2026-12-29T14:35:19.992Z"
+    "checkedAt": "2026-12-29T19:05:25.723Z"
   },
   {
     "id": "SP1263962250-20897785759",
@@ -11061,7 +11061,7 @@
     "lowest30d": false,
     "vendas": 160,
     "publishedAt": "2026-09-28T02:35:16.754Z",
-    "checkedAt": "2026-12-29T14:35:19.992Z"
+    "checkedAt": "2026-12-29T19:05:25.723Z"
   },
   {
     "id": "SP1735687593-58257435049",
@@ -11085,7 +11085,7 @@
     "lowest30d": true,
     "vendas": 332,
     "publishedAt": "2026-09-28T02:35:16.754Z",
-    "checkedAt": "2026-12-29T14:35:19.992Z"
+    "checkedAt": "2026-12-29T19:05:25.723Z"
   },
   {
     "id": "SP1314013169-22898807249",
