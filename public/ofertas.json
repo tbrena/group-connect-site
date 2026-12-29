@@ -21,7 +21,7 @@
     "lowest30d": false,
     "vendas": 818,
     "publishedAt": "2026-12-29T03:33:24.930Z",
-    "checkedAt": "2026-12-29T10:35:16.385Z"
+    "checkedAt": "2026-12-29T14:05:20.578Z"
   },
   {
     "id": "SP391757444-22293844133",
@@ -69,7 +69,7 @@
     "lowest30d": false,
     "vendas": 1582,
     "publishedAt": "2026-12-26T13:05:36.036Z",
-    "checkedAt": "2026-12-29T10:35:16.385Z"
+    "checkedAt": "2026-12-29T14:05:20.578Z"
   },
   {
     "id": "SP1553736756-22799869594",
@@ -501,7 +501,7 @@
     "lowest30d": true,
     "vendas": 2410,
     "publishedAt": "2026-11-10T23:19:36.874Z",
-    "checkedAt": "2026-12-29T10:35:16.385Z"
+    "checkedAt": "2026-12-29T14:05:20.578Z"
   },
   {
     "id": "SP1594531567-23194374313",
@@ -549,7 +549,7 @@
     "lowest30d": false,
     "vendas": 1548,
     "publishedAt": "2026-10-08T23:35:13.181Z",
-    "checkedAt": "2026-12-29T10:35:16.385Z"
+    "checkedAt": "2026-12-29T14:05:20.578Z"
   },
   {
     "id": "SP1049584869-23993697539",
@@ -1821,7 +1821,7 @@
     "lowest30d": true,
     "vendas": 359,
     "publishedAt": "2026-12-20T16:05:33.575Z",
-    "checkedAt": "2026-12-29T10:35:16.385Z"
+    "checkedAt": "2026-12-29T14:05:20.578Z"
   },
   {
     "id": "SP1169146045-20799757649",
@@ -1893,7 +1893,7 @@
     "lowest30d": false,
     "vendas": 2363,
     "publishedAt": "2026-10-28T20:35:17.024Z",
-    "checkedAt": "2026-12-29T10:35:16.385Z"
+    "checkedAt": "2026-12-29T14:05:20.578Z"
   },
   {
     "id": "SP1236031003-23793617131",
@@ -2160,6 +2160,30 @@
     "checkedAt": "2026-12-29T12:35:21.274Z"
   },
   {
+    "id": "SP1794533612-58216648204",
+    "productId": "SP1794533612-58216648204",
+    "marketplace": "shopee",
+    "fonte": "shopee:q:organizador",
+    "categoria": "Casa e Decoração",
+    "title": "Estante Com Rodinhas Prateleira Organizadora Carrinho Multiuso Quarto Cozinha",
+    "price": 72.99,
+    "originalPrice": 197.27,
+    "discount": 63,
+    "base": "vendedor",
+    "averagePrice": null,
+    "sellers": 1,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820mc-ms50cvatu32d4f",
+    "url": "https://s.shopee.com.br/4fysTeilbe",
+    "freeShipping": false,
+    "oficial": false,
+    "lojaOficial": false,
+    "loja": null,
+    "lowest30d": false,
+    "vendas": 4381,
+    "publishedAt": "2026-11-17T14:05:14.432Z",
+    "checkedAt": "2026-12-29T13:03:30.071Z"
+  },
+  {
     "id": "SP1209650911-22693741525",
     "productId": "SP1209650911-22693741525",
     "marketplace": "shopee",
@@ -2229,7 +2253,7 @@
     "lowest30d": false,
     "vendas": 6049,
     "publishedAt": "2026-12-24T12:35:19.253Z",
-    "checkedAt": "2026-12-29T10:35:16.385Z"
+    "checkedAt": "2026-12-29T14:05:20.578Z"
   },
   {
     "id": "SP1531826276-23494419761",
@@ -2277,31 +2301,7 @@
     "lowest30d": false,
     "vendas": 4320,
     "publishedAt": "2026-12-22T23:35:17.005Z",
-    "checkedAt": "2026-12-29T10:35:16.385Z"
-  },
-  {
-    "id": "SP238078335-20607193834",
-    "productId": "SP238078335-20607193834",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:carregador",
-    "categoria": "Celulares",
-    "title": "CARREGADOR PORTÁTIL POWER BANK UNIVERSAL 10.000MAH E 5.000MAH",
-    "price": 37.9,
-    "originalPrice": 99.74,
-    "discount": 62,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820lh-mw070kyygao120",
-    "url": "https://s.shopee.com.br/8KsAqF8OA1",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": false,
-    "vendas": 4387,
-    "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-12-29T10:35:16.385Z"
+    "checkedAt": "2026-12-29T14:05:20.578Z"
   },
   {
     "id": "SP574679875-58269890210",
@@ -2613,7 +2613,7 @@
     "lowest30d": true,
     "vendas": 1185,
     "publishedAt": "2026-11-22T21:05:16.867Z",
-    "checkedAt": "2026-12-29T10:35:16.385Z"
+    "checkedAt": "2026-12-29T14:05:20.578Z"
   },
   {
     "id": "SP1600125401-22194351604",
@@ -2637,7 +2637,7 @@
     "lowest30d": false,
     "vendas": 725,
     "publishedAt": "2026-11-22T21:05:16.867Z",
-    "checkedAt": "2026-12-29T10:35:16.385Z"
+    "checkedAt": "2026-12-29T14:05:20.578Z"
   },
   {
     "id": "SP447122151-22196501710",
@@ -2877,7 +2877,7 @@
     "lowest30d": false,
     "vendas": 2379,
     "publishedAt": "2026-12-26T12:35:22.161Z",
-    "checkedAt": "2026-12-29T10:35:16.385Z"
+    "checkedAt": "2026-12-29T14:05:20.578Z"
   },
   {
     "id": "SP1086436777-58200880530",
@@ -3093,7 +3093,7 @@
     "lowest30d": true,
     "vendas": 5290,
     "publishedAt": "2026-12-22T23:35:17.005Z",
-    "checkedAt": "2026-12-29T10:35:16.385Z"
+    "checkedAt": "2026-12-29T14:05:20.578Z"
   },
   {
     "id": "SP1331886707-23898664618",
@@ -3381,7 +3381,7 @@
     "lowest30d": false,
     "vendas": 1421,
     "publishedAt": "2026-11-12T00:59:23.420Z",
-    "checkedAt": "2026-12-29T10:35:16.385Z"
+    "checkedAt": "2026-12-29T14:05:20.578Z"
   },
   {
     "id": "SP1641027419-22094490890",
@@ -4077,7 +4077,7 @@
     "lowest30d": false,
     "vendas": 3776,
     "publishedAt": "2026-12-22T23:35:17.005Z",
-    "checkedAt": "2026-12-29T10:35:16.385Z"
+    "checkedAt": "2026-12-29T14:05:20.578Z"
   },
   {
     "id": "SP1457230584-58200448338",
@@ -4101,7 +4101,7 @@
     "lowest30d": true,
     "vendas": 155,
     "publishedAt": "2026-12-22T16:35:45.199Z",
-    "checkedAt": "2026-12-29T10:35:16.385Z"
+    "checkedAt": "2026-12-29T14:05:20.578Z"
   },
   {
     "id": "SP1625661042-47261463441",
@@ -4581,7 +4581,7 @@
     "lowest30d": true,
     "vendas": 493,
     "publishedAt": "2026-12-22T20:05:31.407Z",
-    "checkedAt": "2026-12-29T10:35:16.385Z"
+    "checkedAt": "2026-12-29T14:05:20.578Z"
   },
   {
     "id": "SP1311372885-41809564883",
@@ -4797,7 +4797,7 @@
     "lowest30d": false,
     "vendas": 360,
     "publishedAt": "2026-12-26T05:05:17.201Z",
-    "checkedAt": "2026-12-29T10:35:16.385Z"
+    "checkedAt": "2026-12-29T14:05:20.578Z"
   },
   {
     "id": "SP908041635-50618535435",
@@ -4821,7 +4821,7 @@
     "lowest30d": true,
     "vendas": 6627,
     "publishedAt": "2026-12-22T12:35:21.236Z",
-    "checkedAt": "2026-12-29T10:35:16.385Z"
+    "checkedAt": "2026-12-29T14:05:20.578Z"
   },
   {
     "id": "SP1617566398-23098851500",
@@ -5685,7 +5685,7 @@
     "lowest30d": false,
     "vendas": 845,
     "publishedAt": "2026-09-26T13:05:16.077Z",
-    "checkedAt": "2026-12-29T10:35:16.385Z"
+    "checkedAt": "2026-12-29T14:05:20.578Z"
   },
   {
     "id": "SP1541348350-19098205730",
@@ -5893,7 +5893,7 @@
     "averagePrice": null,
     "sellers": 1,
     "image": "https://cf.shopee.com.br/file/br-11134207-820m2-mr4wp0a2wfete2",
-    "url": "https://s.shopee.com.br/3g6NQyVJWT",
+    "url": "https://s.shopee.com.br/7KzhR68315",
     "freeShipping": false,
     "oficial": false,
     "lojaOficial": false,
@@ -5901,7 +5901,7 @@
     "lowest30d": false,
     "vendas": 7527,
     "publishedAt": "2026-12-27T14:05:17.080Z",
-    "checkedAt": "2026-12-29T10:35:16.385Z"
+    "checkedAt": "2026-12-29T14:05:20.578Z"
   },
   {
     "id": "SP1316771485-23998649477",
@@ -5997,7 +5997,7 @@
     "lowest30d": false,
     "vendas": 5065,
     "publishedAt": "2026-12-18T17:05:24.804Z",
-    "checkedAt": "2026-12-29T10:35:16.385Z"
+    "checkedAt": "2026-12-29T14:05:20.578Z"
   },
   {
     "id": "SP1459307687-21799836330",
@@ -6141,7 +6141,7 @@
     "lowest30d": false,
     "vendas": 1030,
     "publishedAt": "2026-12-12T04:35:21.822Z",
-    "checkedAt": "2026-12-29T10:35:16.385Z"
+    "checkedAt": "2026-12-29T14:05:20.578Z"
   },
   {
     "id": "SP1368787663-23595158306",
@@ -6189,7 +6189,7 @@
     "lowest30d": false,
     "vendas": 1340,
     "publishedAt": "2026-12-29T10:35:16.385Z",
-    "checkedAt": "2026-12-29T10:35:16.385Z"
+    "checkedAt": "2026-12-29T14:05:20.578Z"
   },
   {
     "id": "SP549655861-22099059804",
@@ -6325,7 +6325,7 @@
     "averagePrice": null,
     "sellers": 1,
     "image": "https://cf.shopee.com.br/file/sg-11134201-7rcc9-ltsds6lm8ww36b",
-    "url": "https://s.shopee.com.br/4qIIdq0bBv",
+    "url": "https://s.shopee.com.br/1LiUC5Htb3",
     "freeShipping": false,
     "oficial": false,
     "lojaOficial": false,
@@ -6333,7 +6333,7 @@
     "lowest30d": false,
     "vendas": 835,
     "publishedAt": "2026-11-20T08:35:14.509Z",
-    "checkedAt": "2026-12-29T10:35:16.385Z"
+    "checkedAt": "2026-12-29T14:05:20.578Z"
   },
   {
     "id": "SP1658165638-58208877344",
@@ -6429,7 +6429,7 @@
     "lowest30d": true,
     "vendas": 18368,
     "publishedAt": "2026-12-18T13:35:16.907Z",
-    "checkedAt": "2026-12-29T10:35:16.385Z"
+    "checkedAt": "2026-12-29T14:05:20.578Z"
   },
   {
     "id": "SP1240425443-22794306940",
@@ -6453,7 +6453,7 @@
     "lowest30d": true,
     "vendas": 307,
     "publishedAt": "2026-12-10T14:05:29.468Z",
-    "checkedAt": "2026-12-29T10:35:16.385Z"
+    "checkedAt": "2026-12-29T14:05:20.578Z"
   },
   {
     "id": "SP341594413-19898943715",
@@ -6909,7 +6909,7 @@
     "lowest30d": false,
     "vendas": 212,
     "publishedAt": "2026-12-10T21:35:17.177Z",
-    "checkedAt": "2026-12-29T10:35:16.385Z"
+    "checkedAt": "2026-12-29T14:05:20.578Z"
   },
   {
     "id": "SP1508522691-58203229098",
@@ -6933,7 +6933,7 @@
     "lowest30d": false,
     "vendas": 747,
     "publishedAt": "2026-12-12T03:35:19.087Z",
-    "checkedAt": "2026-12-29T10:35:16.385Z"
+    "checkedAt": "2026-12-29T14:05:20.578Z"
   },
   {
     "id": "SP1658183207-58262231858",
@@ -6997,7 +6997,7 @@
     "averagePrice": null,
     "sellers": 1,
     "image": "https://cf.shopee.com.br/file/sg-11134201-7rdwy-mbw84yf3pvcl00",
-    "url": "https://s.shopee.com.br/A00Qyc7CgK",
+    "url": "https://s.shopee.com.br/8KsEcw4AjF",
     "freeShipping": false,
     "oficial": false,
     "lojaOficial": false,
@@ -7005,7 +7005,7 @@
     "lowest30d": false,
     "vendas": 31795,
     "publishedAt": "2026-12-22T05:05:17.619Z",
-    "checkedAt": "2026-12-29T10:35:16.385Z"
+    "checkedAt": "2026-12-29T14:05:20.578Z"
   },
   {
     "id": "SP319426772-21399385378",
@@ -7053,7 +7053,7 @@
     "lowest30d": false,
     "vendas": 2357,
     "publishedAt": "2026-12-12T12:05:17.603Z",
-    "checkedAt": "2026-12-29T10:35:16.385Z"
+    "checkedAt": "2026-12-29T14:05:20.578Z"
   },
   {
     "id": "SP380575792-22598864969",
@@ -7165,7 +7165,7 @@
     "averagePrice": null,
     "sellers": 1,
     "image": "https://cf.shopee.com.br/file/sg-11134201-8259x-mx7p60ycts7tb0",
-    "url": "https://s.shopee.com.br/4LM2300cVw",
+    "url": "https://s.shopee.com.br/2gDrskKE9Z",
     "freeShipping": false,
     "oficial": false,
     "lojaOficial": false,
@@ -7173,7 +7173,7 @@
     "lowest30d": true,
     "vendas": 2574,
     "publishedAt": "2026-12-13T07:35:14.192Z",
-    "checkedAt": "2026-12-29T10:35:16.385Z"
+    "checkedAt": "2026-12-29T14:05:20.578Z"
   },
   {
     "id": "SP1527388113-58258022876",
@@ -7317,7 +7317,7 @@
     "lowest30d": false,
     "vendas": 324,
     "publishedAt": "2026-12-12T04:35:21.822Z",
-    "checkedAt": "2026-12-29T10:35:16.385Z"
+    "checkedAt": "2026-12-29T14:05:20.578Z"
   },
   {
     "id": "SP1010063584-22893349226",
@@ -7581,7 +7581,7 @@
     "lowest30d": false,
     "vendas": 258,
     "publishedAt": "2026-11-30T20:35:15.405Z",
-    "checkedAt": "2026-12-29T10:35:16.385Z"
+    "checkedAt": "2026-12-29T14:05:20.578Z"
   },
   {
     "id": "SP1583411345-58267695547",
@@ -7869,7 +7869,7 @@
     "lowest30d": false,
     "vendas": 3351,
     "publishedAt": "2026-12-11T09:05:15.540Z",
-    "checkedAt": "2026-12-29T10:35:16.385Z"
+    "checkedAt": "2026-12-29T14:05:20.578Z"
   },
   {
     "id": "SP469453180-58200676114",
@@ -7965,7 +7965,7 @@
     "lowest30d": false,
     "vendas": 288,
     "publishedAt": "2026-12-16T00:35:27.594Z",
-    "checkedAt": "2026-12-29T10:35:16.385Z"
+    "checkedAt": "2026-12-29T14:05:20.578Z"
   },
   {
     "id": "SP448181250-58203831603",
@@ -7989,7 +7989,7 @@
     "lowest30d": true,
     "vendas": 1855,
     "publishedAt": "2026-12-16T13:05:21.119Z",
-    "checkedAt": "2026-12-29T10:35:16.385Z"
+    "checkedAt": "2026-12-29T14:05:20.578Z"
   },
   {
     "id": "SP404059558-53561952499",
@@ -8037,7 +8037,7 @@
     "lowest30d": false,
     "vendas": 1765,
     "publishedAt": "2026-12-11T17:05:15.451Z",
-    "checkedAt": "2026-12-29T10:35:16.385Z"
+    "checkedAt": "2026-12-29T14:05:20.578Z"
   },
   {
     "id": "SP1697020892-58251822518",
@@ -8589,7 +8589,7 @@
     "lowest30d": true,
     "vendas": 743,
     "publishedAt": "2026-10-03T17:05:15.960Z",
-    "checkedAt": "2026-12-29T10:35:16.385Z"
+    "checkedAt": "2026-12-29T14:05:20.578Z"
   },
   {
     "id": "SP1362857362-58251035399",
@@ -8613,7 +8613,7 @@
     "lowest30d": true,
     "vendas": 516,
     "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-12-29T10:35:16.385Z"
+    "checkedAt": "2026-12-29T14:05:20.578Z"
   },
   {
     "id": "SP1543234117-44174655134",
@@ -8685,7 +8685,7 @@
     "lowest30d": true,
     "vendas": 3525,
     "publishedAt": "2026-12-29T02:05:22.306Z",
-    "checkedAt": "2026-12-29T10:35:16.385Z"
+    "checkedAt": "2026-12-29T14:05:20.578Z"
   },
   {
     "id": "SP1023687587-20397607732",
@@ -8709,7 +8709,7 @@
     "lowest30d": false,
     "vendas": 151,
     "publishedAt": "2026-12-09T19:35:19.717Z",
-    "checkedAt": "2026-12-29T10:35:16.385Z"
+    "checkedAt": "2026-12-29T14:05:20.578Z"
   },
   {
     "id": "SP1187975388-18297808572",
@@ -8733,7 +8733,7 @@
     "lowest30d": false,
     "vendas": 308,
     "publishedAt": "2026-10-28T21:05:36.798Z",
-    "checkedAt": "2026-12-29T10:35:16.385Z"
+    "checkedAt": "2026-12-29T14:05:20.578Z"
   },
   {
     "id": "MLB5556167483",
@@ -8853,7 +8853,7 @@
     "lowest30d": true,
     "vendas": 1134,
     "publishedAt": "2026-09-23T14:29:46.639Z",
-    "checkedAt": "2026-12-29T10:35:16.385Z"
+    "checkedAt": "2026-12-29T14:05:20.578Z"
   },
   {
     "id": "SP1275005853-58262654503",
@@ -8877,7 +8877,7 @@
     "lowest30d": false,
     "vendas": 187,
     "publishedAt": "2026-10-21T00:38:58.640Z",
-    "checkedAt": "2026-12-29T10:35:16.385Z"
+    "checkedAt": "2026-12-29T14:05:20.578Z"
   },
   {
     "id": "SP1043771437-23893706063",
@@ -8949,7 +8949,7 @@
     "lowest30d": true,
     "vendas": 386,
     "publishedAt": "2026-10-30T14:05:12.702Z",
-    "checkedAt": "2026-12-29T10:35:16.385Z"
+    "checkedAt": "2026-12-29T14:05:20.578Z"
   },
   {
     "id": "SP1658947107-22999054525",
@@ -8973,7 +8973,7 @@
     "lowest30d": true,
     "vendas": 1390,
     "publishedAt": "2026-09-23T15:05:15.192Z",
-    "checkedAt": "2026-12-29T10:35:16.385Z"
+    "checkedAt": "2026-12-29T14:05:20.578Z"
   },
   {
     "id": "SP296745639-23092459335",
@@ -8989,7 +8989,7 @@
     "averagePrice": null,
     "sellers": 1,
     "image": "https://cf.shopee.com.br/file/sg-11134201-7rbn5-lm3kclymfk1l3b",
-    "url": "https://s.shopee.com.br/115a4p9dmX",
+    "url": "https://s.shopee.com.br/1gLKaiBtK8",
     "freeShipping": false,
     "oficial": false,
     "lojaOficial": false,
@@ -8997,7 +8997,7 @@
     "lowest30d": true,
     "vendas": 178,
     "publishedAt": "2026-11-24T21:35:18.782Z",
-    "checkedAt": "2026-12-29T10:35:16.385Z"
+    "checkedAt": "2026-12-29T14:05:20.578Z"
   },
   {
     "id": "SP728389176-58217601055",
@@ -9045,7 +9045,7 @@
     "lowest30d": true,
     "vendas": 191,
     "publishedAt": "2026-12-03T02:35:15.833Z",
-    "checkedAt": "2026-12-29T10:35:16.385Z"
+    "checkedAt": "2026-12-29T14:05:20.578Z"
   },
   {
     "id": "SP1763539024-58257809093",
@@ -9117,7 +9117,7 @@
     "lowest30d": true,
     "vendas": 154,
     "publishedAt": "2026-11-24T02:05:16.087Z",
-    "checkedAt": "2026-12-29T10:35:16.385Z"
+    "checkedAt": "2026-12-29T14:05:20.578Z"
   },
   {
     "id": "SP283185672-23998573447",
@@ -9141,7 +9141,7 @@
     "lowest30d": true,
     "vendas": 791,
     "publishedAt": "2026-10-30T14:05:12.702Z",
-    "checkedAt": "2026-12-29T10:35:16.385Z"
+    "checkedAt": "2026-12-29T14:05:20.578Z"
   },
   {
     "id": "SP305206138-47762711109",
@@ -9285,7 +9285,7 @@
     "lowest30d": true,
     "vendas": 1894,
     "publishedAt": "2026-11-10T17:35:17.311Z",
-    "checkedAt": "2026-12-29T10:35:16.385Z"
+    "checkedAt": "2026-12-29T14:05:20.578Z"
   },
   {
     "id": "SP1345043704-23694913872",
@@ -9333,7 +9333,7 @@
     "lowest30d": true,
     "vendas": 358,
     "publishedAt": "2026-10-24T13:17:49.617Z",
-    "checkedAt": "2026-12-29T10:35:16.385Z"
+    "checkedAt": "2026-12-29T14:05:20.578Z"
   },
   {
     "id": "SP1545195730-58253714822",
@@ -10437,7 +10437,7 @@
     "lowest30d": false,
     "vendas": 239,
     "publishedAt": "2026-12-24T02:05:45.116Z",
-    "checkedAt": "2026-12-29T10:05:20.329Z"
+    "checkedAt": "2026-12-29T14:05:20.578Z"
   },
   {
     "id": "SP1339412998-27035836352",
@@ -10461,7 +10461,7 @@
     "lowest30d": false,
     "vendas": 691,
     "publishedAt": "2026-10-26T22:05:15.254Z",
-    "checkedAt": "2026-12-29T10:05:20.329Z"
+    "checkedAt": "2026-12-29T14:05:20.578Z"
   },
   {
     "id": "SP790605924-19499073421",
@@ -10728,30 +10728,6 @@
     "checkedAt": "2026-12-29T13:35:25.955Z"
   },
   {
-    "id": "SP1794533612-58216648204",
-    "productId": "SP1794533612-58216648204",
-    "marketplace": "shopee",
-    "fonte": "shopee:q:organizador",
-    "categoria": "Casa e Decoração",
-    "title": "Estante Com Rodinhas Prateleira Organizadora Carrinho Multiuso Quarto Cozinha",
-    "price": 72.99,
-    "originalPrice": 197.27,
-    "discount": 63,
-    "base": "vendedor",
-    "averagePrice": null,
-    "sellers": 1,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820mc-ms50cvatu32d4f",
-    "url": "https://s.shopee.com.br/4fysTeilbe",
-    "freeShipping": false,
-    "oficial": false,
-    "lojaOficial": false,
-    "loja": null,
-    "lowest30d": false,
-    "vendas": 4381,
-    "publishedAt": "2026-11-17T14:05:14.432Z",
-    "checkedAt": "2026-12-29T13:03:30.071Z"
-  },
-  {
     "id": "SP935991633-43261605860",
     "productId": "SP935991633-43261605860",
     "marketplace": "shopee",
@@ -10797,7 +10773,7 @@
     "lowest30d": true,
     "vendas": 2160,
     "publishedAt": "2026-12-01T21:35:16.441Z",
-    "checkedAt": "2026-12-29T10:05:20.329Z"
+    "checkedAt": "2026-12-29T14:05:20.578Z"
   },
   {
     "id": "SP1518769899-58202303858",
@@ -10989,7 +10965,7 @@
     "lowest30d": true,
     "vendas": 503,
     "publishedAt": "2026-10-19T18:35:13.262Z",
-    "checkedAt": "2026-12-29T10:05:20.329Z"
+    "checkedAt": "2026-12-29T14:05:20.578Z"
   },
   {
     "id": "SP1620522107-21799889380",
@@ -11013,7 +10989,7 @@
     "lowest30d": true,
     "vendas": 140,
     "publishedAt": "2026-09-24T10:05:16.579Z",
-    "checkedAt": "2026-12-29T10:05:20.329Z"
+    "checkedAt": "2026-12-29T14:05:20.578Z"
   },
   {
     "id": "SP1632292406-22494419367",
@@ -11469,7 +11445,7 @@
     "lowest30d": true,
     "vendas": 1696,
     "publishedAt": "2026-11-28T19:56:18.523Z",
-    "checkedAt": "2026-12-29T10:05:20.329Z"
+    "checkedAt": "2026-12-29T14:05:20.578Z"
   },
   {
     "id": "SP717396632-16326176621",
@@ -11517,7 +11493,7 @@
     "lowest30d": true,
     "vendas": 228,
     "publishedAt": "2026-11-09T04:05:14.475Z",
-    "checkedAt": "2026-12-29T10:05:20.329Z"
+    "checkedAt": "2026-12-29T14:05:20.578Z"
   },
   {
     "id": "SP872424585-22491618254",
